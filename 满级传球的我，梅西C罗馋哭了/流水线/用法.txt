@@ -1,0 +1,46 @@
+# 写作流水线用法（Windows PowerShell）
+
+## 它做什么
+1. 按 `提示词.txt` 连续写接下来 3 章（当前到第15章 → 默认写16–18）
+2. 审查大循环默认重复 3 次，每次：
+   结构设定 → AI对白 → 人物暧昧 → 审查官2 → 参考对照
+3. 全程直接改 `正文.txt`
+
+## 「自动接受改动」怎么理解
+- 路径 A（推荐先用）：Cursor Agent 粘贴编排口令  
+  打开 Agent，把 `流水线/编排口令_粘贴到Agent运行.txt` 全文贴进去。  
+  会话里打开「自动运行 / Auto-run」（允许自动改文件），改动会直接写入，不必逐条点接受。
+- 路径 B：Python SDK 脚本  
+  本地 headless 默认自动执行写文件，也不用点接受。  
+  需要：CURSOR_API_KEY + 能 pip 安装 cursor-sdk。
+
+## 路径 A：现在就能跑
+1. Cursor 打开本小说文件夹
+2. 新开 Agent，开启自动运行工具
+3. 粘贴：`流水线/编排口令_粘贴到Agent运行.txt` 全文
+4. 等它跑完，打开 `正文.txt` 看第16–18章
+
+若只想试 1 章 1 循环，可在粘贴口令后加一句：
+「本次只写1章，审查大循环只做1次。」
+
+## 路径 B：SDK 脚本（API Key）
+```powershell
+cd "c:\Users\xiaol\Desktop\小说\满级传球的我，梅西C罗馋哭了"
+$env:CURSOR_API_KEY = "cursor_你的key"
+py -3 -m pip install -r 流水线\requirements.txt
+py -3 流水线\run_pipeline.py --dry-run
+py -3 流水线\run_pipeline.py --chapters 1 --cycles 1
+.\流水线\run.ps1
+```
+
+本机若 pip 报 SSL 错误，先用路径 A；修好 Python SSL 后再用路径 B。
+
+## 费用提醒
+默认约 3 次生成 + 15 次审查 = 18 次完整 Agent。建议先 1 章 × 1 循环试通。
+
+## 目录
+- 审查_轮1～轮4：分轮重点
+- 编排口令_粘贴到Agent运行.txt：一键口令
+- run_pipeline.py / run.ps1：SDK 编排
+- ../审查官2：参考书对读
+- ../.cursor/permissions.json：自动运行策略提示

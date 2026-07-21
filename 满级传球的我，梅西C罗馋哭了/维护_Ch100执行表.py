@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
-"""生成并维护 零【七】Ch1-100 执行总表（CSV 主文件）。运行：py -3 维护_Ch100执行表.py"""
+"""校验第一卷执行总表（Ch1—90）。运行：py -3 维护_Ch100执行表.py
+文件名沿用 Ch1-100；卷终已改为 Ch90，禁止 --rebuild 覆盖手工表。"""
 import csv
 import re
 from copy import deepcopy
@@ -73,16 +74,16 @@ def build_from_state_machine():
         15: {"短传": 80, "控球": 78, "盘带": 67, "球商": 91, "_note": "B贝纳永·节拍短传"},
         16: {"体能": 73, "恢复": 84, "力量": 63, "_note": "C弗拉米尼·永动机"},
         20: {"心理抗压": 79, "短传": 82, "_note": "青铜箱·抗压+3·短传+2"},
-        23: {"直塞": 80, "预判": 89, "_note": "西布朗肋部破局"},
+        23: {"直塞": 80, "_note": "西布朗肋部破局"},
         25: {"长传": 68, "力量": 63, "_note": "青铜箱·长传+2·力量+2"},
         27: {"无球跑位": 63, "射门": 58, "_note": "英超首球·跑位+3·射+2"},
         30: {"直塞": 81, "球商": 91, "_note": "双核固定首发"},
-        32: {"预判": 90, "短传": 83, "_note": "埃弗顿反杀1助"},
+        32: {"短传": 83, "_note": "埃弗顿反杀1助"},
         35: {"直塞": 82, "长传": 69, "短传": 85, "控球": 80, "停球": 79, "预判": 91, "_note": "A哈维·一脚出球；欧联红星半场2助"},
         39: {"直塞": 83, "视野": 92, "_note": "曼城破局1助"},
         40: {"射门": 59, "门前冷静": 56, "_note": "曼城第4球"},
         45: {"传中": 62, "直塞": 84, "_note": "助攻穆斯塔菲·英超助封顶"},
-        50: {"身体对抗": 67, "平衡": 72, "_note": "白银箱·对抗+3"},
+        50: {"身体对抗": 67, "_note": "白银箱·对抗+3"},
         53: {"直塞": 86, "球商": 92, "_note": "哈德斯3助爽局"},
         60: {"无球跑位": 70, "门前冷静": 58, "爆发": 72, "_note": "B永贝里·后点幽灵"},
         65: {"体能": 73, "拦截": 61, "_note": "纽卡高压消耗战"},
@@ -235,9 +236,9 @@ def read_csv():
 
 
 def write_baseline_csv():
-    rows = build_from_state_machine()
+    rows = read_csv()
     ch1 = rows[0]
-    ch100 = rows[99]
+    ch90 = rows[89]
     init = [
         "Ch1觉醒前", "综合64，无卡",
         "72", "70", "68", "61", "64", "70", "88", "82",
@@ -249,18 +250,18 @@ def write_baseline_csv():
         w = csv.writer(f)
         w.writerow(["类型", "说明"] + ATTR_KEYS)
         w.writerow(init)
-        w.writerow(["Ch100卷末", "综合78；英超18/4/12；全赛23/4/15"] + ch100[9:])
+        w.writerow(["Ch90卷末", "综合78；英超18/4/12；全赛23/4/15；结算高光Ch84"] + ch90[9:])
 
 
 def update_md_section():
     md = MD_PATH.read_text(encoding="utf-8")
-    new_block = f"""### 零【七】第一卷 Ch1—100 执行总表
+    new_block = f"""### 零【七】第一卷 Ch1—90 执行总表
 
 > **📊 主表为 CSV 纯文本（推荐在 Cursor 里直接改）**  
-> 文件：**`{CSV_PATH.name}`**（同目录，UTF-8）  
-> 含 100 章 × 37 列：剧情数据 9 列 + **28 项属性** + 本章属性Δ  
+> 文件：**`{CSV_PATH.name}`**（文件名沿用；**现为 Ch1—90 共90行**）  
+> 含剧情数据 + **28 项属性** + 本章属性Δ  
 > 基线/锚点见：**`{BASELINE_CSV.name}`**  
-> ⚠️ 旧版 `零【七】第一卷Ch1-100执行总表.xlsx` 已弃用——xlsx 是二进制，Cursor 里会乱码，请改开 CSV。
+> 逐章骨架见 **`章节大纲_Ch28-90.md`** / `章节大纲_Ch28-100.md`。
 
 | 操作 | 说明 |
 |------|------|
@@ -269,58 +270,44 @@ def update_md_section():
 | 查基线/锚点 | 打开 `{BASELINE_CSV.name}` |
 | 改完校验 | 运行 `py -3 维护_Ch100执行表.py` |
 
-**卷末锚点（Ch100）**：综合 78｜英超 18/4/12｜全赛事 23/4/15｜直塞 88｜视野 93｜长传 82
+**卷末锚点（Ch90 / 结算高光Ch84）**：综合 78｜英超 18/4/12｜全赛事 23/4/15｜直塞 88｜视野 93｜长传 82
 
-**技能卡节点**：Ch1 S · Ch7 A · Ch15 B · Ch16 C · Ch35 A哈维 · Ch60 B永贝里 · Ch70 B沃尔科特 · Ch95 SS · Ch100 黄金箱
-
-> ★Ch81—85 为水晶宫+西布朗（补齐至 18 场英超 / 23 场全赛事）；Ch91—100 为同一场切尔西终战拆章。
+**技能卡节点**：Ch1 S · Ch7 A · Ch15 B · Ch16 C · Ch33 A哈维 · Ch42 白银箱 · Ch48 青铜补糖 · Ch52 B永贝里 · Ch61 B沃尔科特 · Ch79 SS · Ch84 黄金箱
 
 """
-    pat = re.compile(r"### 零【七】第一卷 Ch1—100 执行总表.*?(?=## 二、主角设定基因)", re.S)
+    pat = re.compile(r"### 零【七】第一卷 Ch1—\d+ 执行总表.*?(?=## 二、主角设定基因)", re.S)
     if not pat.search(md):
         raise SystemExit("md section not found")
     md = pat.sub(new_block, md)
-    for old in (
-        "| 执行总表 | [零【七】Ch1—100 全属性表](#零七第一卷-ch1100-执行总表综合数据身份技能28项全属性) |",
-        "| 执行总表 | **零【七】第一卷Ch1-100执行总表.xlsx**（Excel，同目录） |",
-    ):
-        md = md.replace(old, f"| 执行总表 | **{CSV_PATH.name}**（CSV，同目录） |")
     MD_PATH.write_text(md, encoding="utf-8")
 
 
-
-
 def validate_rows(rows):
-    if len(rows) != 100:
-        raise SystemExit(f"应为100章，当前{len(rows)}章")
+    if len(rows) != 90:
+        raise SystemExit(f"应为90章（第一卷终Ch90），当前{len(rows)}章")
     for i, row in enumerate(rows, 1):
         if len(row) != len(HEADERS):
             raise SystemExit(f"第{i}行列数应为{len(HEADERS)}，当前{len(row)}")
         if str(row[0]).split("→")[0] != str(i):
             raise SystemExit(f"第{i}行章号异常：{row[0]}")
+    end = rows[89]
+    if end[2] != "18/4/12" or end[3] != "23/4/15":
+        raise SystemExit(f"卷末数据应为英超18/4/12、全赛23/4/15，当前{end[2]} / {end[3]}")
 
 
 def main():
     import sys
-    rebuild = "--rebuild" in sys.argv
-    md = MD_PATH.read_text(encoding="utf-8") if MD_PATH.exists() else ""
+    if "--rebuild" in sys.argv:
+        raise SystemExit(
+            "已禁用 --rebuild：第一卷改为 Ch1—90，请直接改 CSV / 章节大纲，勿用旧状态机覆盖。"
+        )
 
-    if CSV_PATH.exists() and not rebuild:
-        rows = read_csv()
-        validate_rows(rows)
-        update_md_section()
-        print("OK: validated", CSV_PATH.name, len(rows), "rows")
-        return
-
-    rows = parse_html_rows(md)
-    if len(rows) != 100:
-        rows = build_from_state_machine()
+    rows = read_csv()
     validate_rows(rows)
-    write_csv(rows)
     write_baseline_csv()
     update_md_section()
-    print("OK: wrote", CSV_PATH.name, len(rows), "rows")
-    print("OK: wrote", BASELINE_CSV.name)
+    print("OK: validated", CSV_PATH.name, len(rows), "rows")
+    print("OK: refreshed", BASELINE_CSV.name)
 
 
 if __name__ == "__main__":
