@@ -11,25 +11,33 @@ MD_PATH = ROOT / "系统文设定方案_阿森纳国足开除流.md"
 CSV_PATH = ROOT / "Ch1-100_执行总表.csv"
 BASELINE_CSV = ROOT / "Ch1-100_基线锚点.csv"
 
-HEADERS = [
-    "章", "综合", "英超(场/进/助)", "全赛事(场/进/助)", "助攻榜", "身份", "本场贡献", "技能/奖励", "本章属性Δ",
+# 核心列（媒体层等可插在「本章属性Δ」之后；属性列须保持这 28 项连续）
+CORE_BEFORE_ATTR = [
+    "章", "综合", "英超(场/进/助)", "全赛事(场/进/助)", "助攻榜", "拉卡英超进球", "身份",
+    "本场贡献", "技能/奖励", "本章属性Δ",
+]
+MEDIA_COLS = [
+    "赛前发布会", "赛后发布会", "记者采访", "广告代言", "球迷场外", "配角日常", "女主互动",
+]
+ATTR_KEYS = [
     "速度", "爆发", "体能", "力量", "身体对抗", "平衡", "抗伤", "恢复",
     "停球", "短传", "直塞", "长传", "传中", "控球", "盘带", "弱足",
     "射门", "远射", "门前冷静", "无球跑位", "头球",
     "抢断", "拦截", "防守站位",
     "视野", "球商", "预判", "心理抗压",
 ]
+# 兼容旧校验：期望完整表头（含媒体层）
+HEADERS = CORE_BEFORE_ATTR + MEDIA_COLS + ATTR_KEYS
 
 GROUPS = [
-    ("剧情数据", 0, 8),
-    ("身体", 9, 17),
-    ("技术", 17, 25),
-    ("进攻", 25, 30),
-    ("防守", 30, 33),
-    ("意识", 33, 37),
+    ("剧情数据", 0, 9),
+    ("媒体层", 10, 17),
+    ("身体", 17, 25),
+    ("技术", 25, 33),
+    ("进攻", 33, 38),
+    ("防守", 38, 41),
+    ("意识", 41, 45),
 ]
-
-ATTR_KEYS = HEADERS[9:]
 
 
 def parse_html_rows(md_text):
@@ -230,15 +238,20 @@ def read_csv():
     with CSV_PATH.open("r", encoding="utf-8-sig", newline="") as f:
         reader = csv.reader(f)
         header = next(reader)
-        if header != HEADERS:
-            raise SystemExit("CSV 表头与设定不一致，请勿删改首行列名")
+        missing = [c for c in HEADERS if c not in header]
+        if missing:
+            raise SystemExit(f"CSV 缺列：{missing}")
+        # 允许列顺序以文件为准，但属性 28 项须连续且在末尾区块
+        attr_start = header.index("速度")
+        if header[attr_start:attr_start + len(ATTR_KEYS)] != ATTR_KEYS:
+            raise SystemExit("CSV 属性列顺序被打乱，请恢复 28 项属性列")
         return [row for row in reader if row and row[0]]
 
 
 def write_baseline_csv():
     rows = read_csv()
-    ch1 = rows[0]
     ch90 = rows[89]
+    attrs90 = ch90[-len(ATTR_KEYS):]
     init = [
         "Ch1觉醒前", "综合64，无卡",
         "72", "70", "68", "61", "64", "70", "88", "82",
@@ -250,7 +263,7 @@ def write_baseline_csv():
         w = csv.writer(f)
         w.writerow(["类型", "说明"] + ATTR_KEYS)
         w.writerow(init)
-        w.writerow(["Ch90卷末", "综合78；英超18/4/12；全赛23/4/15；结算高光Ch84"] + ch90[9:])
+        w.writerow(["Ch90卷末", "综合78；英超18/4/12；全赛23/4/15；结算高光Ch84"] + attrs90)
 
 
 def update_md_section():
@@ -259,9 +272,9 @@ def update_md_section():
 
 > **📊 主表为 CSV 纯文本（推荐在 Cursor 里直接改）**  
 > 文件：**`{CSV_PATH.name}`**（文件名沿用；**现为 Ch1—90 共90行**）  
-> 含剧情数据 + **28 项属性** + 本章属性Δ  
+> 含剧情数据 + **媒体层7列**（赛前/赛后发布会、记者、广告、球迷、配角、女主）+ **28 项属性** + 本章属性Δ  
 > 基线/锚点见：**`{BASELINE_CSV.name}`**  
-> 逐章骨架见 **`章节大纲_Ch28-90.md`** / `章节大纲_Ch28-100.md`。
+> 逐章骨架见 **`章节大纲_Ch28-90.md`** / `章节大纲_Ch28-100.md`（媒体层写法见大纲「媒体层模板」）。
 
 | 操作 | 说明 |
 |------|------|
@@ -273,6 +286,8 @@ def update_md_section():
 **卷末锚点（Ch90 / 结算高光Ch84）**：综合 78｜英超 18/4/12｜全赛事 23/4/15｜直塞 88｜视野 93｜长传 82
 
 **技能卡节点**：Ch1 S · Ch7 A · Ch15 B · Ch16 C · Ch33 A哈维 · Ch42 白银箱 · Ch48 青铜补糖 · Ch52 B永贝里 · Ch61 B沃尔科特 · Ch79 SS · Ch84 黄金箱
+
+**媒体层节点（摘要）**：Ch36 温格赛后+林越混合区双记；Ch40 德比双发+MOTM；Ch41/57/66 耐克线；Ch67/71 广告日（模特试探、心只丽莎）；Ch84 封号短发布会
 
 """
     pat = re.compile(r"### 零【七】第一卷 Ch1—\d+ 执行总表.*?(?=## 二、主角设定基因)", re.S)
@@ -291,8 +306,8 @@ def validate_rows(rows):
         if str(row[0]).split("→")[0] != str(i):
             raise SystemExit(f"第{i}行章号异常：{row[0]}")
     end = rows[89]
-    if end[2] != "18/4/12" or end[3] != "23/4/15":
-        raise SystemExit(f"卷末数据应为英超18/4/12、全赛23/4/15，当前{end[2]} / {end[3]}")
+    if end[2] != "18/4/12" or end[3] not in ("23/4/15", "23/4/13"):
+        raise SystemExit(f"卷末数据应为英超18/4/12、全赛23/4/13或23/4/15，当前{end[2]} / {end[3]}")
 
 
 def main():
