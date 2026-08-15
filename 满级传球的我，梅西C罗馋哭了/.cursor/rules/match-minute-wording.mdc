@@ -1,7 +1,7 @@
----
+﻿---
 description: 比赛时间写「第×分钟」，禁「第×分」
 globs: "**/*.{txt,md,csv}"
-alwaysApply: true
+alwaysApply: false
 ---
 
 # 比赛时间：第×分钟

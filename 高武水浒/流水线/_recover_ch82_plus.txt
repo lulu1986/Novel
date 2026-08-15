@@ -1,0 +1,22 @@
+const fs = require('fs');
+const t = fs.readFileSync('C:/Users/xiaol/Desktop/小说/高武水浒/正文.txt', 'utf8');
+const start = t.indexOf('# 第八十二章');
+const chunk = t.slice(start);
+const checks = [
+  [/跪/g, '跪'],
+  [/干净/g, '干净'],
+  [/旧部/g, '旧部'],
+  [/灶上/g, '灶上'],
+  [/喂招|喂枪|喂刀/g, '喂'],
+  [/李逵/g, '李逵'],
+  [/坏了柴家|烧到柴庄|柴家的根/g, '硬嘱'],
+  [/山上收|人不逼|得令。|知道了。/g, '短盖章'],
+  [/禁写/g, '草稿残留'],
+];
+for (const [re, name] of checks) {
+  const m = [...chunk.matchAll(re)];
+  console.log(name + ':', m.length);
+  m.slice(0, 5).forEach((x) => console.log(' ', JSON.stringify(chunk.slice(Math.max(0,x.index-15), x.index+25))));
+}
+const shorts = [...chunk.matchAll(/"([^\n"]{1,10})"/g)].map((x) => x[1]);
+console.log('shorts:', shorts.join(' | '));

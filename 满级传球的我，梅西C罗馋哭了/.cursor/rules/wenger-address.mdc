@@ -1,7 +1,7 @@
----
+﻿---
 description: 温格称呼分层——队内老板/阿尔塞纳/温格先生；教授仅限华媒与华国球迷
 globs: 正文.txt
-alwaysApply: true
+alwaysApply: false
 ---
 
 # 温格怎么叫

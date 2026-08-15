@@ -1,7 +1,7 @@
----
+﻿---
 description: 回顾比赛默认球队名；球场名可偶用两三次，勿复读也勿全禁
 globs: "**/*.{txt,md}"
-alwaysApply: true
+alwaysApply: false
 ---
 
 # 球场名 vs 球队名

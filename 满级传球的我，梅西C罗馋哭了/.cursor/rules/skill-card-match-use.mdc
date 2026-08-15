@@ -1,7 +1,7 @@
----
+﻿---
 description: 比赛动作穿插技能卡：首亮写透、高光轻点、日常只写效果；直塞保留高亮线
 globs: "**/*.{txt,md,csv}"
-alwaysApply: true
+alwaysApply: false
 ---
 
 # 技能卡 · 比赛动作穿插

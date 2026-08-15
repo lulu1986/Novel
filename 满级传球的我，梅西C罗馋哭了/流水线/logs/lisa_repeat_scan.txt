@@ -1,0 +1,56 @@
+﻿=== 含丽莎/短信关键词的章 ===
+第三章　录像               丽莎×0  post_match_sms, camera_wave
+第四章　风险               丽莎×0  post_match_sms
+第六章　发布会              丽莎×1  clip_edit
+第七章　首秀               丽莎×8  clip_edit, camera_wave
+第八章　两记助攻             丽莎×5  clip_edit, dinner, camera_wave, heart_worry
+第十章　绝杀               丽莎×0  post_match_sms
+第十一章　利物浦客场           丽莎×0  sms_leg_stretch, post_match_sms
+第十二章　U盘              丽莎×9  clip_edit, camera_wave
+第十三章　首发              丽莎×8  clip_edit, dinner, post_match_sms, camera_wave
+第十四章　科隆              丽莎×1  sms_leg_stretch, clip_edit, camera_wave
+第十五章　水军              丽莎×1  clip_edit, dinner, tactical_teach, camera_wave
+第十六章　法国馆             丽莎×8  clip_edit, dinner, camera_wave
+第二十一章　日子             丽莎×4  sms_leg_stretch, clip_edit, dinner, post_match_sms, camera_wave
+第二十二章　巴特             丽莎×2  clip_edit, dinner, camera_wave
+第二十四章　沃特福德           丽莎×0  tactical_teach, post_match_sms
+第二十五章　第一球            丽莎×1  camera_wave
+第二十六章　客场红星           丽莎×1  -
+第二十七章　数字往上           丽莎×2  clip_edit, dinner
+第二十八章　双核             丽莎×1  sms_leg_stretch, clip_edit, tactical_teach
+第二十九章　埃弗顿客场          丽莎×2  clip_edit, dinner, tactical_teach, camera_wave
+第三十章　反杀              丽莎×1  clip_edit, camera_wave
+第三十一章　稳住             丽莎×1  camera_wave
+第三十二章　发动机            丽莎×1  sms_leg_stretch, clip_edit, camera_wave
+第三十三章　一脚出球           丽莎×1  clip_edit, dinner, camera_wave
+第三十四章　被掐             丽莎×1  clip_edit, tactical_teach, camera_wave
+第三十五章　抢一分            丽莎×2  sms_leg_stretch, clip_edit, post_match_sms, camera_wave
+第三十六章　余波             丽莎×5  clip_edit, dinner, camera_wave, heart_worry
+第三十七章　北伦敦前夜          丽莎×3  clip_edit, dinner, tactical_teach, heart_worry
+第三十八章　走廊那一眼          丽莎×6  clip_edit, tactical_teach, camera_wave
+第三十九章　角球先破门          丽莎×1  clip_edit, tactical_teach, camera_wave
+第四十章　北伦敦三比零          丽莎×2  sms_leg_stretch, post_match_sms, camera_wave
+第四十一章　档期             丽莎×1  clip_edit, heart_worry
+第四十五章　喂饼社死           丽莎×0  post_match_sms, camera_wave
+第四十七章　没有被浪费          丽莎×2  clip_edit, camera_wave, heart_worry
+第四十九章　让他消失           丽莎×1  clip_edit, tactical_teach, post_match_sms, camera_wave, heart_worry
+第五十章　让他露面            丽莎×2  camera_wave
+第五十一章　他让你沉默          丽莎×3  sms_leg_stretch, clip_edit
+第五十二章　后点幽灵           丽莎×1  sms_leg_stretch
+第五十六章　默契加一档          丽莎×0  post_match_sms
+第五十七章　参与进球           丽莎×2  clip_edit, heart_worry
+第五十八章　八千万？           丽莎×1  sms_leg_stretch, camera_wave
+第五十九章　只靠体系？          丽莎×0  clip_edit, tactical_teach
+第六十章　我信任你            丽莎×1  -
+第六十二章　最危险的人          丽莎×2  camera_wave
+第六十三章　读懂线路           丽莎×2  camera_wave
+第六十五章　补时锁死           丽莎×2  sms_leg_stretch, dinner, post_match_sms
+
+=== 疑似重复链（全文） ===
+赛后短信三件套(剪+腿+拉伸): 1处
+怎样.*还行吧: 1处
+定日子/法国馆约饭: 12处
+U盘+战术片: 19处
+章末手机震+丽莎字: 1处
+
+=== 近邻章 Lisa 功能（Ch30+） ===

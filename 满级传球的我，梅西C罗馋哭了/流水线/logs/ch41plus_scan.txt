@@ -1,0 +1,10 @@
+﻿py :   File "<string>", line 38
+所在位置 C:\Users\xiaol\AppData\Local\Temp\ps-script-964fd3e3-036f-4be6-8f58-796cb945ea41.ps1:7 字符: 48
++ cd "c:\Users\xiaol\Desktop\小说\满级传球的我，梅西C罗馋哭了"; py -3 -c "
++                                                ~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (  File "<string>", line 38:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    print(f'{title[:16]:16s} | {s[" minutes\]:3d}
+                                                ^
+SyntaxError: EOL while scanning string literal
