@@ -13,10 +13,10 @@ Cursor 不替你点网页 Claude。你粘贴；Cursor 备料和贴回审查。
 | 参考 | `参考文献/` A/B/C/D |
 | 称呼 | `好汉入伙表.md` + rules |
 | 备 Claude | `口令_Claude网页三章.txt` |
-| 抽出 | `node 流水线/_prep_claude.js` |
+| 抽出 | `node 流水线/_prep_claude.js`（同步 Map/CSV/指令暗账） |
 | 禁词 | `py -3 流水线/scan_ban_list.py --from-ch N-5 --to-ch N-1` |
 | 贴回审查 | `审查.txt` |
-| 面板脚本 | `_gen_panel_csv.js` 贴回后才 node；备料只读 |
+| 数值账本 | `流水线/数值账本.js`；贴回有摸尸/砸点先改它，再 `_gen_panel_csv.js` |
 
 路 A：备 md，禁止改正文。md 必须有参考工艺（先打开 A/B/C/D 同功能段）。  
 路 B：贴回后改正文并五步审。每章约 2500，以事件密度为准。推进快高潮慢；禁止建设注水，禁止高潮快进。  

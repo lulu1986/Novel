@@ -1,0 +1,428 @@
+/**
+ * 数值单一数据源。Map / CSV / 写作指令暗账都从这里同步。
+ * 已写章以正文【】为准；正文没刷出的武力按铁律暗算，在 note 里标明。
+ * 贴回新章若有摸尸/砸点：先改本文件对应章，再 node 流水线/_gen_panel_csv.js
+ * 或再跑 _prep_claude.js（会顺带同步）。
+ */
+const fs = require('fs');
+const path = require('path');
+
+const ROOT = path.resolve(__dirname, '..');
+const MAP_PATH = path.join(ROOT, '章节功能Map.md');
+const CSV_PATH = path.join(ROOT, '章节数值表.csv');
+
+const ATTR = { 智力: 80, 统帅: 20, 魅力: 35 };
+
+const PRICE = {
+  初品: { 入门: 10, 小成: 100, 大成: 500, 圆满: 1000 },
+  中品: { 入门: 0, 小成: 2000, 大成: 3000, 圆满: 4000 },
+  武力: {
+    初品: { 入门: 1, 小成: 1, 大成: 1, 圆满: 2 },
+    中品: { 入门: 2, 小成: 2, 大成: 2, 圆满: 3 },
+    封存: 0,
+    骑术: 0,
+  },
+};
+
+/** @typedef {{
+ *  ch: number|string,
+ *  title: string,
+ *  written: boolean,
+ *  身份: string,
+ *  delta: string,
+ *  expEnd: number,
+ *  wu: number,
+ *  武学: string,
+ *  特殊: string,
+ *  本场: string,
+ *  core?: string,
+ *  sub?: string,
+ *  ref?: string,
+ *  note?: string,
+ * }} ChRow */
+
+const 身份_阳谷 = '武植（阳谷）';
+const 身份_山 = '武植（桃花山号令）';
+
+const 武学_刀小拳入 = '初品刀小成；初品拳入门';
+const 武学_脱胎后 = '初品刀小成；初品拳圆满；中品拳入门';
+const 武学_周通后 = '初品刀大成；初品拳圆满；中品拳入门';
+const 武学_刀拳中满_枪未升 = '初品刀圆满；初品拳圆满；中品拳圆满；初品枪入门（未升）';
+const 武学_枪封骑入 = '初品刀圆满；初品拳圆满；中品拳圆满；初品枪入门；中品枪封存；初等骑术入门';
+const 武学_今 = '初品刀圆满；初品拳圆满；中品拳圆满；初品枪圆满；中品枪入门；初等骑术圆满';
+
+const 特殊_虎 = '一虎之力';
+const 特殊_宋后 = '一虎之力；御人之术；天生亲和';
+const 特殊_今 = '二虎之力；御人之术；天生亲和';
+
+/** @type {ChRow[]} */
+const chapters = [
+  { ch: 1, title: '穿越·虎力', written: true, 身份: 身份_阳谷, delta: '摸虎→虎力丸；经验0', expEnd: 0, wu: 60, 武学: '无', 特殊: 特殊_虎, 本场: '献虎吃丸', core: '名场面', sub: '觉醒', ref: 'D献虎；C开局' },
+  { ch: 2, title: '叉竿·上门', written: true, 身份: 身份_阳谷, delta: '无', expEnd: 0, wu: 60, 武学: '无', 特殊: 特殊_虎, 本场: '叉竿', core: '人情', sub: '钩子', ref: 'D叉竿' },
+  { ch: 3, title: '十两', written: true, 身份: 身份_阳谷, delta: '西门折算+80', expEnd: 80, wu: 60, 武学: '无', 特殊: 特殊_虎, 本场: '杀西门', core: '斩恶', sub: '—', ref: 'B反杀' },
+  { ch: 4, title: '兄弟，跑路！', written: true, 身份: 身份_阳谷, delta: '实战+10；摸尸+11；拳入门；刀入门；刀小成-100', expEnd: 1, wu: 63, 武学: 武学_刀小拳入, 特殊: 特殊_虎, 本场: '官兵跑路', core: '逃命', sub: '觉醒', ref: 'B路杀' },
+  { ch: 5, title: '十字坡', written: true, 身份: 身份_阳谷, delta: '伙计+50；张青实战+50', expEnd: 101, wu: 63, 武学: 武学_刀小拳入, 特殊: 特殊_虎, 本场: '杀孙张（摸尸在6）', core: '黑店', sub: '斩恶', ref: 'D十字坡', note: '孙/张摸尸在第6章' },
+  { ch: 6, title: '改命·脱胎', written: true, 身份: 身份_阳谷, delta: '中品拳封存；张青+120；改命+1500；拳小/大/圆满-1600；中品解封入门', expEnd: 121, wu: 69, 武学: 武学_脱胎后, 特殊: 特殊_虎, 本场: '脱胎约190cm', core: '脱胎', sub: '斩恶', ref: 'C强化' },
+  { ch: '7-10', title: '赶路·花云·周通·上山', written: true, 身份: 身份_山, delta: '周通+200；实战+180；刀大成-500', expEnd: 1, wu: 70, 武学: 武学_周通后, 特殊: 特殊_虎, 本场: '杀周通上桃花', core: '名场面', sub: '夺寨', ref: 'D周通抢亲', note: '正文无7–10章题' },
+  { ch: 11, title: '桃花山的家底', written: true, 身份: 身份_山, delta: '无', expEnd: 1, wu: 70, 武学: 武学_周通后, 特殊: 特殊_虎, 本场: '坐大寨主', core: '夺寨', sub: '收编', ref: 'A占山快切' },
+  { ch: 12, title: '武松战花荣', written: true, 身份: 身份_山, delta: '无', expEnd: 1, wu: 70, 武学: 武学_周通后, 特殊: 特殊_虎, 本场: '未分胜负', core: '大战', sub: '人情', ref: 'D花荣' },
+  { ch: 13, title: '海捕文书', written: true, 身份: 身份_山, delta: '无', expEnd: 1, wu: 70, 武学: 武学_周通后, 特殊: 特殊_虎, 本场: '上榜', core: '钩子', sub: '—', ref: '—' },
+  { ch: 14, title: '当寨主真他娘的费钱', written: true, 身份: 身份_山, delta: '无', expEnd: 1, wu: 70, 武学: 武学_周通后, 特殊: 特殊_虎, 本场: '金莲算账', core: '钩子', sub: '—', ref: '禁建设课' },
+  { ch: 15, title: '武二郎卖酒', written: true, 身份: 身份_山, delta: '无', expEnd: 1, wu: 70, 武学: 武学_周通后, 特殊: 特殊_虎, 本场: '英雄醉', core: '名场面', sub: '—', ref: '禁卖酒课' },
+  { ch: 16, title: '我二龙山呢？', written: true, 身份: 身份_山, delta: '无', expEnd: 1, wu: 70, 武学: 武学_周通后, 特殊: 特殊_虎, 本场: '下山寻鲁杨', core: '钩子', sub: '—', ref: '—' },
+  { ch: 17, title: '及时雨死了', written: true, 身份: 身份_山, delta: '御人之术/天生亲和；命运奖+10000；虎力丸×1未服', expEnd: 10001, wu: 70, 武学: 武学_周通后, 特殊: 特殊_宋后, 本场: '杀宋江', core: '斩恶', sub: '名场面', ref: 'B宰宋江' },
+  { ch: 18, title: '二虎之力', written: true, 身份: 身份_山, delta: '二虎；中品拳圆满-9000；刀圆满-1000；喽啰+9；获初品枪入门未升', expEnd: 10, wu: 79, 武学: 武学_刀拳中满_枪未升, 特殊: 特殊_今, 本场: '杀王英（章断仍活，19开场已死）', core: '斩恶', sub: '试刀', ref: 'D清风掏心', note: '正文武力【79】。初品枪入门按铁律应+1未写出，暗账仍79，第26章补进86。' },
+  { ch: 19, title: '镇三山？你镇住谁了', written: true, 身份: 身份_山, delta: '中品枪封存；初等骑术入门。无第20章标号', expEnd: 10, wu: 79, 武学: 武学_枪封骑入, 特殊: 特殊_今, 本场: '并清风；擒黄信', core: '收编', sub: '大战', ref: 'D镇三山', note: '封存不加武力。骑术不加武力。' },
+  { ch: 21, title: '花荣上山', written: true, 身份: 身份_山, delta: '刘高折算+50', expEnd: 60, wu: 79, 武学: 武学_枪封骑入, 特殊: 特殊_今, 本场: '花荣上山', core: '收编', sub: '斩恶', ref: 'D花荣' },
+  { ch: 22, title: '俺没找到二龙山，二龙山自己来了', written: true, 身份: 身份_山, delta: '试马。骑术保持入门', expEnd: 60, wu: 79, 武学: 武学_枪封骑入, 特殊: 特殊_今, 本场: '鲁杨来投', core: '收编', sub: '—', ref: 'D二龙' },
+  { ch: 23, title: '这才叫打仗', written: true, 身份: 身份_山, delta: '无结算', expEnd: 60, wu: 79, 武学: 武学_枪封骑入, 特殊: 特殊_今, 本场: '秦明来剿', core: '大战', sub: '钩子', ref: 'D秦明' },
+  { ch: 24, title: '三山议战', written: true, 身份: 身份_山, delta: '无结算', expEnd: 60, wu: 79, 武学: 武学_枪封骑入, 特殊: 特殊_今, 本场: '残片合【青州三山总图】', core: '大战', sub: '—', ref: '—' },
+  { ch: 25, title: '请秦总管入袋', written: true, 身份: 身份_山, delta: '无结算（摸尸入26）', expEnd: 60, wu: 79, 武学: 武学_枪封骑入, 特殊: 特殊_今, 本场: '生擒秦明黄信', core: '大战', sub: '—', ref: 'D秦明' },
+  { ch: 26, title: '这一仗，没白打', written: true, 身份: 身份_山, delta: '战场摸尸+4280（372具）；骑术小/大/圆满-1600；初品枪小/大/圆满-1600；中品枪解封入门0', expEnd: 1140, wu: 86, 武学: 武学_今, 特殊: 特殊_今, 本场: '摸尸砸枪骑', core: '大战', sub: '觉醒', ref: '—', note: '正文只写出经验1140，未再刷【武力】。暗账：79+初品枪入门补1+小成1+大成1+圆满2+中品枪入门2=86。骑术不加武力。中品解封入门不花钱。' },
+  { ch: 27, title: '先别劝他', written: true, 身份: 身份_山, delta: '无', expEnd: 1140, wu: 86, 武学: 武学_今, 特殊: 特殊_今, 本场: '秦明不跪', core: '收编', sub: '—', ref: 'D秦明' },
+  { ch: 28, title: '这官，不当也罢', written: true, 身份: 身份_山, delta: '无', expEnd: 1140, wu: 86, 武学: 武学_今, 特殊: 特殊_今, 本场: '秦明入伙不跪', core: '收编', sub: '—', ref: 'D秦明' },
+  { ch: 29, title: '鲁智深要去少华山', written: true, 身份: 身份_山, delta: '无', expEnd: 1140, wu: 86, 武学: 武学_今, 特殊: 特殊_今, 本场: '三山号令归一；往少华', core: '钩子', sub: '—', ref: 'D少华' },
+  { ch: 30, title: '少华山出事了', written: true, 身份: 身份_山, delta: '无', expEnd: 1140, wu: 86, 武学: 武学_今, 特殊: 特殊_今, 本场: '史进在华州牢', core: '大战', sub: '钩子', ref: 'D华州' },
+  { ch: 31, title: '先杀进去', written: true, 身份: 身份_山, delta: '无', expEnd: 1140, wu: 86, 武学: 武学_今, 特殊: 特殊_今, 本场: '西路一队；南门主力', core: '大战', sub: '钩子', ref: 'D少华' },
+  { ch: 32, title: '这一夜，山不能丢', written: true, 身份: 身份_山, delta: '无结算', expEnd: 1140, wu: 86, 武学: 武学_今, 特殊: 特殊_今, 本场: '守南门', core: '大战', sub: '—', ref: 'D少华' },
+  { ch: 33, title: '俺也去们缺人', written: true, 身份: 身份_山, delta: '无结算', expEnd: 1140, wu: 86, 武学: 武学_今, 特殊: 特殊_今, 本场: '调花荣黄信', core: '大战', sub: '钩子', ref: 'D少华' },
+  { ch: 34, title: '九纹龙，接住了！', written: true, 身份: 身份_山, delta: '战场摸尸+1280；未砸枪', expEnd: 2420, wu: 86, 武学: 武学_今, 特殊: 特殊_今, 本场: '救出史进；围未解', core: '大战', sub: '钩子', ref: 'D华州', note: '够中品枪小成2000，正文未砸。' },
+  { ch: 35, title: '这笔账还没完', written: true, 身份: 身份_山, delta: '无结算（韩彪死未摸）', expEnd: 2420, wu: 86, 武学: 武学_今, 特殊: 特殊_今, 本场: '杀韩彪；贺逃', core: '大战', sub: '—', ref: 'D华州' },
+  { ch: 36, title: '俺也去跟你走', written: true, 身份: 身份_山, delta: '无', expEnd: 2420, wu: 86, 武学: 武学_今, 特殊: 特殊_今, 本场: '史进自己跟', core: '收编', sub: '—', ref: 'D少华' },
+  { ch: 37, title: '少华山，也是一家', written: true, 身份: 身份_山, delta: '并入系统奖+2000', expEnd: 4420, wu: 86, 武学: 武学_今, 特殊: 特殊_今, 本场: '朱武军师', core: '收编', sub: '钩子', ref: 'A并山', note: '正文【当前经验值：4420】。未砸枪。' },
+];
+
+function chNum(ch) {
+  if (typeof ch === 'number') return ch;
+  const m = String(ch).match(/(\d+)\s*$/);
+  return m ? +m[1] : 0;
+}
+
+function lastWrittenRow() {
+  const w = chapters.filter((r) => r.written);
+  return w[w.length - 1];
+}
+
+function rowByCh(ch) {
+  return chapters.find((r) => r.ch === ch || r.ch === String(ch)) || null;
+}
+
+function snapshotAt(ch) {
+  const n = +ch;
+  let best = null;
+  for (const r of chapters) {
+    if (!r.written) continue;
+    if (chNum(r.ch) <= n) best = r;
+  }
+  return best || lastWrittenRow();
+}
+
+function nextSpend(row) {
+  const have = row.expEnd;
+  const cost = PRICE.中品.小成;
+  return {
+    项: '中品枪法 入门→小成',
+    要: cost,
+    有: have,
+    差: Math.max(0, cost - have),
+    禁砸: have < cost,
+  };
+}
+
+const PLAN_TITLES = {
+  38: '回山东+开追杀',
+  39: '切入追杀未完',
+  40: '旧教头手段',
+};
+
+/** 待写章预定收支（并入奖等）。planRange 会叠到章末经验上。 */
+const PLAN_EXP = {
+  37: { delta: '少华并入系统奖+2000', add: 2000 },
+};
+
+function makePlanRow(ch, base, title) {
+  const extra = PLAN_EXP[ch];
+  const expEnd = base.expEnd + (extra ? extra.add : 0);
+  const delta = extra
+    ? extra.delta
+    : `计划：承接第${base.ch}章末。摸尸未发生则经验${base.expEnd}/武力${base.wu}/功法不变。有名头目摸尸另计。`;
+  const fake = { expEnd };
+  const sp = nextSpend(fake);
+  return {
+    ch,
+    title: title || `待写`,
+    written: false,
+    身份: base.身份,
+    delta,
+    expEnd,
+    wu: base.wu,
+    武学: base.武学,
+    特殊: base.特殊,
+    本场: '待写',
+    core: '待写',
+    sub: '—',
+    ref: '—',
+    note: extra
+      ? `并入奖后${expEnd}。够砸中品枪小成，非必须。`
+      : sp.禁砸
+        ? `中品枪小成要${sp.要}，差${sp.差}，禁止砸枪。`
+        : `够砸中品枪小成（要${sp.要}，有${sp.有}），非必须。`,
+  };
+}
+
+function planRange(from, to) {
+  const base = lastWrittenRow();
+  const rows = [];
+  for (let ch = from; ch <= to; ch++) {
+    if (ch === 20) continue;
+    const exist = rowByCh(ch);
+    if (exist && exist.written) {
+      rows.push(exist);
+      continue;
+    }
+    rows.push(makePlanRow(ch, base, PLAN_TITLES[ch]));
+  }
+  return rows;
+}
+
+function allRowsForTable(packFrom, packTo) {
+  const seen = new Set();
+  const out = [];
+  for (const r of chapters) {
+    out.push(r);
+    seen.add(String(r.ch));
+  }
+  if (packFrom && packTo) {
+    for (const r of planRange(packFrom, packTo)) {
+      if (!seen.has(String(r.ch))) {
+        out.push(r);
+        seen.add(String(r.ch));
+      }
+    }
+  }
+  return out;
+}
+
+function csvEscape(s) {
+  const t = String(s ?? '');
+  if (/[",\n]/.test(t)) return `"${t.replace(/"/g, '""')}"`;
+  return t;
+}
+
+function writeCsv(packFrom, packTo) {
+  const header = [
+    '章',
+    '状态',
+    '身份',
+    '本场贡献',
+    '经验Δ',
+    '章末经验',
+    '武力',
+    '武学',
+    '特殊',
+    '智力',
+    '统帅',
+    '魅力',
+    '下一门槛',
+  ];
+  const rows = allRowsForTable(packFrom, packTo);
+  const last = lastWrittenRow();
+  const lines = [header.join(',')];
+  for (const r of rows) {
+    const sp = nextSpend(r);
+    const spendStr = `${sp.项} 要${sp.要} 有${sp.有} 差${sp.差}`;
+    const showSpend =
+      !r.written || chNum(r.ch) === chNum(last.ch) ? spendStr : '—';
+    lines.push(
+      [
+        r.ch,
+        r.written ? '已写' : '待写',
+        r.身份,
+        r.本场,
+        r.delta,
+        r.expEnd,
+        r.wu,
+        r.武学,
+        r.特殊,
+        ATTR.智力,
+        ATTR.统帅,
+        ATTR.魅力,
+        showSpend,
+      ]
+        .map(csvEscape)
+        .join(',')
+    );
+  }
+  fs.writeFileSync(CSV_PATH, lines.join('\n') + '\n', 'utf8');
+  return CSV_PATH;
+}
+
+function renderChain() {
+  return [
+    '32→**60**（虎力）→61拳入门→62刀入门→**63**刀小成→64拳小成→65拳大成→**67**拳圆满→**69**中品拳入门→**70**刀大成→72中品小成→74中品大成→**77**中品圆满→**79**刀圆满→**86**（第26章暗账：初品枪入门补+1、小成+1、大成+1、圆满+2，中品枪入门+2；骑术圆满不加武力。正文未再刷【武力】数字）。',
+    '',
+    '封存不加武力。初品枪第18章已入门但当时未加武力，第26章补齐。',
+  ].join('\n');
+}
+
+function renderNumTable(rows) {
+  const head = [
+    '| 章 | 标题 | 经验变动 | 章末经验 | 武力章末 | 武学/特殊章末 |',
+    '|----|------|----------|----------|----------|----------------|',
+  ];
+  const body = rows.map((r) => {
+    const flag = r.written ? '' : '（待写）';
+    return `| ${r.ch} | ${r.title}${flag} | ${r.delta} | **${r.expEnd}** | **${r.wu}** | ${r.武学}。特殊：${r.特殊} |`;
+  });
+  return [...head, ...body].join('\n');
+}
+
+function renderHang(rows) {
+  const head = [
+    '| 章 | 标题 | 核心 | 次 | 系统 | 参考 | 状态 |',
+    '|----|------|------|----|------|------|------|',
+  ];
+  const hang = [...rows];
+  const i21 = hang.findIndex((r) => r.ch === 21);
+  const has20 = hang.some((r) => String(r.ch) === '20' || String(r.title).includes('第二十'));
+  if (i21 > 0 && !has20) {
+    hang.splice(i21, 0, {
+      ch: '—',
+      title: '（无第二十章）',
+      core: '—',
+      sub: '—',
+      delta: '—',
+      ref: '—',
+      written: false,
+    });
+  }
+  const body = hang.map((r) => {
+    const st = r.ch === '—' ? '缺标号' : r.written ? '已写' : '待写';
+    return `| ${r.ch} | ${r.title} | ${r.core || '—'} | ${r.sub || '—'} | ${r.delta || '—'} | ${r.ref || '—'} | ${st} |`;
+  });
+  return [...head, ...body].join('\n');
+}
+
+function renderBreakpoint(packFrom, packTo) {
+  const last = lastWrittenRow();
+  const sp = nextSpend(last);
+  const pack = packFrom && packTo ? `待写指令包 **第${packFrom}–${packTo}章**：默认不改武力/功法/经验；摸尸另计；${sp.禁砸 ? `禁止砸中品枪（差${sp.差}）。` : ''}` : '';
+  return [
+    `**当前断点**：正文至**第${last.ch}章末**《${last.title}》。武力暗账 **${last.wu}**；经验 **${last.expEnd}**。`,
+    `武学：${last.武学}。特殊：${last.特殊}。智力${ATTR.智力} / 统帅${ATTR.统帅} / 魅力${ATTR.魅力}。`,
+    `下一门槛：${sp.项} 要 **${sp.要}**，现有 **${sp.有}**，差 **${sp.差}**。${sp.禁砸 ? '禁止再砸枪。' : ''}`,
+    '在场少华：武植、武松、鲁智深、杨志。秦明、黄信、花荣、李忠、燕顺留青州三山。十字坡郑天寿。桃花山无郑天寿。孙二娘张青已死。',
+    pack,
+  ]
+    .filter(Boolean)
+    .join('\n');
+}
+
+function renderInstructionBlock(packFrom, packTo) {
+  const last = lastWrittenRow();
+  const sp = nextSpend(last);
+  const plans = planRange(packFrom, packTo).filter((r) => !r.written);
+  const planLines = plans
+    .map(
+      (r) =>
+        `- 第${r.ch}章《${r.title}》：计划章末经验 **${r.expEnd}**、武力 **${r.wu}**（无摸尸则同左）。武学同断点。`
+    )
+    .join('\n');
+  return [
+    '<!--LEDGER-->',
+    '## 暗账（脚本生成，勿手改数字；贴回有摸尸先改 `流水线/数值账本.js`）',
+    '',
+    `断点第**${last.ch}**章《${last.title}》`,
+    `- 武力 **${last.wu}**（第26章后正文未再刷【武力】，按铁律暗算）`,
+    `- 经验 **${last.expEnd}**`,
+    `- 武学：${last.武学}`,
+    `- 特殊：${last.特殊}`,
+    `- 智力${ATTR.智力} / 统帅${ATTR.统帅} / 魅力${ATTR.魅力}`,
+    `- 下一门槛：${sp.项} 要${sp.要}，有${sp.有}，差${sp.差}。${sp.禁砸 ? '**禁止砸中品枪。**' : ''}`,
+    `- 骑术圆满不加武力。封存不加武力。经验不加武力。`,
+    `- 杂兵经验一行。一尸一项。多项【请选择一项】。禁止章末整屏面板。不要连升念消耗账本。`,
+    '',
+    '### 本包各章计划数值',
+    planLines || '- （本包章均已在账本标已写）',
+    '',
+    '同步：`章节功能Map.md` 每章数值表、`章节数值表.csv`。',
+    '<!--/LEDGER-->',
+  ].join('\n');
+}
+
+const MAP_START = '<!--LEDGER:MAP-->';
+const MAP_END = '<!--/LEDGER:MAP-->';
+
+function renderMapInner(packFrom, packTo) {
+  const rows = allRowsForTable(packFrom, packTo);
+  return [
+    '## 武力链（正文已写出的【】+第26章暗账）',
+    '',
+    renderChain(),
+    '',
+    '## 每章数值（`流水线/数值账本.js` 同步，勿只改此处）',
+    '',
+    renderNumTable(rows),
+    '',
+    renderBreakpoint(packFrom, packTo),
+    '',
+    '## 章行',
+    '',
+    renderHang(rows),
+  ].join('\n');
+}
+
+function patchMap(packFrom, packTo) {
+  let map = fs.readFileSync(MAP_PATH, 'utf8').replace(/\r\n/g, '\n');
+  const inner = renderMapInner(packFrom, packTo);
+  const wrapped = `${MAP_START}\n${inner}\n${MAP_END}\n`;
+  if (map.includes(MAP_START) && map.includes(MAP_END)) {
+    map = map.replace(new RegExp(`${MAP_START}[\\s\\S]*?${MAP_END}\\n?`), wrapped);
+  } else {
+    const cut = map.search(/^## 武力链/m);
+    map = cut >= 0 ? map.slice(0, cut) + wrapped : map.trimEnd() + '\n\n' + wrapped;
+  }
+  fs.writeFileSync(MAP_PATH, map, 'utf8');
+  return MAP_PATH;
+}
+
+function upsertInstructionLedger(packFrom, packTo) {
+  const p = path.join(ROOT, '流水线', 'logs', `CLAUDE网页_Ch${packFrom}-${packTo}_写作指令.md`);
+  if (!fs.existsSync(p)) return null;
+  let t = fs.readFileSync(p, 'utf8').replace(/\r\n/g, '\n');
+  const block = renderInstructionBlock(packFrom, packTo);
+  if (t.includes('<!--LEDGER-->') && t.includes('<!--/LEDGER-->')) {
+    t = t.replace(/<!--LEDGER-->[\s\S]*?<!--\/LEDGER-->/, block);
+  } else {
+    t = t.replace(/(---\n\n## 接榫)/, `${block}\n\n$1`);
+    if (!t.includes('<!--LEDGER-->')) {
+      t = t.trimEnd() + '\n\n' + block + '\n';
+    }
+  }
+  fs.writeFileSync(p, t, 'utf8');
+  return p;
+}
+
+function syncArtifacts(packFrom, packTo) {
+  const csv = writeCsv(packFrom, packTo);
+  const map = patchMap(packFrom, packTo);
+  const ins = upsertInstructionLedger(packFrom, packTo);
+  return { csv, map, instruction: ins };
+}
+
+module.exports = {
+  ATTR,
+  PRICE,
+  chapters,
+  lastWrittenRow,
+  snapshotAt,
+  nextSpend,
+  planRange,
+  renderInstructionBlock,
+  writeCsv,
+  patchMap,
+  upsertInstructionLedger,
+  syncArtifacts,
+  CSV_PATH,
+  MAP_PATH,
+};

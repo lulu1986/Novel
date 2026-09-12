@@ -1,12 +1,13 @@
 /**
- * 备 Claude md 前抽出：正文最大章、Map 行、摘要、_gen_panel_csv.js 该章 plan。
+ * 备 Claude md 前抽出，并同步数值账本 → Map / CSV / 指令暗账。
  * 不写小说。不改正文。
  *
  *   node 流水线/_prep_claude.js           // 从最大章+1 起，默认 2 章
- *   node 流水线/_prep_claude.js 110 2
+ *   node 流水线/_prep_claude.js 32 3
  */
 const fs = require('fs');
 const path = require('path');
+const ledger = require('./数值账本');
 
 const ROOT = path.resolve(__dirname, '..');
 const fromArg = process.argv[2] ? +process.argv[2] : null;
@@ -72,20 +73,21 @@ function summaryBits(sum, from, to) {
   return out.join('\n\n');
 }
 
-function panelPlan(js, ch) {
-  const re = new RegExp(`(?:push|plan)\\(\\s*${ch}\\s*,\\s*\\{([\\s\\S]*?)\\n\\}\\);`);
-  const m = js.match(re);
-  if (!m) return '面板脚本无此章（以摘要为准）';
-  const body = m[1];
-  const pick = (k) => {
-    const mm = body.match(new RegExp(`${k}:\\s*'([^']*)'`));
-    return mm ? mm[1] : '';
-  };
+function panelPlan(ch) {
+  const rows = ledger.planRange(ch, ch);
+  const r = rows[0];
+  if (!r) return '账本无此章';
+  const sp = ledger.nextSpend(ledger.lastWrittenRow());
   return [
-    `本场贡献: ${pick('本场贡献') || '—'}`,
-    `技能奖励: ${pick('技能奖励') || '—'}`,
-    `本章Δ: ${pick('本章Δ') || '—'}`,
-    `状态: ${pick('状态') || '—'}`,
+    `状态: ${r.written ? '已写' : '待写'}`,
+    `身份: ${r.身份}`,
+    `武力章末: ${r.wu}`,
+    `经验章末: ${r.expEnd}`,
+    `经验Δ: ${r.delta}`,
+    `武学: ${r.武学}`,
+    `特殊: ${r.特殊}`,
+    `智力/统帅/魅力: ${ledger.ATTR.智力}/${ledger.ATTR.统帅}/${ledger.ATTR.魅力}`,
+    `下一门槛: ${sp.项} 要${sp.要} 有${sp.有} 差${sp.差}${sp.禁砸 ? '（禁止砸枪）' : ''}`,
   ].join('\n');
 }
 
@@ -99,11 +101,11 @@ const body = read('正文.txt');
 const max = maxChapter(body);
 const N = fromArg || max + 1;
 const M = N + countArg - 1;
-const map = read('章节功能Map.md');
 const sum = read('写过的摘要.txt');
 const outline = read('大纲-章节规划.txt');
-const panel = read('流水线/_gen_panel_csv.js');
 const tail = lastLines(body, 40);
+const synced = ledger.syncArtifacts(N, M);
+const map = read('章节功能Map.md');
 
 const parts = [];
 parts.push(`# 备料抽出包 Ch${N}-${M}`);
@@ -111,7 +113,10 @@ parts.push('');
 parts.push('本文件由 `node 流水线/_prep_claude.js` 生成。Cursor 必须把下面各块写进 `CLAUDE网页_Ch…_写作指令.md`，再补参考工艺。禁止把本包当小说正文。');
 parts.push('');
 parts.push(`正文最大章 = **${max}**。本包待写 **${N}–${M}**。`);
-parts.push('冲突：提示词 > 不变部分 > **摘要数值** > Map > 大纲 > 本脚本/CSV。脚本无章或与摘要打架 → 覆盖：以摘要为准。');
+parts.push('冲突：提示词 > 不变部分 > **正文【】/数值账本** > Map/CSV（本脚本已同步）> 大纲。');
+parts.push(`已同步：\`${path.relative(ROOT, synced.csv)}\`、\`章节功能Map.md\` 数值区${synced.instruction ? `、指令暗账 ${path.basename(synced.instruction)}` : '（指令 md 尚未存在则只写入抽出包）'}。`);
+parts.push('');
+parts.push(ledger.renderInstructionBlock(N, M));
 parts.push('');
 parts.push('## 正文末钉子（末40行）');
 parts.push('```');
@@ -128,8 +133,8 @@ for (let ch = N; ch <= M; ch++) {
   parts.push('### Map');
   parts.push(mapRow(map, ch));
   parts.push('');
-  parts.push('### 面板脚本 `_gen_panel_csv.js`（常落后；数值以摘要为准）');
-  parts.push(panelPlan(panel, ch));
+  parts.push('### 数值账本 / CSV');
+  parts.push(panelPlan(ch));
   parts.push('');
   parts.push('### 大纲');
   parts.push(outlineBit(outline, ch));
