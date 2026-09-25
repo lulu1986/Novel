@@ -6,7 +6,7 @@ const { syncArtifacts, lastWrittenRow } = require('./数值账本');
 
 function chNum(ch) {
   if (typeof ch === 'number') return ch;
-  const m = String(ch).match(/(\d+)\s*$/);
+  const m = String(ch).match(/^(\d+)/);
   return m ? +m[1] : 0;
 }
 
