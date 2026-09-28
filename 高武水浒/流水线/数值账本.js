@@ -54,9 +54,9 @@ const 武学_枪封骑入 = '初品刀圆满；初品拳圆满；中品拳圆满
 const 武学_今 = '初品刀圆满；初品拳圆满；中品拳圆满；初品枪圆满；中品枪入门；初等骑术圆满';
 const 武学_骑中 = '初品刀圆满；初品拳圆满；中品拳圆满；初品枪圆满；中品枪入门；初等骑术圆满；中等骑术';
 const 武学_双封 = '初品刀圆满；初品拳圆满；中品拳圆满；初品枪圆满；中品枪入门；初等骑术圆满；中等骑术；高品枪法·史氏神枪封存；高品骑术封存';
-/** 第54章坐梁山奖+10000后砸点：中品枪小成+大成（武力90）；高品枪仍封存；中等骑小成+大成 */
-const 武学_座梁 = '初品刀圆满；初品拳圆满；中品拳圆满；初品枪圆满；中品枪大成；高品枪法·史氏神枪封存；初等骑术圆满；中等骑术大成；高品骑术封存';
-const 武学_兵后 = '初品刀圆满；初品拳圆满；中品拳圆满；初品枪圆满；中品枪大成；高品枪法·史氏神枪封存；初等骑术圆满；中等骑术大成；高品骑术封存；中品兵法·智多星兵法';
+const 武学_兵后 = '初品刀圆满；初品拳圆满；中品拳圆满；初品枪圆满；中品枪入门；初等骑术圆满；中等骑术；高品枪法·史氏神枪封存；高品骑术封存；中品兵法·智多星兵法';
+const 武学_枪大成 = '初品刀圆满；初品拳圆满；中品拳圆满；初品枪圆满；中品枪大成；初等骑术圆满；中等骑术；高品枪法·史氏神枪封存；高品骑术封存；中品兵法·智多星兵法';
+const 武学_锤未入 = '初品刀圆满；初品拳圆满；中品拳圆满；初品枪圆满；中品枪大成；初等骑术圆满；中等骑术；高品枪法·史氏神枪封存；高品骑术封存；中品兵法·智多星兵法；初品流星锤未入门';
 
 const 特殊_虎 = '一虎之力';
 const 特殊_宋后 = '一虎之力；御人之术；天生亲和';
@@ -118,13 +118,36 @@ const chapters = [
   { ch: 51, title: '围殴史文恭', written: true, 身份: 身份_山, delta: '无', expEnd: 4420, wu: 86, 武学: 武学_骑中, 特殊: 特殊_今, 本场: '围殴逼下马', core: '大战', sub: '钩子', ref: 'D曾头' },
   { ch: 52, title: '尝尝我铁拳', written: true, 身份: 身份_山, delta: '无', expEnd: 4420, wu: 86, 武学: 武学_骑中, 特殊: 特殊_今, 本场: '近身铁拳；武松架刀后颈', core: '大战', sub: '钩子', ref: '—' },
   { ch: 53, title: '靠史文恭发财', written: true, 身份: 身份_山, delta: '选高品枪封存；宝马契高品骑术封存', expEnd: 4420, wu: 86, 武学: 武学_双封, 特殊: 特殊_今, 本场: '斩史文恭；摸尸；夺照夜玉狮子', core: '斩恶', sub: '钩子', ref: 'D活捉史文恭改杀', note: '封存不加武力。回梁山再说。' },
-  { ch: 54, title: '这梁山，我坐了', written: true, 身份: '武植（梁山泊主）', delta: '系统奖+10000；中品枪小/大-5000；中等骑小/大-5000；余4420', expEnd: 4420, wu: 90, 武学: 武学_座梁, 特殊: 特殊_今, 本场: '据遗言强占；系统奖砸点', core: '夺寨', sub: '觉醒', ref: 'A强占', note: '正文待补【】。暗账：86+中品枪小2+大2=90。不砸圆满，高品枪仍封存。骑术不加武力。' },
-  { ch: 55, title: '贫道观你气运不错', written: true, 身份: '武植（梁山泊主）', delta: '无', expEnd: 4420, wu: 90, 武学: 武学_座梁, 特殊: 特殊_今, 本场: '公孙认主；吴用打听林冲；武植找林冲', core: '收编', sub: '钩子', ref: '—' },
-  { ch: 56, title: '你的休书我截下了', written: true, 身份: '武植（梁山泊主）', delta: '无', expEnd: 4420, wu: 90, 武学: 武学_座梁, 特殊: 特殊_今, 本场: '夜告林冲娘子活着；约进京接人；休书截下', core: '人情', sub: '钩子', ref: '—' },
-  { ch: '57a', title: '再火并一次？', written: true, 身份: '武植（梁山泊主）', delta: '无', expEnd: 4420, wu: 90, 武学: 武学_座梁, 特殊: 特殊_今, 本场: '吴用教唆阮氏；林冲上门拆穿', core: '大战', sub: '钩子', ref: 'D火并王伦反用', note: '正文第一个第57章。' },
-  { ch: '57b', title: '拒绝火并', written: true, 身份: '武植（梁山泊主）', delta: '无（吴用死，摸在58）', expEnd: 4420, wu: 90, 武学: 武学_座梁, 特殊: 特殊_今, 本场: '林冲拒火并；吴用行刺被斩', core: '斩恶', sub: '钩子', ref: 'D火并反用', note: '正文第二个第57章。摸尸在第58章。' },
-  { ch: 58, title: '智多星兵法', written: true, 身份: '武植（梁山泊主）', delta: '吴用选中品兵法；智力+2→82', expEnd: 4420, wu: 90, 武学: 武学_兵后, 特殊: 特殊_今, 本场: '摸吴用；朱武军师公孙副；三山搬家决议', core: '觉醒', sub: '钩子', ref: '—', note: 'ATTR智力82。' },
-  { ch: 59, title: '搬家倒梁山', written: true, 身份: '武植（梁山泊主）', delta: '无', expEnd: 4420, wu: 90, 武学: 武学_兵后, 特殊: 特殊_今, 本场: '主力入泊约六千；钩东京接林娘子', core: '收编', sub: '钩子', ref: 'A并山', note: '李忠燕顺留守；明早进京。' },
+  { ch: 54, title: '这梁山，我坐了', written: true, 身份: '武植（梁山泊主）', delta: '无（正文未写座梁奖）', expEnd: 4420, wu: 86, 武学: 武学_双封, 特殊: 特殊_今, 本场: '据遗言强占；阮氏不服', core: '夺寨', sub: '钩子', ref: 'A强占', note: '正文无+10000、无砸点。武力仍暗账86。' },
+  { ch: 55, title: '贫道观你气运不错', written: true, 身份: '武植（梁山泊主）', delta: '无', expEnd: 4420, wu: 86, 武学: 武学_双封, 特殊: 特殊_今, 本场: '公孙认主；吴用打听林冲', core: '收编', sub: '钩子', ref: '—' },
+  { ch: 56, title: '你的休书我截下了', written: true, 身份: '武植（梁山泊主）', delta: '无', expEnd: 4420, wu: 86, 武学: 武学_双封, 特殊: 特殊_今, 本场: '夜告林冲娘子活着', core: '人情', sub: '钩子', ref: '—' },
+  { ch: '57a', title: '再火并一次？', written: true, 身份: '武植（梁山泊主）', delta: '无', expEnd: 4420, wu: 86, 武学: 武学_双封, 特殊: 特殊_今, 本场: '吴用教唆；林冲拆穿', core: '大战', sub: '钩子', ref: 'D火并反用', note: '正文第一个第57章。' },
+  { ch: '57b', title: '拒绝火并', written: true, 身份: '武植（梁山泊主）', delta: '无（摸在58）', expEnd: 4420, wu: 86, 武学: 武学_双封, 特殊: 特殊_今, 本场: '林冲拒火并；斩吴用', core: '斩恶', sub: '钩子', ref: 'D火并反用', note: '正文第二个第57章。' },
+  { ch: 58, title: '智多星兵法', written: true, 身份: '武植（梁山泊主）', delta: '选中品兵法；智力+2→82', expEnd: 4420, wu: 86, 武学: 武学_兵后, 特殊: 特殊_今, 本场: '摸吴用；朱武正公孙副', core: '觉醒', sub: '钩子', ref: '—' },
+  { ch: 59, title: '搬家倒梁山', written: true, 身份: '武植（梁山泊主）', delta: '无', expEnd: 4420, wu: 86, 武学: 武学_兵后, 特殊: 特殊_今, 本场: '主力入泊约六千', core: '收编', sub: '钩子', ref: 'A并山' },
+  { ch: 60, title: '林娘子', written: true, 身份: '武植（梁山泊主）', delta: '偏移警告；无经验', expEnd: 4420, wu: 86, 武学: 武学_兵后, 特殊: 特殊_今, 本场: '见林娘子活着', core: '人情', sub: '钩子', ref: 'A救林家' },
+  { ch: 61, title: '花和尚出嫁', written: true, 身份: '武植（梁山泊主）', delta: '无', expEnd: 4420, wu: 86, 武学: 武学_兵后, 特殊: 特殊_今, 本场: '鲁智深扮新娘', core: '名场面', sub: '钩子', ref: 'A东京' },
+  { ch: 62, title: '以后都不喜欢女人了', written: true, 身份: '武植（梁山泊主）', delta: '阉高衙内未杀无摸尸', expEnd: 4420, wu: 86, 武学: 武学_兵后, 特殊: 特殊_今, 本场: '林冲阉高衙内', core: '斩恶', sub: '钩子', ref: 'A废衙内改阉' },
+  { ch: '63a', title: '东京出不去', written: true, 身份: '武植（梁山泊主）', delta: '无', expEnd: 4420, wu: 86, 武学: 武学_兵后, 特殊: 特殊_今, 本场: '高府封搜', core: '逃命', sub: '钩子', ref: '—', note: '正文第一个第63章。无第64章。' },
+  { ch: '63b', title: '还是杀出去容易', written: true, 身份: '武植（梁山泊主）', delta: '无', expEnd: 4420, wu: 86, 武学: 武学_兵后, 特殊: 特殊_今, 本场: '秽物车出城遇追', core: '逃命', sub: '钩子', ref: '—', note: '正文第二个第63章。' },
+  { ch: 65, title: '逃出生天', written: true, 身份: '武植（梁山泊主）', delta: '无', expEnd: 4420, wu: 86, 武学: 武学_兵后, 特殊: 特殊_今, 本场: '冲北门', core: '逃命', sub: '钩子', ref: '—' },
+  { ch: 66, title: '豹子头这口气', written: true, 身份: '武植（梁山泊主）', delta: '无', expEnd: 4420, wu: 86, 武学: 武学_兵后, 特殊: 特殊_今, 本场: '断后回梁；卞祥借兵信', core: '钩子', sub: '—', ref: '—' },
+  { ch: 67, title: '谣言猛于虎啊', written: true, 身份: '武植（梁山泊主）', delta: '无', expEnd: 4420, wu: 86, 武学: 武学_兵后, 特殊: 特殊_今, 本场: '不借兵；带五百北上', core: '钩子', sub: '—', ref: '—' },
+  { ch: 68, title: '就是有点费兵器', written: true, 身份: '武植（梁山泊主）', delta: '无', expEnd: 4420, wu: 86, 武学: 武学_兵后, 特殊: 特殊_今, 本场: '见卞祥比武', core: '大战', sub: '钩子', ref: 'A卞祥' },
+  { ch: 69, title: '是你们自己送上门的', written: true, 身份: '武植（梁山泊主）', delta: '无', expEnd: 4420, wu: 86, 武学: 武学_兵后, 特殊: 特殊_今, 本场: '佯败诱敌', core: '大战', sub: '钩子', ref: '—' },
+  { ch: 70, title: '去你家串个门', written: true, 身份: '武植（梁山泊主）', delta: '无', expEnd: 4420, wu: 86, 武学: 武学_兵后, 特殊: 特殊_今, 本场: '林中吃四百', core: '大战', sub: '钩子', ref: '—' },
+  { ch: 71, title: '黑夜乱杀', written: true, 身份: '武植（梁山泊主）', delta: '无', expEnd: 4420, wu: 86, 武学: 武学_兵后, 特殊: 特殊_今, 本场: '骗门夜袭', core: '大战', sub: '钩子', ref: '—' },
+  { ch: 72, title: '每次都带人回去', written: true, 身份: '武植（梁山泊主）', delta: '官军+10；卞祥+1000；中品枪小成-2000、大成-3000', expEnd: 430, wu: 90, 武学: 武学_枪大成, 特殊: 特殊_今, 本场: '破官寨；卞祥入伙；砸枪', core: '收编', sub: '觉醒', ref: 'A卞祥', note: '4420+10+1000=5430，再-5000=430。武力86+2+2=90。高品仍封存。骑术兵法不砸。' },
+  { ch: 73, title: '汤阴岳飞', written: true, 身份: '武植（梁山泊主）', delta: '无', expEnd: 430, wu: 90, 武学: 武学_枪大成, 特殊: 特殊_今, 本场: '四骑看岳飞；不收编', core: '钩子', sub: '—', ref: '岳飞种籽' },
+  { ch: 74, title: '好一个帅才', written: true, 身份: '武植（梁山泊主）', delta: '无', expEnd: 430, wu: 90, 武学: 武学_枪大成, 特殊: 特殊_今, 本场: '看岳飞用兵', core: '名场面', sub: '钩子', ref: '岳飞种籽' },
+  { ch: 75, title: '原来是师兄弟', written: true, 身份: '武植（梁山泊主）', delta: '无', expEnd: 430, wu: 90, 武学: 武学_枪大成, 特殊: 特殊_今, 本场: '林冲岳飞认师兄弟', core: '人情', sub: '钩子', ref: '周侗', note: '相遇才开始。未收岳飞。' },
+  { ch: 76, title: '离汤阴遇时迁', written: true, 身份: '武植（梁山泊主）', delta: '无', expEnd: 430, wu: 90, 武学: 武学_枪大成, 特殊: 特殊_今, 本场: '收束岳飞；遇时迁', core: '钩子', sub: '—', ref: '—', note: '不收岳飞。' },
+  { ch: 77, title: '祝家店被困', written: true, 身份: '武植（梁山泊主）', delta: '无', expEnd: 430, wu: 90, 武学: 武学_枪大成, 特殊: 特殊_今, 本场: '时迁被捉；杨雄石秀被困', core: '钩子', sub: '—', ref: 'D偷鸡' },
+  { ch: 78, title: '求援被拒', written: true, 身份: '武植（梁山泊主）', delta: '无', expEnd: 430, wu: 90, 武学: 武学_枪大成, 特殊: 特殊_今, 本场: '李应书信被拒', core: '钩子', sub: '—', ref: 'D杜兴' },
+  { ch: 79, title: '一打祝家庄？', written: true, 身份: '武植（梁山泊主）', delta: '无', expEnd: 430, wu: 90, 武学: 武学_枪大成, 特殊: 特殊_今, 本场: '三千人进冈，盘陀路绕圈', core: '大战', sub: '钩子', ref: 'D盘陀路', note: '没到庄门。朱武公孙秦明留守。' },
+  { ch: 80, title: '这回算第一打', written: true, 身份: '武植（梁山泊主）', delta: '无', expEnd: 430, wu: 90, 武学: 武学_枪大成, 特殊: 特殊_今, 本场: '壕沟前对栾廷玉，收兵', core: '大战', sub: '钩子', ref: 'D一打', note: '林冲十余合。时迁未救。无摸尸。' },
+  { ch: 81, title: '俺不信还会绕', written: true, 身份: '武植（梁山泊主）', delta: '无', expEnd: 430, wu: 90, 武学: 武学_枪大成, 特殊: 特殊_今, 本场: '拔小寨；顾家庄鼓起', core: '钩子', sub: '大战', ref: '—', note: '正文作顾家庄。' },
+  { ch: 82, title: '顾家庄杀到', written: true, 身份: '武植（梁山泊主）', delta: '超度+18；获初品流星锤未入门', expEnd: 448, wu: 90, 武学: 武学_锤未入, 特殊: 特殊_今, 本场: '武植接仗；顾三娘露面未擒', core: '大战', sub: '钩子', ref: 'D一丈青', note: '正文人名顾家庄/顾三娘。规划后文扈家庄/扈三娘。未入门不加武力。续写接第83章。' },
 ];
 
 function chNum(ch) {
@@ -154,9 +177,9 @@ function snapshotAt(ch) {
 
 function nextSpend(row) {
   const have = row.expEnd;
-  const cost = PRICE.中品.小成;
+  const cost = PRICE.中品.圆满;
   return {
-    项: '中品枪法 入门→小成',
+    项: '中品枪法 大成→圆满',
     要: cost,
     有: have,
     差: Math.max(0, cost - have),
@@ -165,22 +188,37 @@ function nextSpend(row) {
 }
 
 const PLAN_TITLES = {
-  60: '起身进京',
-  61: '见人还活着',
-  62: '鲁智深闹东京',
-  63: '杀高衙内',
-  64: '护人出城',
+  82: '扈家庄杀到',
+  83: '扈三娘生擒',
+  84: '武松未擒',
+  85: '武松擒扈三娘',
+  86: '暗生情愫',
+  87: '许配武松',
+  88: '再攻扈家庄',
+  89: '拿下扈家庄',
+  90: '登州杀出',
+  91: '再打祝家庄',
+  92: '祝家庄',
+  93: '祝家庄',
+  94: '祝家庄',
+  95: '祝家庄',
 };
 
-/** 待写章预定收支。planRange 会叠到章末经验上。 */
-const PLAN_EXP = {};
+/** 待写章预定收支。planRange 会叠到章末经验上。add 相对上一章，不是相对第78章。 */
+const PLAN_EXP = {
+  83: { add: 240, delta: '摸尸约30具小兵×8=+240。武力仍90。流星锤未入门。' },
+  84: { add: 200, delta: '摸尸约25具小兵×8=+200。武力仍90。流星锤未入门。' },
+  85: { add: 160, delta: '摸尸约20具小兵×8=+160。活口不摸。武力仍90。' },
+  88: { add: 480, delta: '再攻摸尸约60具小兵×8=+480。武力仍90。' },
+  89: { add: 800, delta: '破庄摸尸约100具小兵×8=+800。命运奖+20000要等三庄齐（扈+祝+李），本章不发。扈家人活口不摸。武力仍90。' },
+};
 
-function makePlanRow(ch, base, title) {
+function makePlanRow(ch, base, title, runningExp) {
   const extra = PLAN_EXP[ch];
-  const expEnd = base.expEnd + (extra ? extra.add : 0);
+  const expEnd = runningExp != null ? runningExp : base.expEnd + (extra ? extra.add : 0);
   const delta = extra
     ? extra.delta
-    : `计划：承接第${base.ch}章末。摸尸未发生则经验${base.expEnd}/武力${base.wu}/功法不变。有名头目摸尸另计。`;
+    : `计划：承接上一章末。摸尸未发生则经验${expEnd}/武力${base.wu}/功法不变。有名头目摸尸另计。`;
   const fake = { expEnd };
   const sp = nextSpend(fake);
   return {
@@ -198,23 +236,32 @@ function makePlanRow(ch, base, title) {
     sub: '—',
     ref: '—',
     note: extra
-      ? `并入奖后${expEnd}。够砸中品枪小成，非必须。`
+      ? `并入奖后${expEnd}。下一门槛${sp.项}，非必须。`
       : sp.禁砸
-        ? `中品枪小成要${sp.要}，差${sp.差}，禁止砸枪。`
-        : `够砸中品枪小成（要${sp.要}，有${sp.有}），非必须。`,
+        ? `${sp.项}要${sp.要}，差${sp.差}，本段不砸。`
+        : `够砸${sp.项}（要${sp.要}，有${sp.有}），非必须。`,
   };
 }
 
 function planRange(from, to) {
   const base = lastWrittenRow();
+  let running = base.expEnd;
+  const start = chNum(base.ch) + 1;
+  for (let ch = start; ch < from; ch++) {
+    const extra = PLAN_EXP[ch];
+    if (extra && extra.add) running += extra.add;
+  }
   const rows = [];
   for (let ch = from; ch <= to; ch++) {
     const exist = rowByCh(ch);
     if (exist && exist.written) {
       rows.push(exist);
+      running = exist.expEnd;
       continue;
     }
-    rows.push(makePlanRow(ch, base, PLAN_TITLES[ch]));
+    const extra = PLAN_EXP[ch];
+    if (extra && extra.add) running += extra.add;
+    rows.push(makePlanRow(ch, base, PLAN_TITLES[ch], running));
   }
   return rows;
 }

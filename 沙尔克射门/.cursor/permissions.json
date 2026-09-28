@@ -1,0 +1,16 @@
+{
+  "autoRun": {
+    "allow_instructions": [
+      "Allow reading and editing novel text files in this project, especially 正文.txt and files under 流水线/.",
+      "Allow reading reference articles under 参考文章/ and project markdown/csv/txt setting files.",
+      "Allow listing directories and searching file contents with grep/rg for review.",
+      "Allow non-destructive shell commands that only inspect files (dir, Get-Content, type, py -3 -c print)."
+    ],
+    "block_instructions": [
+      "Block any git push, force push, or changing git config.",
+      "Block deleting the whole 正文.txt or 参考文章 directory.",
+      "Block installing global packages or modifying .env secrets outside this project.",
+      "Block network calls unrelated to Cursor SDK agent operation."
+    ]
+  }
+}
