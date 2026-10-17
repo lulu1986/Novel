@@ -1,0 +1,5203 @@
+# D_SCENE_BLOCK_MAP_01_50｜天才中场，我入西班牙带飞世界杯 第1—50章 Scene Block
+
+> 每章已按正文自然段拆主要 Scene Block。Payload 为初估，选用必须回原文精读。
+> 本书无女主：家庭/女友/迷妹类默认不抽。
+
+## 第1章 拒绝深陷泥潭，重炮型全能中场！
+
+### D01-S1
+- source_book: D
+- source_chapter: 1
+- scene_id: D01-S1
+- scene_title: “喂？！”
+- scene_category: 青训日常
+- start_position: 32
+- end_position: 256
+- core_function: 青训日常
+- secondary_function: 训练安排、名单竞争、媒体
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“喂？！”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 68
+- estimated_word_volume: 1277
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+### D01-S2
+- source_book: D
+- source_chapter: 1
+- scene_id: D01-S2
+- scene_title: 看台上的林羽，看向正坐在替补席上的林尘，他很清楚自己的儿
+- scene_category: 青训日常
+- start_position: 32
+- end_position: 256
+- core_function: 青训日常
+- secondary_function: 名单竞争、俱乐部职业流程、合同
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「看台上的林羽，看向正坐在替补席上的林尘，他很清楚自己的儿」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 42
+- estimated_word_volume: 703
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+
+## 第2章 击碎黑暗的世界波！
+
+### D02-S1
+- source_book: D
+- source_chapter: 2
+- scene_id: D02-S1
+- scene_title: 直播间。
+- scene_category: 教练观察
+- start_position: 257
+- end_position: 563
+- core_function: 教练观察
+- secondary_function: 名单竞争、球迷、比赛后
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「直播间。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 50
+- estimated_word_volume: 1084
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 第一次正式比赛阶段
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D02-S2
+- source_book: D
+- source_chapter: 2
+- scene_id: D02-S2
+- scene_title: “齐达内。”
+- scene_category: 球迷
+- start_position: 257
+- end_position: 563
+- core_function: 球迷
+- secondary_function: 第一次正式比赛、比赛机会决定、对抗
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“齐达内。”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 50
+- estimated_word_volume: 714
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 第一次正式比赛阶段
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D02-S3
+- source_book: D
+- source_chapter: 2
+- scene_id: D02-S3
+- scene_title: 此时，比赛刚好恢复。
+- scene_category: 教练观察
+- start_position: 257
+- end_position: 563
+- core_function: 教练观察
+- secondary_function: 比赛机会决定、接球、抢断
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「此时，比赛刚好恢复。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 14/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 50
+- estimated_word_volume: 628
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 第一次正式比赛阶段
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D02-S4
+- source_book: D
+- source_chapter: 2
+- scene_id: D02-S4
+- scene_title: “怒射！！！”
+- scene_category: 综合场外
+- start_position: 257
+- end_position: 563
+- core_function: 综合场外
+- secondary_function: 无
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「“怒射！！！”」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 0
+- interaction_load: 0
+- information_load: 1
+- emotion_load: 1
+- decision_load: 0
+- world_load: 1
+- duration_load: 0
+- character_load: 1
+- scene_payload_score: 4/24（初估）
+- complexity_level: L1
+- estimated_paragraph_volume: 1
+- estimated_word_volume: 7
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 第一次正式比赛阶段
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+
+## 第3章 我需要的是出场时间！
+
+### D03-S1
+- source_book: D
+- source_chapter: 3
+- scene_id: D03-S1
+- scene_title: “林尘居然进球了，还是一记世界波！”解说呐喊着。
+- scene_category: 教练观察
+- start_position: 564
+- end_position: 714
+- core_function: 教练观察
+- secondary_function: 球迷、家庭/生活互动、射门
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“林尘居然进球了，还是一记世界波！”解说呐喊着。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 14/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 24
+- estimated_word_volume: 397
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D03-S2
+- source_book: D
+- source_chapter: 3
+- scene_id: D03-S2
+- scene_title: 但莱斯特城后场防守很好。
+- scene_category: 青训日常
+- start_position: 564
+- end_position: 714
+- core_function: 青训日常
+- secondary_function: 名单竞争、俱乐部职业流程、合同
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「但莱斯特城后场防守很好。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 14/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 24
+- estimated_word_volume: 559
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D03-S3
+- source_book: D
+- source_chapter: 3
+- scene_id: D03-S3
+- scene_title: “抱歉，我们愿意和你续约，但你只能踢青训联赛，我们一线队
+- scene_category: 新人进入球队
+- start_position: 564
+- end_position: 714
+- core_function: 新人进入球队
+- secondary_function: 青训日常、宿舍、名单竞争
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「“抱歉，我们愿意和你续约，但你只能踢青训联赛，我们一线队」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 2
+- interaction_load: 2
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 14/24（初估）
+- complexity_level: L2
+- estimated_paragraph_volume: 24
+- estimated_word_volume: 1032
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D03-S4
+- source_book: D
+- source_chapter: 3
+- scene_id: D03-S4
+- scene_title: 可除了这些保级球队之外，有一家俱乐部的邀请，震惊了所有球
+- scene_category: 球迷
+- start_position: 564
+- end_position: 714
+- core_function: 球迷
+- secondary_function: 无
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「可除了这些保级球队之外，有一家俱乐部的邀请，震惊了所有球」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 0
+- interaction_load: 0
+- information_load: 1
+- emotion_load: 0
+- decision_load: 0
+- world_load: 2
+- duration_load: 0
+- character_load: 0
+- scene_payload_score: 3/24（初估）
+- complexity_level: L1
+- estimated_paragraph_volume: 1
+- estimated_word_volume: 30
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+
+## 第4章 利物浦青训邀约！
+
+### D04-S1
+- source_book: D
+- source_chapter: 4
+- scene_id: D04-S1
+- scene_title: 消息传播的速度远超众人想象。
+- scene_category: 青训日常
+- start_position: 715
+- end_position: 927
+- core_function: 青训日常
+- secondary_function: 比赛机会决定、射门、抢断
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「消息传播的速度远超众人想象。」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 3
+- interaction_load: 2
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 14/24（初估）
+- complexity_level: L2
+- estimated_paragraph_volume: 34
+- estimated_word_volume: 426
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+### D04-S2
+- source_book: D
+- source_chapter: 4
+- scene_id: D04-S2
+- scene_title: 林羽不明白眼前的林尘在干什么，走到他身边。
+- scene_category: 青训日常
+- start_position: 715
+- end_position: 927
+- core_function: 青训日常
+- secondary_function: 教练和助理讨论、俱乐部职业流程、合同
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「林羽不明白眼前的林尘在干什么，走到他身边。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 69
+- estimated_word_volume: 1624
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+
+## 第5章 加盟利物浦！
+
+### D05-S1
+- source_book: D
+- source_chapter: 5
+- scene_id: D05-S1
+- scene_title: 双方是你情我愿，你侬我依，合作很快达成。
+- scene_category: 青训日常
+- start_position: 928
+- end_position: 1140
+- core_function: 青训日常
+- secondary_function: 名单竞争、俱乐部职业流程、合同
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「双方是你情我愿，你侬我依，合作很快达成。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 34
+- estimated_word_volume: 791
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+### D05-S2
+- source_book: D
+- source_chapter: 5
+- scene_id: D05-S2
+- scene_title: 从小茱莉娅和林羽对待林尘就是两个极端。
+- scene_category: 青训日常
+- start_position: 928
+- end_position: 1140
+- core_function: 青训日常
+- secondary_function: 宿舍、家庭/生活互动
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「从小茱莉娅和林羽对待林尘就是两个极端。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 13/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 34
+- estimated_word_volume: 626
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+### D05-S3
+- source_book: D
+- source_chapter: 5
+- scene_id: D05-S3
+- scene_title: 三人都很友好。
+- scene_category: 青训日常
+- start_position: 928
+- end_position: 1140
+- core_function: 青训日常
+- secondary_function: 无
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「三人都很友好。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 12/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 34
+- estimated_word_volume: 753
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+### D05-S4
+- source_book: D
+- source_chapter: 5
+- scene_id: D05-S4
+- scene_title: “什么时候开学？”
+- scene_category: 合同
+- start_position: 928
+- end_position: 1140
+- core_function: 合同
+- secondary_function: 无
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「“什么时候开学？”」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 0
+- interaction_load: 2
+- information_load: 1
+- emotion_load: 1
+- decision_load: 0
+- world_load: 1
+- duration_load: 0
+- character_load: 1
+- scene_payload_score: 6/24（初估）
+- complexity_level: L1
+- estimated_paragraph_volume: 2
+- estimated_word_volume: 19
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+
+## 第6章 福登？且看蛮牛冲撞！
+
+### D06-S1
+- source_book: D
+- source_chapter: 6
+- scene_id: D06-S1
+- scene_title: 利物浦青训待遇非常好。
+- scene_category: 青训日常
+- start_position: 1141
+- end_position: 1375
+- core_function: 青训日常
+- secondary_function: 餐厅、训练分组、名单竞争
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「利物浦青训待遇非常好。」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 3
+- interaction_load: 2
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 14/24（初估）
+- complexity_level: L2
+- estimated_paragraph_volume: 38
+- estimated_word_volume: 706
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D06-S2
+- source_book: D
+- source_chapter: 6
+- scene_id: D06-S2
+- scene_title: 速度：75
+- scene_category: 青训日常
+- start_position: 1141
+- end_position: 1375
+- core_function: 青训日常
+- secondary_function: 教练观察、转身、抢断
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「速度：75」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 12/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 38
+- estimated_word_volume: 606
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D06-S3
+- source_book: D
+- source_chapter: 6
+- scene_id: D06-S3
+- scene_title: 曼城大战利物浦！
+- scene_category: 青训日常
+- start_position: 1141
+- end_position: 1375
+- core_function: 青训日常
+- secondary_function: 队友闲聊、教练观察、球迷
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「曼城大战利物浦！」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 13/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 38
+- estimated_word_volume: 690
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D06-S4
+- source_book: D
+- source_chapter: 6
+- scene_id: D06-S4
+- scene_title: “撞翻了？？？”
+- scene_category: 综合场外
+- start_position: 1141
+- end_position: 1375
+- core_function: 综合场外
+- secondary_function: 无
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「“撞翻了？？？”」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 0
+- interaction_load: 0
+- information_load: 1
+- emotion_load: 1
+- decision_load: 0
+- world_load: 1
+- duration_load: 0
+- character_load: 1
+- scene_payload_score: 4/24（初估）
+- complexity_level: L1
+- estimated_paragraph_volume: 1
+- estimated_word_volume: 8
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+
+## 第7章 什么才叫降维打击啊！
+
+### D07-S1
+- source_book: D
+- source_chapter: 7
+- scene_id: D07-S1
+- scene_title: 所有围观的利物浦球迷，只瞬间，仿若被定住一般。
+- scene_category: 青训日常
+- start_position: 1376
+- end_position: 1622
+- core_function: 青训日常
+- secondary_function: 教练观察、球迷、比赛机会决定
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「所有围观的利物浦球迷，只瞬间，仿若被定住一般。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 2
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 14/24（初估）
+- complexity_level: L2
+- estimated_paragraph_volume: 40
+- estimated_word_volume: 662
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+### D07-S2
+- source_book: D
+- source_chapter: 7
+- scene_id: D07-S2
+- scene_title: “别往后退啊！”
+- scene_category: 青训日常
+- start_position: 1376
+- end_position: 1622
+- core_function: 青训日常
+- secondary_function: 教练观察、球迷、转身
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“别往后退啊！”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 14/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 40
+- estimated_word_volume: 809
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+### D07-S3
+- source_book: D
+- source_chapter: 7
+- scene_id: D07-S3
+- scene_title: 说白了就是装。
+- scene_category: 青训日常
+- start_position: 1376
+- end_position: 1622
+- core_function: 青训日常
+- secondary_function: 球迷、比赛机会决定、接球
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「说白了就是装。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 2
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L2
+- estimated_paragraph_volume: 40
+- estimated_word_volume: 530
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+### D07-S4
+- source_book: D
+- source_chapter: 7
+- scene_id: D07-S4
+- scene_title: “两分钟打入两球，什么才叫降维打击啊！”
+- scene_category: 综合场外
+- start_position: 1376
+- end_position: 1622
+- core_function: 综合场外
+- secondary_function: 无
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「“两分钟打入两球，什么才叫降维打击啊！”」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 0
+- interaction_load: 0
+- information_load: 1
+- emotion_load: 1
+- decision_load: 0
+- world_load: 1
+- duration_load: 0
+- character_load: 1
+- scene_payload_score: 4/24（初估）
+- complexity_level: L1
+- estimated_paragraph_volume: 1
+- estimated_word_volume: 20
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+
+## 第8章 半场打卡下班
+
+### D08-S1
+- source_book: D
+- source_chapter: 8
+- scene_id: D08-S1
+- scene_title: 利浦球迷本就做好了被曼城暴揍一顿的准备，然后用‘这不过是
+- scene_category: 青训日常
+- start_position: 1623
+- end_position: 1803
+- core_function: 青训日常
+- secondary_function: 教练观察、球迷、比赛机会决定
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「利浦球迷本就做好了被曼城暴揍一顿的准备，然后用‘这不过是」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 2
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 14/24（初估）
+- complexity_level: L2
+- estimated_paragraph_volume: 29
+- estimated_word_volume: 768
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D08-S2
+- source_book: D
+- source_chapter: 8
+- scene_id: D08-S2
+- scene_title: 总教练一度以为自己眼花，看错了球队。
+- scene_category: 教练观察
+- start_position: 1623
+- end_position: 1803
+- core_function: 教练观察
+- secondary_function: 接球、转身、抢断
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「总教练一度以为自己眼花，看错了球队。」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 2
+- interaction_load: 0
+- information_load: 2
+- emotion_load: 0
+- decision_load: 0
+- world_load: 1
+- duration_load: 2
+- character_load: 0
+- scene_payload_score: 7/24（初估）
+- complexity_level: L2
+- estimated_paragraph_volume: 29
+- estimated_word_volume: 477
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D08-S3
+- source_book: D
+- source_chapter: 8
+- scene_id: D08-S3
+- scene_title: 然而林尘在空中挥舞，准备远射的左腿，触球的刹那间却改为传
+- scene_category: 青训日常
+- start_position: 1623
+- end_position: 1803
+- core_function: 青训日常
+- secondary_function: 教练观察、教练和助理讨论、球迷
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「然而林尘在空中挥舞，准备远射的左腿，触球的刹那间却改为传」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 2
+- interaction_load: 0
+- information_load: 2
+- emotion_load: 0
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 0
+- scene_payload_score: 10/24（初估）
+- complexity_level: L2
+- estimated_paragraph_volume: 29
+- estimated_word_volume: 755
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D08-S4
+- source_book: D
+- source_chapter: 8
+- scene_id: D08-S4
+- scene_title: 视频热度愈发的高，球迷纷纷点赞评论！
+- scene_category: 球迷
+- start_position: 1623
+- end_position: 1803
+- core_function: 球迷
+- secondary_function: 无
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「视频热度愈发的高，球迷纷纷点赞评论！」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 0
+- interaction_load: 0
+- information_load: 1
+- emotion_load: 0
+- decision_load: 0
+- world_load: 2
+- duration_load: 0
+- character_load: 0
+- scene_payload_score: 3/24（初估）
+- complexity_level: L1
+- estimated_paragraph_volume: 1
+- estimated_word_volume: 18
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+
+## 第9章 比赛集锦爆火，青训一线大混战！
+
+### D09-S1
+- source_book: D
+- source_chapter: 9
+- scene_id: D09-S1
+- scene_title: 《超强青训表现，播放量持续火热上升，无数球迷转发！》
+- scene_category: 青训日常
+- start_position: 1804
+- end_position: 1958
+- core_function: 青训日常
+- secondary_function: 名单竞争、球迷、家庭/生活互动
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「《超强青训表现，播放量持续火热上升，无数球迷转发！》」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 2
+- interaction_load: 0
+- information_load: 2
+- emotion_load: 0
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 0
+- scene_payload_score: 10/24（初估）
+- complexity_level: L2
+- estimated_paragraph_volume: 25
+- estimated_word_volume: 768
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+### D09-S2
+- source_book: D
+- source_chapter: 9
+- scene_id: D09-S2
+- scene_title: 新一轮的英超联赛即将开始。
+- scene_category: 青训日常
+- start_position: 1804
+- end_position: 1958
+- core_function: 青训日常
+- secondary_function: 球迷、比赛后、比赛机会决定
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「新一轮的英超联赛即将开始。」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 3
+- interaction_load: 0
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 13/24（初估）
+- complexity_level: L2
+- estimated_paragraph_volume: 25
+- estimated_word_volume: 819
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+### D09-S3
+- source_book: D
+- source_chapter: 9
+- scene_id: D09-S3
+- scene_title: 看着视频播放按钮，手却游动向咖啡。
+- scene_category: 青训日常
+- start_position: 1804
+- end_position: 1958
+- core_function: 青训日常
+- secondary_function: 对抗
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「看着视频播放按钮，手却游动向咖啡。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 13/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 25
+- estimated_word_volume: 446
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+
+## 第10章 生抗维纳尔杜姆！
+
+### D10-S1
+- source_book: D
+- source_chapter: 10
+- scene_id: D10-S1
+- scene_title: 8月12日，早晨八点，距离利物浦首场英超大战开始还有四天
+- scene_category: 青训日常
+- start_position: 1959
+- end_position: 2161
+- core_function: 青训日常
+- secondary_function: 餐厅、教练观察
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「8月12日，早晨八点，距离利物浦首场英超大战开始还有四天」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 12/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 33
+- estimated_word_volume: 635
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+### D10-S2
+- source_book: D
+- source_chapter: 10
+- scene_id: D10-S2
+- scene_title: “表现确实不错，成长的很快。”
+- scene_category: 青训日常
+- start_position: 1959
+- end_position: 2161
+- core_function: 青训日常
+- secondary_function: 餐厅、俱乐部职业流程、合同
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“表现确实不错，成长的很快。”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 33
+- estimated_word_volume: 840
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+### D10-S3
+- source_book: D
+- source_chapter: 10
+- scene_id: D10-S3
+- scene_title: 林尘提前一个小时抵达训练场，本以为会是第一个到达，但菲尔
+- scene_category: 青训日常
+- start_position: 1959
+- end_position: 2161
+- core_function: 青训日常
+- secondary_function: 前辈带新人、训练安排、比赛机会决定
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「林尘提前一个小时抵达训练场，本以为会是第一个到达，但菲尔」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 3
+- interaction_load: 2
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 14/24（初估）
+- complexity_level: L2
+- estimated_paragraph_volume: 33
+- estimated_word_volume: 736
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+
+## 第11章 让我来看看你几斤几两？
+
+### D11-S1
+- source_book: D
+- source_chapter: 11
+- scene_id: D11-S1
+- scene_title: 只瞬间，训练场一片安静，只有林尘旁若无人继续带球，向前发
+- scene_category: 教练和助理讨论
+- start_position: 2162
+- end_position: 2330
+- core_function: 教练和助理讨论
+- secondary_function: 比赛机会决定、接球、转身
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「只瞬间，训练场一片安静，只有林尘旁若无人继续带球，向前发」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 27
+- estimated_word_volume: 638
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D11-S2
+- source_book: D
+- source_chapter: 11
+- scene_id: D11-S2
+- scene_title: “在多特，这种年轻人你见的少吗？”
+- scene_category: 青训日常
+- start_position: 2162
+- end_position: 2330
+- core_function: 青训日常
+- secondary_function: 前辈带新人、训练后的评价、对抗
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“在多特，这种年轻人你见的少吗？”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 13/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 27
+- estimated_word_volume: 847
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D11-S3
+- source_book: D
+- source_chapter: 11
+- scene_id: D11-S3
+- scene_title: 两人打了会足球游戏，消磨时间，第二天下午两点，两人一起准
+- scene_category: 训练安排
+- start_position: 2162
+- end_position: 2330
+- core_function: 训练安排
+- secondary_function: 比赛机会决定、对抗
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「两人打了会足球游戏，消磨时间，第二天下午两点，两人一起准」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 3
+- interaction_load: 2
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 14/24（初估）
+- complexity_level: L2
+- estimated_paragraph_volume: 27
+- estimated_word_volume: 828
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D11-S4
+- source_book: D
+- source_chapter: 11
+- scene_id: D11-S4
+- scene_title: “让我看看你到底几斤几两！”
+- scene_category: 综合场外
+- start_position: 2162
+- end_position: 2330
+- core_function: 综合场外
+- secondary_function: 无
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「“让我看看你到底几斤几两！”」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 0
+- interaction_load: 0
+- information_load: 1
+- emotion_load: 1
+- decision_load: 0
+- world_load: 1
+- duration_load: 0
+- character_load: 1
+- scene_payload_score: 4/24（初估）
+- complexity_level: L1
+- estimated_paragraph_volume: 1
+- estimated_word_volume: 14
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+
+## 第12章 新赛季英超开打！
+
+### D12-S1
+- source_book: D
+- source_chapter: 12
+- scene_id: D12-S1
+- scene_title: 菲尔米诺摆好架势之后，周围的队友全都在围观。
+- scene_category: 前辈带新人
+- start_position: 2331
+- end_position: 2483
+- core_function: 前辈带新人
+- secondary_function: 对抗
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「菲尔米诺摆好架势之后，周围的队友全都在围观。」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 3
+- interaction_load: 2
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 12/24（初估）
+- complexity_level: L2
+- estimated_paragraph_volume: 24
+- estimated_word_volume: 736
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+### D12-S2
+- source_book: D
+- source_chapter: 12
+- scene_id: D12-S2
+- scene_title: 所有一线队球员身体健康系数都很高，不存在受伤风险，能够以
+- scene_category: 青训日常
+- start_position: 2331
+- end_position: 2483
+- core_function: 青训日常
+- secondary_function: 训练分组、名单竞争、球迷
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「所有一线队球员身体健康系数都很高，不存在受伤风险，能够以」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 2
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L2
+- estimated_paragraph_volume: 24
+- estimated_word_volume: 722
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+### D12-S3
+- source_book: D
+- source_chapter: 12
+- scene_id: D12-S3
+- scene_title: “门将：戈麦斯。”
+- scene_category: 训练分组
+- start_position: 2331
+- end_position: 2483
+- core_function: 训练分组
+- secondary_function: 名单竞争、球迷、替补席
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“门将：戈麦斯。”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 24
+- estimated_word_volume: 535
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+### D12-S4
+- source_book: D
+- source_chapter: 12
+- scene_id: D12-S4
+- scene_title: “长传很准，找到杜库雷！”
+- scene_category: 综合场外
+- start_position: 2331
+- end_position: 2483
+- core_function: 综合场外
+- secondary_function: 无
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「“长传很准，找到杜库雷！”」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 0
+- interaction_load: 2
+- information_load: 1
+- emotion_load: 1
+- decision_load: 0
+- world_load: 1
+- duration_load: 0
+- character_load: 1
+- scene_payload_score: 6/24（初估）
+- complexity_level: L1
+- estimated_paragraph_volume: 2
+- estimated_word_volume: 18
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+
+## 第13章 危难之际，机会降临！
+
+### D13-S1
+- source_book: D
+- source_chapter: 13
+- scene_id: D13-S1
+- scene_title: “后点有奥卡卡，甩头攻门！”
+- scene_category: 教练观察
+- start_position: 2484
+- end_position: 2636
+- core_function: 教练观察
+- secondary_function: 比赛前、比赛机会决定、禁区动作
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“后点有奥卡卡，甩头攻门！”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 1
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 13/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 24
+- estimated_word_volume: 557
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D13-S2
+- source_book: D
+- source_chapter: 13
+- scene_id: D13-S2
+- scene_title: “但查洛巴补防及时将球解围，沃特福德的阵型非常有层次感！
+- scene_category: 球迷
+- start_position: 2484
+- end_position: 2636
+- core_function: 球迷
+- secondary_function: 比赛机会决定、转身、射门
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“但查洛巴补防及时将球解围，沃特福德的阵型非常有层次感！」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 24
+- estimated_word_volume: 841
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D13-S3
+- source_book: D
+- source_chapter: 13
+- scene_id: D13-S3
+- scene_title: “足球世界，中场位置太重要了，前后的枢纽。”
+- scene_category: 球迷
+- start_position: 2484
+- end_position: 2636
+- core_function: 球迷
+- secondary_function: 比赛前、更衣室、比赛机会决定
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“足球世界，中场位置太重要了，前后的枢纽。”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 24
+- estimated_word_volume: 691
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D13-S4
+- source_book: D
+- source_chapter: 13
+- scene_id: D13-S4
+- scene_title: 顿了顿，林尘再次开口。
+- scene_category: 综合场外
+- start_position: 2484
+- end_position: 2636
+- core_function: 综合场外
+- secondary_function: 无
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「顿了顿，林尘再次开口。」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 0
+- interaction_load: 0
+- information_load: 1
+- emotion_load: 1
+- decision_load: 0
+- world_load: 1
+- duration_load: 0
+- character_load: 1
+- scene_payload_score: 4/24（初估）
+- complexity_level: L1
+- estimated_paragraph_volume: 2
+- estimated_word_volume: 20
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+
+## 第14章 挺身而出！
+
+### D14-S1
+- source_book: D
+- source_chapter: 14
+- scene_id: D14-S1
+- scene_title: 中场休息，詹指导和张指导正在直播间和球迷们聊天。
+- scene_category: 青训日常
+- start_position: 2637
+- end_position: 2833
+- core_function: 青训日常
+- secondary_function: 队友闲聊、训练分组、名单竞争
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「中场休息，詹指导和张指导正在直播间和球迷们聊天。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 32
+- estimated_word_volume: 738
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D14-S2
+- source_book: D
+- source_chapter: 14
+- scene_id: D14-S2
+- scene_title: 林尘点点头，回以笑容。
+- scene_category: 青训日常
+- start_position: 2637
+- end_position: 2833
+- core_function: 青训日常
+- secondary_function: 比赛机会决定、转身、抢断
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「林尘点点头，回以笑容。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 14/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 32
+- estimated_word_volume: 765
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D14-S3
+- source_book: D
+- source_chapter: 14
+- scene_id: D14-S3
+- scene_title: 只瞬间，场上攻守易型！
+- scene_category: 球迷
+- start_position: 2637
+- end_position: 2833
+- core_function: 球迷
+- secondary_function: 第一次正式比赛、比赛机会决定、禁区动作
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「只瞬间，场上攻守易型！」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 32
+- estimated_word_volume: 499
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+
+## 第15章 利物浦的希望之子！
+
+### D15-S1
+- source_book: D
+- source_chapter: 15
+- scene_id: D15-S1
+- scene_title: 眼看射门打进，林尘兴奋不已，狂冲到场边，犹如一颗火箭将身
+- scene_category: 餐厅
+- start_position: 2834
+- end_position: 3054
+- core_function: 餐厅
+- secondary_function: 队友第一次注意主角、教练观察、家庭/生活互动
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「眼看射门打进，林尘兴奋不已，狂冲到场边，犹如一颗火箭将身」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 14/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 36
+- estimated_word_volume: 905
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 第一次正式比赛阶段
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D15-S2
+- source_book: D
+- source_chapter: 15
+- scene_id: D15-S2
+- scene_title: 但他们很快就发现，有一条幽灵飘荡在空中，随风摇摆，总会在
+- scene_category: 名单竞争
+- start_position: 2834
+- end_position: 3054
+- core_function: 名单竞争
+- secondary_function: 球迷、比赛机会决定、射门
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「但他们很快就发现，有一条幽灵飘荡在空中，随风摇摆，总会在」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 36
+- estimated_word_volume: 713
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 第一次正式比赛阶段
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D15-S3
+- source_book: D
+- source_chapter: 15
+- scene_id: D15-S3
+- scene_title: “又被门将抱住，打的太正，没能抓住这次机会。”
+- scene_category: 比赛后
+- start_position: 2834
+- end_position: 3054
+- core_function: 比赛后
+- secondary_function: 第一次正式比赛、比赛机会决定、接球
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“又被门将抱住，打的太正，没能抓住这次机会。”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 14/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 36
+- estimated_word_volume: 674
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 第一次正式比赛阶段
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+
+## 第16章 热搜爆炸！璀璨明星！一战扬名！
+
+### D16-S1
+- source_book: D
+- source_chapter: 16
+- scene_id: D16-S1
+- scene_title: 菲尔米诺学着林尘，和林尘一起将整个身体甩出去，把所有的力
+- scene_category: 队友第一次注意主角
+- start_position: 3055
+- end_position: 3201
+- core_function: 队友第一次注意主角
+- secondary_function: 教练观察、名单竞争、球迷
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「菲尔米诺学着林尘，和林尘一起将整个身体甩出去，把所有的力」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 59
+- estimated_word_volume: 1641
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 第一次正式比赛阶段
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D16-S2
+- source_book: D
+- source_chapter: 16
+- scene_id: D16-S2
+- scene_title: 赛后新闻发布会，被评选为最佳球员，林尘陪同主教练克洛普出
+- scene_category: 教练观察
+- start_position: 3055
+- end_position: 3201
+- core_function: 教练观察
+- secondary_function: 媒体、比赛后
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「赛后新闻发布会，被评选为最佳球员，林尘陪同主教练克洛普出」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 2
+- interaction_load: 2
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 2
+- duration_load: 1
+- character_load: 1
+- scene_payload_score: 11/24（初估）
+- complexity_level: L2
+- estimated_paragraph_volume: 12
+- estimated_word_volume: 328
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 第一次正式比赛阶段
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+
+## 第17章 首发！
+
+### D17-S1
+- source_book: D
+- source_chapter: 17
+- scene_id: D17-S1
+- scene_title: “林，到我这来坐！！”
+- scene_category: 青训日常
+- start_position: 3202
+- end_position: 3346
+- core_function: 青训日常
+- secondary_function: 教练观察、球迷、家庭/生活互动
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“林，到我这来坐！！”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 13/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 35
+- estimated_word_volume: 1171
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+### D17-S2
+- source_book: D
+- source_chapter: 17
+- scene_id: D17-S2
+- scene_title: 利物浦紧张备战，林尘努力训练，只有通过训练和比赛才能提升
+- scene_category: 名单竞争
+- start_position: 3202
+- end_position: 3346
+- core_function: 名单竞争
+- secondary_function: 无
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「利物浦紧张备战，林尘努力训练，只有通过训练和比赛才能提升」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 1
+- interaction_load: 0
+- information_load: 1
+- emotion_load: 1
+- decision_load: 2
+- world_load: 1
+- duration_load: 0
+- character_load: 1
+- scene_payload_score: 7/24（初估）
+- complexity_level: L1
+- estimated_paragraph_volume: 7
+- estimated_word_volume: 231
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+### D17-S3
+- source_book: D
+- source_chapter: 17
+- scene_id: D17-S3
+- scene_title: 8月18日，霍芬海姆主场。
+- scene_category: 队友闲聊
+- start_position: 3202
+- end_position: 3346
+- core_function: 队友闲聊
+- secondary_function: 名单竞争、球迷、比赛机会决定
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「8月18日，霍芬海姆主场。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 26
+- estimated_word_volume: 622
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+
+## 第18章 隐身？
+
+### D18-S1
+- source_book: D
+- source_chapter: 18
+- scene_id: D18-S1
+- scene_title: “如果我没看错的话。”
+- scene_category: 训练分组
+- start_position: 3347
+- end_position: 3519
+- core_function: 训练分组
+- secondary_function: 名单竞争、管理层、球迷
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“如果我没看错的话。”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 28
+- estimated_word_volume: 690
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D18-S2
+- source_book: D
+- source_chapter: 18
+- scene_id: D18-S2
+- scene_title: “球场里又拉起了横幅，相信很快就会被安保人员驱赶。”
+- scene_category: 名单竞争
+- start_position: 3347
+- end_position: 3519
+- core_function: 名单竞争
+- secondary_function: 管理层、球迷、比赛机会决定
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“球场里又拉起了横幅，相信很快就会被安保人员驱赶。”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 28
+- estimated_word_volume: 674
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D18-S3
+- source_book: D
+- source_chapter: 18
+- scene_id: D18-S3
+- scene_title: 「这些喷子肯定没看过上场比赛林尘的集锦，知道什么叫对抗吗
+- scene_category: 球迷
+- start_position: 3347
+- end_position: 3519
+- core_function: 球迷
+- secondary_function: 比赛机会决定、接球、射门
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「「这些喷子肯定没看过上场比赛林尘的集锦，知道什么叫对抗吗」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 3
+- interaction_load: 2
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L2
+- estimated_paragraph_volume: 28
+- estimated_word_volume: 701
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+
+## 第19章 神奇高墙！疯狗拦截！此路不通！
+
+### D19-S1
+- source_book: D
+- source_chapter: 19
+- scene_id: D19-S1
+- scene_title: “这球有啦！！！！”
+- scene_category: 教练观察
+- start_position: 3520
+- end_position: 3704
+- core_function: 教练观察
+- secondary_function: 名单竞争、球迷、比赛前
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“这球有啦！！！！”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 30
+- estimated_word_volume: 712
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D19-S2
+- source_book: D
+- source_chapter: 19
+- scene_id: D19-S2
+- scene_title: 克拉维茨被克洛普说服，两人立刻展开研究，几分钟后制定全新
+- scene_category: 比赛机会决定
+- start_position: 3520
+- end_position: 3704
+- core_function: 比赛机会决定
+- secondary_function: 转身、对抗、抢断
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「克拉维茨被克洛普说服，两人立刻展开研究，几分钟后制定全新」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 30
+- estimated_word_volume: 842
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D19-S3
+- source_book: D
+- source_chapter: 19
+- scene_id: D19-S3
+- scene_title: 几分钟后，比赛再次恢复。
+- scene_category: 教练观察
+- start_position: 3520
+- end_position: 3704
+- core_function: 教练观察
+- secondary_function: 球迷、比赛机会决定、接球
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「几分钟后，比赛再次恢复。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 30
+- estimated_word_volume: 756
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+
+## 第20章 年轻球员们的派对！
+
+### D20-S1
+- source_book: D
+- source_chapter: 20
+- scene_id: D20-S1
+- scene_title: 被换下场后，克洛普等在场边向林尘送上拥抱，克拉维茨递过毛
+- scene_category: 青训日常
+- start_position: 3705
+- end_position: 3811
+- core_function: 青训日常
+- secondary_function: 教练观察、名单竞争、球迷
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「被换下场后，克洛普等在场边向林尘送上拥抱，克拉维茨递过毛」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 2
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 14/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 25
+- estimated_word_volume: 994
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D20-S2
+- source_book: D
+- source_chapter: 20
+- scene_id: D20-S2
+- scene_title: 巴内特举办这样的派对活动，目的就是为了让自己旗下的年轻球
+- scene_category: 青训日常
+- start_position: 3705
+- end_position: 3811
+- core_function: 青训日常
+- secondary_function: 名单竞争
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「巴内特举办这样的派对活动，目的就是为了让自己旗下的年轻球」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 14/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 25
+- estimated_word_volume: 993
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D20-S3
+- source_book: D
+- source_chapter: 20
+- scene_id: D20-S3
+- scene_title: “只要你有天赋，只要你够努力，你就能踢五大联赛！”
+- scene_category: 综合场外
+- start_position: 3705
+- end_position: 3811
+- core_function: 综合场外
+- secondary_function: 无
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「“只要你有天赋，只要你够努力，你就能踢五大联赛！”」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 0
+- interaction_load: 0
+- information_load: 1
+- emotion_load: 1
+- decision_load: 0
+- world_load: 1
+- duration_load: 0
+- character_load: 1
+- scene_payload_score: 4/24（初估）
+- complexity_level: L1
+- estimated_paragraph_volume: 1
+- estimated_word_volume: 25
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+
+## 第21章 老少组合！一拍即合！
+
+### D21-S1
+- source_book: D
+- source_chapter: 21
+- scene_id: D21-S1
+- scene_title: 看着眼前意气风发的巴内特，林尘只觉得浑身燥热，他想到了当
+- scene_category: 队友闲聊
+- start_position: 3812
+- end_position: 3932
+- core_function: 队友闲聊
+- secondary_function: 管理层、媒体、球迷
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「看着眼前意气风发的巴内特，林尘只觉得浑身燥热，他想到了当」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 2
+- interaction_load: 0
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 10/24（初估）
+- complexity_level: L2
+- estimated_paragraph_volume: 29
+- estimated_word_volume: 1181
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+### D21-S2
+- source_book: D
+- source_chapter: 21
+- scene_id: D21-S2
+- scene_title: “而你缺一个可以帮你实现终极梦想的球员。”
+- scene_category: 青训日常
+- start_position: 3812
+- end_position: 3932
+- core_function: 青训日常
+- secondary_function: 球迷、对抗
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“而你缺一个可以帮你实现终极梦想的球员。”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 14/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 29
+- estimated_word_volume: 859
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+
+## 第22章 何为双红会？
+
+### D22-S1
+- source_book: D
+- source_chapter: 22
+- scene_id: D22-S1
+- scene_title: 《巴内特正式官宣签约林尘！》
+- scene_category: 综合场外
+- start_position: 3933
+- end_position: 4053
+- core_function: 综合场外
+- secondary_function: 无
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「《巴内特正式官宣签约林尘！》」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 1
+- interaction_load: 0
+- information_load: 1
+- emotion_load: 0
+- decision_load: 0
+- world_load: 1
+- duration_load: 0
+- character_load: 0
+- scene_payload_score: 3/24（初估）
+- complexity_level: L1
+- estimated_paragraph_volume: 3
+- estimated_word_volume: 69
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+### D22-S2
+- source_book: D
+- source_chapter: 22
+- scene_id: D22-S2
+- scene_title: 次日，巴内特签约林尘的消息犹如病毒般席卷全网，迅速冲上热
+- scene_category: 青训日常
+- start_position: 3933
+- end_position: 4053
+- core_function: 青训日常
+- secondary_function: 教练和助理讨论、训练分组、名单竞争
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「次日，巴内特签约林尘的消息犹如病毒般席卷全网，迅速冲上热」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 54
+- estimated_word_volume: 1941
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+
+## 第23章 血战！血战！
+
+### D23-S1
+- source_book: D
+- source_chapter: 23
+- scene_id: D23-S1
+- scene_title: “我向你们保证，我宁愿吃十块甜甜圈，再配上十勺蜂蜜糖浆，
+- scene_category: 训练分组
+- start_position: 4054
+- end_position: 4228
+- core_function: 训练分组
+- secondary_function: 名单竞争、媒体、比赛前
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“我向你们保证，我宁愿吃十块甜甜圈，再配上十勺蜂蜜糖浆，」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 20
+- estimated_word_volume: 719
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 有合法传播后
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D23-S2
+- source_book: D
+- source_chapter: 23
+- scene_id: D23-S2
+- scene_title: 8月22日，华夏直播间。
+- scene_category: 队友闲聊
+- start_position: 4054
+- end_position: 4228
+- core_function: 队友闲聊
+- secondary_function: 名单竞争、球迷、比赛前
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「8月22日，华夏直播间。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 64
+- estimated_word_volume: 1578
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 有合法传播后
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+
+## 第24章 专治球场恶霸！
+
+### D24-S1
+- source_book: D
+- source_chapter: 24
+- scene_id: D24-S1
+- scene_title: 边路犯规让双方彻底爆发大规模冲突，萨拉赫倒在地上痛苦不堪
+- scene_category: 球迷
+- start_position: 4229
+- end_position: 4401
+- core_function: 球迷
+- secondary_function: 无
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「边路犯规让双方彻底爆发大规模冲突，萨拉赫倒在地上痛苦不堪」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 13/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 28
+- estimated_word_volume: 909
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 场外替代候选
+
+### D24-S2
+- source_book: D
+- source_chapter: 24
+- scene_id: D24-S2
+- scene_title: 德赫亚后场直接开长传，直奔卢卡库，洛夫伦精准头球点到中场
+- scene_category: 球迷
+- start_position: 4229
+- end_position: 4401
+- core_function: 球迷
+- secondary_function: 比赛机会决定、接球、转身
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「德赫亚后场直接开长传，直奔卢卡库，洛夫伦精准头球点到中场」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 28
+- estimated_word_volume: 764
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 场外替代候选
+
+### D24-S3
+- source_book: D
+- source_chapter: 24
+- scene_id: D24-S3
+- scene_title: 只要推给菲尔米诺，后者回传，自己跟上再是一记扫传到左路，
+- scene_category: 转身
+- start_position: 4229
+- end_position: 4401
+- core_function: 转身
+- secondary_function: 对抗
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「只要推给菲尔米诺，后者回传，自己跟上再是一记扫传到左路，」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 13/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 28
+- estimated_word_volume: 609
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 场外替代候选
+
+
+## 第25章 跟他们来真的！
+
+### D25-S1
+- source_book: D
+- source_chapter: 25
+- scene_id: D25-S1
+- scene_title: 巨大的声响引起全场球迷注意，老特拉福德瞬间寂静，只见林尘
+- scene_category: 队友第一次注意主角
+- start_position: 4402
+- end_position: 4566
+- core_function: 队友第一次注意主角
+- secondary_function: 教练观察、教练和助理讨论、球迷
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「巨大的声响引起全场球迷注意，老特拉福德瞬间寂静，只见林尘」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 13/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 26
+- estimated_word_volume: 851
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 场外替代候选
+
+### D25-S2
+- source_book: D
+- source_chapter: 25
+- scene_id: D25-S2
+- scene_title: 另一边曼联队医倒是给马蒂奇处理了整整五分钟的时间，马蒂奇
+- scene_category: 教练观察
+- start_position: 4402
+- end_position: 4566
+- core_function: 教练观察
+- secondary_function: 比赛机会决定、直塞、跑位
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「另一边曼联队医倒是给马蒂奇处理了整整五分钟的时间，马蒂奇」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 14/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 26
+- estimated_word_volume: 604
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 场外替代候选
+
+### D25-S3
+- source_book: D
+- source_chapter: 25
+- scene_id: D25-S3
+- scene_title: 穆里尼奥气的疯狂爆炸，主裁判听到消息立刻赶来，不是为了安
+- scene_category: 球迷
+- start_position: 4402
+- end_position: 4566
+- core_function: 球迷
+- secondary_function: 比赛前、更衣室、比赛机会决定
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「穆里尼奥气的疯狂爆炸，主裁判听到消息立刻赶来，不是为了安」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 26
+- estimated_word_volume: 551
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 场外替代候选
+
+### D25-S4
+- source_book: D
+- source_chapter: 25
+- scene_id: D25-S4
+- scene_title: “他们想踢凶的！想玩狠的！”
+- scene_category: 综合场外
+- start_position: 4402
+- end_position: 4566
+- core_function: 综合场外
+- secondary_function: 无
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「“他们想踢凶的！想玩狠的！”」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 0
+- interaction_load: 2
+- information_load: 1
+- emotion_load: 1
+- decision_load: 0
+- world_load: 1
+- duration_load: 0
+- character_load: 1
+- scene_payload_score: 6/24（初估）
+- complexity_level: L1
+- estimated_paragraph_volume: 2
+- estimated_word_volume: 27
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 场外替代候选
+
+
+## 第26章 鬼魅贴地斩！
+
+### D26-S1
+- source_book: D
+- source_chapter: 26
+- scene_id: D26-S1
+- scene_title: 15分钟后，下半场比赛开始。
+- scene_category: 教练观察
+- start_position: 4567
+- end_position: 4763
+- core_function: 教练观察
+- secondary_function: 球迷、比赛机会决定、接球
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「15分钟后，下半场比赛开始。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 40
+- estimated_word_volume: 1104
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D26-S2
+- source_book: D
+- source_chapter: 26
+- scene_id: D26-S2
+- scene_title: 林尘不仅不惧，反而挥舞着双手示意曼联球迷的声音再大些，这
+- scene_category: 教练观察
+- start_position: 4567
+- end_position: 4763
+- core_function: 教练观察
+- secondary_function: 球迷、比赛机会决定、转身
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「林尘不仅不惧，反而挥舞着双手示意曼联球迷的声音再大些，这」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 55
+- estimated_word_volume: 1204
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+
+## 第27章 君临老特拉福德！利物浦传奇争先恐后夸赞！
+
+### D27-S1
+- source_book: D
+- source_chapter: 27
+- scene_id: D27-S1
+- scene_title: 正常情况下，职业球员打出的射门大多都带着旋转。
+- scene_category: 教练观察
+- start_position: 4764
+- end_position: 4920
+- core_function: 教练观察
+- secondary_function: 名单竞争、球迷、射门
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「正常情况下，职业球员打出的射门大多都带着旋转。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 25
+- estimated_word_volume: 560
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 合同节点
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D27-S2
+- source_book: D
+- source_chapter: 27
+- scene_id: D27-S2
+- scene_title: “这一刻，一定会成为林尘职业生涯中最经典的里程碑时刻之一
+- scene_category: 队友第一次注意主角
+- start_position: 4764
+- end_position: 4920
+- core_function: 队友第一次注意主角
+- secondary_function: 教练观察、球迷、对抗
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“这一刻，一定会成为林尘职业生涯中最经典的里程碑时刻之一」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 14/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 25
+- estimated_word_volume: 733
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 合同节点
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D27-S3
+- source_book: D
+- source_chapter: 27
+- scene_id: D27-S3
+- scene_title: “曼联没机会了，想在最后的四分钟时间里把比分扳平，难于上
+- scene_category: 名单竞争
+- start_position: 4764
+- end_position: 4920
+- core_function: 名单竞争
+- secondary_function: 俱乐部职业流程、合同、球迷
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“曼联没机会了，想在最后的四分钟时间里把比分扳平，难于上」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 25
+- estimated_word_volume: 703
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 合同节点
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D27-S4
+- source_book: D
+- source_chapter: 27
+- scene_id: D27-S4
+- scene_title: 「有消息称，有位球迷看到巴内特和利物浦俱乐部官方负责人迈
+- scene_category: 球迷
+- start_position: 4764
+- end_position: 4920
+- core_function: 球迷
+- secondary_function: 无
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「「有消息称，有位球迷看到巴内特和利物浦俱乐部官方负责人迈」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 0
+- interaction_load: 0
+- information_load: 1
+- emotion_load: 0
+- decision_load: 0
+- world_load: 2
+- duration_load: 0
+- character_load: 0
+- scene_payload_score: 3/24（初估）
+- complexity_level: L1
+- estimated_paragraph_volume: 1
+- estimated_word_volume: 37
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 合同节点
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+
+## 第28章 第一份职业合同！
+
+### D28-S1
+- source_book: D
+- source_chapter: 28
+- scene_id: D28-S1
+- scene_title: “好，在开始谈判之前，我再向你提两个问题。”
+- scene_category: 家庭/生活互动
+- start_position: 4921
+- end_position: 5095
+- core_function: 家庭/生活互动
+- secondary_function: 对抗
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“好，在开始谈判之前，我再向你提两个问题。”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 14/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 28
+- estimated_word_volume: 818
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 合同节点
+- recommended_use: 场外替代候选
+
+### D28-S2
+- source_book: D
+- source_chapter: 28
+- scene_id: D28-S2
+- scene_title: “我们前天晚上才见过，你死皮赖脸的跑去我家蹭我老婆的华夏
+- scene_category: 俱乐部职业流程
+- start_position: 4921
+- end_position: 5095
+- core_function: 俱乐部职业流程
+- secondary_function: 合同、家庭/生活互动、高位逼抢
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“我们前天晚上才见过，你死皮赖脸的跑去我家蹭我老婆的华夏」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 28
+- estimated_word_volume: 724
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 合同节点
+- recommended_use: 本书不抽（女主/家庭暧昧）
+
+### D28-S3
+- source_book: D
+- source_chapter: 28
+- scene_id: D28-S3
+- scene_title: “你说我要是能把林运作去曼联系效果一定爆炸，从此以后整个
+- scene_category: 合同
+- start_position: 4921
+- end_position: 5095
+- core_function: 合同
+- secondary_function: 家庭/生活互动、比赛机会决定
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“你说我要是能把林运作去曼联系效果一定爆炸，从此以后整个」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 28
+- estimated_word_volume: 641
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 合同节点
+- recommended_use: 场外替代候选
+
+### D28-S4
+- source_book: D
+- source_chapter: 28
+- scene_id: D28-S4
+- scene_title: “成交！！！”
+- scene_category: 合同
+- start_position: 4921
+- end_position: 5095
+- core_function: 合同
+- secondary_function: 无
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「“成交！！！”」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 0
+- interaction_load: 0
+- information_load: 1
+- emotion_load: 1
+- decision_load: 0
+- world_load: 1
+- duration_load: 0
+- character_load: 1
+- scene_payload_score: 4/24（初估）
+- complexity_level: L1
+- estimated_paragraph_volume: 1
+- estimated_word_volume: 7
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 合同节点
+- recommended_use: 场外替代候选
+
+
+## 第29章 第二项技能附体！竟是……
+
+### D29-S1
+- source_book: D
+- source_chapter: 29
+- scene_id: D29-S1
+- scene_title: “成交！”几乎是咬着牙说出这两个词。
+- scene_category: 俱乐部职业流程
+- start_position: 5096
+- end_position: 5220
+- core_function: 俱乐部职业流程
+- secondary_function: 合同、对抗
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“成交！”几乎是咬着牙说出这两个词。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 2
+- information_load: 1
+- emotion_load: 1
+- decision_load: 2
+- world_load: 1
+- duration_load: 1
+- character_load: 1
+- scene_payload_score: 11/24（初估）
+- complexity_level: L2
+- estimated_paragraph_volume: 11
+- estimated_word_volume: 276
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+### D29-S2
+- source_book: D
+- source_chapter: 29
+- scene_id: D29-S2
+- scene_title: 迈克和巴内特的故事，要从整整18年之前说起。
+- scene_category: 青训日常
+- start_position: 5096
+- end_position: 5220
+- core_function: 青训日常
+- secondary_function: 餐厅、俱乐部职业流程、合同
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「迈克和巴内特的故事，要从整整18年之前说起。」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 3
+- interaction_load: 0
+- information_load: 2
+- emotion_load: 0
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 0
+- scene_payload_score: 11/24（初估）
+- complexity_level: L2
+- estimated_paragraph_volume: 48
+- estimated_word_volume: 1732
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+
+## 第30章 简简单单去享受一下明星般待遇！
+
+### D30-S1
+- source_book: D
+- source_chapter: 30
+- scene_id: D30-S1
+- scene_title: 战胜了曼联之后，利物浦迎来长达8天的休息期。
+- scene_category: 新人进入球队
+- start_position: 5221
+- end_position: 5383
+- core_function: 新人进入球队
+- secondary_function: 队友第一次注意主角、教练观察、球迷
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「战胜了曼联之后，利物浦迎来长达8天的休息期。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 2
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 13/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 26
+- estimated_word_volume: 857
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+### D30-S2
+- source_book: D
+- source_chapter: 30
+- scene_id: D30-S2
+- scene_title: “你在这都已经上过半年的语言提升课了，新一轮提升课要带什
+- scene_category: 新人进入球队
+- start_position: 5221
+- end_position: 5383
+- core_function: 新人进入球队
+- secondary_function: 青训日常、队友闲聊
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“你在这都已经上过半年的语言提升课了，新一轮提升课要带什」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 12/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 26
+- estimated_word_volume: 690
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+### D30-S3
+- source_book: D
+- source_chapter: 30
+- scene_id: D30-S3
+- scene_title: “你也没带东西？”
+- scene_category: 青训日常
+- start_position: 5221
+- end_position: 5383
+- core_function: 青训日常
+- secondary_function: 球迷
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“你也没带东西？”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 13/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 26
+- estimated_word_volume: 658
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+### D30-S4
+- source_book: D
+- source_chapter: 30
+- scene_id: D30-S4
+- scene_title: 说完后两人相视一笑，哈哈大笑起来。
+- scene_category: 综合场外
+- start_position: 5221
+- end_position: 5383
+- core_function: 综合场外
+- secondary_function: 无
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「说完后两人相视一笑，哈哈大笑起来。」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 0
+- interaction_load: 0
+- information_load: 1
+- emotion_load: 0
+- decision_load: 0
+- world_load: 1
+- duration_load: 0
+- character_load: 0
+- scene_payload_score: 2/24（初估）
+- complexity_level: L1
+- estimated_paragraph_volume: 1
+- estimated_word_volume: 17
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+
+## 第31章 光打雷不下雨？
+
+### D31-S1
+- source_book: D
+- source_chapter: 31
+- scene_id: D31-S1
+- scene_title: 《林尘的照片被公布到网上，有消息称其开学当天报到忘带书本
+- scene_category: 新人进入球队
+- start_position: 5384
+- end_position: 5536
+- core_function: 新人进入球队
+- secondary_function: 训练分组、名单竞争、球迷
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「《林尘的照片被公布到网上，有消息称其开学当天报到忘带书本」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 3
+- interaction_load: 2
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L2
+- estimated_paragraph_volume: 24
+- estimated_word_volume: 784
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D31-S2
+- source_book: D
+- source_chapter: 31
+- scene_id: D31-S2
+- scene_title: 但很快水晶宫就发现，自己的冲撞不仅没有起到任何的作用，反
+- scene_category: 比赛机会决定
+- start_position: 5384
+- end_position: 5536
+- core_function: 比赛机会决定
+- secondary_function: 直塞、反击、高位逼抢
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「但很快水晶宫就发现，自己的冲撞不仅没有起到任何的作用，反」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 14/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 24
+- estimated_word_volume: 496
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D31-S3
+- source_book: D
+- source_chapter: 31
+- scene_id: D31-S3
+- scene_title: “哎呀！这球居然没进！”詹指导的兴奋瞬间转化为愤怒。
+- scene_category: 教练观察
+- start_position: 5384
+- end_position: 5536
+- core_function: 教练观察
+- secondary_function: 名单竞争、球迷、比赛前
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“哎呀！这球居然没进！”詹指导的兴奋瞬间转化为愤怒。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 24
+- estimated_word_volume: 699
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D31-S4
+- source_book: D
+- source_chapter: 31
+- scene_id: D31-S4
+- scene_title: “水晶宫的球迷们，还能笑得出来吗？”
+- scene_category: 球迷
+- start_position: 5384
+- end_position: 5536
+- core_function: 球迷
+- secondary_function: 无
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「“水晶宫的球迷们，还能笑得出来吗？”」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 0
+- interaction_load: 2
+- information_load: 1
+- emotion_load: 1
+- decision_load: 0
+- world_load: 2
+- duration_load: 0
+- character_load: 1
+- scene_payload_score: 7/24（初估）
+- complexity_level: L1
+- estimated_paragraph_volume: 2
+- estimated_word_volume: 43
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+
+## 第32章 寒剑出鞘式助攻！
+
+### D32-S1
+- source_book: D
+- source_chapter: 32
+- scene_id: D32-S1
+- scene_title: “林尘替补登场换下中场的维纳尔杜姆，萨拉赫换下索兰克，菲
+- scene_category: 名单竞争
+- start_position: 5537
+- end_position: 5705
+- core_function: 名单竞争
+- secondary_function: 球迷、接球
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“林尘替补登场换下中场的维纳尔杜姆，萨拉赫换下索兰克，菲」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 27
+- estimated_word_volume: 856
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D32-S2
+- source_book: D
+- source_chapter: 32
+- scene_id: D32-S2
+- scene_title: 可林尘本就没打算推进，微微侧身，余光观察到右路的萨拉赫。
+- scene_category: 教练观察
+- start_position: 5537
+- end_position: 5705
+- core_function: 教练观察
+- secondary_function: 名单竞争、球迷、直塞
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「可林尘本就没打算推进，微微侧身，余光观察到右路的萨拉赫。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 27
+- estimated_word_volume: 590
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D32-S3
+- source_book: D
+- source_chapter: 32
+- scene_id: D32-S3
+- scene_title: “位置再往后一些！”
+- scene_category: 名单竞争
+- start_position: 5537
+- end_position: 5705
+- core_function: 名单竞争
+- secondary_function: 比赛机会决定、接球、直塞
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“位置再往后一些！”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 14/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 27
+- estimated_word_volume: 557
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D32-S4
+- source_book: D
+- source_chapter: 32
+- scene_id: D32-S4
+- scene_title: “他还是那个值得我们相信的林！！！”
+- scene_category: 综合场外
+- start_position: 5537
+- end_position: 5705
+- core_function: 综合场外
+- secondary_function: 无
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「“他还是那个值得我们相信的林！！！”」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 0
+- interaction_load: 0
+- information_load: 1
+- emotion_load: 1
+- decision_load: 0
+- world_load: 1
+- duration_load: 0
+- character_load: 1
+- scene_payload_score: 4/24（初估）
+- complexity_level: L1
+- estimated_paragraph_volume: 1
+- estimated_word_volume: 18
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+
+## 第33章 第一份代言，定发型我只用……
+
+### D33-S1
+- source_book: D
+- source_chapter: 33
+- scene_id: D33-S1
+- scene_title: “替补登场后的两次助攻，一次直塞，一次传中，都非常精准，
+- scene_category: 名单竞争
+- start_position: 5706
+- end_position: 5846
+- core_function: 名单竞争
+- secondary_function: 球迷、比赛机会决定、直塞
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“替补登场后的两次助攻，一次直塞，一次传中，都非常精准，」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 1
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 14/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 23
+- estimated_word_volume: 796
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 有合法传播后
+- recommended_use: 场外替代候选
+
+### D33-S2
+- source_book: D
+- source_chapter: 33
+- scene_id: D33-S2
+- scene_title: 赛后新闻发布会，林尘陪同克洛普出席。记者的提问重点显然都
+- scene_category: 餐厅
+- start_position: 5706
+- end_position: 5846
+- core_function: 餐厅
+- secondary_function: 教练和助理讨论、名单竞争、俱乐部职业流程
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「赛后新闻发布会，林尘陪同克洛普出席。记者的提问重点显然都」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 45
+- estimated_word_volume: 1210
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 有合法传播后
+- recommended_use: 场外替代候选
+
+
+## 第34章 焦点大战阿森纳！
+
+### D34-S1
+- source_book: D
+- source_chapter: 34
+- scene_id: D34-S1
+- scene_title: 没人知道美女摄影师当天晚上拍了多少张照片，只知道发型剂官
+- scene_category: 训练安排
+- start_position: 5847
+- end_position: 5971
+- core_function: 训练安排
+- secondary_function: 媒体、球迷
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「没人知道美女摄影师当天晚上拍了多少张照片，只知道发型剂官」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 13/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 30
+- estimated_word_volume: 984
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 有合法传播后
+- recommended_use: 场外替代候选
+
+### D34-S2
+- source_book: D
+- source_chapter: 34
+- scene_id: D34-S2
+- scene_title: 面对同样排在榜首的利物浦，很多球迷戏称：
+- scene_category: 名单竞争
+- start_position: 5847
+- end_position: 5971
+- core_function: 名单竞争
+- secondary_function: 球迷、比赛前、射门
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「面对同样排在榜首的利物浦，很多球迷戏称：」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 30
+- estimated_word_volume: 1076
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 有合法传播后
+- recommended_use: 场外替代候选
+
+
+## 第35章 包的老弟，看我怎么治你！
+
+### D35-S1
+- source_book: D
+- source_chapter: 35
+- scene_id: D35-S1
+- scene_title: 直播间。
+- scene_category: 名单竞争
+- start_position: 5972
+- end_position: 6134
+- core_function: 名单竞争
+- secondary_function: 球迷
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「直播间。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 26
+- estimated_word_volume: 703
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 场外替代候选
+
+### D35-S2
+- source_book: D
+- source_chapter: 35
+- scene_id: D35-S2
+- scene_title: “回传交给扎卡，在中场组织。”
+- scene_category: 比赛机会决定
+- start_position: 5972
+- end_position: 6134
+- core_function: 比赛机会决定
+- secondary_function: 接球、对抗、抢断
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“回传交给扎卡，在中场组织。”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 26
+- estimated_word_volume: 747
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 场外替代候选
+
+### D35-S3
+- source_book: D
+- source_chapter: 35
+- scene_id: D35-S3
+- scene_title: 两种截然不同的战术在场上形成对冲，场上节奏也因此逐渐加快
+- scene_category: 球迷
+- start_position: 5972
+- end_position: 6134
+- core_function: 球迷
+- secondary_function: 转身、直塞、对抗
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「两种截然不同的战术在场上形成对冲，场上节奏也因此逐渐加快」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 3
+- interaction_load: 2
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 13/24（初估）
+- complexity_level: L2
+- estimated_paragraph_volume: 26
+- estimated_word_volume: 586
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 场外替代候选
+
+### D35-S4
+- source_book: D
+- source_chapter: 35
+- scene_id: D35-S4
+- scene_title: “他像是用手指着扎卡的鼻子说：老弟，看我怎么治你！”
+- scene_category: 综合场外
+- start_position: 5972
+- end_position: 6134
+- core_function: 综合场外
+- secondary_function: 无
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「“他像是用手指着扎卡的鼻子说：老弟，看我怎么治你！”」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 0
+- interaction_load: 0
+- information_load: 1
+- emotion_load: 1
+- decision_load: 0
+- world_load: 1
+- duration_load: 0
+- character_load: 1
+- scene_payload_score: 4/24（初估）
+- complexity_level: L1
+- estimated_paragraph_volume: 1
+- estimated_word_volume: 26
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 场外替代候选
+
+
+## 第36章 如泥鳅的手臂
+
+### D36-S1
+- source_book: D
+- source_chapter: 36
+- scene_id: D36-S1
+- scene_title: 上半场时间所剩无几。
+- scene_category: 球迷
+- start_position: 6135
+- end_position: 6325
+- core_function: 球迷
+- secondary_function: 比赛机会决定
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「上半场时间所剩无几。」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 2
+- interaction_load: 0
+- information_load: 1
+- emotion_load: 0
+- decision_load: 2
+- world_load: 2
+- duration_load: 1
+- character_load: 0
+- scene_payload_score: 8/24（初估）
+- complexity_level: L2
+- estimated_paragraph_volume: 10
+- estimated_word_volume: 276
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D36-S2
+- source_book: D
+- source_chapter: 36
+- scene_id: D36-S2
+- scene_title: 中场休息时的数据分析一直是张指导的本职工作，相比于解说，
+- scene_category: 队友闲聊
+- start_position: 6135
+- end_position: 6325
+- core_function: 队友闲聊
+- secondary_function: 名单竞争、球迷、比赛前
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「中场休息时的数据分析一直是张指导的本职工作，相比于解说，」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 83
+- estimated_word_volume: 1990
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+
+## 第37章 属于盛夏的故事，才刚刚开始！
+
+### D37-S1
+- source_book: D
+- source_chapter: 37
+- scene_id: D37-S1
+- scene_title: “GOALLLL！！！！！！！！”杰拉德甚至跳了起来！
+- scene_category: 教练观察
+- start_position: 6326
+- end_position: 6490
+- core_function: 教练观察
+- secondary_function: 球迷、家庭/生活互动、比赛机会决定
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“GOALLLL！！！！！！！！”杰拉德甚至跳了起来！」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 26
+- estimated_word_volume: 714
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D37-S2
+- source_book: D
+- source_chapter: 37
+- scene_id: D37-S2
+- scene_title: “别在我们的家门口输给利物浦！”
+- scene_category: 比赛机会决定
+- start_position: 6326
+- end_position: 6490
+- core_function: 比赛机会决定
+- secondary_function: 接球、转身、射门
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“别在我们的家门口输给利物浦！”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 26
+- estimated_word_volume: 658
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D37-S3
+- source_book: D
+- source_chapter: 37
+- scene_id: D37-S3
+- scene_title: “我相信桑切斯的射门一定让利物浦球迷都感到恐惧，就差一点
+- scene_category: 教练观察
+- start_position: 6326
+- end_position: 6490
+- core_function: 教练观察
+- secondary_function: 名单竞争、球迷、比赛机会决定
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“我相信桑切斯的射门一定让利物浦球迷都感到恐惧，就差一点」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 26
+- estimated_word_volume: 796
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D37-S4
+- source_book: D
+- source_chapter: 37
+- scene_id: D37-S4
+- scene_title: 标题：
+- scene_category: 综合场外
+- start_position: 6326
+- end_position: 6490
+- core_function: 综合场外
+- secondary_function: 无
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「标题：」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 0
+- interaction_load: 0
+- information_load: 1
+- emotion_load: 0
+- decision_load: 0
+- world_load: 1
+- duration_load: 0
+- character_load: 0
+- scene_payload_score: 2/24（初估）
+- complexity_level: L1
+- estimated_paragraph_volume: 2
+- estimated_word_volume: 21
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+
+## 第38章 一线国家队考察，西班牙u17征召世界杯！
+
+### D38-S1
+- source_book: D
+- source_chapter: 38
+- scene_id: D38-S1
+- scene_title: “利物浦球迷和球员都在为林尘鼓掌，克洛普和克拉维茨等待在
+- scene_category: 教练观察
+- start_position: 6491
+- end_position: 6637
+- core_function: 教练观察
+- secondary_function: 名单竞争、球迷、家庭/生活互动
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“利物浦球迷和球员都在为林尘鼓掌，克洛普和克拉维茨等待在」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 42
+- estimated_word_volume: 1149
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 场外替代候选
+
+### D38-S2
+- source_book: D
+- source_chapter: 38
+- scene_id: D38-S2
+- scene_title: 林尘起身从替补席上离开，双腿甚至微微有些颤抖。
+- scene_category: 训练分组
+- start_position: 6491
+- end_position: 6637
+- core_function: 训练分组
+- secondary_function: 名单竞争、球迷、替补席
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「林尘起身从替补席上离开，双腿甚至微微有些颤抖。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 2
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 14/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 28
+- estimated_word_volume: 888
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 场外替代候选
+
+
+## 第39章 挺进欧冠正赛！（一）
+
+### D39-S1
+- source_book: D
+- source_chapter: 39
+- scene_id: D39-S1
+- scene_title: 《西班牙U17正式宣布征召林尘！》
+- scene_category: 媒体
+- start_position: 6638
+- end_position: 6786
+- core_function: 媒体
+- secondary_function: 球迷、比赛机会决定
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「《西班牙U17正式宣布征召林尘！》」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 2
+- interaction_load: 0
+- information_load: 2
+- emotion_load: 0
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 0
+- scene_payload_score: 10/24（初估）
+- complexity_level: L2
+- estimated_paragraph_volume: 24
+- estimated_word_volume: 830
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 有合法传播后
+- recommended_use: 场外替代候选
+
+### D39-S2
+- source_book: D
+- source_chapter: 39
+- scene_id: D39-S2
+- scene_title: 利物浦队徽在空中飘扬，无数利物浦球迷高举着应援队旗，口中
+- scene_category: 球迷
+- start_position: 6638
+- end_position: 6786
+- core_function: 球迷
+- secondary_function: 比赛机会决定、直塞
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「利物浦队徽在空中飘扬，无数利物浦球迷高举着应援队旗，口中」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 24
+- estimated_word_volume: 599
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 有合法传播后
+- recommended_use: 场外替代候选
+
+### D39-S3
+- source_book: D
+- source_chapter: 39
+- scene_id: D39-S3
+- scene_title: “霍芬海姆取得了整整4脚打门，但只有一脚射正，效率很低。
+- scene_category: 比赛前
+- start_position: 6638
+- end_position: 6786
+- core_function: 比赛前
+- secondary_function: 更衣室、比赛机会决定、射门
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“霍芬海姆取得了整整4脚打门，但只有一脚射正，效率很低。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 24
+- estimated_word_volume: 591
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 有合法传播后
+- recommended_use: 场外替代候选
+
+
+## 第40章 挺进欧冠正赛！（二）
+
+### D40-S1
+- source_book: D
+- source_chapter: 40
+- scene_id: D40-S1
+- scene_title: 片刻后，下半场比赛开始。
+- scene_category: 名单竞争
+- start_position: 6787
+- end_position: 7009
+- core_function: 名单竞争
+- secondary_function: 球迷、比赛机会决定、转身
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「片刻后，下半场比赛开始。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 102
+- estimated_word_volume: 1925
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 有合法传播后
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D40-S2
+- source_book: D
+- source_chapter: 40
+- scene_id: D40-S2
+- scene_title: “喂？”
+- scene_category: 媒体
+- start_position: 6787
+- end_position: 7009
+- core_function: 媒体
+- secondary_function: 无
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“喂？”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 0
+- interaction_load: 2
+- information_load: 1
+- emotion_load: 1
+- decision_load: 0
+- world_load: 2
+- duration_load: 0
+- character_load: 1
+- scene_payload_score: 7/24（初估）
+- complexity_level: L1
+- estimated_paragraph_volume: 6
+- estimated_word_volume: 142
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 有合法传播后
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+
+## 第41章 太阳报出手！这代言拍摄是不是有点太……
+
+### D41-S1
+- source_book: D
+- source_chapter: 41
+- scene_id: D41-S1
+- scene_title: “恭喜利物浦经过两回合的比拼之后，总比分战胜霍芬海姆，成
+- scene_category: 媒体
+- start_position: 7010
+- end_position: 7142
+- core_function: 媒体
+- secondary_function: 球迷、比赛后、比赛机会决定
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“恭喜利物浦经过两回合的比拼之后，总比分战胜霍芬海姆，成」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 32
+- estimated_word_volume: 1032
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 有合法传播后
+- recommended_use: 场外替代候选
+
+### D41-S2
+- source_book: D
+- source_chapter: 41
+- scene_id: D41-S2
+- scene_title: 流量之高，吸引程度之高，让英超官方感到惊讶，更是让无数人
+- scene_category: 媒体
+- start_position: 7010
+- end_position: 7142
+- core_function: 媒体
+- secondary_function: 无
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「流量之高，吸引程度之高，让英超官方感到惊讶，更是让无数人」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 12/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 32
+- estimated_word_volume: 984
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 有合法传播后
+- recommended_use: 场外替代候选
+
+
+## 第42章 轻取伯恩利，领跑积分榜！
+
+### D42-S1
+- source_book: D
+- source_chapter: 42
+- scene_id: D42-S1
+- scene_title: “男士香水，就用爱马仕伦敦！”
+- scene_category: 教练和助理讨论
+- start_position: 7143
+- end_position: 7313
+- core_function: 教练和助理讨论
+- secondary_function: 名单竞争、俱乐部职业流程、合同
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“男士香水，就用爱马仕伦敦！”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 27
+- estimated_word_volume: 907
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 有合法传播后
+- recommended_use: 场外替代候选
+
+### D42-S2
+- source_book: D
+- source_chapter: 42
+- scene_id: D42-S2
+- scene_title: 让自己堂堂的主力，成了一个18岁年轻孩子的替补，维纳尔杜
+- scene_category: 名单竞争
+- start_position: 7143
+- end_position: 7313
+- core_function: 名单竞争
+- secondary_function: 球迷、比赛前、更衣室
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「让自己堂堂的主力，成了一个18岁年轻孩子的替补，维纳尔杜」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 27
+- estimated_word_volume: 600
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 有合法传播后
+- recommended_use: 场外替代候选
+
+### D42-S3
+- source_book: D
+- source_chapter: 42
+- scene_id: D42-S3
+- scene_title: 另一边伯恩利主帅却仍在强调防守，明明比分落后的是他们。
+- scene_category: 球迷
+- start_position: 7143
+- end_position: 7313
+- core_function: 球迷
+- secondary_function: 直塞、禁区动作
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「另一边伯恩利主帅却仍在强调防守，明明比分落后的是他们。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 13/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 27
+- estimated_word_volume: 550
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 有合法传播后
+- recommended_use: 场外替代候选
+
+### D42-S4
+- source_book: D
+- source_chapter: 42
+- scene_id: D42-S4
+- scene_title: “很快他们就要面对瓜迪奥拉所率领的究极体曼城，还有本赛季
+- scene_category: 综合场外
+- start_position: 7143
+- end_position: 7313
+- core_function: 综合场外
+- secondary_function: 无
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「“很快他们就要面对瓜迪奥拉所率领的究极体曼城，还有本赛季」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 0
+- interaction_load: 2
+- information_load: 1
+- emotion_load: 1
+- decision_load: 0
+- world_load: 1
+- duration_load: 0
+- character_load: 1
+- scene_payload_score: 6/24（初估）
+- complexity_level: L1
+- estimated_paragraph_volume: 2
+- estimated_word_volume: 60
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 有合法传播后
+- recommended_use: 场外替代候选
+
+
+## 第43章 欧冠小组赛来啦！
+
+### D43-S1
+- source_book: D
+- source_chapter: 43
+- scene_id: D43-S1
+- scene_title: “安静！都安静！”
+- scene_category: 青训日常
+- start_position: 7314
+- end_position: 7496
+- core_function: 青训日常
+- secondary_function: 训练分组、球迷、比赛后
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“安静！都安静！”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 30
+- estimated_word_volume: 733
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+### D43-S2
+- source_book: D
+- source_chapter: 43
+- scene_id: D43-S2
+- scene_title: 片刻后。
+- scene_category: 新人进入球队
+- start_position: 7314
+- end_position: 7496
+- core_function: 新人进入球队
+- secondary_function: 前辈带新人、训练分组、名单竞争
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「片刻后。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 47
+- estimated_word_volume: 963
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+### D43-S3
+- source_book: D
+- source_chapter: 43
+- scene_id: D43-S3
+- scene_title: 天空体育头版头条：《小组分组确定，利物浦将与三支强队争夺
+- scene_category: 训练分组
+- start_position: 7314
+- end_position: 7496
+- core_function: 训练分组
+- secondary_function: 高位逼抢
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「天空体育头版头条：《小组分组确定，利物浦将与三支强队争夺」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 2
+- interaction_load: 0
+- information_load: 1
+- emotion_load: 0
+- decision_load: 0
+- world_load: 1
+- duration_load: 1
+- character_load: 0
+- scene_payload_score: 5/24（初估）
+- complexity_level: L2
+- estimated_paragraph_volume: 10
+- estimated_word_volume: 328
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+
+## 第44章 暴力飞铲！
+
+### D44-S1
+- source_book: D
+- source_chapter: 44
+- scene_id: D44-S1
+- scene_title: “塞维利亚，是一支非常神奇的球队。”
+- scene_category: 教练和助理讨论
+- start_position: 7497
+- end_position: 7675
+- core_function: 教练和助理讨论
+- secondary_function: 名单竞争、球迷、高位逼抢
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“塞维利亚，是一支非常神奇的球队。”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 29
+- estimated_word_volume: 804
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D44-S2
+- source_book: D
+- source_chapter: 44
+- scene_id: D44-S2
+- scene_title: “本耶德尔回撤，二过一配合分到边路，斜塞找到华金科雷亚！
+- scene_category: 名单竞争
+- start_position: 7497
+- end_position: 7675
+- core_function: 名单竞争
+- secondary_function: 球迷、比赛机会决定、接球
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“本耶德尔回撤，二过一配合分到边路，斜塞找到华金科雷亚！」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 29
+- estimated_word_volume: 792
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D44-S3
+- source_book: D
+- source_chapter: 44
+- scene_id: D44-S3
+- scene_title: “好机会！甩头攻门！”
+- scene_category: 球迷
+- start_position: 7497
+- end_position: 7675
+- core_function: 球迷
+- secondary_function: 比赛机会决定、直塞、对抗
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“好机会！甩头攻门！”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 29
+- estimated_word_volume: 603
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+
+## 第45章 不会累的怪物！
+
+### D45-S1
+- source_book: D
+- source_chapter: 45
+- scene_id: D45-S1
+- scene_title: “到底是什么铲断，我的天啊！”
+- scene_category: 教练观察
+- start_position: 7676
+- end_position: 7824
+- core_function: 教练观察
+- secondary_function: 球迷、比赛机会决定、转身
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“到底是什么铲断，我的天啊！”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 24
+- estimated_word_volume: 854
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D45-S2
+- source_book: D
+- source_chapter: 45
+- scene_id: D45-S2
+- scene_title: 但躺球的一瞬间力量稍有些大，球和自己预想的距离稍稍有些远
+- scene_category: 球迷
+- start_position: 7676
+- end_position: 7824
+- core_function: 球迷
+- secondary_function: 直塞、高位逼抢、禁区动作
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「但躺球的一瞬间力量稍有些大，球和自己预想的距离稍稍有些远」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 13/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 24
+- estimated_word_volume: 613
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D45-S3
+- source_book: D
+- source_chapter: 45
+- scene_id: D45-S3
+- scene_title: “原本他是靠着自己的远射能力被大家所熟知，但如今的林尘正
+- scene_category: 球迷
+- start_position: 7676
+- end_position: 7824
+- core_function: 球迷
+- secondary_function: 对抗、抢断、高位逼抢
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“原本他是靠着自己的远射能力被大家所熟知，但如今的林尘正」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 14/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 24
+- estimated_word_volume: 629
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 中
+- identifiability_risk: 中
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+
+## 第46章 想后来者居上，你得参加国家队层面的大赛！
+
+### D46-S1
+- source_book: D
+- source_chapter: 46
+- scene_id: D46-S1
+- scene_title: “你们能不能再多使点劲啊？！”
+- scene_category: 名单竞争
+- start_position: 7825
+- end_position: 7971
+- core_function: 名单竞争
+- secondary_function: 球迷、第一次正式比赛、比赛机会决定
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“你们能不能再多使点劲啊？！”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 51
+- estimated_word_volume: 1289
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 第一次正式比赛阶段
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D46-S2
+- source_book: D
+- source_chapter: 46
+- scene_id: D46-S2
+- scene_title: 克洛普很开心，为全队放了一天假，林尘选择躺在家里，打上几
+- scene_category: 训练分组
+- start_position: 7825
+- end_position: 7971
+- core_function: 训练分组
+- secondary_function: 名单竞争、媒体、球迷
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「克洛普很开心，为全队放了一天假，林尘选择躺在家里，打上几」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 19
+- estimated_word_volume: 738
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 第一次正式比赛阶段
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+
+## 第47章 冈崎慎司挑衅？血脉觉醒的压制！
+
+### D47-S1
+- source_book: D
+- source_chapter: 47
+- scene_id: D47-S1
+- scene_title: “说实话，我并不理解他为什么可以排进金童奖前25。”
+- scene_category: 教练观察
+- start_position: 7972
+- end_position: 8134
+- core_function: 教练观察
+- secondary_function: 名单竞争、媒体、球迷
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“说实话，我并不理解他为什么可以排进金童奖前25。”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 26
+- estimated_word_volume: 807
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 有合法传播后
+- recommended_use: 场外替代候选
+
+### D47-S2
+- source_book: D
+- source_chapter: 47
+- scene_id: D47-S2
+- scene_title: 身后冈崎慎司猛的回撤，想趁林尘不注意完成偷鸡。
+- scene_category: 比赛前
+- start_position: 7972
+- end_position: 8134
+- core_function: 比赛前
+- secondary_function: 更衣室、比赛机会决定、直塞
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「身后冈崎慎司猛的回撤，想趁林尘不注意完成偷鸡。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 1
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 14/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 26
+- estimated_word_volume: 707
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 有合法传播后
+- recommended_use: 场外替代候选
+
+### D47-S3
+- source_book: D
+- source_chapter: 47
+- scene_id: D47-S3
+- scene_title: “飞向中场，冈崎慎司和林尘同时争顶！”
+- scene_category: 球迷
+- start_position: 7972
+- end_position: 8134
+- core_function: 球迷
+- secondary_function: 比赛机会决定、抢断
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“飞向中场，冈崎慎司和林尘同时争顶！”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 26
+- estimated_word_volume: 511
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 有合法传播后
+- recommended_use: 场外替代候选
+
+### D47-S4
+- source_book: D
+- source_chapter: 47
+- scene_id: D47-S4
+- scene_title: 那一刻，冈崎慎司的世界崩塌了！
+- scene_category: 综合场外
+- start_position: 7972
+- end_position: 8134
+- core_function: 综合场外
+- secondary_function: 无
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「那一刻，冈崎慎司的世界崩塌了！」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 0
+- interaction_load: 0
+- information_load: 1
+- emotion_load: 0
+- decision_load: 0
+- world_load: 1
+- duration_load: 0
+- character_load: 0
+- scene_payload_score: 2/24（初估）
+- complexity_level: L1
+- estimated_paragraph_volume: 1
+- estimated_word_volume: 15
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 有合法传播后
+- recommended_use: 场外替代候选
+
+
+## 第48章 梦幻六连胜！新德转身价公布！竟足有……
+
+### D48-S1
+- source_book: D
+- source_chapter: 48
+- scene_id: D48-S1
+- scene_title: “莱斯特城的队医正在上场，看起来冈崎慎司的情况不太好。”
+- scene_category: 球迷
+- start_position: 8135
+- end_position: 8285
+- core_function: 球迷
+- secondary_function: 比赛机会决定、反击
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“莱斯特城的队医正在上场，看起来冈崎慎司的情况不太好。”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 24
+- estimated_word_volume: 713
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 合同节点
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D48-S2
+- source_book: D
+- source_chapter: 48
+- scene_id: D48-S2
+- scene_title: “林尘想抢，但恩迪迪同样也很强壮！”
+- scene_category: 球迷
+- start_position: 8135
+- end_position: 8285
+- core_function: 球迷
+- secondary_function: 比赛机会决定、接球、转身
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“林尘想抢，但恩迪迪同样也很强壮！”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 24
+- estimated_word_volume: 467
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 合同节点
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D48-S3
+- source_book: D
+- source_chapter: 48
+- scene_id: D48-S3
+- scene_title: 各界都在关注林尘的身价会上涨到多少，欧洲直播间也于9月1
+- scene_category: 俱乐部职业流程
+- start_position: 8135
+- end_position: 8285
+- core_function: 俱乐部职业流程
+- secondary_function: 合同、球迷、转身
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「各界都在关注林尘的身价会上涨到多少，欧洲直播间也于9月1」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L3
+- estimated_paragraph_volume: 24
+- estimated_word_volume: 838
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 合同节点
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D48-S4
+- source_book: D
+- source_chapter: 48
+- scene_id: D48-S4
+- scene_title: 谁也没有想到，最新身价排行榜上，林尘居然被给到了整整45
+- scene_category: 综合场外
+- start_position: 8135
+- end_position: 8285
+- core_function: 综合场外
+- secondary_function: 无
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 少对白/旁白推进
+- scene_structure: 见原文。首句「谁也没有想到，最新身价排行榜上，林尘居然被给到了整整45」
+- dialogue_dynamics: 对白少或无。以动作/旁白为主。
+- action_load: 0
+- interaction_load: 0
+- information_load: 1
+- emotion_load: 0
+- decision_load: 0
+- world_load: 1
+- duration_load: 0
+- character_load: 0
+- scene_payload_score: 2/24（初估）
+- complexity_level: L1
+- estimated_paragraph_volume: 1
+- estimated_word_volume: 38
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 合同节点
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+
+## 第49章 帽子戏法！质疑声再大点，我听不见！（一）
+
+### D49-S1
+- source_book: D
+- source_chapter: 49
+- scene_id: D49-S1
+- scene_title: “这么多？”
+- scene_category: 媒体
+- start_position: 8286
+- end_position: 8440
+- core_function: 媒体
+- secondary_function: 球迷、转身、对抗
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“这么多？”」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 0
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 14/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 28
+- estimated_word_volume: 818
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+### D49-S2
+- source_book: D
+- source_chapter: 49
+- scene_id: D49-S2
+- scene_title: 诸如此类的言论遍布网络，曼联球迷当然不愿意看到利物浦涌现
+- scene_category: 青训日常
+- start_position: 8286
+- end_position: 8440
+- core_function: 青训日常
+- secondary_function: 队友第一次注意主角、名单竞争、球迷
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「诸如此类的言论遍布网络，曼联球迷当然不愿意看到利物浦涌现」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 2
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 15/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 46
+- estimated_word_volume: 1232
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 西班牙人青训初期（Ch12+）
+- recommended_use: 场外替代候选
+
+
+## 第50章 帽子戏法！质疑声再大点，我听不见！（二）
+
+### D50-S1
+- source_book: D
+- source_chapter: 50
+- scene_id: D50-S1
+- scene_title: “近期林尘确实受到很多的关注，4500万欧元的身价既是对
+- scene_category: 队友第一次注意主角
+- start_position: 8441
+- end_position: 8649
+- core_function: 队友第一次注意主角
+- secondary_function: 教练观察、球迷、比赛机会决定
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「“近期林尘确实受到很多的关注，4500万欧元的身价既是对」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 61
+- estimated_word_volume: 1449
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
+### D50-S2
+- source_book: D
+- source_chapter: 50
+- scene_id: D50-S2
+- scene_title: 片刻后比赛继续。
+- scene_category: 球迷
+- start_position: 8441
+- end_position: 8649
+- core_function: 球迷
+- secondary_function: 比赛机会决定、转身、直塞
+- characters: 原书人物，迁移时必须换成本书白名单
+- interaction_type: 双人/多人对白
+- scene_structure: 见原文。首句「片刻后比赛继续。」
+- dialogue_dynamics: 有连续对白。规划时必须回原文拆 Dialogue Dynamics，禁止只抽信息点。
+- action_load: 3
+- interaction_load: 3
+- information_load: 2
+- emotion_load: 1
+- decision_load: 2
+- world_load: 2
+- duration_load: 2
+- character_load: 1
+- scene_payload_score: 16/24（初估）
+- complexity_level: L4
+- estimated_paragraph_volume: 40
+- estimated_word_volume: 669
+- required_preconditions: 合法人物、合法信息来源、不抢本书未来剧情
+- continuity_dependency: 依赖原书前序；迁移时切断原连续链
+- adaptability: 低
+- identifiability_risk: 高
+- recommended_stage: 按功能调用，不按原章序
+- recommended_use: 比赛辅助池 Match Auxiliary
+
