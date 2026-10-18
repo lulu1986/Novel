@@ -371,15 +371,19 @@ v1.12.19：POST-MATCH IMPACT＝MEDIUM。除纳乔提三球外须有队内行为�
 
 指令：`流水线/logs/指令_第38至39章_逐段.md`（MASTER v1.12.21）。
 
-## 第40–41章（指令已出）
+## 第40–41章（v1.12.24 Stage 工作流 · S4 PASS）
 
-**40** 主跟 C14 对抗过程句。辅 C33 别练脱力、C32 布置。  
-**41** 主跟 C10 给上面看。C14 推挡改来看下场。
+> **【v1.13.0 状态注记】本节全部登记的状态为 `PLANNED_USE`，不是 `USED`。** 依据 MASTER_TABLES A11：全局账本须在 Stage 5 PASS 后才转正。第 40、41 章正文尚未跑 Stage 5。下列条目的 REF 与 Paragraph IDs 以 `chapter_040／041_workflow.md` 的 Current Version Table 当前版本为准（第 40 章 S1.03、第 41 章 S1.02）。Stage 5 PASS 后，把本注记改为 `USED（Stage 5 PASS，章号）`；若正文未采用某项，删除对应条目。
 
-指令：`流水线/logs/指令_第40至41章_逐段.md`（MASTER v1.12.23）。  
-第40章主跟 C14 L3251–3288 对抗过程（不跟迟到不罚、不跟挑传）。辅 C33「别练脱力」一句、C32 战术板改下场还在这边。  
-第41章主跟 C10 L2379–2395 给上面看。C14 推挡只改「来看下场」，不跟上场几分钟。  
-v1.12.23：第41章禁止再交第39章三问。改挂下场有人来看。现有正文＝PAYLOAD REPEAT，改正文按修订指令。  
+**40** `chapter_040_workflow.md`  
+- Stage1：REF_C14_TRAIN_P3251_3295；REF_C33_NO_OVERTRAIN_P7076_7081；REF_C32_BOARD_P6919_6937  
+- Stage3：过程＋队内反馈＋加练停住＋下场还在这边  
+
+**41** `chapter_041_workflow.md`  
+- Stage1：REF_C10_SHOW_UPSTAIRS_P2379_2397；REF_C14_PUSH_BLOCK_P3297_3341（只借推挡）  
+- Stage3：下场有人来看＋照常用＋叫住别演；禁第39章三问  
+
+入口跳转：`指令_第40至41章_逐段.md`。  
 预留原文仍有效：`流水线/logs/指令_第38至41章_关系预留.md`。
 
 ---
