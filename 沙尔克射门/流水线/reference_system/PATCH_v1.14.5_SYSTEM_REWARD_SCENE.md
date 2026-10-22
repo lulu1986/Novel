@@ -1,5 +1,7 @@
 # PATCH v1.14.5｜SYSTEM REWARD SCENE PRESERVATION
 
+> **v1.15：** 不再平级外挂。由执行母表 Stage 5 SPECIAL SCENE 触发。本文件只溯源。
+
 适用：MASTER v1.14.1 及后续。并入母表 A33、§7.15。
 
 系统奖励场景不是属性表更新。参考里若有宝箱期待、揭晓停顿、球星身份、技能名对应、绑定画面、数值即时反应、当前足球用途，Final Execution 必须映射。只留卡名→数值→体感：`REFERENCE_REWARD_PROCESS_COLLAPSE`。

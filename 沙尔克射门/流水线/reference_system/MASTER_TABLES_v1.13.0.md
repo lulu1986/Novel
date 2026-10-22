@@ -53,10 +53,18 @@
 | A24 | 场景流动（v1.13.4） | Unit 完整、场景也有进有出，相邻两脚之间仍靠「随后／下一轮／过了一会／上半场后段／之后」跳到下一次主角触球，读起来像集锦 | 另查 SCENE FLOW，与 Unit 完整性、Scene Span 分开。正式比赛、训练赛、队内对抗、连续训练：上一波的球权、站位和对手变化要能接到下一脚。缺了标 `SCENE_FLOW_UNDERFILL`。只补已有过程里的球权转换、队友下一步、对手站位变化、主角无球移动。不新加射门、犯规、进球、人物、战术、系统 |
 | A25 | 句群节奏（v1.13.5） | 事实、过程和球权都对，正文仍像把执行稿逐句展开：连续短句、每动一句、进球和普通传球一个节奏、关键结果后没有回声 | 参考文还提供句群怎么组织。Stage 1 记 PROSE RHYTHM（句群形状、长短、爆点、回声、切镜），不抄原句。Stage 2 做 SOURCE RHYTHM → TARGET RHYTHM。Stage 3 在主要比赛 Unit 写 RHYTHM。迁移长短、爆点位置、反馈顺序；不迁移措辞、比喻、口头禅、解说句。废止「每句交代一件事」：同一动作链可合句；短句只用于重音、转折、哨声、比分、结果、情绪爆点、停顿 |
 | A31 | 正文扩写、压扁与碎句（v1.14.1） | 执行区外自补总结／反应；或把已授权链压成一句摘要；或把动作链拆成一句一拍的短句提纲 | **EXECUTION STRICTNESS GATE。** 未授权不补。已授权过程必须写满。**短句是高潮标点，不是正文默认句型。** 普通过程 18–40 字完整句；连续动作 1–3 句写完一条链。短句锁节奏／停顿／句长，不锁「球进／1-1」标签。碎成「接球。转身。过人。起脚。」标 `ACTION_CHAIN_FRAGMENTATION_FAIL`／`OVER_SHORT_SENTENCE_DENSITY`／`PROSE_OUTLINE_EFFECT`。压成「过人后射门得分」标 `AUTHORIZED_PROCESS_UNDERWRITTEN`。已有较厚旧稿：只删越界句、合并碎短句，不得再整章缩写。详见 §7.15 |
-| A32 | 事件标签泄漏（v1.14.4） | PART B 把 Beat 词「球进。1-1。」「门柱。」「哨响。」当作必须逐字转写的正文 | 执行区事件词只锁功能。动作已写出结果则不得再补抽象标签。参考有成熟表达则保留其逻辑，不得压成通用 AI 标签。Fail：`EVENT_LABEL_LEAK`／`GENERIC_GOAL_PHRASE`／`REFERENCE_PHRASE_FLATTENING`／`RESULT_LABEL_DUPLICATION`。详见 PATCH v1.14.1 ANTI-LABEL |
-| A33 | 系统奖励场景被压成表（v1.14.5） | 球星卡／宝箱只剩卡名＋数字＋半句体感 | 参考里的揭晓、认人、技能名对应、绑定画面、数值即时反应、当前足球用途必须映射。不得自造新系统事实。Fail：`REFERENCE_REWARD_PROCESS_COLLAPSE`／`REWARD_REVEAL_COLLAPSE`／`STAR_CARD_IDENTITY_MISSING`／`CARD_BINDING_VISUALIZATION_MISSING`／`ATTRIBUTE_CHANGE_FLATTENED`／`NEW_ABILITY_CONTEXT_MISSING`。详见 `PATCH_v1.14.5_SYSTEM_REWARD_SCENE.md` |
-| A34 | 自然对白与采访问答（v1.14.6） | Payload 拆阶段被写成一句一事实；记者抛空问题；导演说明变台词 | 锁阶段、顺序、功能，不锁逐条口播。已知事实可进问句。答句 1–3 个完整句。拍摄许可／汗还在是场景功能。Fail：`PAYLOAD_AS_DIALOGUE_LIST`／`FACT_PER_SENTENCE_FRAGMENTATION`／`QUESTION_AS_EMPTY_TRIGGER`／`INTERVIEW_CONTEXT_MISSING`／`DIRECTORIAL_NOTE_LEAK`／`PAUSE_STACKING`／`DIALOGUE_TELEGRAPH_STYLE`。详见 `PATCH_v1.14.6_NATURAL_DIALOGUE.md` |
-| A35 | 场景跨度与已授权过程（v1.14.7） | 事实齐全，正文只剩节点摘要；重复事件一句总结；活球切场 | 扩写已授权过程，不新增节点。四次放倒／两脚身后必须连续写出。中柱后写第二点。更衣室保留坐下—静—布置—回应—出门。Fail：`SCENE_SPAN_COLLAPSE`／`MATCH_NODE_COMPRESSION`／`REPEATED_EVENT_SUMMARIZATION`／`SECOND_BALL_MISSING`／`TRANSITION_GAP`／`LOCKER_ROOM_SCENE_COLLAPSE`。详见 `PATCH_v1.14.7_SCENE_SPAN.md` |
+| A32 | 事件标签泄漏（v1.14.4） | PART B 把 Beat 词「球进。1-1。」「门柱。」「哨响。」当作必须逐字转写的正文 | **ABSORBED v1.15 Stage 6。** 执行区事件词只锁功能。Fail 仍有效。现行：`FOOTBALL_WEBNOVEL_EXECUTION_MASTER_v1.15.md` |
+| A33 | 系统奖励场景被压成表（v1.14.5） | 球星卡／宝箱只剩卡名＋数字＋半句体感 | **ABSORBED v1.15 Stage 5。** Fail 仍有效。现行：执行母表 SPECIAL SCENE |
+| A34 | 自然对白与采访问答（v1.14.6） | Payload 拆阶段被写成一句一事实；记者抛空问题；导演说明变台词 | **ABSORBED v1.15 Stage 4。** Fail 仍有效。现行：执行母表 |
+| A35 | 场景跨度与已授权过程（v1.14.7） | 事实齐全，正文只剩节点摘要；重复事件一句总结；活球切场 | **ABSORBED v1.15 Stage 3。** Fail 仍有效。现行：执行母表 |
+| A36 | 正文执行母表（v1.15） | 补丁平级互斥：一边展开一边压短；或审计锁／二次解释进正文 | **现行正文生成流程。** 九段：LOCK→MODE→SPAN→对白→专用场→ANTI-LABEL→生成→DE-AI→QA。Stage 8＝SHOW ONCE，不删过程。Span 压过 DE-AI。MODE A 压过统一洗稿。不为普通文风再开独立 Patch。Fail 见执行母表。详见 `FOOTBALL_WEBNOVEL_EXECUTION_MASTER_v1.15.md` |
+| A37 | 人物闲话／态度反应（v1.15.3） | 所有对白只传递剧情事实；或把人物猜测写成旁白确认；或借闲话加新事实 | **ABSORBED v1.15 Stage 4；密度改由 Stage 6.5。** 允许 CHARACTER REACTION。不算新增硬事实。人物可说错。旁白不得坐实。禁止每场配额硬塞。详见执行母表 Stage 4／6.5 |
+| A38 | 审计结构粒度（v1.15.4） | 升版只留句子、把七层 Audit 压成 PRIMARY＋过程跨度 | **ABSORBED v1.15 PART A SCHEMA PRESERVE。** 内容保留不够，字段也不得降级。P-ID／候选 REJECT 原因／逐拍对照／无参考清单／Unit 账本／PASS／FAIL 旧版有则必须还在。未授权简化＝`AUDIT_SCHEMA_REGRESSION_FAIL`。详见执行母表 |
+| A39 | 认知差／反应链密度（v1.15.5） | 每场硬塞闲话；或多人同夸；或误判无落点；或反应明显多于参考 | **ABSORBED v1.15 Stage 6.5。** 完整 Reaction Chain 跟参考计数。Micro 不算整链。必须认知差＋payoff。`REACTION_DENSITY_MISMATCH`／`MISDIRECTION_WITHOUT_PAYOFF`／`REACTION_PATTERN_OVERUSE`／`HUMAN_NOISE_OVERUSE`。详见执行母表 |
+| A40 | 比赛参考戏剧链（v1.15.6） | 有完整戏剧推进的 Reference Match 被压成接球→过人→回做→射门→补射；或把队友第一脚改成主角连射；或把假结束压成普通第二点；或把前置认知差全挪到进球后庆祝 | **ABSORBED v1.15 Stage 3.5。** 同时保存 ACTION CHAIN 与 DRAMA CHAIN。ACTION ROLE 锁死。FAKE END 必须可见。反应位置跟参考。禁止旁白盖章「重视／低估」。Fail：`ACTION_ONLY_REFERENCE_MATCH`／`DRAMA_CHAIN_LOSS`／`ACTION_ROLE_DRIFT`／`FAKE_END_LOSS`／`SECOND_BALL_FLATTENING`／`DRAMA_RELEASE_LOSS`／`REACTION_PLACEMENT_DRIFT`。优先级：HARD FACT＞ACTION ROLE＞DRAMA CHAIN＞执行＞穿插反应＞句长／De-AI。详见执行母表 |
+| A41 | 关键观察者短心理（v1.15.7） | 比赛正文只剩动作和对白；或人人轮流想一遍；或写成人生总结／作者讲道理 | **ABSORBED v1.15 Stage 6.6。** 参考有心理链才写。每 Scene 通常 0–1 人，1–3 句。只围当前担心／怀疑／误判／松气／不服／改判断。6.5＝谁看法不同；6.6＝其中一人为什么。Fail：`MATCH_REPORT_DRYNESS`／`INNER_REACTION_OVERUSE`／`EVERYONE_HAS_THOUGHTS`／`AUTHORIAL_OVEREXPLANATION`。详见执行母表 |
+| A42 | 情绪起伏与误判兑现（v1.15.8） | 动作链对，正文一路平推；心理只有结论；第一脚被扑立刻补射；反转时解释；进球后人人同一情绪 | **ABSORBED v1.15 Stage 6.7。** 保留预期→自我安慰→误判→假释放→快反转。心理要摆动。轻视用动作不是标签。BUILD SLOWER／PAYOFF FASTER。Fail：`FLAT_INNER_REACTION`／`FAKE_RELIEF_LOSS`／`PAYOFF_OVEREXPLANATION`／`SECOND_RISE_TOO_SLOW`／`REACTION_UNIFORMITY`／`LINEAR_MATCH_PROSE`。详见执行母表 |
+| A43 | 现场人味与余味（v1.15.9） | 五层都有仍像精修录像；进球后立刻指中圈；章章拍地摊手抱点头；系统章卡名＋数字；并句时把余味删掉 | **ABSORBED v1.15 Stage 6.8。** Human Texture 不改剧情。动作完成≠场景结束。Sentence Span 后置。系统章 EXPECTATION SHIFT。Fail：`ACTION_ONLY_DRYNESS`／`SCENE_TOO_CLEAN`／`HUMAN_TEXTURE_LOSS`／`SCENE_AFTERTASTE_LOSS`／`REACTION_TEMPLATE_REPEAT`／`SYSTEM_REPORT_DRYNESS`／`TRAINING_REPORT_DRYNESS`。详见执行母表 |
 | A30 | 正式比赛整场模板（v1.14.0） | 局部过程有参考，整场比分轨迹被改：进球改成高出或扑出，逆转改成小胜，半场落后改成 0-0 | 正式比赛 **MATCH TEMPLATE FIRST**。先选一整场 Primary Match Template，再拆章。比分状态、谁先进球、半场、扳平、反超、绝杀、最终胜平负，原则上跟参考场走。分钟可调，进没进不能调。进球改成射偏／扑出：`MATCH_RESULT_OVERRIDE_FAIL`。A 第一主库（射手），B 第二（高比分／多次扳平），C 第三筛选（传球主导不能当林浩主模板）。一场只能一个主模板。训练赛仍可用场面块。场外流程不变。详见 §7.14 |
 | A29 | 参考重量保留（v1.13.9） | 覆盖率只看留下来的 Target。删掉场边回声、互动、人物反应后，分母变小，覆盖率反而变高。非法事实被整拍删除，合法功能一起没了 | 覆盖率和重量保留分开算。覆盖：Target 里有多少来自参考。保留：原 Span 的有效阅读重量还剩多少。删拍时拆开事实和功能。事实冲突可以删；场边反馈、互动、态度回声、节奏停顿若仍合法，要保留、改写，或搜辅源。找不到替代才整拍放弃，并写进审计。覆盖高但互动／反应／人物／节奏被掏空，标 `SOURCE_PAYLOAD_RETENTION_LOW`。连续删合法功能且未搜替代，标 `FUNCTION_LOSS_AFTER_DELETION`。只靠缩小分母得到高覆盖，标 `SHRUNK_DENOMINATOR_COVERAGE_RISK`。不得用模型自补主体。详见 §7.13 |
 | A28 | 执行稿内嵌参考审计（v1.13.8） | Trace Pack 只在工作流里。用户打开最终交付文件，只能看见怎么写，看不见参考了哪一段、覆盖怎么算、字数为什么够 | 最终交付文件必须先写 PART A 参考审计，再写 PART B 执行指令。只交 PART B，标 `INLINE_REFERENCE_AUDIT_MISSING`，Stage 4 不得 PASS。来源必须写到书名、章节、连续范围和这段提供什么。只写「训练段」「比赛节奏」「某次直塞」，标 `REFERENCE_SOURCE_TOO_VAGUE`。CORE Unit 没有主源，标 `CORE_REFERENCE_MISSING`。正文模型只执行 PART B。无法从技术上拆开两个视图时，PART A 顶部标明不得当作正文素材，PART B 顶部标明执行从这里开始。详见 §7.12 |
@@ -606,13 +614,7 @@ PART B 顶部必须有【正文模型角色】。章末必须 EXACT STOP。
 
 **ANTI-FRAGMENTATION：** 执行区「动作链」是内容清单，不是一句一步的分段命令。同一链原则上 1–3 个完整句。短句锁节奏、停顿、句长，不锁通用事件措辞。原则：短句是高潮标点，不是正文默认句型。Stage 5 对已有较厚稿：删越界句＋合并碎短句，不再重新缩。
 
-**ANTI-LABEL（v1.14.4）：** 「球进／门柱／1-1」是功能锁。足球已钻网、裁判已指中圈，不得再独段「球进。」「1-1。」标 `EVENT_LABEL_LEAK`／`RESULT_LABEL_DUPLICATION`。
-
-**SYSTEM REWARD（v1.14.5）：** 第一次获卡不得压成卡名＋数字。详见 `PATCH_v1.14.5_SYSTEM_REWARD_SCENE.md`。
-
-**NATURAL DIALOGUE（v1.14.6）：** 「拆开说」＝问答阶段拆，不是一句一事实。记者可带已知记录提问。导演说明不得变台词。详见 `PATCH_v1.14.6_NATURAL_DIALOGUE.md`。
-
-**SCENE SPAN（v1.14.7）：** 节点不是过程。已授权动作内部可扩。禁止「被放倒四次」一句盖过。活球必须写第二点。详见 `PATCH_v1.14.7_SCENE_SPAN.md`。
+**正文生成（v1.15–v1.15.5）：** 九段＋Stage 6.5 见 `FOOTBALL_WEBNOVEL_EXECUTION_MASTER_v1.15.md`。v1.15.3 HUMAN NOISE。v1.15.5：完整反应链跟参考密度，禁止每场硬塞认知差。
 
 ---
 
@@ -658,6 +660,10 @@ PART B 顶部必须有【正文模型角色】。章末必须 EXACT STOP。
 | v1.13.1 的 Beat Compression（只约束对白，未约束过程） | **AMENDED**（v1.13.2） | A20–A22、§7.6：压对白，不压 Process Span |
 | v1.13.0 §7.3 对 FRAME 的「只写信息点」表述；v1.13.0 Stage 2 的 Dialogue Class 单表（只有 LOCK／FRAME／FREE／SILENT，没有 Beat Realization） | **AMENDED**（v1.13.1） | A17–A19、§7.5：FRAME 改为核心意思＋语气；Stage 2 增 BEAT REALIZATION PLAN |
 | 旧版 MASTER v1.2–v1.12.24、各 PATCH、各 CHANGELOG | **保留为历史**，不改动内容 | 冲突时以本文件为准 |
+| `PATCH_v1.14.1` ANTI-LABEL／碎句、`PATCH_v1.14.5`、`PATCH_v1.14.6`、`PATCH_v1.14.7` 作为平级外挂 | **ABSORBED**（v1.15） | `FOOTBALL_WEBNOVEL_EXECUTION_MASTER_v1.15.md` Stage 3–6、8。补丁文件只溯源 |
+| A31／§7.15「未授权不得补反应、心理」被读成场上无人可评 | **AMENDED**（v1.15.3） | 禁作者总结与未授权心理。已授权人物对已发生事件的吐槽／误判见 A37、执行母表 Stage 4 |
+| v1.15.2「保内容」被读成可改写成 PRIMARY＋过程跨度 | **AMENDED**（v1.15.4） | A38：内容＋结构都保留。第12–17章 PART A 以 v1.14.2 七层为最低粒度 |
+| v1.15.3「每个 Scene 通常 1–3 个 Human Noise Beat」 | **AMENDED**（v1.15.5） | A39、Stage 6.5：完整链跟参考密度，禁止每场配额 |
 
 ---
 

@@ -1,5 +1,7 @@
 # PATCH v1.14.6｜NATURAL DIALOGUE & INTERVIEW FLOW
 
+> **v1.15：** 不再平级外挂。由执行母表 Stage 4 执行。本文件只溯源。
+
 适用：MASTER v1.14.1 及后续。并入母表 A34、§7.15。
 
 事实拆分 ≠ 句子拆碎。  

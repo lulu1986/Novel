@@ -1,5 +1,7 @@
 # PATCH v1.14.1｜EXECUTION STRICTNESS
 
+> **v1.15：** 不再平级外挂。ANTI-LABEL／碎句规则由 `FOOTBALL_WEBNOVEL_EXECUTION_MASTER_v1.15.md` Stage 6／7／8 执行。本文件只溯源。MATCH TEMPLATE FIRST 仍由母表 A30 管上游选场。
+
 地位：v1.14.0 之上的增量补丁。不推翻 MATCH TEMPLATE FIRST。并入母表 A31、§7.15。
 
 双闸门：
