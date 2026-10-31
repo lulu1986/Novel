@@ -4,7 +4,8 @@ from pathlib import Path
 from collections import defaultdict
 
 ROOT = Path(r"c:\Users\xiaol\Desktop\小说\沙尔克射门\流水线\reference_system")
-DATA = json.loads((ROOT / "_ingest_de_tmp.json").read_text(encoding="utf-8"))
+TOOLS = Path(r"c:\Users\xiaol\Desktop\小说\沙尔克射门\流水线\tools")
+DATA = json.loads((TOOLS / "_ingest_de_tmp.json").read_text(encoding="utf-8"))
 MAPS = ROOT / "maps"
 PLAN = ROOT / "planning"
 MAPS.mkdir(exist_ok=True)

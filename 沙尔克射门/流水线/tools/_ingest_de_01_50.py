@@ -8,7 +8,7 @@ ROOT = Path(r"c:\Users\xiaol\Desktop\小说\沙尔克射门")
 D_PATH = ROOT / r"参考文章\天才中场，我入西班牙带飞世界杯.txt"
 E_PATH = ROOT / r"参考文章\足球球盲太子开局梭哈长传.txt"
 C_PATH = ROOT / r"参考文章\满级传球的我，梅西C罗馋哭了.txt"
-OUT = ROOT / r"流水线\reference_system\_ingest_de_tmp.json"
+OUT = ROOT / r"流水线\tools\_ingest_de_tmp.json"
 
 TAGS = [
     ("新人进入球队", ["加盟", "报到", "入队", "更衣室第一次", "新队友"]),

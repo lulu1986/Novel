@@ -3,38 +3,93 @@
 适用范围：本书第12章开始
 本文件取代 v1.12.24 的执行口径。v1.2 至 v1.12.24 文件保留不改，只作历史。
 
-> **v1.13.0 执行声明（最高优先，先读这一段）**
-> 当前执行只认下列母表，不再以「新增 PATCH」方式叠规则：
-> - `MASTER_TABLES_v1.13.0.md`：仲裁表、术语表、Stage 职责矩阵（0A–5）、MODE 审计矩阵、出口闸门矩阵、章工作流格式、Model／Audit 两份视图、Supersession Register、Open Items
+> **v1.16.2 因果发动机（A45 · 选材／Audit Owner＝本文件）**  
+> 重大状态跃迁在 Stage 1–2 必须填 `## CAUSAL TRIGGER / WHY NOW`：①REFERENCE WHY NOW ②TARGET EQUIVALENT ③CAUSAL FUNCTION（去人名队名伤员合同后的推动力）④GAP STATUS＝PASS／ADAPT／HOLD／CAUSAL GAP。  
+> FORM 不可迁 ≠ FUNCTION 可删。信息桥梁 ≠ 决策来源 ≠ 触发来源。PRIMARY 只覆盖召见／报道／签约本体时，另记 CAUSAL REF（更早章或另一参考的发动机）。`CAUSAL_GAP` 不得出 Final Execution；不得为补原因发明伤病、报价、新管理层。T0 格式 inherit Schema。CAUSAL LOCK inherit Execution Master。
+>
+> **填表（重大跃迁 Stage 1–2 必填）**
+> ```text
+> ## CAUSAL TRIGGER / WHY NOW
+> PRIMARY SCENE REF：
+> CAUSAL REF：
+> SCENE FUNCTION：怎么发生
+> CAUSAL FUNCTION：为什么现在发生
+> REFERENCE WHY NOW：
+> TARGET EQUIVALENT：
+> GAP STATUS：PASS / ADAPT / HOLD / CAUSAL GAP
+> BRIDGE SOURCE：
+> DECISION SOURCE：
+> TRIGGER SOURCE：
+> T0 归属：前章 / 本章轻点 / HOLD 章号
+> REF START STATE：
+> REF EVIDENCE：
+> REF END STATE：
+> TARGET END STATE：
+> OUTCOME：PASS / OUTCOME GAP
+> ```
+> 场景相似不够。REF END STATE 明显高于 TARGET END STATE，必须标 OUTCOME GAP。过程可以借，匹配不算成功，目标结局不得抬高。
+>
+> **Promotion Gate（只在身份、机会或地位升级时填，挂在同一张因果表上）**
+> ```text
+> EVIDENCE：已发生的具体表现（章号）
+> DECISION KNOWLEDGE：谁看见了哪一件
+> NEED：球队为什么现在要决定
+> COMPARISON：相对其他人的具体差别
+> GATE：PASS / CAUSAL INSUFFICIENT
+> ```
+> 禁止用「表现不错／潜力很大／进步明显」代替证据。同一目标连续几章时，另写本章新证据、谁看见、判断变成什么、够不够推下一章。只重复同一展示且判断没变＝EVIDENCE STAGNATION。
+> 两码都在 Final Execution 之前判。先在已授权事件里补动作、反应和因果。仍不够＝需修改上游大纲，不得定稿。不得新增正式比赛、进球、系统奖励、伤病、转会。已有硬事实不改。细则 A48。
+>
+> 禁止因参考 FORM 不可迁就把因果功能一起删除。只能用目标故事已有或用户授权的事实重建 TRIGGER。
+>
+> **v1.16.3 场景发动机（A46 · Audit Owner＝本文件）**  
+> 重要 Scene 在 Process Skeleton **之后**、Reading Chain **之前**填 REFERENCE／TARGET **SCENE ENGINE**、**RELATIONSHIP CHAIN**、**SOCIAL ROLES**、**EVENT＋HUMAN CHAIN**；章末 **CARRY-OVER**。PART B 用 LOCKED／FREE 对白栏。禁止无授权仇恨／陷害。FORM 不迁 ≠ ENGINE 可删。字段 inherit `READING_CHAIN_SCHEMA_v1.16.md` §12；执行 inherit EXECUTION_MASTER。
+>
+> **v1.16.0 执行声明（最高优先，先读这一段）**
+> Cursor 流程第一步先读 `ACTIVE_PIPELINE_MANIFEST.md`。禁止按文件名判断哪个版本更新。
+> 当前执行只认 Manifest 列出的现行文件，不再以「新增 PATCH」方式叠规则：
+> - `MASTER_TABLES_v1.13.0.md`（内部 v1.16.3）：仲裁表 A1–A46、术语表、Stage 职责矩阵（0A–5）、MODE 审计矩阵、出口闸门矩阵、章工作流格式、Model／Audit 两份视图、Supersession Register、Open Items
+> - `READING_CHAIN_SCHEMA_v1.16.md`：SOURCE／TARGET READING CHAIN、EFFECTIVE TURN、T0、SCENE ENGINE §12、LOSS AUDIT
+> - `FOOTBALL_WEBNOVEL_EXECUTION_MASTER_v1.15.md`（内部 v1.16.3）：正文执行＋CAUSAL LOCK＋SCENE ENGINE
 > - `REFERENCE_REGISTRY.md`：唯一参考书登记表
-> 本文件正文里的旧条款保留为历史。**与母表冲突时，以母表为准。** 被取代的条款已在正文里加「【v1.13.0】」横幅，完整清单见母表 §8。
-> 未加横幅、也不与母表冲突的条款（如 §83–§87 的场外容量、赛后影响、对白自然化、关系连续性）继续按原文执行。
-分阶段补丁：`PATCH_STAGED_IMMUTABLE_WORKFLOW.md`
-颗粒度补丁：`PATCH_FINAL_EXECUTION_GRANULARITY.md`
-自然化补丁：`PATCH_AUTHORIAL_FREEDOM.md`
-载荷补丁：`PATCH_SCENE_PAYLOAD_COMPENSATION.md`
-高匹配补丁：`PATCH_HIGH_MATCH_DIRECT_MAPPING.md`
-保存补丁：`PATCH_MODE_A_PRESERVE_PROSE.md`
-对位补丁：`PATCH_PROSE_SKELETON_ALIGNMENT.md`
-重建补丁：`PATCH_REFERENCE_PROSE_RECONSTRUCTION.md`
-密度补丁：`PATCH_PARAGRAPH_DENSITY_AND_ORIGINALITY.md`
-对白补丁：`PATCH_DIALOGUE_COMPRESSION_AND_RESPONSE_FIDELITY.md`
-过程补丁：`PATCH_LOCAL_PROCESS_SKELETON_ENFORCEMENT.md`
-区间补丁：`PATCH_SCENE_SPAN_PRESERVATION.md`
-容量补丁：`PATCH_REFERENCE_CAPACITY_REPLACEMENT.md`
-删除功能审计：`PATCH_DELETE_FUNCTION_CAPACITY_AUDIT.md`
-等级等价：`PATCH_CAPACITY_GRADE_EQUIVALENCE.md`
-删除块检索：`PATCH_DELETED_BLOCK_REFERENCE_REPLACEMENT_SEARCH.md`
-句密补丁：`PATCH_SENTENCE_DENSITY_ALIGNMENT.md`
-场外容量：`PATCH_OFFFIELD_SYSTEM_CAPACITY_PRESERVATION.md`
-停扩：`PATCH_CAPACITY_REPLACEMENT_STOP_RULE.md`
-赛后余波：`PATCH_POST_MATCH_IMPACT_AUDIT.md`
-余波对白：`PATCH_IMPACT_DIALOGUE_NATURALIZATION.md`
-关系连续：`PATCH_RELATIONSHIP_CONTINUITY_AUDIT.md`
+> **与母表冲突时，以母表为准。** 大段作废正文已移到 archive/workflow_history。未列入废止索引、也不与母表冲突的条款（如 §83–§87）继续按原文执行。
+>
+> **Rule Owner（Manifest）：** 参考选择／Scene 分析／Function Recovery＝本文件。Pipeline Gate＝MASTER_TABLES。正文＝EXECUTION_MASTER。Reading Chain 字段格式＝`READING_CHAIN_SCHEMA_v1.16.md`。字数＝Tables A3／A44，此处不另定最低字数。
+> 旧 PATCH_* 与旧 MASTER_REFERENCE_WORKFLOW_v1.2–v1.12.24 已移出现行目录，历史只在 Git。禁止再读 PATCH 文件。
 冻结范围：第1—11章
-维护原则：本文件为上游“参考选择 / 场景组合 / 逐段指令生成”的唯一母规则。后续发现流程级问题时，优先修改本文件，并同步记录到对应版本的 WORKFLOW_CHANGELOG。
+维护原则：选场问题优先改本文件；阶段／Fail 改 MASTER_TABLES；正文问题改 EXECUTION_MASTER。记一笔到 `WORKFLOW_CHANGELOG_v1.13.0.md`。禁止新开 PATCH。
 
 ---
+
+# 现行容量层级（v1.16 · 覆盖本文件旧比例门槛）
+
+**Effective Turn / Reading Chain ＞ Scene Replacement Ratio ＞ Word Forecast**
+
+Scene Replacement Ratio、Paragraph Coverage、Word Volume、Chapter Volume **只做 Stage 2 风险提示**，不得覆盖 EFFECTIVE TURN CAPACITY（母表 A44）。
+
+- Turn 不够：降容量档，禁止为比例／字数补低信息内容。
+- 重要场景若低于原参考阅读重量：必须检查是否存在 Reading Process Loss。
+- 若 Target Reading Chain 已完整：允许替代比例低于 1.0，也允许低于 0.8，不得为了比例灌水。
+- 「体量不足必须继续搜索／真实覆盖率不达标不得进入最终执行区」不再作为硬闸门。
+
+Pipeline Stage 以母表 §3 为准：0A → 0B → MATCH-0 → 1 → 2 → 3 → 4 → 正文 → **Pipeline Stage 5**（Post-generation QA / Reference Loss Audit）。  
+正文执行内部步骤叫 **E1–E9**，见 EXECUTION_MASTER。禁止把 E5 当成 Pipeline Stage 5。
+
+# 已废条款索引（正文已移走）
+
+完整历史原文只在 `流水线/archive/workflow_history/MASTER_REFERENCE_WORKFLOW_v1.13.0_FULL_HISTORY.md`。  
+**ACTIVE PIPELINE 禁止读取 archive。** Cursor 不得把历史正文当现行约束。
+
+| 旧节 | 状态 | 现行 |
+|------|------|------|
+| §47 一编号一段 | SUPERSEDED | 母表 A2 |
+| §54.0／§54.1 旧 Stage 0–4 与步骤 19f／19i／19r | SUPERSEDED | 母表 §3；容量见本节层级 |
+| §67 一编号多拍 HIGH 不得输出 | SUPERSEDED | 母表 A9 |
+| §90 分阶段不可变工作流全文 | ABSORBED | 母表 §3／§5／§6／§7 |
+| §57.3 重要场景不得低于 1.0 | AMENDED | 风险提示，见上 |
+| §61.5–61.11 覆盖率硬闸门 | AMENDED | 风险提示，见上 |
+| §6A.3／§56 有效点不得少于 C | AMENDED | 诊断；Turn 不足则降章长 |
+
 
 # 0. 总定位
 
@@ -479,13 +534,11 @@ C锚定章负责两件事：
 
 不能只挑喜欢的部分。
 
-## 6A.3 容量硬规则
+## 6A.3 容量（现行）
 
-最终规划完成后必须满足：
+有效点对照 C 锚定章仍要做，但是诊断。  
+**本书点数 ≥ C 不得压过 EFFECTIVE TURN CAPACITY。** Turn 不够就降章长，禁止为凑点补低信息。
 
-**本书该章有效点总数 ≥ C锚定章有效点总数。**
-
-可以多，不能少。
 
 ## 6A.4 删除一个有效点，必须补回一个有效点
 
@@ -593,11 +646,7 @@ C Anchor Point Budget
 - 新增合法点：D
 - 本书最终有效点：E
 
-要求：
-**E >= N**
-
-否则状态：
-`容量不足，不得进入正文。`
+对照：E 与 N。E < N 记 `容量偏低（提示）`。Target Chain 完整则不因此挡正文。
 
 ## 6A.12 从第12章开始重新审计
 
@@ -745,17 +794,16 @@ C只负责：
 
 **够用就停。**
 
-从 v1.7 起，“够用”必须同时满足：
+“够用”必须满足：
 
-1. 功能够；
-2. Effective Points 够；
-3. Scene Payload 够；
-4. Dialogue Dynamics 够（有连续对白时）；
-5. Paragraph Volume 够；
-6. Word Volume 够；
-7. Chapter Volume 够。
+1. 功能完整；
+2. Target Reading Chain 完整；
+3. 核心 Effective Turn 完整；
+4. 必要 Dialogue / Interaction 完整。
 
-找到一个功能相近的小 Scene，不叫够用。
+Paragraph / Word / Chapter Volume **只做异常提示，不构成继续搜索条件。**
+
+找到一个功能相近的小 Scene，而 Reading Chain 仍缺核心 Turn，不叫够用。
 
 多源不是目标。
 
@@ -1039,7 +1087,7 @@ Scene Map字段必须记录：
 
 标记：
 
-**章节容量偏低。**
+**章节容量偏低（提示）。** 先查 Reading Chain 是否完整；Turn 少则降档，不要硬补。
 
 ---
 
@@ -1052,7 +1100,7 @@ Scene Map字段必须记录：
 5. B中的真正新功能；
 6. A中的合适场外块；
 7. 本章硬钉子是否有尚未承载的事件；
-8. 仍不足时，才接受自然短章。
+8. EFFECTIVE TURN 不足时，直接接受自然短章，禁止为字数／比例继续搜低信息块。
 
 ---
 
@@ -1383,17 +1431,9 @@ Map选材 → 回取原文 → 逐场景精读 → 再进入审计。
 
 ---
 
-# 47. 一条编号 = 一个核心事实／功能单元【v1.12.2 修订】
+# 47. Prose Unit（现行）
 
-> 【v1.13.0 SUPERSEDED】「默认对应正文一段」不再执行。唯一执行单位是 Prose Unit：它不等于固定一段，不规定几段；不同核心 Interaction Beat 不得被错误合并，也不得碎成一句一段。见母表 §1 A2、§2。下文保留为历史。
-
-默认对应正文一段。
-
-正文模型允许为了自然节奏：对同一事实轻度拆拍；对极近同功能编号轻度合并。前提：不改变顺序，不增事实，不删关键 Beat，不跨 Scene 合并。
-
-禁止：两个不同 Interaction Beat 合并；反应与反转合并；关键停顿吞掉；Scene 切换合并；系统结果和人物反应乱并；比赛两个不同动作并成一个；因为「顺」而删除必要拍子；编号跳跃时补不存在编号。
-
-最终执行区可标 `【可自然合并】`。
+见母表 A2。Prose Unit ≠ 固定一段。不同核心 Interaction Beat 不得错误合并，也不得碎成一句一段。旧「一编号一段」全文已移出。
 
 ---
 
@@ -1475,81 +1515,15 @@ Map选材 → 回取原文 → 逐场景精读 → 再进入审计。
 
 ---
 
-# 54. 从第12章开始的完整执行流程
+# 54. 从第12章开始的完整执行流程（现行）
 
-## 54.0【v1.12.24 强制顺序】
+唯一流程见母表 §3：
 
-> 【v1.13.0 SUPERSEDED】当前唯一有效的流程是 Stage 0A → 0B → 1 → 2 → 3 → 4 →（正文）→ 5，见母表 §3。下面的 Stage 0–4 顺序与「Stage 4 PASS 后即交正文」的表述保留为历史；新增 Stage 5（正文验收），账本只在 Stage 5 PASS 后更新。§54.1 的旧步骤 1–23 仍是 Stage 内操作清单，但归属按母表 §8 重新划分（例如 19r 粒度检查改为 Stage 3 序列化后做）。
+`0A → 0B → MATCH-0（正式比赛）→ 1 → 2 → 3 → 4 → 正文 → Pipeline Stage 5`
 
-自 v1.12.24 起，每章对外执行顺序固定为：
+本文件不再保存旧 §54.1 步骤 1–23。其中 19f（Word Volume 必须继续搜）、19i（覆盖率不达标不得进执行区）、19r（一编号多拍 HIGH）均已废。选场操作仍按本文件其余现行节；闸门只认母表。
 
-```text
-Stage 0 INPUT
-→ Stage 1 REFERENCE EVIDENCE
-→ Stage 2 MAPPING & DECISION
-→ Stage 3 FINAL EXECUTION
-→ Stage 4 VALIDATION
-→ （仅当 Stage 4 FINAL_STATUS = PASS）正文模型执行 Stage 3 FINAL EXECUTION
-```
-
-每章只写一个文件：`流水线/logs/chapter_XXX_workflow.md`。  
-后一 Stage 不得回写前一 Stage。细则见第 90 节与 `PATCH_STAGED_IMMUTABLE_WORKFLOW.md`。
-
-旧一次性「做完再交正文」作废。Capacity／Novelty 等审计不得覆盖 Stage 1 的 Source Mapping。
-
-## 54.1 旧步骤清单（归入 Stage 内操作，不删除）
-
-下列 1–23 仍是 Stage 内检查清单，不再表示「一次跑完即可交正文」。
-
-**→ Stage 0：** 1–6（连续性、Brief、锁、比赛／场外判断输入）。  
-**→ Stage 1：** 7–15（候选、主辅、Usage Log、同构、高辨识、回取原文、精读）。  
-**→ Stage 2：** 16–20 及 19a–19r（处理、回收、容量、对白动力学、互动、人物约束、FORM／FUNCTION、Beat、Drama Gate、粒度、备料审计区决策）。  
-**→ Stage 3：** 21（最终执行区序列化；禁止重选参考）。  
-**→ Stage 4：** 进入正文前的全闸门；22 仅在 PASS 后发生。  
-**→ 流程维护：** 23。
-
-1. 读取本书连续性。
-2. 冻结第1—11章。
-3. 查询C Rhythm Map。
-4. 判断本章所处阶段。
-5. 生成Chapter Function Brief。
-6. 判断比赛/场外/混合。
-7. 从 ABCDE Scene Map / Catalog 检索候选。
-8. 每个核心功能找候选 Scene Block。删除完整 C 场景后，一次至少找 5 个候选。
-9. 选择最小充分参考集。
-10. 明确主参考/辅参考。
-11. 检查Reference Usage Log。
-12. 检查近期同构。
-13. 检查高辨识风险。
-14. 回取选中场景完整原文。
-15. 精读事实/功能/节奏/情绪/动作。
-16. 做场景级处理：A/B/C/D。
-17. 大块删除时做功能回收。
-18. 检查合法人物、原因、信息来源。
-19. 检查章节容量。
-19a. 有连续对白的 Scene：拆 Dialogue Dynamics。
-19b. 打 Dialogue Tension Score；不达标不得进最终执行区。
-19c. 重要对白 Scene 生成 Dialogue Beat Map。
-19d. 做 Dialogue Naturalness Check。
-19e. 删除完整场景时填写 Replacement Search Ledger 与 SCENE_REPLACEMENT_LOG。
-19f. 计算 Paragraph Coverage、Word Volume、Chapter Volume。体量不足必须继续搜索，不得宣布替代完成。
-19g. Micro Beat Collapse。只把 Substantive Prose Paragraph、预计字数、Independent Event 计入体量。编号不计入。
-19h. 区分 Independent Scene 与 Section。禁止把同一办公室拆成多个 Scene。
-19i. 每个替代 Scene 先做 Prose Volume Simulation。进入最终执行区前做 Chapter Prose Forecast。真实覆盖率不达标不得进入最终执行区。
-19j. 拆原场景 Interaction Type。填 Interaction Deficit Ledger。高互动场至少 60% 体量来自互动 Scene。核心互动项仍为 ❌ 不得进入最终执行区。
-19k. 填 Character Constraint Ledger。触发条件见 64.3。按 Unlock Priority 审查 BEHAVIOR_LOCK / SOFT_LOCK。未完成 Character Constraint Check 不得进入最终执行区。
-19l. 每个进入最终替代池的候选 Scene 记录 Required Characters / Current Available / Unlock Needed / Unlock Cost / Continuity Risk / Future Plot Risk。
-19m. 被删 Scene 拆 FORM / FUNCTION。不可迁移的 FORM 标 FORM_NOT_TRANSFERABLE，填 Functional Compensation Map 与 Compensation Coverage。状态仅 DIRECT_MATCH 或 FUNCTIONALLY_COMPENSATED 可进最终执行区。明知 FORM 不合法仍搜同 FORM：硬性失败。
-19n. HIGH Interaction Scene 生成 Source / Target Interaction Beat Map。填 Beat Coverage Ratio、Effective Turns、Information Dump Risk。见第 66 节。
-19o. LIFE / FAMILY / TEAMMATE 场打 Life Interaction Score。HIGH 场填 Interaction Deficit Ledger（Beat 版）。
-19p. Scene Match 四档：FORM / FUNCTION / INTERACTION_BEAT / PAYLOAD。仅四档大体成立才允许 FULL_DIRECT_MATCH。只有 Form+Function：标 FORM_FUNCTION_MATCH / INTERACTION_THIN。
-19q. Scene Drama Gate 七问不过，不得进最终执行区。HIGH 场 Beat Coverage / Turns 不达标，继续搜结构或补拍，不得用对白句数冒充互动拍。
-19r. HIGH 节奏场做 Paragraph Granularity Check。一编号多拍风险 = HIGH，不得输出最终执行区。见第 67 节与 `PATCH_FINAL_EXECUTION_GRANULARITY.md`。
-20. 生成备料审计区（归入 Stage 2 决策输出，不是最终执行区）。
-21. 生成最终执行区（仅 Stage 3；且须可追到 Stage 1 Source Ref）。
-22. 正文模型只执行最终执行区——**前提：Stage 4 FINAL_STATUS = PASS**。
-23. 发现流程级问题，更新本文件与ChangeLog。
-
+---
 ---
 
 # 55. 最终执行理念
@@ -1595,33 +1569,13 @@ A/B/C Scene Map告诉我们：
 
 ---
 
-# 56. v1.2最终硬规则：C章节容量不得缩水
+# 56. C 锚定章（现行）
 
-从第12章开始，每一本书章节都必须有一个C锚定章。
+每章仍应对一个 C 锚定章，拆有效点，能用保留、不合重建、必删则回收功能。
 
-先拆完整C锚定章有效点，然后：
-- 能用的保留
-- 不合事实的重建
-- 必须删除的，从A/B/C其他场景或本书合法机制补等价有效点
+**有效点总数 ≥ C 只是诊断。** 若 Target Reading Chain 已完整，而 EFFECTIVE TURN 撑不住大体量，允许本章更薄。禁止为凑点数补低信息内容。
 
-最终必须满足：
-
-**本书有效点总数 ≥ C锚定章有效点总数。**
-
-可以比C更丰富，不能比C更薄。
-
-禁止：
-- 拿自然段数凑点
-- 把一个动作拆成多条假装容量增加
-- 用重复功能凑数量
-- 为补点引入过多参考来源
-
-最核心的新原则：
-
-**C不只管“怎么走”，还管“一章至少要有多少东西”。**
-**删掉一个有效点，就必须补回一个有效点。**
-**章节可以改事实，但不能越改越薄。**
-
+---
 ---
 
 # 57. v1.3：删一场戏，必须补一场戏
@@ -1671,17 +1625,15 @@ v1.2 只要求有效点总数不少于 C 锚定章。
 
 禁止：删掉 14 点论坛场景，用 5 句教练心理补回来。
 
-## 57.3 Scene Replacement Ratio
+## 57.3 Scene Replacement Ratio（风险提示，非硬闸）
 
 `替代场景有效点 / 被删除 C 场景有效点`
 
-- 普通主体场景：不得低于 0.8
-- 重要主体场景：不得低于 1.0
-- 核心爽点或关键关系场景：建议 1.0—1.2
+普通／重要场景的 0.8／1.0 只是 Stage 2 提示。  
+重要场景若低于原参考阅读重量：检查 Reading Process Loss。  
+Target Chain 已完整：允许低于 1.0，不得为比例补低信息内容。  
+不得因比例不足单独挡住进入最终执行区。
 
-低于 0.8：`替代不足，不得进入最终执行区。`
-
-例：C13 论坛/夫妻 = 14 点。删除后替代至少 `14 × 0.8 = 11.2`，即至少 12 个真正有效点。只补 5—6 点，不合格。
 
 ## 57.4 优先补完整场景，不补零碎点
 
@@ -1705,10 +1657,10 @@ Reference Plan 与逐段指令的审计区都要有：
 - 本书主体场景数
 - C总有效点
 - 本书总有效点
-- 最低 Scene Replacement Ratio
-- 状态：合格 / 不合格
+- 最低 Scene Replacement Ratio（提示，非硬闸）
+- 状态：提示偏低 / 可接受（Target Chain 完整则通过）
 
-本书主体场景数不得明显少于 C。
+本书主体场景数明显少于 C 时先查 Reading Process Loss，不要自动灌水。
 
 ## 57.6 点数不能靠微动作虚增
 
@@ -1740,7 +1692,7 @@ C 被删场景有多人互动，替代如果变成单人心理，视为明显变
 
 C 锚定章的场景数、有效事件、人物互动是阅读容量参照。
 
-场景明显更少、事件明显更少、互动明显更少、正文明显更短：视为删除后没有充分替代。
+场景／事件／互动明显更少：先查 Reading Process Loss。Target Chain 完整且 Turn 少：降档，不视为必须继续搜。
 
 不得用「不设目标字数」解释变薄。
 
@@ -1769,14 +1721,14 @@ C13 有三场：
 5. 标记保留、重建、整块删除
 6. 每删除一场，搜索 A/B/C 其他完整 Scene Block
 7. 计算 Scene Replacement Ratio
-8. 每个主体替代不低于 0.8；重要场景不低于 1.0
+8. 记录 Scene Replacement Ratio（提示）；Target Chain 完整则允许低于 0.8／1.0
 9. 统计本书主体场景数
 10. 统计本书总有效点
 11. 检查微动作虚增
 12. 检查互动密度是否严重下降
 13. 检查信息变化是否严重下降
 14. 检查整章阅读重量是否低于 C
-15. 全部合格才进入最终执行区
+15. 比例偏低先查 Reading Process Loss；Turn 不够则降档，不因比例单独挡执行区
 16. 正文只执行最终执行区
 
 ## 57.12 v1.3 四句
@@ -1837,14 +1789,14 @@ v1.3 仍把执行区编号数当成有效点数。第14章因此报出 41 点，
 
 不能严算本书、松算 C。
 
-## 58.5 四项同时合格
+## 58.5 四项对照（诊断）
 
-1. Effective Point Count 不少于 C
-2. 主体场景数不明显少于 C
-3. 人物互动量不明显低于被替代场景
-4. 信息、判断、关系、状态变化不明显少于 C
+1. Effective Point Count 对照 C
+2. 主体场景数对照 C
+3. 人物互动量对照被替代场景
+4. 信息、判断、关系、状态变化对照 C
 
-缺一项，不得进入最终执行区。
+偏低：先查 Reading Process Loss。Target Chain 完整则不因点数／场景数单独挡 Stage 3。
 
 ## 58.6 多人场不能默认收成单人心理
 
@@ -1899,23 +1851,23 @@ Reference Plan 增加 Length Risk Check：
 
 比较 C 与本书的主体场景数、真实有效点、互动密度、实际事件数。
 
-本书明显更少：`章节缩水风险：高`。此状态禁止进入正文。
+本书明显更少：记 `章节缩水风险：高`（提示）。若 Target Reading Chain 完整且 Turn 撑不住原 C 体量，允许短章，禁止灌水。
 
 不设固定字数。不得用「不设字数」解释变薄。
 
 ## 58.11 进入最终执行区的硬门槛
 
-1. Effective Point Count ≥ C（双方都已做 Micro Beat Merge）
-2. 主体场景数达到对应值
-3. Scene Replacement Ratio ≥ 0.8（按有效点，不按编号）
-4. 互动重量不明显缩水
-5. 信息变化不明显缩水
+1. Effective Point Count 对照 C（诊断，不是必须 ≥ C）
+2. 主体场景数对照（诊断）
+3. Scene Replacement Ratio 作为提示记录；不作为单独 FAIL
+4. 互动重量是否缩水（提示）
+5. 信息变化是否缩水（提示）
 6. 不靠微拍凑数
-7. 被删的完整场景已用完整场景替代
-8. 至少比较过 3 个替代候选
-9. 章节缩水风险不是高
+7. 被删完整场景的功能是否回收
+8. 大删时比较过候选（有则记）
+9. 缩水风险只提示；Turn 不足则降档
 
-缺一项，不得进入正文。
+缺 Reading Chain／硬事实才不得进入正文。缺比例不得单独挡。
 
 ## 58.12 v1.4 五句
 
@@ -1962,9 +1914,7 @@ v1.4 解决了编号冒充有效点。第14章仍可能：C 合并后 17 点，�
 
 `替代 Scene Payload / C 原 Scene Payload`
 
-普通场景 ≥ 0.80。重要场景 ≥ 0.90。核心场景 ≥ 1.00。
-
-低于：`阅读承载量不足，不得进入最终执行区`。
+普通／重要／核心的 0.80／0.90／1.00 只是提示。低于时检查 Reading Process Loss。Target Chain 完整则允许低于这些数，不得为比例灌水。
 
 ## 59.4 问为什么原场能撑那么多正文
 
@@ -1982,11 +1932,9 @@ v1.4 解决了编号冒充有效点。第14章仍可能：C 合并后 17 点，�
 
 C 各主体 Scene Payload 相加，本书各主体 Scene Payload 相加。
 
-`Book Chapter Payload >= C Chapter Payload × 0.9`
+`Book Chapter Payload` 对照 `C Chapter Payload`（0.9 只是提示线）。
 
-明显低于：`章节阅读承载量不足`，不得进入正文。
-
-这不是字数目标。它衡量一章里真正发生了多少东西。
+明显低于：记 `章节阅读承载量不足（提示）`。先查 Reading Chain。Chain 完整则允许自然短。
 
 ## 59.7 Prose Thickness Forecast
 
@@ -1994,7 +1942,7 @@ C 各主体 Scene Payload 相加，本书各主体 Scene Payload 相加。
 
 判断厚度：薄 / 正常 / 厚。风险：高 / 中 / 低。
 
-`厚度 = 薄` 时，即使其他指标合格，也不得进入正文。
+`厚度 = 薄`：先查 Target Reading Chain 是否丢 Turn。Chain 完整则降档，不灌水，不挡 Stage 3。
 
 ## 59.8 补不同类型的内容
 
@@ -2048,24 +1996,24 @@ Scene Payload 不足。当前 `指令_第14章_天亮他还在射_逐段.md` 按
 - Scene Diversity 不足
 - 连续两个 Scene 都只是观察或讨论
 
-必须再找一个辅助 Scene。不能直接进入正文。
+先查 Reading Chain 是否缺层。缺则再找辅助 Scene 回收功能。Chain 完整则不必为 Payload 数字再搜。
 
 ## 59.13 进入最终执行区的硬门槛
 
-1. Effective Point Count 合格
-2. Major Scene Count 合格
-3. Scene Replacement Ratio 合格
-4. Interaction Weight 合格
-5. Information Delta 合格
-6. Scene Payload Ratio 合格
-7. Chapter Payload Ratio ≥ 0.9
-8. Scene Diversity 合格
-9. Complexity Level 差距 ≤ 1
-10. Prose Thickness 不是薄
-11. 至少比较 3 个候选 Scene
-12. 删除大场景时，必要时采用 1 主 + 1 辅
+1. Effective Point Count 记录（提示）
+2. Major Scene Count 记录（提示）
+3. Scene Replacement Ratio 已记录（提示）
+4. Interaction Weight 记录（提示）
+5. Information Delta 记录（提示）
+6. Scene Payload Ratio 记录（提示）
+7. Chapter Payload Ratio 记录（提示，不再要求 ≥ 0.9）
+8. Scene Diversity 记录
+9. Complexity 记录
+10. Prose Thickness 记录；薄且 Turn 少 → 降档，不灌水
+11. 大删时比较候选
+12. 删除大场景时优先完整 Scene，禁止碎点拼凑
 
-缺一项，不得进入正文。
+缺 Reading Chain／硬事实才不得进入正文。
 
 ## 59.14 v1.5 五句
 
@@ -2073,7 +2021,7 @@ Scene Payload 不足。当前 `指令_第14章_天亮他还在射_逐段.md` 按
 
 **场景数量相等，不代表场景重量相等。**
 
-**替代场景必须补回复杂度、互动量和事件量。**
+**替代场景必须回收复杂度、互动和事件，不是回收原字数。**
 
 **如果读起来明显比C薄，就说明流程仍未真正补足。**
 
@@ -2450,9 +2398,7 @@ C13-S1
 
 **大场景可以由多个小场景组合替代。**
 
-必须搜索到体量基本补足。
-
-禁止：找到一个小场景 → 宣布替代完成 → 停止搜索。
+必须检查被删场的有效 Turn／功能是否回收。禁止：找到一个小场景、Reading Chain 仍缺核心 Turn，却宣布替代完成。Target Chain 完整即可停，不必把原字数补满。
 
 ## 61.3 Replacement Search Ledger
 
@@ -2461,7 +2407,7 @@ C13-S1
 | 被删C场景 | 原正文段 | 原字数 | 找到的替代 | 来源 | 预计补回段 | 状态 |
 |---|---:|---:|---|---|---:|---|
 
-最后必须显示原场景有效正文段、已补回、段落覆盖率、原字数、替代预计字数、字数覆盖率、状态。
+Ledger 可记录原段数／字数与预计段数／字数，状态只做诊断（偏低／可接受）。不得把覆盖率当合格闸门。
 
 同步写入：
 
@@ -2477,91 +2423,31 @@ C13-S1
 
 `✅ 替代完成`
 
-## 61.5 Paragraph Coverage Ratio
+## 61.5–61.11 Volume 指标（风险提示，非硬闸）
 
-`替代预计正文段 / C原场景有效正文段`
+Paragraph Coverage、Word Volume、Chapter Volume 只提示「参考很厚、Target 很薄」的风险。
 
-- 普通场景 ≥ 0.80
-- 重要场景 ≥ 0.90
-- 核心场景建议 0.90—1.20
+不得因为比例不够继续搜索灌水，也不得因此单独禁止进入最终执行区。  
+先看 Target Reading Chain 是否完整、EFFECTIVE TURN 是否撑得住预计容量。Turn 不够就降容量档。
 
-低于 0.8：`正文体量不足，不得进入最终执行区。`
+旧硬门槛（普通 ≥0.80、重要 ≥0.90、缩水即禁、覆盖率未达标不得生成）已移入 archive 历史全文。
 
-## 61.6 Word Volume Ratio
 
-`替代预计字数 / C原场景字数`
-
-允许粗估。
-
-- 普通完整场景原则上 0.70—1.20
-- 重要场景 0.80—1.20
-
-不是为了机械凑字数。作用是防止原场景 1000 字、替代 200 字仍被判合格。
-
-## 61.7 Chapter Volume Check
-
-C 锚定章统计：原自然段数、有效正文段数、总字数。
-
-本书规划完成后估算：预计正文段数、预计正文长度。
-
-若出现 C 约 3000 字、本书约 1300 字：即使 Effective Points、Payload 全部通过，仍标 `章节缩水风险：高`，禁止进入正文。
-
-## 61.8 不是逐段照抄
-
-Volume Preservation 不是要求一段对一段、字数完全一致、强行凑到 C 相同长度。
-
-而是防止：删除大量参考内容以后，没有寻找足够的新内容补回来。
-
-可以删一个 900 字论坛场景，用三个完全不同的约 300 字合法场景替代。
-
-前提：时间线合法、人物合法、功能不重复、Scene Diversity 正常、不抢未来剧情、总阅读体量接近。
-
-## 61.9 删除后的搜索流程
-
-1. 计算删除量：自然段、有效正文段、大约字、删除哪些功能。
-2. 搜索 A/B/C/D/E。一次至少找 **5 个候选 Scene Block**。
-3. 每个候选标：来源书、章节、Scene ID、场景功能、预计可迁移段数、预计可迁移字数、当前兼容性、是否使用。
-4. 选中后标 `✅ 已找到`。
-5. 重新计算剩余缺口。累计未达标必须继续搜索。
-6. 直到 Paragraph Coverage Ratio 达到要求。
-
-## 61.10 进入最终执行区的新增门槛
-
-在 v1.6 全部门槛之外，再加入：
-
-1. Deleted Scene Volume 已统计
-2. Replacement Search Ledger 已填
-3. 删除大场景后至少比较过 5 个候选
-4. Paragraph Coverage 达标
-5. Word Volume 达标
-6. Chapter Volume 不是高风险缩水
-7. 缺口未补足时不得宣布替代完成，不得生成最终执行区
-
-## 61.11 第14章作为 v1.7 案例
-
-C13 前半论坛/夫妻大场景被删除。此前只找到 C14-S4 教练讨论、C11-S2 职业流程改造，不能直接认为替代完成。
-
-必须：统计被删场真实正文段数和字数；计算已找到两场能补多少；查看仍缺多少；用 D/E Scene Map 一起搜索；找到一个标一个 `✅ 已找到`；直到覆盖率合格；然后才能重新生成第14章最终执行区。
-
-缺口没有补足前：
-
-**不要生成第14章正文。**
-
-## 61.12 v1.7 六句
+## 61.12 v1.7 六句（v1.16 修订）
 
 **功能替代，不等于正文替代。**
 
-**删掉多少正文体量，就必须寻找接近多少新的合法正文体量补回来。**
+**删掉多少阅读过程，就必须检查其中哪些有效功能、Effective Turn、互动与余味仍需要合法回收。不得按原字数机械等量补回。**
 
-**一个大场景可以拆成多个小Scene替代。**
+**一个大场景可以拆成多个小 Scene 替代。**
 
-**找到一个小Scene，只代表补了一部分，不代表替代完成。**
+**找到一个小 Scene，只代表补了一部分功能，不代表 Reading Chain 已完整。**
 
-**每找到一个替代Scene，都必须标记“已找到”，继续计算剩余缺口。**
+**每找到一个替代 Scene，标记已找到，并对照 Target Reading Chain 还缺哪些 Turn。**
 
-**只有缺口真正补足，搜索才能停止。**
+**Target Chain 完整即可停。禁止为填满原字数继续搜。**
 
-v1.7 的「预计段数」若按执行编号统计，作废。体量一律按第 62 节实质正文段与预计字数重算。
+原参考删了 1200 字，不代表新书必须再造 1200 字。要补的是那 1200 字里仍然有价值的阅读过程。
 
 ---
 
@@ -2580,9 +2466,9 @@ v1.7 加入了 Deleted Scene Volume、覆盖率、Ledger。第14章仍出现：L
 对白一句不自动等于一个有效正文段。  
 动作一句也不自动等于一个有效正文段。
 
-体量统计必须基于：最终预计能写出的真实正文内容。
+体量统计（实质段、预计字数）只做异常诊断，不要求补齐到原 C 字数。编号数量不参与容量判断。
 
-编号数量不再参与正文体量统计。
+**Prose Forecast 只负责发现异常，不负责要求补齐。**
 
 ## 62.1 Substantive Prose Paragraph
 
@@ -2622,9 +2508,7 @@ v1.7 加入了 Deleted Scene Volume、覆盖率、Ledger。第14章仍出现：L
 3. 预计每段字数
 4. 整个 Scene 预计正文总字数
 
-只有模拟完成，才允许登记「预计补回 N 段 / M 字」。
-
-禁止凭感觉写「预计补回 10 段」。
+模拟完成可登记「预计约 N 段 / M 字」作为诊断。禁止把该数字当成必须补齐的任务。禁止凭感觉写「必须补回 10 段」。
 
 ## 62.3 Micro Beat Collapse
 
@@ -2652,13 +2536,7 @@ A 问「要不要带上？」B 答「先别。」是一轮。
 - Dialogue Exchange Count
 - Independent Event Count
 
-真正用于 Volume 计算的只有后三项中的：
-
-- Substantive Paragraph Count
-- Estimated Word Count
-- Independent Event Count
-
-Micro Beat Count 不允许用于容量。
+后三项只用于诊断「账面编号很满、实际很薄」。Micro Beat Count 不允许冒充容量。字数不够不构成继续搜索条件。
 
 ## 62.6 Independent Scene
 
@@ -2692,28 +2570,28 @@ C 删除的是 L4、20 段以上、800 字以上的大场景时：
 
 重要 / 大型被删 Scene 优先由 **2—4 个真正独立的小 Scene** 共同替代。每个必须有自己的起点、变化、结果。
 
-优先结构示例（约 950—1300 字）：
-
-- 职业流程 250—350
-- 独立人物互动 250—350
-- 教练判断 / 决策 300—450
-- 短反馈 / 结果 150—250
-
-比把一个办公室强行拉成 1200 字更自然。
+优先结构示例（类型，不是字数任务）：职业流程、独立人物互动、教练判断、短反馈。比把一个办公室强行拉长更自然。字数区间只作阅读重量想象，不得当补齐指标。
 
 ## 62.9 Volume Distribution
 
 整章不仅要有 Scene Diversity 标签，还要检查体量分布。
 
-不能出现：清晨 200、发现 150、办公室 1200、收尾 50。除非 C 原章就是这种结构。
+不能出现：前两场只有空动作、中间一个办公室被拉成整章。除非 C 原章就是这种结构。
 
-单个替代 Scene 原则上不要承担被删大 Scene 超过 **50%—60%** 正文体量，除非它本身复杂度等同于原大 Scene。
+单个替代 Scene 不要靠灌水承担被删大 Scene 的全部阅读重量。复杂度不够就另找独立 Scene 回收功能，不要把同一办公室写长。
 
 ## 62.10 Search Stop
 
-找到一个候选后，不能只问功能合不合适，还要问这个 Scene 能真正写出多少正文。
+找到一个候选后，先问：这个 Scene 能承担哪些 Effective Turn／功能／互动。
 
-只能写 150 字：登记「已补 150 字」，继续搜，直到剩余缺口接近 0。
+若正文预计明显比参考短：
+
+1. 先检查 Target Reading Chain 是否丢失；
+2. 若丢失，补 Reading Process；
+3. 若未丢失，检查原参考被删部分是否本来就是非法／冗余内容；
+4. Target Chain 完整时，允许自然短，**不继续搜索**。
+
+禁止「只能写 150 字就登记已补 150 字，继续搜直到剩余字数缺口接近 0」。
 
 ## 62.11 Ledger 格式
 
@@ -2728,24 +2606,24 @@ C 删除的是 L4、20 段以上、800 字以上的大场景时：
 - Real Word Coverage = 替代预计正文总字数 / C 原场景正文总字数
 - Independent Scene Coverage = 替代后新增真正独立 Scene 数，对照原场与「2—4 个独立小 Scene」要求
 
-只有真实数据用于合格判断。
+以上三项 **Diagnostic only**。记录可以，不得单独判定合格／不合格，不得因此挡 Stage 3。
 
 ## 62.13 Chapter Prose Forecast
 
-生成最终执行区前必须先生成全章正文预报：Independent Scenes、每场实质段与预计字数、全章合计，再与 C 锚定章比较。明显偏薄则继续搜索。
+生成最终执行区前可做全章正文预报（Independent Scenes、实质段、预计字数 vs C），用于发现异常。
 
-## 62.14 硬性失败
+明显偏薄时按 62.10 四步处理，**禁止「偏薄则继续搜索直到字数够」**。
 
-任一出现，不得进入最终执行区：
+## 62.14 诊断项（不再因字数硬失败）
 
-1. 微拍数达标，实质段不达标
-2. 编号很多，预计字数明显不足
+下列 1、2、6、7 只做 Warning：微拍虚胖、编号很多预计字数不足、字数覆盖率低、独立 Scene 数偏少。Target Chain 完整则仍可进 Stage 3。
+
+下列仍可挡 Stage 3（不是字数问题）：
+
 3. 一个 Scene 被拆成多个 Section 冒充多个 Scene
-4. 替代内容全部集中在同一个地点、同两个人、同一个话题
-5. 删的是大场景，替代只有一个中小场景
-6. 实际字数覆盖率低于门槛
-7. 独立 Scene 数量明显不足
-8. Scene Diversity 只是标签不同，读感仍是同一场戏
+4. 替代内容全部集中在同一个地点、同两个人、同一个话题，且 Reading Chain 因此丢失层次
+5. 删的是大场景，替代只有一个中小场景，且核心 Turn／互动未回收
+8. Scene Diversity 只是标签不同，读感仍是同一场戏，且功能未回收
 
 ## 62.15 第14章作为 v1.8 反例
 
@@ -2755,17 +2633,9 @@ C13-S1：41 个有效正文段，约 1180 字，L4。
 
 `Real Volume 明显不足。`
 
-必须重新搜索。保留清晨训练、洛伦索发现、一个办公室判断 Scene；再从 A/B/C/D/E 找至少 1—2 个真正独立、合法、不抢第15章的场外 Scene；每个做 Prose Volume Simulation；真实字数和实质段覆盖达标后再生成最终执行区。
+应检查 Target Reading Chain：清晨训练、洛伦索发现、办公室判断是否已覆盖必要 Turn。若缺独立第三方／职业流程 Turn，再从 A/B/C/D/E 找合法独立 Scene 回收功能，不抢第15章。禁止为凑字数再写翻资料、看记录、再谈林浩、再站窗边。
 
-重新搜索时，B / C / D / E 各检查一次高相关 Scene。
-
-优先：教练日常工作之外的独立职业流程；主角不知情的第三方互动；合法训练准备；教练之间有实际事件结果的互动；基地内部不涉及新人物姓名的流程；能形成完整起点—过程—结果的小 Scene。
-
-禁止只找：翻资料、看记录、再谈一遍林浩、再站窗边看训练。这些与当前办公室 Scene 高度同义。
-
-缺口补足以前：
-
-**不要生成第14章最终执行区。**
+Target Chain 完整即可生成最终执行区。禁止等「字数缺口接近 0」。
 
 ## 62.16 v1.8 八句
 
@@ -2777,13 +2647,13 @@ C13-S1：41 个有效正文段，约 1180 字，L4。
 
 **一个办公室场景拆成三块，仍然只是一个办公室场景。**
 
-**删除大场景后，必须补回真实正文量，而不是账面编号量。**
+**删除大场景后，必须检查阅读过程有没有丢，而不是补账面编号，也不是补原字数。**
 
-**体量统计只能看最终能写出的实质段和预计字数。**
+**体量统计（实质段／预计字数）只诊断虚胖或异常偏短。**
 
 **大场景允许由多个小场景替代，但这些小场景必须是真正独立的场景。**
 
-**如果写出来仍明显比参考章短，就说明替代没有完成。**
+**写出来比参考章短：先查 Reading Chain。Chain 完整则允许自然短。**
 
 ---
 
@@ -2898,27 +2768,28 @@ v1.8/v1.9 替代：门卫记本、助理分背心、洛伦索+助理讨论。
 
 失败原因不只是搜错 Scene，也包括把「门卫不说话」当成硬钉子，导致只能用哑巴流程顶第三方。v1.10 起该限制标 BEHAVIOR_LOCK，必须先审查再规划。
 
-字数接近仍不合格。v1.8 指令层「替代完成」作废。v1.10 第14章规划见 64.12。
+字数接近不能证明互动已回收。v1.8 指令层「字数替代完成」作废。v1.10 第14章规划见 64.12。
 
-## 63.15 进入最终执行区
+## 63.15 进入最终执行区（v1.16）
 
-在 v1.8 门槛外再同时满足：
+**Stage 3 硬条件：**
 
-1. Real Word Coverage 合格
-2. Real Paragraph Coverage 合格
-3. Independent Scene 数量合格
-4. Interaction Type Match 合格
-5. Interaction Density 合格
-6. 高互动主要由互动 Scene 替代
-7. Scene Texture 无严重失配
-8. Dialogue Volume Forecast 合格
-9. 原场景核心互动功能没有 ❌（v1.11：❌ UNRESOLVED 不得进；🟡 FUNCTIONALLY_COMPENSATED 可进）
-10. Character Availability 无未解决冲突
-11. Character Constraint Check 通过（第 64.8 节）
-12. Form/Function 已拆；FORM_NOT_TRANSFERABLE 已有 Compensation Coverage（第 65 节）
+- Target Reading Chain 完整
+- 核心互动功能无 ❌ UNRESOLVED
+- Character Availability 通过
+- Form/Function 转换合法
+- Match Template／Continuity 通过（正式比赛）
 
-任一核心互动项仍为 ❌ UNRESOLVED：不得生成最终执行区。
-人物约束导致互动替代无法完成：不得用流程微拍补过去，也不得生成最终执行区。
+**Diagnostic / Warning only（不得单独挡 Stage 3）：**
+
+- Real Word Coverage
+- Real Paragraph Coverage
+- Independent Scene 数量
+- Interaction Density 数字
+- Dialogue Volume Forecast
+- Scene Texture 轻度失配
+
+人物约束导致互动替代无法完成：不得用流程微拍补过去。  
 Functional Compensation 只有名字、没有实际 Scene 承担：不得进入最终执行区。
 
 ## 63.16 v1.9 七句
@@ -3337,8 +3208,8 @@ Unlock 顺序：当前人物直接承担 → 解锁 BEHAVIOR_LOCK → 扩大已�
 4. Compensation Coverage 大部分完成；
 5. 人物限制已审查；
 6. 必要解锁已完成；
-7. 真实正文体量仍达标；
-8. Interaction Density 达标。
+7. Prose Forecast 已看过（偏短只提示）；
+8. Interaction Density 已记录（提示）。
 9. HIGH Interaction Scene：Form 合法、Function 已保留、Interaction Type 合理、Payload 够；
 10. Interaction Beat Coverage 达标（ordinary ≥0.65 / important ≥0.75 / HIGH ≥0.80）；
 11. Effective Turns 达标；无严重 Information Dump；
@@ -3606,35 +3477,18 @@ Scene 2／3：不硬加对白。
 
 ---
 
-# 67. Final Execution Paragraph Granularity【v1.12.1】
+# 67. 粒度（现行）
 
-> 【v1.13.0 SUPERSEDED（部分）】「一编号一段」「下游不能拆编号」「一编号多拍风险＝HIGH 不得输出执行区」不再执行。保留的精神：一个单位只承担一个核心阅读功能；不同核心 Beat 不得合并。粒度检查位置改为三层：Stage 2 只做 Planned Unit Structure；Stage 3 序列化后做 Serialized Unit Granularity Check；Stage 4 复核；实际自然段粒度在 Stage 5。见母表 §1 A9。
+见母表 A9。禁止再用「一编号多拍风险 = HIGH，不得输出最终执行区」。Stage 2 只做 Planned Unit Structure。
 
-全文见 `PATCH_FINAL_EXECUTION_GRANULARITY.md`。此处只钉硬规则。
-
-**最终执行区不是剧情提纲，而是正文段落蓝图。**  
-**一编号一段的前提，是上游编号已经足够细。**  
-**下游不能拆编号，上游就必须提前拆好。**
-
-一条编号只承担一个主要阅读功能。两个及以上独立阅读功能必须拆编号。  
-短拍合法则保留独立编号。不要为了减少编号压平网文节奏。  
-连续动作链、同一表达拍不必机械拆句。
-
-Interaction Beat ≠ Paragraph Granularity。Beat 管有没有戏；Granularity 管戏怎么落段。
-
-生成顺序在 Payload / Prose Volume 之后、Final Execution 之前插入 Granularity Check，再过 Naturalness Gate（§68）。
-
-Granularity Gate：`一编号多拍风险 = HIGH` → 不得输出最终执行区。
-
-v1.12.2：短拍保留 ≠ 每句都拆。是否独立成段由阅读功能决定。`一条编号 = 正文一段` 改为默认，允许同功能轻度合并、同事实轻度拆拍。全文见 `PATCH_AUTHORIAL_FREEDOM.md`。
-
+---
 ---
 
 # 68. Authorial Freedom【v1.12.2】
 
 > 【v1.13.0 AMENDED】对白部分受 Dialogue Class 约束：LOCK 照原句，FRAME 只给信息点，FREE 可省，SILENT 不得写成对白；Stage 3 不得重写一套权威台词（母表 §1 A7、§7.3）。其余「事实锁死，语言放活」保留。「执行区顶部必须写 Authorial Freedom 区」改为：Model Execution View 用一句话引用本节，不复制。
 
-全文见 `PATCH_AUTHORIAL_FREEDOM.md`。此处只钉硬规则。
+Patch 文件已删。硬规则以本节＋母表为准。
 
 **最终执行区是正文边界，不是正文台词脚本。**  
 **事实锁死，语言放活。**  
@@ -3656,7 +3510,7 @@ Naturalness Gate：`指标正确但不好读 = YES` → 不得输出最终执行
 
 # 69. Scene Payload Compensation【v1.12.3】
 
-全文见 `PATCH_SCENE_PAYLOAD_COMPENSATION.md`。此处只钉硬规则。
+Patch 文件已删。硬规则以本节＋母表为准。
 
 **删 Form 可以，删 Payload 必须审计。**  
 **Micro Beat 不能冒充有效信息。**  
@@ -3679,7 +3533,7 @@ Chapter Payload Gate：`CHAPTER_PAYLOAD_COLLAPSE = YES` 不得输出最终执行
 
 > 【v1.13.0 AMENDED】MODE A／B／C 的字段要求改为审计矩阵：各 MODE 只填矩阵规定的项；MODE A 不放松事实、连续性、禁项、跨章重复，只减少不必要的重构。见母表 §4。
 
-全文见 `PATCH_HIGH_MATCH_DIRECT_MAPPING.md`。此处只钉硬规则。
+Patch 文件已删。硬规则以本节＋母表为准。
 
 **高匹配参考场，优先逐段迁移，不重新设计。**  
 **抽象工具是修补工具，不是默认重构工具。**  
@@ -3698,7 +3552,7 @@ MODE C：才重构。
 
 # 71. MODE A Preserve Prose【v1.12.4a】
 
-全文见 `PATCH_MODE_A_PRESERVE_PROSE.md`。此处只钉硬规则。
+Patch 文件已删。硬规则以本节＋母表为准。
 
 **MODE A：能不改就不改。MODE A 不负责创造，负责保存。**
 
@@ -3714,7 +3568,7 @@ MODE A 且已有旧稿：最终执行区优先【沿用旧稿骨架】仅修改�
 
 # 72. Prose Skeleton Alignment【v1.12.5】
 
-全文见 `PATCH_PROSE_SKELETON_ALIGNMENT.md`。此处只钉硬规则。
+Patch 文件已删。硬规则以本节＋母表为准。
 
 **新流程负责选对内容。Prose Skeleton 负责把选对的内容写对位置。**
 
@@ -3732,7 +3586,7 @@ Prose Alignment Gate 不过 → 不得输出。Selection＝YES 且 Alignment＝N
 
 # 73. Reference Prose Reconstruction【v1.12.6】
 
-全文见 `PATCH_REFERENCE_PROSE_RECONSTRUCTION.md`。此处只钉硬规则。
+Patch 文件已删。硬规则以本节＋母表为准。
 
 **Selection 决定写什么。Reference Prose Reconstruction 决定怎么写。**
 
@@ -3748,7 +3602,7 @@ Expression Fidelity：Content PASS 且 Prose FAIL → 不得进入正文生成�
 
 # 74. Paragraph Density + Originality Guard【v1.12.7】
 
-全文见 `PATCH_PARAGRAPH_DENSITY_AND_ORIGINALITY.md`。此处只钉硬规则。
+Patch 文件已删。硬规则以本节＋母表为准。
 
 **参考文提供段落容量，不提供可复制句法。继承 Action Density，不继承连续句式。**
 
@@ -3764,7 +3618,7 @@ Final Prose Gate：其后加 Replacement Stop。合法功能容量已达 100%～
 
 # 75. Dialogue Compression + Response Fidelity【v1.12.8】
 
-全文见 `PATCH_DIALOGUE_COMPRESSION_AND_RESPONSE_FIDELITY.md`。此处只钉硬规则。
+Patch 文件已删。硬规则以本节＋母表为准。
 
 **功能 ≠ 台词条数。回应完整 ≠ 信息逐项复述。**
 
@@ -3778,7 +3632,7 @@ Final Prose Gate：其后加 Replacement Stop。合法功能容量已达 100%～
 
 # 76. Local Process Skeleton Enforcement【v1.12.10】
 
-全文见 `PATCH_LOCAL_PROCESS_SKELETON_ENFORCEMENT.md`。此处只钉硬规则。
+Patch 文件已删。硬规则以本节＋母表为准。
 
 **MASTER 负责原则。章节指令负责把关键过程写死。**
 
@@ -3794,7 +3648,7 @@ Final Prose Gate：其后加 Replacement Stop。合法功能容量已达 100%～
 
 # 77. Scene Span Preservation【v1.12.11】
 
-全文见 `PATCH_SCENE_SPAN_PRESERVATION.md`。此处只钉硬规则。
+Patch 文件已删。硬规则以本节＋母表为准。
 
 **高潮不是场景。先进 Span，再拆 Cluster。**
 
@@ -3808,7 +3662,7 @@ Final Prose Gate：其后加 Replacement Stop。合法功能容量已达 100%～
 
 # 78. Reference Capacity Replacement【v1.12.12】
 
-全文见 `PATCH_REFERENCE_CAPACITY_REPLACEMENT.md`。此处只钉硬规则。
+Patch 文件已删。硬规则以本节＋母表为准。
 
 **非法内容可以删，正文容量不能无脑一起删。不是补字，是补功能容量。**
 
@@ -3824,7 +3678,7 @@ v1.12.13 起：PURE DELETE 须过 §79 两层审计与九条门槛；八类内�
 
 # 79. Delete Function Capacity Audit【v1.12.13】
 
-全文见 `PATCH_DELETE_FUNCTION_CAPACITY_AUDIT.md`。此处只钉硬规则。
+Patch 文件已删。硬规则以本节＋母表为准。
 
 **删除事实 ≠ 删除功能。PURE DELETE 是例外，不是默认。**
 
@@ -3838,7 +3692,7 @@ DELETE FUNCTION AUDIT：HIGH_CAPACITY_DELETE = YES 且 FUNCTION_REPLACEMENT = NO
 
 # 80. Capacity Grade Equivalence【v1.12.14】
 
-全文见 `PATCH_CAPACITY_GRADE_EQUIVALENCE.md`。此处只钉硬规则。
+Patch 文件已删。硬规则以本节＋母表为准。
 
 **有替换 ≠ 容量保住。原来 HIGH，替换后必须仍是 HIGH。**
 
@@ -3850,7 +3704,7 @@ v1.12.13「不必每项独立成段」作废。HIGH 必须同时：多层反应�
 
 # 81. Deleted Block Reference Replacement Search【v1.12.15】
 
-全文见 `PATCH_DELETED_BLOCK_REFERENCE_REPLACEMENT_SEARCH.md`。此处只钉硬规则。
+Patch 文件已删。硬规则以本节＋母表为准。
 
 **事件块容量 ≠ 高潮动作容量。比赛过程够了，不再加拍。缺的是多类型容量。**
 
@@ -3864,7 +3718,7 @@ v1.12.13「不必每项独立成段」作废。HIGH 必须同时：多层反应�
 
 > 【v1.13.0 升格】本节是唯一的叙述密度口径（母表 §1 A1）：普通句约 18–40 字，普通段 2–4 句，强拍／短对白／停顿／章尾可独段。`plain-sparse-dialogue.mdc` 已降为三条局部约束，不再压过本节。
 
-全文见 `PATCH_SENTENCE_DENSITY_ALIGNMENT.md`。此处只钉硬规则。
+Patch 文件已删。硬规则以本节＋母表为准。
 
 **Skeleton 决定顺序。Reference 决定句长和段密度。一行 ≠ 一句。一拍 ≠ 一个短句。**
 
@@ -3878,7 +3732,7 @@ v1.12.14「独立成拍」＝关系在场。正文必须合并自然关系。Pro
 
 # 83. Off-field / System Capacity Preservation【v1.12.17】
 
-全文见 `PATCH_OFFFIELD_SYSTEM_CAPACITY_PRESERVATION.md`。此处只钉硬规则。
+Patch 文件已删。硬规则以本节＋母表为准。
 
 **Scene Span 可以 N/A。Capacity Audit 永不 N/A。属性是 Payload，不是正文容量。**
 
@@ -3890,7 +3744,7 @@ MEDIUM／HIGH 删除必须检索同类型系统／独处／开箱。女主、百
 
 # 84. Capacity Replacement Stop Rule【v1.12.18】
 
-全文见 `PATCH_CAPACITY_REPLACEMENT_STOP_RULE.md`。此处只钉硬规则。
+Patch 文件已删。硬规则以本节＋母表为准。
 
 **补的是合法功能重量，不是 RAW 字数，也不是每个功能扩到最大。**
 
@@ -3900,7 +3754,7 @@ MEDIUM／HIGH 删除必须检索同类型系统／独处／开箱。女主、百
 
 # 85. Post-Match Impact Audit【v1.12.19】
 
-全文见 `PATCH_POST_MATCH_IMPACT_AUDIT.md`。此处只钉硬规则。
+Patch 文件已删。硬规则以本节＋母表为准。
 
 **进球后的欢呼 ≠ 赛后影响。赛后影响 ≠ 全国爆红。**
 
@@ -3914,7 +3768,7 @@ IMMEDIATE REACTION／RESULT CONFIRMATION／POST-MATCH CONSEQUENCE 必须分开�
 
 # 86. Impact Dialogue Naturalization【v1.12.20】
 
-全文见 `PATCH_IMPACT_DIALOGUE_NATURALIZATION.md`。此处只钉硬规则。
+Patch 文件已删。硬规则以本节＋母表为准。
 
 **功能由场景完成。对白只做人说的话。**
 
@@ -3926,7 +3780,7 @@ Impact 优先 Reaction／Behavior／Action／Environment。把 Ledger 直接念�
 
 # 87. Relationship Continuity Audit【v1.12.21】
 
-全文见 `PATCH_RELATIONSHIP_CONTINUITY_AUDIT.md`。此处只钉硬规则。
+Patch 文件已删。硬规则以本节＋母表为准。
 
 **单章「某人不在」≠ 长期禁用。**
 
@@ -3940,7 +3794,7 @@ IMPORTANT RELATIONSHIP CHARACTER（现：武磊）每 5～8 章查一次出场�
 
 > 【v1.13.0 AMENDED】关于 TARGET 字数的部分，以母表 §1 A3、A4 为准：合法信息容量 ＞ 章节功能完整 ＞ 本章 Target ＞ 一般字数习惯；容量不足先查漏掉的参考 Function／Scene／Relationship／Feedback／Process，再查是否压扁，最后才可下调 Target；禁止填充；AI 不得自行并章，只有上游规划明确授权才可 `AUTHORIZED_SHORT_CHAPTER`。Capacity 与 Volume 不合并。「HOLD／BAN／缺席是后台」落实为 Model View／Audit View 分离（母表 §7）。本节其余保留。
 
-全文见 `PATCH_REFERENCE_CAPACITY_LOGIC_PRESERVATION.md`。此处只钉硬规则。
+Patch 文件已删。硬规则以本节＋母表为准。
 
 **DELETE FACT ≠ DELETE FUNCTION ≠ DELETE LOGIC ≠ DELETE CAPACITY。**
 
@@ -3960,7 +3814,7 @@ HOLD／BAN／缺席是后台。禁止正文写「武磊没有出现」「一线�
 
 # 89. Cross-Chapter Novelty Check【v1.12.23】
 
-全文见 `PATCH_CROSS_CHAPTER_NOVELTY_CHECK.md`。此处只钉硬规则。
+Patch 文件已删。硬规则以本节＋母表为准。
 
 **相邻 1～3 章内，已交付的 Payload 不得换皮再交。**
 
@@ -3972,54 +3826,9 @@ HOLD／BAN／缺席是后台。禁止正文写「武磊没有出现」「一线�
 
 ---
 
-# 90. Staged Immutable Workflow【v1.12.24】
+# 90. 分阶段流程（现行）
 
-> 【v1.13.0 SUPERSEDED / ABSORBED】本节（90.1–90.5，含 r1 四条修正）不再单独执行。Stage 0A–5 的职责、出口闸门、版本追加规则、Model／Audit 两份视图、FAIL 标签归属，全部以 `MASTER_TABLES_v1.13.0.md` 为准。r1 的四条修正已吸收：后台禁项不进模型可见区→母表 §7 与 §5.2 VIEW_SEPARATION／NEGATIVE_EVENT_TO_PROSE；对白压成自然 Unit→§5.2 DIALOGUE_OVEREXPLICIT；「一编号＝一个 Prose Unit」→§2 与 §1 A2；不留二选一→§5.1 Stage 2／3 出口与 §5.2 UNRESOLVED_ACTION_OPTION。以下为历史文本。
+见母表 §3／§5／§6／§7。本文件不再保存旧 Stage 0–4 摘要与 r1 四条全文。
 
-全文见 `PATCH_STAGED_IMMUTABLE_WORKFLOW.md`。此处钉硬规则。不覆盖第 89 节及更早补丁语义。
-
-**大一统一次跑完作废。每章一个 `chapter_XXX_workflow.md`，内分 Stage 0→1→2→3→4。后阶段不得回写前阶段。**
-
-## 90.1 单向依赖
-
-后一 Stage 只读前一 Stage。PASS 即 LOCKED。发现问题只能 `BLOCKED` + `RETURN_TO_STAGE_X`。上游改版 → 下游 `STALE`，必须重跑。Stage 4 只检查，不修正文、不改 S1／S2／S3。回写上游 → `STAGE_BACKWRITE_FAIL`。版本不一致仍当有效 → `STALE_DOWNSTREAM_OUTPUT`。
-
-## 90.2 Stage 职责（摘要）
-
-| Stage | 职责 | 禁止 |
-|---|---|---|
-| 0 INPUT | 硬事实、锁、禁项、近 3 章 Payload、关系、Usage 摘要 | 选参考、写正文 |
-| 1 REFERENCE EVIDENCE | 回取原文；Paragraph IDs；**SOURCE METHOD 具体推进链**；REF_ID | KEEP／REPLACE／DELETE；本书最终对白；最终执行区 |
-| 2 MAPPING & DECISION | 四层：SOURCE／SOURCE METHOD／TRANSFORMATION／TARGET MAPPING；Capacity／Novelty／Interaction 决策 | 改 S0／S1；只写功能概括 |
-| 3 FINAL EXECUTION | 序列化执行区；块追到 Target←Source | 重选参考；改 SOURCE METHOD；自行补 Mapping |
-| 4 VALIDATION | TRACEABILITY…STALE_CHECK 十项＋K–N 四项（见 §90.5） | 改任何前置 Stage；修正文 |
-
-无 Paragraph IDs 或无 SOURCE METHOD → Stage 1 不得 PASS。  
-缺四层任一 → `REFERENCE_MAPPING_UNDERFILL`。  
-Final 块追不到 Source → `TRACEABILITY_BREAK`。
-
-Capacity／Novelty／Payload／Interaction **不能替代** Reference Mapping。
-
-## 90.3 交给正文的闸门
-
-**只有 Stage 4 `FINAL_STATUS = PASS`，才允许把 Stage 3 FINAL EXECUTION 交给正文模型。**
-
-旧 §54 步骤 1–23 保留为 Stage 内清单，见 §54.0／§54.1。
-
-## 90.4 与 v1.12.23 的关系
-
-Cross-Chapter Novelty（§89）仍在 Stage 2 填 Ledger、Stage 4 检查。  
-Capacity／Ban-to-Prose／Relationship 等同理。  
-本补丁不削弱这些规则，只禁止它们挤掉 Source Mapping。
-
-## 90.5 Stage 3 Serialization 四条修正（v1.12.24 r1）
-
-全文见 `PATCH_STAGED_IMMUTABLE_WORKFLOW.md` §五「Stage 3 Serialization 四条修正」。
-
-1. **后台禁项不进正文编号。** 「没有复盘／没人追问／不叫助理开会」等只放该 Unit 的「后台禁写」栏；「写」栏只放正面事件。违反 → `NEGATIVE_EVENT_TO_PROSE_FAIL`。
-2. **对白压成自然 Prose Unit。** 同一对白功能 2–4 个 Unit；保留信息与互动推进；禁训话清单、FUNCTION-SPEAK、十几句拆分。违反 → `DIALOGUE_OVEREXPLICIT_FAIL`。
-3. **取消「一编号＝一段」。** 改为一编号＝一个核心 Prose Unit；默认独立，相邻同场同功能自然问答可轻度合并；不得吞掉不同 Interaction Beat；也不得碎成一句一段。违反 → `PROSE_UNIT_FRAGMENTATION_FAIL`。
-4. **Final Execution 不留二选一。** 关键足球动作、行为结果、关键反馈句由 Stage 2 ACTION LOCK 写死；Stage 2 留选项 → Stage 3 `BLOCKED + RETURN_TO_STAGE_2`。违反 → `UNRESOLVED_ACTION_OPTION_FAIL`。
-
-Stage 2 新增必填：ACTION LOCK＋PROSE UNIT PLAN。Stage 4 新增 K／L／M／N 四项检查，FINAL_STATUS=PASS 须这四项也 PASS。
-
+Pipeline Stage 5 ＝ 正文后 QA／Reference Loss Audit。  
+E5 ＝ 执行母表 SPECIAL SCENE。二者不是同一阶段。

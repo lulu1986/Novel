@@ -1,6 +1,66 @@
 # WORKFLOW_CHANGELOG_v1.13.0
 
-v1.12.24 及更早文件与日志不改（除下列已列出的横幅）。本文件只记 v1.13.0。
+v1.12.24 及更早文件与日志不改（除下列已列出的横幅）。本文件从 v1.13.0 起追加。
+
+## v1.16.5｜结局差与升级门槛｜2026-10-25
+
+挂在 A45／CAUSAL LOCK，不新开流程。参考匹配增加起止状态；身份或机会升级才查四项证据；同目标连章要有新证据。不足先改已授权动作，仍不够交上游大纲。已发出的第38–46章执行区不回炉。正文后删解释，看决定原因是否还在。
+
+## 史实｜西班牙人主帅｜2026-10-25
+
+第40–46章故事日期在2019年9月。主帅改为大卫·加列戈。鲁维2019-06-06已离队。正文第40–43章已改名。记录：`流水线/logs/史实修正_西班牙人主帅_2019.md`。
+
+## v1.16.4｜Beat 来源＋一线队实名｜2026-10-25
+
+A47。核心 Beat 要有来源；连续出场的一线队人物用当时真实姓名。第41–43章后来改为：加列戈、武磊、皮亚蒂、卡莱罗、达尔德。不把第40章未点名的伤缺安到真人头上。鲁维不在此窗口，见文首史实条。
+
+## v1.16.3｜SCENE ENGINE＋RELATIONSHIP＋CARRY-OVER｜2026-10-25
+
+A46。Schema §12。EXECUTION_MASTER SCENE ENGINE 块。Stage 5 增 ENGINE／LOGISTICS 审计。41–43 执行区升 v1.16.3。
+
+## v1.16.2-ch41-43｜一线队报道指令｜2026-10-24
+
+`指令_第41至43章_最终执行区.md`：B43 报道／C44 合练／GROW-133–135。GROW-132 作废。不写正文。
+
+## v1.16.2-causal｜CAUSAL TRIGGER / WHY NOW｜2026-10-23
+
+重大跃迁 Audit 必答为什么现在发生。FORM 可删，CAUSAL FUNCTION 不可无故删。Reading Chain 加 T0。PART B 前加 CAUSAL LOCK。Stage 5 加 CAUSAL LOSS AUDIT。禁止发明伤病／报价／新管理层补触发器。第38–40章执行区升 v1.16.2。不写正文。
+
+## v1.16.2｜拔掉字数守恒硬闸｜2026-10-22
+
+「够用」改为 Reading Chain＋Effective Turn＋必要互动。§61.12 改为回收阅读过程，不按原字数等量补。§62 字数缺口／继续搜／硬失败降为 Diagnostic。§63.15 Stage 3 硬条件不再含 Word／Paragraph Coverage。其余「不得进入最终执行区」仅保留对白质量、人物约束、UNRESOLVED 互动等非字数闸。
+
+## v1.16.1｜Workflow 裁剪＋E 段命名｜2026-10-22
+
+- Replacement Ratio／Word Volume 降为 Stage 2 提示；层级：Turn／Reading Chain ＞ Ratio ＞ Word Forecast。
+- 作废正文（§47／54.1／67／90 等）移到 `archive/workflow_history/`。现行 Workflow 只留现行规则＋废止索引。
+- Execution 内部 STAGE 1–9 改名 E1–E9，避免与 Pipeline Stage 5 撞名。
+- 删除 `_ingest_de_tmp.json`；ingest 脚本迁 `流水线/tools/`。
+- 不重写第31–34章 PART B。
+
+## v1.16.0-cleanup｜现行目录瘦身｜2026-10-22
+
+删除现行目录中的旧 MASTER_REFERENCE_WORKFLOW、旧 CHANGELOG、全部 PATCH_*、口令、12章起逐段、分流最终执行区。历史只在 Git。Manifest 改为严格白名单＋RULE OWNERS。详见 `CLEANUP_REPORT.md`。
+
+## v1.16.0｜参考阅读过程保真｜2026-10-22
+
+### 性质
+
+不是推翻。修复：参考的事实／功能保住了，「读者怎样经历这个场景」没有稳定保住。禁止再堆 PATCH_v1.15.10+。
+
+### 做了什么
+
+- 新增 `ACTIVE_PIPELINE_MANIFEST.md`（流程第一步）
+- 新增 `READING_CHAIN_SCHEMA_v1.16.md`
+- MASTER_TABLES 内部升 v1.16.0：A44；Stage 1 SOURCE READING CHAIN；Stage 2 TARGET READING CHAIN／SCENE MOTION；Stage 5 REFERENCE LOSS AUDIT；A3 字数降为预测
+- EXECUTION_MASTER 内部升 v1.16.0：PART B 白名单＋RHYTHM；SYSTEM SCENE CAP；CHANGE DENSITY
+- 第31–34、第14章回归测试写入 `流水线/logs/回归_v1.16_第31至34与第14章.md`
+- **不改正文，不重写第31–34章最终执行区 PART B**
+
+### 新错误代码
+
+`REFERENCE_PROCESS_LOSS`／`TURN_COLLAPSE`／`CONCEPT_DUPLICATION`／`SYSTEM_CONCEPT_DUPLICATION`／`LOW_CHANGE_PADDING`／`TEXTURE_TEMPLATE_REPEAT`／`NEGATIVE_PROMPT_COMPRESSION`
+
 
 ## v1.13.0｜规则归一化＋Stage 边界重构｜2026-10-17
 
