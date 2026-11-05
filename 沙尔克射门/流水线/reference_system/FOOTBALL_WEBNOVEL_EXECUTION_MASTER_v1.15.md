@@ -1,4 +1,4 @@
-# FOOTBALL WEBNOVEL EXECUTION MASTER｜内部 v1.16.5
+# FOOTBALL WEBNOVEL EXECUTION MASTER｜内部 v1.17
 
 Filename 保持 v1.15 以免断链。ACTIVE STATUS 以 `ACTIVE_PIPELINE_MANIFEST.md` 为准。
 
@@ -8,7 +8,8 @@ v1.16 增量：Reading Chain 进 PART B；RHYTHM 强制；SYSTEM SCENE CAP；CHA
 **v1.16.1：** **E4.5 PROSE SURFACE／WEBNOVEL VOICE**（PART B→正文表层）。  
 **v1.16.2：** 重大跃迁 PART B 前必须有 **CAUSAL LOCK**。Stage 5 增 CAUSAL LOSS AUDIT。  
 **v1.16.3：** 重要 Scene 填 **SCENE ENGINE＋RELATIONSHIP CHAIN＋CARRY-OVER**。  
-**v1.16.4：** 核心 Beat 必须有 **REFERENCE PARAGRAPH MAP**；一线队连续角色必须有 **NAMED CAST** 与 **CAST BINDING**。对不上连续原文标 USER-ADAPT，禁止假参考。禁止新开 PATCH 文件。A47 inherit。字数 inherit A3／A44。真实教练、球员、转会、伤病必须对上本章故事日期；对不上就换人，无法确认标待核实。2019年6月6日至10月7日西班牙人主帅是大卫·加列戈。对白称教练或头儿。Fail：`HISTORICAL_DATE_MISMATCH`。
+**v1.16.4：** 核心 Beat 必须有 **REFERENCE PARAGRAPH MAP**；一线队连续角色必须有 **NAMED CAST** 与 **CAST BINDING**。对不上连续原文标 USER-ADAPT，禁止假参考。禁止新开 PATCH 文件。A47 inherit。字数 inherit A3／A44。真实教练、球员、转会、伤病必须对上本章故事日期；对不上就换人，无法确认标待核实。2019年6月6日至10月7日西班牙人主帅是大卫·加列戈。对白称教练或头儿。Fail：`HISTORICAL_DATE_MISMATCH`。  
+**v1.17：** 新开指令在本文件之前先走 Workflow 文首六步。Final Execution 必须有 PART A、PART B、EXACT STOP。容量门未通过，不得把凑字交给正文模型。写完后的 Stage 5 增加硬事实、动作逻辑、重复解释、章节衔接四项。已发出的执行区不回炉。母表 A49。
 
 正文模型唯一任务：把 Final Execution 写成能直接阅读的足球网文。不是重新设计，不是补剧情，不是为字数发明。
 
@@ -103,8 +104,24 @@ Reaction／Emotion／Texture 嵌入动作发生处，禁止动作写完再排队
 
 最终标准：顺口、带劲的足球网文。不是被正确执行的场景说明书。
 
+**系统出现位置（Owner＝本文件。写作宪法只保留短条，不另写一套节奏。）**
+
+任务、完成提示、奖励、宝箱、技能卡、属性变化、系统结算，不由模型决定插在哪一场。位置跟参考 A《足球：国足开除，转身捧起欧洲杯》的对应段。A 没写系统，本书不补。本书只决定奖励内容、属性和哪一张卡。A 决定任务何时出现、何时提示完成、何时领取、何时开箱、何时看面板，以及这段放在赛前、比赛中、赛后还是下一场。
+
+和本书硬事实冲突时，硬事实留在已经授权的章，只保留 A 的出现位置和阅读节奏。不另设计一套奖励节奏。已发出的第48–57章不回炉。
+
+对照过的位置，只记节奏：
+
+- 第7章开头：上一场已经结束，新章才响起完成提示，同一章里开箱并看面板。不是上一章结束的当场。
+- 点名进名单：条件在当场达成时提示获得箱子，布置继续，这一场不开箱。
+- 第16章：人已经离开比赛现场，坐下才进入系统，提示完成并开箱。
+- 受伤后的第二天早晨：人先问昨天的任务完成没有，才响起提示，再开箱。
+- 第71章：第二天跑完，坐下才领昨天的奖励并开箱。
+- 第141章：赛后先回到训练和别的事，下一章才打开那场奖励。
+- 第10章、第34章：比赛开始前颁布任务。进球瞬间不写领奖。
+
 **E5｜SPECIAL SCENE PROCESS**  
-仅当该场景出现时触发。当前：SYSTEM REWARD。独处揭晓必须走 EXPECTATION SHIFT：奖励出现→先猜→名字→第一理解→技能名出现后修正→画面→属性→体感→当前用途。禁止开箱→卡名→属性→功能→关面板。`REWARD_REVEAL_COLLAPSE`／`SYSTEM_REPORT_DRYNESS`。明确授权的解释层优先于普通「禁止解释」。
+仅当该场景出现时触发。当前：SYSTEM REWARD。独处揭晓必须走 EXPECTATION SHIFT：奖励出现→先猜→名字→第一理解→技能名出现后修正→画面→属性→体感→当前用途。禁止开箱→卡名→属性→功能→关面板。`REWARD_REVEAL_COLLAPSE`／`SYSTEM_REPORT_DRYNESS`。明确授权的解释层优先于普通「禁止解释」。上面「系统出现位置」决定这场出不出现；E5 只决定出现之后怎么写。
 
 **SYSTEM SCENE CAP（v1.16）：** 同一个系统能力原理只允许显性解释一次。U0n 已写「抢点关键在球来之前先动」，后面禁止换词再写「最后触球只是结果／真正重要的是第一步／别人还在判断自己已经动了／差的是那半步」。后续只许画面、数字、体感、下场运用。`SYSTEM_CONCEPT_DUPLICATION`／`CONCEPT_DUPLICATION`。
 
@@ -301,7 +318,27 @@ PRIMARY 不能替代候选审计。过程跨度不能替代 P-ID 表。容量不
 
 简版只允许：用户明确说「简化审计／压缩 PART A／改成简版」；或该章从未建立过详细 Schema 且用户允许简版。其余 DEFAULT＝FULL AUDIT。
 
-既有七层的推荐结构：1 选定来源（PRIMARY／连续范围／候选1–3／辅）→ 2 过程骨架（P-ID＋KEEP／ADAPT／DELETE）→ 3 逐拍对照 → 4 无参考清单 → 5 Unit 账本（CORE／覆盖）→ 6 容量 → 7 结论（PASS／FAIL）。HOLD／DELETE 可单列或留在对应字段。
+既有七层的推荐结构：1 选定来源（PRIMARY／连续范围／候选记录／辅）→ 2 过程骨架（P-ID＋KEEP／ADAPT／DELETE）→ 3 逐拍对照 → 4 无参考清单 → 5 Unit 账本（CORE／覆盖）→ 6 容量 → 7 结论（PASS／FAIL）。HOLD／DELETE 可单列或留在对应字段。v1.17 起，候选数量不设最低。一条对得上的连续原文即可。
+
+==================================================
+FINAL EXECUTION｜v1.17
+==================================================
+
+新开的最终执行区必须同时有 PART A、PART B、每段 EXACT STOP。缺任一项，Stage 4 不得定稿。参考章与本书章怎么对应，只认 Workflow「章节边界」。正式比赛的比分、进球数、助攻数只认母表 A30：规划阶段确认后才能写入 PART B。未确认的终场比分不得写成 LOCK_FACT。
+
+PART A 留：候选和拒绝理由、实际读过的原文路径与段落起止、按 Workflow「REFERENCE MAP」填写的映射、Capacity Gate 的结论。容量数字写成编辑判断。未通过写 A／B／C，C 只列出需要作者补的事件，不替作者发明。缺 REFERENCE MAP，或把没有原文的段落写成有参考，Stage 4 不得定稿。
+
+PART B 只留正文模型要执行的内容：衔接、动作链、互动、已授权对白、关键事实、不要偏离的事、这一段的篇幅、EXACT STOP。不抄 PART A 的分析。PART A 里的参考情节不得写成林浩的情节。
+
+`CAPACITY_GATE_HOLD` 的章，PART B 只写：本章不写正文。不得附一个要凑满的字数区间。
+
+已发出的第48–57章执行区保持原样。本段不授权把 `experimental_v1.17/` 的待批情节写进那些文件。
+
+==================================================
+POST-WRITE QA｜v1.17 · Pipeline Stage 5 增项
+==================================================
+
+正文贴回后，除既有 Reference Loss／Causal Loss 外，逐章核对四项：硬事实是否被改、动作是否接得上、同一件事有没有再解释一遍、和上一章结尾是否接得住。只改新写的章。扫描里的感叹号和口头禅不能用来把容量未通过的章填长。
 
 比赛章若参考含明显戏剧链，PART A **另加** `## DRAMA CHAIN`（D01 初始判断→D02 认知差→D03 针对→D04 第一次反证→D05 假结束→D06 第二次反转→D07 落点），并在 Unit Ledger 标明覆盖。这是加字段，不是压七层。PART B 对应 Unit 必须写 **MATCH DRAMA**，正文模型必须执行这条链，不能只执行足球动作。
 

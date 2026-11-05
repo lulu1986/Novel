@@ -1,0 +1,252 @@
+[
+  {
+    "scene_id": "DEMO-FUEL-TALK",
+    "book_id": "DEMO",
+    "chapter_id": "DEMO-CH",
+    "file_hash": null,
+    "char_start": null,
+    "char_end": null,
+    "line_start": null,
+    "line_end": null,
+    "location": "加油站便利店门口",
+    "scene_type": "路线",
+    "characters": "功能角色，无原作姓名",
+    "goal": "用食物换足够开到下一节点的油",
+    "preconditions": "车停在门外；油枪还能出油；对方控制着开关",
+    "threat": "油量只够谈一次；天色正在变暗",
+    "core_conflict": "对方要的食物是主角明天的口粮",
+    "action_chain": "主角出示食物 → 对方看了一眼说不够 → 主角改口只加到指针指定的一格 → 对方仍要求整袋 → 主角把袋子打开，分出一半 → 对方这才打开开关 → 加到约定刻度后主角自己停枪",
+    "interactions": "对方拒绝第一次出价｜主角缩小要求而不是加价｜对方继续要整袋｜主角拆开袋子，谈判从拒绝变成对半｜开关打开后主角按约定停，没有多加",
+    "turning_point": "主角把袋子打开，让对方看见可以当场分成，而不是许诺以后再给",
+    "result": "油够到下一节点。食物少一半。车仍停在原处，下一场才开走",
+    "dramatic_mechanism": "两难、资源稀缺、目标受阻",
+    "rhythm": "前两次拒绝写完整来回，打开袋子后加快，停枪单独收住",
+    "payoff": "成交，但明天的食物因此不够",
+    "chapter_function": "让逃跑的代价出现在交易里",
+    "applicable_when": "路线受阻是因为别人控制资源，不是因为路断了",
+    "not_applicable_when": "本作没有车辆，或食物已经多到失去选择",
+    "reusable_technique": "第二次出价改变的是数量和可见性，不是突然增加一种新资源",
+    "verification_status": "DEMO",
+    "reading_chain": "T1 出示食物｜T2 被拒绝｜T3 主角改要更少的油｜T4 对方仍要整袋｜T5 袋子被打开｜T6 开关打开｜T7 加到刻度，主角停枪｜T8 双方没有再说话，天色更暗",
+    "effective_turns": 8,
+    "payload_json": "{\"action\": 2, \"interaction\": 3, \"information\": 1, \"emotion\": 1, \"decision\": 3, \"world\": 2, \"duration\": 2, \"character\": 2}",
+    "is_demo": 1,
+    "tags": {
+      "disaster": [
+        "断电"
+      ],
+      "interaction": [
+        "交易",
+        "拒绝",
+        "谈判"
+      ],
+      "location": [
+        "加油站"
+      ],
+      "mechanism": [
+        "两难",
+        "目标受阻",
+        "资源稀缺"
+      ],
+      "narrative_function": [
+        "逃生"
+      ]
+    },
+    "payload": {
+      "action": 2,
+      "interaction": 3,
+      "information": 1,
+      "emotion": 1,
+      "decision": 3,
+      "world": 2,
+      "duration": 2,
+      "character": 2
+    }
+  },
+  {
+    "scene_id": "DEMO-HOSP-LOOT",
+    "book_id": "DEMO",
+    "chapter_id": "DEMO-CH",
+    "file_hash": null,
+    "char_start": null,
+    "char_end": null,
+    "line_start": null,
+    "line_end": null,
+    "location": "医院药房",
+    "scene_type": "物资与日常",
+    "characters": "功能角色，无原作姓名",
+    "goal": "在备用电源耗尽前拿走指定药品",
+    "preconditions": "知道药品柜位置；手里有能撬柜的工具；外面已经断电",
+    "threat": "黑暗、噪音会引来走廊里的未知动静、药品可能被锁死",
+    "core_conflict": "继续撬柜会发出声音，离开则这次白来",
+    "action_chain": "摸黑确认门牌 → 发现柜锁没被破坏 → 先听走廊 → 撬第一下后停住 → 判断声音没有靠近 → 只取走能叫出名字的药 → 把柜门虚掩 → 原路退出",
+    "interactions": "1 同伴低声要求多拿止痛药｜主角拒绝并只指给退烧药｜同伴瞪了他一下但没有再争｜信任没有变好，局面从犹豫变成按名单行动",
+    "turning_point": "第一下金属声之后，两个人同时停手听走廊，确认没有脚步，才继续",
+    "result": "拿到清单上的药，止痛药留下。出口仍是进来的那扇门",
+    "dramatic_mechanism": "资源稀缺、倒计时",
+    "rhythm": "进门慢，撬锁前停一拍，得手后不再翻找，退出写短",
+    "payoff": "没有。这是受限制的收获，不是大胜",
+    "chapter_function": "让一次搜刮变成选择，而不是清单",
+    "applicable_when": "本作授权了具体药品需求，且医院尚未失守",
+    "not_applicable_when": "本作这一场的功能是救人而不是拿药；或参考依赖某种独特虫群、系统扫描",
+    "reusable_technique": "用一次声音迫使人物停下来做判断，收获必须小于欲望",
+    "verification_status": "DEMO",
+    "reading_chain": "T1 摸到门牌才确认没走错｜T2 看见锁，原计划受阻｜T3 撬之前先听｜T4 金属声让两人停住｜T5 判断暂时安全｜T6 同伴要求加拿，被拒绝｜T7 只拿走清单药物并退出",
+    "effective_turns": 7,
+    "payload_json": "{\"action\": 2, \"interaction\": 2, \"information\": 2, \"emotion\": 1, \"decision\": 2, \"world\": 1, \"duration\": 2, \"character\": 1}",
+    "is_demo": 1,
+    "tags": {
+      "disaster": [
+        "断电"
+      ],
+      "interaction": [
+        "拒绝"
+      ],
+      "location": [
+        "医院"
+      ],
+      "mechanism": [
+        "倒计时",
+        "资源稀缺"
+      ],
+      "narrative_function": [
+        "获得资源"
+      ]
+    },
+    "payload": {
+      "action": 2,
+      "interaction": 2,
+      "information": 2,
+      "emotion": 1,
+      "decision": 2,
+      "world": 1,
+      "duration": 2,
+      "character": 1
+    }
+  },
+  {
+    "scene_id": "DEMO-HOSP-RESCUE",
+    "book_id": "DEMO",
+    "chapter_id": "DEMO-CH",
+    "file_hash": null,
+    "char_start": null,
+    "char_end": null,
+    "line_start": null,
+    "line_end": null,
+    "location": "医院病房",
+    "scene_type": "威胁",
+    "characters": "功能角色，无原作姓名",
+    "goal": "把受伤的人从病房带到楼梯口",
+    "preconditions": "受伤者还醒着；楼梯位置已知；主角自己没有空闲的手",
+    "threat": "走廊另一头有缓慢靠近的响动；伤者不能自己走",
+    "core_conflict": "停下来包扎就会被追上，立刻拖人走则伤口继续流血",
+    "action_chain": "推门看见人还活着 → 伤者求救 → 主角蹲下看伤口 → 走廊响动变近 → 主角放弃包扎，改为夹着人走向已经确认的楼梯 → 经过药房门口时没有进去",
+    "interactions": "伤者抓住袖子求救｜主角说现在不能包，先到楼梯｜伤者不肯松手｜主角把人的手臂搭上肩，不再解释｜关系从求救变成被迫服从",
+    "turning_point": "第二次响动比第一次近，主角因此放弃治疗",
+    "result": "人离开病房，伤口没有处理。药房门没有开",
+    "dramatic_mechanism": "两难、倒计时、危机升级",
+    "rhythm": "看见人时慢半拍，响动靠近后变短，移动过程连续写",
+    "payoff": "人还活着，但读者知道代价是血和时间",
+    "chapter_function": "第一次在救人还是处理伤口之间做取舍",
+    "applicable_when": "本章功能是把人带离危险，且伤势会写进下一场",
+    "not_applicable_when": "本章目标是补充药品。地点同为医院不能拿来顶替搜药",
+    "reusable_technique": "用第二次更近的信号打断原定动作，让放弃本身成为转折",
+    "verification_status": "DEMO",
+    "reading_chain": "T1 确认人还活着｜T2 求救被听见｜T3 主角开始检查伤口｜T4 响动第一次出现，动作变慢｜T5 响动更近｜T6 放弃包扎｜T7 经过药房没有进｜T8 到达楼梯口，血还在流",
+    "effective_turns": 8,
+    "payload_json": "{\"action\": 2, \"interaction\": 3, \"information\": 2, \"emotion\": 2, \"decision\": 3, \"world\": 1, \"duration\": 2, \"character\": 2}",
+    "is_demo": 1,
+    "tags": {
+      "disaster": [
+        "丧尸"
+      ],
+      "interaction": [
+        "不服从",
+        "求救"
+      ],
+      "location": [
+        "医院"
+      ],
+      "mechanism": [
+        "两难",
+        "倒计时",
+        "危机升级"
+      ],
+      "narrative_function": [
+        "首次危机"
+      ]
+    },
+    "payload": {
+      "action": 2,
+      "interaction": 3,
+      "information": 2,
+      "emotion": 2,
+      "decision": 3,
+      "world": 1,
+      "duration": 2,
+      "character": 2
+    }
+  },
+  {
+    "scene_id": "DEMO-MART-LOOT",
+    "book_id": "DEMO",
+    "chapter_id": "DEMO-CH",
+    "file_hash": null,
+    "char_start": null,
+    "char_end": null,
+    "line_start": null,
+    "line_end": null,
+    "location": "超市货架通道",
+    "scene_type": "物资与日常",
+    "characters": "功能角色，无原作姓名",
+    "goal": "在别人也进店之前搬走水",
+    "preconditions": "停电；购物车在入口；主角知道水在哪一排",
+    "threat": "另一个人影先挡住了水；门外还有脚步",
+    "core_conflict": "水不够两拨人，动手会把门外的人也引进来",
+    "action_chain": "沿货架摸到水 → 发现只剩半排 → 人影从侧面伸出手 → 双方都没有立刻抢 → 主角指出门外还有人 → 对方松开两提，留下一提 → 主角不追，把水放到入口的车上",
+    "interactions": "对方按住纸箱表示这排是他的｜主角不争所有权，只说门外的脚步｜对方看向入口，松手｜主角只拿松开的那些｜对峙变成一次不完整的交换",
+    "turning_point": "门外脚步让独占变得不划算，而不是主角打赢对方",
+    "result": "水被分成两份。门外的人还没进店",
+    "dramatic_mechanism": "资源稀缺、信息差",
+    "rhythm": "发现短缺时停，对峙短，分成之后马上离开货架",
+    "payoff": "拿到水，但读者知道店里还有第三方",
+    "chapter_function": "资源冲突靠信息而不是武力结束",
+    "applicable_when": "需要一场与医院搜药功能相近、地点不同的获取",
+    "not_applicable_when": "本章没有第二拨人，或用户禁止新的在场者",
+    "reusable_technique": "第三方信号改变双方的算计，收获分成而不是清空货架",
+    "verification_status": "DEMO",
+    "reading_chain": "T1 摸到货架｜T2 发现比预期少｜T3 侧面有人按住箱子｜T4 双方都停｜T5 门外脚步成为新信息｜T6 对方改口松手｜T7 主角不追，把水放到车上",
+    "effective_turns": 7,
+    "payload_json": "{\"action\": 2, \"interaction\": 3, \"information\": 2, \"emotion\": 2, \"decision\": 2, \"world\": 2, \"duration\": 2, \"character\": 2}",
+    "is_demo": 1,
+    "tags": {
+      "disaster": [
+        "断电"
+      ],
+      "interaction": [
+        "威胁",
+        "谈判"
+      ],
+      "location": [
+        "超市"
+      ],
+      "mechanism": [
+        "信息差",
+        "资源稀缺"
+      ],
+      "narrative_function": [
+        "获得资源"
+      ]
+    },
+    "payload": {
+      "action": 2,
+      "interaction": 3,
+      "information": 2,
+      "emotion": 2,
+      "decision": 2,
+      "world": 2,
+      "duration": 2,
+      "character": 2
+    }
+  }
+]

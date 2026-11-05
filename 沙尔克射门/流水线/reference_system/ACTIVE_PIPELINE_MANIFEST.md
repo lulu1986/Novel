@@ -1,6 +1,6 @@
 # ACTIVE PIPELINE MANIFEST
 
-**ACTIVE STATUS: v1.16.5**  
+**ACTIVE STATUS: v1.17**  
 Cursor 任何流程第一步必须先读本文件。  
 禁止自行判断哪个文件名版本更新。  
 文件内部版本号与文件名不同时，以本 Manifest 的 ACTIVE STATUS 为准。
@@ -22,6 +22,7 @@ Cursor 任何流程第一步必须先读本文件。
 | Scene Engine／Relationship／Carry-over | MASTER_REFERENCE_WORKFLOW | Tables A46 inherit；PART B inherit EXECUTION_MASTER |
 | Match Fate（比分／进球序／红牌／逆转／终场） | MATCH_TEMPLATE | Tables A30 inherit |
 | Prose Rendering（PART B→正文，E1–E9＋E4.5） | EXECUTION_MASTER | inherit |
+| 系统出现位置（任务／完成／领奖／开箱／看面板何时出现） | EXECUTION_MASTER「系统出现位置」 | 写作宪法只留短条；不跟满级传球另排一套 |
 | CAUSAL LOCK（重大跃迁 PART B 前；含结局差与升级门槛） | EXECUTION_MASTER | Tables A45／A48 inherit |
 | Reference Loss Audit＋Causal Loss Audit（正文后） | EXECUTION_MASTER 执行；登记在 MASTER_TABLES **Pipeline Stage 5** | inherit |
 | 字数／容量档 | MASTER_TABLES A3／A44 | 其他处只写 EXPECTED NATURAL RANGE，NOT A MINIMUM TARGET |
@@ -60,7 +61,9 @@ Cursor 任何流程第一步必须先读本文件。
 
 ### 当前章节入口与 PART B
 
-- `流水线/logs/指令_第12至39章_现行入口.md`
+- `流水线/现行写作入口.md`（先读这个。下一张只写第48–50章）
+- `流水线/生成下一张指令.md`（第51章以后才按这个新开指令）
+- `流水线/logs/指令_第12至39章_现行入口.md`（停在第43章，不得当现行入口）
 - `流水线/logs/指令_第12至17章_最终执行区.md`
 - `流水线/logs/指令_第18至21章_最终执行区.md`
 - `流水线/logs/指令_第22至25章_最终执行区.md`
@@ -73,6 +76,7 @@ Cursor 任何流程第一步必须先读本文件。
 - `流水线/logs/指令_第44至46章_最终执行区.md`
 - `流水线/logs/指令_第45至47章_最终执行区.md`
 - `流水线/logs/指令_第48至50章_最终执行区.md`
+- `流水线/logs/指令_第51至57章_最终执行区.md`
 - `流水线/logs/指令_第38至41章_关系预留.md`（预留；38–43 已有最终执行区）
 
 第1–11章冻结：仅当处理冻结章时可读 `流水线/logs/指令_第6至11章相关逐段`。默认不读。
@@ -92,10 +96,11 @@ Cursor 任何流程第一步必须先读本文件。
 ## FIRST STEP
 
 1. 本 Manifest  
-2. MASTER_TABLES  
+2. MASTER_TABLES（新开指令先看 A49）  
 3. 正式比赛：MATCH TEMPLATE FIRST＋所需 catalog／season map  
-4. 选场：MASTER_REFERENCE_WORKFLOW＋READING_CHAIN_SCHEMA  
-5. 正文：EXECUTION_MASTER＋该章 PART B 唯一文件  
+4. 选场：MASTER_REFERENCE_WORKFLOW 文首 v1.17＋READING_CHAIN_SCHEMA。入选场景必须打开原文连续段  
+5. 新开指令：先按 Workflow「章节边界」看过滤后从哪里断章，Capacity Gate 通过或明确标未通过之后，才写 Final Execution  
+6. 正文：EXECUTION_MASTER＋该章已发出的 PART B。未通过容量门的章不交给正文模型凑字  
 
 ---
 
@@ -115,8 +120,15 @@ Cursor 任何流程第一步必须先读本文件。
 | 44–46 | `指令_第44至46章_最终执行区.md` | v1.16.5（第45–46章写法已作废） |
 | 45–47 | `指令_第45至47章_最终执行区.md` | v1.16.5 |
 | 48–50 | `指令_第48至50章_最终执行区.md` | v1.16.5 |
+| 51–57 | `指令_第51至57章_最终执行区.md` | v1.17（作者已授权补充；v1.16.5 在 backups） |
 
-第51章起无现行执行区。旧 40–41「下场有人来看」工作流作废。
+正文已写过埃瓦尔上半场和第一次拉边。下一张按比赛日期命名：`指令_2019-09-15_西班牙人2比0埃瓦尔_下半场.md`（v1.17）。终场西班牙人 2比0 埃瓦尔。不要拿 `指令_第48至50章_最终执行区.md`，那是 2019年9月1日格拉纳达，终场 1比1。`experimental_v1.17/` 只留研究过程，不再当待批指令。
+
+第1–47章正文已经写完。这些章的旧执行区只留档案。事实以 `正文.txt` 为准，不以旧 PART B 重写。已知冲突：第45–47章指令仍写近门柱推射；正文第46章是亨利弧线打门柱，第47章是朴智星满场后再冲、右脚 1比1。第41–43章指令写控球 51；正文第24章起是 53，第43章是罗本急刹内切打门柱。第35–40章、第44–46章文件头已标明不要重写。
+
+写已发出的第48–57章正文，不读 `足球网文写作研究/`，也不读 `足球网文精读Map/`。新开指令做 Narrative Map 时，段落编号查 `足球网文精读Map/A_paragraphs.jsonl` 与 `B_paragraphs.jsonl`。功能字段是「无」的，必须回原文填写，不能把标签当成已精读。`足球网文写作研究/` 仍不进 FIRST STEP。
+
+下一张可执行正文：`指令_2019-09-26_客场塞尔塔_范尼梅开二度.md`。写完再写 `指令_2019-09-26终场至09-27_西班牙人2比0塞尔塔.md`。终场西班牙人 2比0 塞尔塔。评价 C，第二天青铜箱，防守 43→45。开箱那章写完再写 `指令_2019-09-27下午至09-28_塞尔塔赛后.md`：放松、新闻官拦住采访、9月28日停球、晚上一条标题。不开球。空窗写完再写 `指令_2019-09-29_主场巴拉多利德_中场落后.md`：上半场 0比1，中场颁布逆转任务，卡列里扳成 1比1，林浩亨利左脚反超成 2比1。不吹哨。不用范尼。评价 B，第二天白银箱，定位球 45→47，弧线 56→58。
 
 ---
 
@@ -138,6 +150,7 @@ Cursor 任何流程第一步必须先读本文件。
 - `INSTRUCTION_LEAK`
 - `HISTORICAL_DATE_MISMATCH`
 - `OUTCOME_GAP` / `CAUSAL_INSUFFICIENT` / `EVIDENCE_STAGNATION` / `DECISION_EVIDENCE_LOSS`
+- `NARRATIVE_MAP_MISSING` / `REFERENCE_UNREAD` / `CAPACITY_GATE_HOLD`
 
 旧码（`PROCESS_BEAT_UNDERFILL`、`SCENE_SPAN_COLLAPSE` 等）仍可在 Stage 4/5 出现，语义重叠时优先记上列规范名，不要再发明同义新码。
 
