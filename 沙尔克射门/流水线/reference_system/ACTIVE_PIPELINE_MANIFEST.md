@@ -17,6 +17,7 @@ Cursor 任何流程第一步必须先读本文件。
 |------|--------|----------|
 | Pipeline Stage／Gate／Fail 登记／优先级 | MASTER_TABLES | inherit |
 | Reference Selection／Scene 分析／Function Recovery | MASTER_REFERENCE_WORKFLOW | inherit |
+| 参考证据门（先读连续原文，再写 PART B；主题相近不得当成段落出处） | MASTER_REFERENCE_WORKFLOW「REFERENCE EVIDENCE GATE」 | 其他文件不得把功能相近标成动作出处 |
 | Source／Target Reading Chain Schema（含 T0） | READING_CHAIN_SCHEMA_v1.16 | WF 引用；Tables 登记 A44／A45／A46 §12 |
 | Causal Trigger／WHY NOW 选材 | MASTER_REFERENCE_WORKFLOW | Tables A45 inherit；T0 inherit Schema |
 | Scene Engine／Relationship／Carry-over | MASTER_REFERENCE_WORKFLOW | Tables A46 inherit；PART B inherit EXECUTION_MASTER |
@@ -128,7 +129,7 @@ Cursor 任何流程第一步必须先读本文件。
 
 写已发出的第48–57章正文，不读 `足球网文写作研究/`，也不读 `足球网文精读Map/`。新开指令做 Narrative Map 时，段落编号查 `足球网文精读Map/A_paragraphs.jsonl` 与 `B_paragraphs.jsonl`。功能字段是「无」的，必须回原文填写，不能把标签当成已精读。`足球网文写作研究/` 仍不进 FIRST STEP。
 
-下一张可执行正文：`指令_2019-09-26_客场塞尔塔_范尼梅开二度.md`。写完再写 `指令_2019-09-26终场至09-27_西班牙人2比0塞尔塔.md`。终场西班牙人 2比0 塞尔塔。评价 C，第二天青铜箱，防守 43→45。开箱那章写完再写 `指令_2019-09-27下午至09-28_塞尔塔赛后.md`：放松、新闻官拦住采访、9月28日停球、晚上一条标题。不开球。空窗写完再写 `指令_2019-09-29_主场巴拉多利德_中场落后.md`：上半场 0比1，中场颁布逆转任务，卡列里扳成 1比1，林浩亨利左脚反超成 2比1。不吹哨。不用范尼。评价 B，第二天白银箱，定位球 45→47，弧线 56→58。
+下一张可执行正文：`指令_2019-09-26_客场塞尔塔_范尼梅开二度.md`。写完再写 `指令_2019-09-26终场至09-27_西班牙人2比0塞尔塔.md`。终场西班牙人 2比0 塞尔塔。评价 C，第二天青铜箱，防守 43→45。开箱那章写完再写 `指令_2019-09-27下午至09-28_塞尔塔赛后.md`：记者先问，武磊接话，新闻官拦住，明天休息；吃饭后再碰球；一条标题。不开球。空窗写完再写 `指令_2019-09-29_主场巴拉多利德_中场落后.md`：上半场 0比1，中场颁布逆转任务，卡列里扳成 1比1，林浩亨利左脚反超成 2比1。不吹哨。不用范尼。评价 B，第二天白银箱，定位球 45→47，弧线 56→58。
 
 ---
 
