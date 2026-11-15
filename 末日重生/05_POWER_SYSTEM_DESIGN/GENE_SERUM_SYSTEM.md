@@ -1,3 +1,5 @@
+> 归档：2026-11-07。V3 房车方向已经取代本文件。保留备查，不得作为现行设定、场景匹配或正文输入。现行入口是 `04_OUTLINES/CURRENT_DIRECTION.md`。
+
 # 基因药剂体系
 
 状态：DRAFT，V0.5。`ORIGINAL_PROPOSAL`。

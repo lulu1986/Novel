@@ -39,6 +39,7 @@ BOOK_FILES = {
     "R04": "全民公路求生：我的房车无限进化.txt",
     "R05": "末世降临：18楼全员恶人.txt",
     "R06": "移动城市，神级资源批发商.txt",
+    "R07": "末日手艺人：斩诡强化万物.txt",
 }
 
 
@@ -314,7 +315,7 @@ def source_status(root: Path) -> dict[str, tuple[int, int, str]]:
 
 def structural_errors(rows: list[dict], chapters: dict) -> list[str]:
     errors: list[str] = []
-    chapter_owner: dict[str, str] = {}
+    chapter_owner: dict[str, list[str]] = {}
     required = [
         "scene_id",
         "book_id",
@@ -345,10 +346,7 @@ def structural_errors(rows: list[dict], chapters: dict) -> list[str]:
         if key not in chapters:
             errors.append(f"{scene_id} chapter foreign key missing {key[1]}")
         else:
-            owner = chapter_owner.get(row["chapter_id"])
-            if owner and owner != scene_id:
-                errors.append(f"duplicate chapter_id {row['chapter_id']} on {owner} and {scene_id}")
-            chapter_owner[row["chapter_id"]] = scene_id
+            chapter_owner.setdefault(row["chapter_id"], []).append(scene_id)
         if row.get("book_id") and row.get("chapter_id"):
             if not str(row["chapter_id"]).startswith(str(row["book_id"]) + "-"):
                 errors.append(f"{scene_id} book/chapter mismatch")

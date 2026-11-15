@@ -1,0 +1,35 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "番茄：检查当前小说（不上传）",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}\\tools\\fanqie\\上传新章节.ps1",
+        "-Action",
+        "discover"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "番茄：环境检查",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}\\tools\\fanqie\\上传新章节.ps1",
+        "-Action",
+        "doctor"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}

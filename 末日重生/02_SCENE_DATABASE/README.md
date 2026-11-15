@@ -18,4 +18,6 @@
 & "$env:LOCALAPPDATA\Programs\Python\Python311\python.exe" import_research.py
 ```
 
+R07 已列入导入。同一章可以有多条场景。VERIFIED 只来自 `09_WORKFLOW_TESTS/evidence_verdicts.json`，而且必须带原文路径和行号。`verification` 写成 reread 不会自动变成 VERIFIED。
+
 本机 Anaconda 的 `py -3` 可能无法加载 sqlite3。上面这条使用自带 sqlite 的 Python 3.11。项目路径由脚本文件位置决定，不写死盘符。

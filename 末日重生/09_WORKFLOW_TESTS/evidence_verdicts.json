@@ -89,5 +89,124 @@
     "line_start": 21907,
     "line_end": 22071,
     "note": "第21913行没有数量上限仍出现竞争。第21941到21945行三进制。第22031行把通关猜成做完本区剧本。第22059到22067行批准导弹并打开蓝图列表。"
+  },
+  "R04-S038": {
+    "status": "VERIFIED",
+    "source_path": "01_REFERENCES/全民公路求生：我的房车无限进化.txt",
+    "line_start": 124,
+    "line_end": 148,
+    "note": "第124到142行载具面板。第144到148行他确认2%约等于10公里。游戏公告从第150行起，本卡不把它当功能。"
+  },
+  "R04-S039": {
+    "status": "VERIFIED",
+    "source_path": "01_REFERENCES/全民公路求生：我的房车无限进化.txt",
+    "line_start": 516,
+    "line_end": 576,
+    "note": "第516到528行频道。第544到566行满油、暖风和26度。第570到576行一百多个资源箱。无限燃油是反例。"
+  },
+  "R04-S040": {
+    "status": "VERIFIED",
+    "source_path": "01_REFERENCES/全民公路求生：我的房车无限进化.txt",
+    "line_start": 861,
+    "line_end": 979,
+    "note": "第901行爪子嵌入车门。第913到929行不减速、贴护栏。第955到961行击杀和三样掉落。第973行他后来下车。掉落是反例。"
+  },
+  "R04-S041": {
+    "status": "VERIFIED",
+    "source_path": "01_REFERENCES/全民公路求生：我的房车无限进化.txt",
+    "line_start": 2444,
+    "line_end": 2480,
+    "note": "第2448到2462行抵达并明确没看见二阶。第2468到2478行摩托车堵住退路。旧锚点写他驶向已知更强丧尸，和这一屏不符。"
+  },
+  "R01-S049": {
+    "status": "VERIFIED",
+    "source_path": "01_REFERENCES/全球冰封：我打造了末日安全屋.txt",
+    "line_start": 2688,
+    "line_end": 2726,
+    "note": "第2690行空调到不了0度。第2696到2714行照片、嫉妒和暗示。第2720到2726行他拒绝。照片是上一章末发出的，索取发生在第15章。"
+  },
+  "R05-S049": {
+    "status": "VERIFIED",
+    "source_path": "01_REFERENCES/末世降临：18楼全员恶人.txt",
+    "line_start": 167,
+    "line_end": 195,
+    "note": "第167到189行户外店、极地借口和次日到货。第193到195行柴油不零售。后文吸油器不纳入这张卡。"
+  },
+  "R05-S050": {
+    "status": "VERIFIED",
+    "source_path": "01_REFERENCES/末世降临：18楼全员恶人.txt",
+    "line_start": 894,
+    "line_end": 930,
+    "note": "第900到908行买、五倍、义气、踹门。第910行她开门举刀。第922到926行粮食没给。旧证据卡F-A1写她没开门，这一屏予以更正。"
+  },
+  "R05-S051": {
+    "status": "VERIFIED",
+    "source_path": "01_REFERENCES/末世降临：18楼全员恶人.txt",
+    "line_start": 3729,
+    "line_end": 3747,
+    "note": "第3731到3743行先说清公共和个人。第3747行才出发。药还没有进门。"
+  },
+  "R05-S052": {
+    "status": "VERIFIED",
+    "source_path": "01_REFERENCES/末世降临：18楼全员恶人.txt",
+    "line_start": 4137,
+    "line_end": 4169,
+    "note": "第4137到4155行空间变大，约一百五十立方米。第4157到4169行她不知道原因，停留时间没有增加。"
+  },
+  "R07-S001": {
+    "status": "VERIFIED",
+    "source_path": "01_REFERENCES/末日手艺人：斩诡强化万物.txt",
+    "line_start": 37,
+    "line_end": 189,
+    "note": "第37到39行棺材与16小时。第183到189行松手消失、再碰出现。第191到195行他把能力归到手表，本书不采用这块表。"
+  },
+  "R07-S002": {
+    "status": "VERIFIED",
+    "source_path": "01_REFERENCES/末日手艺人：斩诡强化万物.txt",
+    "line_start": 505,
+    "line_end": 527,
+    "note": "第509到513行刀和5小时。第525到527行捏胳膊、按腿，没有反应。场景在第3章，不是第1章。"
+  },
+  "R07-S003": {
+    "status": "VERIFIED",
+    "source_path": "01_REFERENCES/末日手艺人：斩诡强化万物.txt",
+    "line_start": 677,
+    "line_end": 719,
+    "note": "第687到693行一只蚊子减少五分钟，他明白杀诡异能缩短强化。第711到719行体力用尽、刀脱手，没能杀到完成。空着的任务不会被这段原文证明。"
+  },
+  "R07-S004": {
+    "status": "VERIFIED",
+    "source_path": "01_REFERENCES/末日手艺人：斩诡强化万物.txt",
+    "line_start": 786,
+    "line_end": 792,
+    "note": "第786到790行二次强化没有反应。第792行他改强化第三张新符。"
+  },
+  "R07-S005": {
+    "status": "VERIFIED",
+    "source_path": "01_REFERENCES/末日手艺人：斩诡强化万物.txt",
+    "line_start": 4118,
+    "line_end": 4139,
+    "note": "第4118到4122行按桶没有提示，位于第20章末。第4137到4139行规则句在第21章开头。品牌屋顶不纳入功能。"
+  },
+  "R07-S006": {
+    "status": "VERIFIED",
+    "source_path": "01_REFERENCES/末日手艺人：斩诡强化万物.txt",
+    "line_start": 6146,
+    "line_end": 6164,
+    "note": "第6148到6156行他区分强化和修复，提示6小时。第6164行他准备用击杀缩短。品牌和具体诡异不搬。"
+  },
+  "R07-S007": {
+    "status": "VERIFIED",
+    "source_path": "01_REFERENCES/末日手艺人：斩诡强化万物.txt",
+    "line_start": 12017,
+    "line_end": 12043,
+    "note": "第12019到12025行石屋15天，期间不能处理别的东西。第12031到12041行第二天改去挖仓库。"
+  },
+  "R07-S008": {
+    "status": "VERIFIED",
+    "source_path": "01_REFERENCES/末日手艺人：斩诡强化万物.txt",
+    "line_start": 27120,
+    "line_end": 27152,
+    "note": "第27146到27148行同一时间只能强化一件。第27128到27150行因此准备去镇上，而不是留下看表。"
   }
 }

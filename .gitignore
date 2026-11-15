@@ -1,0 +1,10 @@
+# 番茄上传的登录态、会话和章节暂存。不要提交。
+.fanqie/
+**/.fanqie/
+tools/fanqie/logs/
+tools/fanqie/staging/
+**/.auth_*.json
+**/.auth_state.json
+**/.gui_state.json
+fanqie_error.log
+error_*.png

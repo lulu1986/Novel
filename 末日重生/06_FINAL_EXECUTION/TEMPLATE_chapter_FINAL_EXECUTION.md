@@ -2,6 +2,8 @@
 
 **这不是章节。禁止当作某一章的写作指令。正式文件必须换成已通过审计的内容。**
 
+正式 `chapter_` 文件只能由 `00_PROJECT_CONTROL/begin_official_chapter.py` 创建。该脚本先调用 `check_chapter_batch.py`，再调用 `check_official_ledger.py`。批次不是 READY_TO_WRITE，或正式账不通过时，不得把本模板改名成正式章节，也不得用隔离测试的人物、城市或车况填空。
+
 正式文件名：`chapter_XXXX_FINAL_EXECUTION.md`
 
 只写第 X 章正文。从 PART B 开始执行。不输出审计，不写下一章。
@@ -52,7 +54,7 @@ EXPECTED NATURAL RANGE：未指定
 
 ## Output Rules
 
-只输出这一章正文。
+只输出这一章正文。写作前，规划文件里的 `ENV_SENSE` 必须已经由 `check_chapter_batch.py` 检查。正文完成后，对同一章再运行一次该脚本。没有独立审稿结果时不得把环境或常识标成通过。`CONTEXT_MISMATCH` 和 `LOGIC_BLOCK` 不得进入正式正文。
 
 ## Reference 附件
 
