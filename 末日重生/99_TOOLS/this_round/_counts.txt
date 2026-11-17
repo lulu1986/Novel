@@ -1,0 +1,27 @@
+books 7
+chapters 7680
+scenes 283
+chapters_by_book
+('R01', 3196)
+('R02', 1625)
+('R03', 249)
+('R04', 968)
+('R05', 642)
+('R06', 785)
+('R07', 215)
+scenes_by_book
+('R01', 'PRIOR_NOTES', 46)
+('R01', 'VERIFIED', 3)
+('R02', 'PRIOR_NOTES', 45)
+('R02', 'VERIFIED', 2)
+('R03', 'PRIOR_NOTES', 36)
+('R03', 'VERIFIED', 2)
+('R04', 'PRIOR_NOTES', 34)
+('R04', 'VERIFIED', 7)
+('R05', 'PRIOR_NOTES', 45)
+('R05', 'VERIFIED', 6)
+('R06', 'PRIOR_NOTES', 47)
+('R06', 'VERIFIED', 2)
+('R07', 'VERIFIED', 8)
+pack_db c7f4157de9f2d900e5382425afcaf01a7db0149dfa5db38e541933924b366b6d 1789952
+work_db c7f4157de9f2d900e5382425afcaf01a7db0149dfa5db38e541933924b366b6d

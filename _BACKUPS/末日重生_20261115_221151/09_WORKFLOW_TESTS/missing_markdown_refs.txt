@@ -1,0 +1,3 @@
+引用扫描的 20 条是同一行连续反引号被切开，不是缺失文件。
+04_OUTLINES/CURRENT_DIRECTION.md、reference_db/ORIGINAL_POWER_OPTIONS.md、reference_db/build_chapter_map.py、00_PROJECT_CONTROL/MIGRATION_MATRIX.md 都在。
+迁移审计点名的足球目录文件不在本项目，本来就不应复制过来。

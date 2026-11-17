@@ -1,0 +1,5 @@
+﻿scene_id,verification_status,location,scene_type,goal,effective_turns,tags
+DEMO-FUEL-TALK,DEMO,加油站便利店门口,路线,用食物换足够开到下一节点的油,8,disaster:断电 ; interaction:交易|拒绝|谈判 ; location:加油站 ; mechanism:两难|目标受阻|资源稀缺 ; narrative_function:逃生
+DEMO-HOSP-LOOT,DEMO,医院药房,物资与日常,在备用电源耗尽前拿走指定药品,7,disaster:断电 ; interaction:拒绝 ; location:医院 ; mechanism:倒计时|资源稀缺 ; narrative_function:获得资源
+DEMO-HOSP-RESCUE,DEMO,医院病房,威胁,把受伤的人从病房带到楼梯口,8,disaster:丧尸 ; interaction:不服从|求救 ; location:医院 ; mechanism:两难|倒计时|危机升级 ; narrative_function:首次危机
+DEMO-MART-LOOT,DEMO,超市货架通道,物资与日常,在别人也进店之前搬走水,7,disaster:断电 ; interaction:威胁|谈判 ; location:超市 ; mechanism:信息差|资源稀缺 ; narrative_function:获得资源

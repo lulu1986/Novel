@@ -1,0 +1,36 @@
+{
+  "id": "CHAIN-R04-001",
+  "record_type": "chain",
+  "book_id": "R04",
+  "chapter_spans": [
+    "R04-C0009",
+    "R04-C0042"
+  ],
+  "source_file_hash": "待校验",
+  "evidence_status": "INCOMPLETE_CHAIN",
+  "verified_at": null,
+  "reader": null,
+  "causal_chain": {
+    "trigger": "",
+    "goal": "",
+    "obstacle": "",
+    "action": "",
+    "turn": "",
+    "cost": "",
+    "reward": "",
+    "consequence": ""
+  },
+  "dramatic_function": "",
+  "payoff_type": "",
+  "pacing": {
+    "setup_chapters": [],
+    "payoff_chapters": []
+  },
+  "character_roles": [],
+  "world_dependencies": [],
+  "hard_limits": [],
+  "do_not_copy": [],
+  "related_ids": [],
+  "adaptation_ideas": [],
+  "notes": "示例空模板；不是已验证的具体事件链"
+}

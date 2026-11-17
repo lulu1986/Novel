@@ -1,0 +1,10 @@
+MASTER
+('index', 'idx_scenes_book')
+('index', 'idx_scenes_demo')
+('index', 'idx_scenes_status')
+('index', 'sqlite_autoindex_books_1')
+('index', 'sqlite_autoindex_chapters_1')
+('index', 'sqlite_autoindex_scenes_1')
+('table', 'books')
+('table', 'chapters')
+('table', 'scenes')

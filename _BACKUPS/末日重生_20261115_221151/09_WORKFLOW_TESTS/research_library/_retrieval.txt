@@ -1,0 +1,24 @@
+HIT	车况差	expect=R04-S038	got=R04-S038
+HIT	取暖对照	expect=R04-S039	got=R04-S039
+HIT	车战挂门	expect=R04-S040	got=R04-S040
+HIT	没看见二阶	expect=R04-S041	got=R04-S041
+HIT	舒适索取	expect=R01-S049	got=R01-S049
+HIT	灾前采购	expect=R05-S049	got=R05-S049
+HIT	讨要升级	expect=R05-S050	got=R05-S050
+HIT	出发前分药	expect=R05-S051	got=R05-S051
+HIT	空间白给	expect=R05-S052	got=R05-S052
+HIT	接触提示	expect=R07-S001	got=R07-S001
+HIT	活物无提示	expect=R07-S002	got=R07-S002
+HIT	击杀缩短	expect=R07-S003	got=R07-S003
+HIT	一次封顶	expect=R07-S004	got=R07-S004
+HIT	不能许愿	expect=R07-S005	got=R07-S005
+HIT	修复另计	expect=R07-S006	got=R07-S006
+HIT	长任务占位	expect=R07-S007	got=R07-S007
+HIT	单槽离开	expect=R07-S008	got=R07-S008
+HIT	空间折叠旧卡	expect=R04-S013	got=R04-S013
+HIT	冰封开篇仍在	expect=R01-S001	got=R01-S001
+HIT	冰河降临应为空	expect=EMPTY	got=-
+new cards not verified: 0
+status PRIOR_NOTES=253, VERIFIED=30
+books R01:3/49, R02:2/47, R03:2/38, R04:7/41, R05:6/51, R06:2/49, R07:8/8
+fk 0 failed 0
