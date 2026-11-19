@@ -2,7 +2,7 @@
 
 **这不是章节。禁止当作某一章的写作指令。正式文件必须换成已通过审计的内容。**
 
-正式 `chapter_` 文件只能由 `00_PROJECT_CONTROL/begin_official_chapter.py` 创建。该脚本先调用 `check_chapter_batch.py`，再调用 `check_official_ledger.py`。批次不是 READY_TO_WRITE，或正式账不通过时，不得把本模板改名成正式章节，也不得用隔离测试的人物、城市或车况填空。
+旧入口 `begin_official_chapter.py` 已停用，运行即退出。不要把本模板改名成正式章节。正文只在剧情标成 APPROVED 之后写入 `07_MANUSCRIPT/`。
 
 正式文件名：`chapter_XXXX_FINAL_EXECUTION.md`
 

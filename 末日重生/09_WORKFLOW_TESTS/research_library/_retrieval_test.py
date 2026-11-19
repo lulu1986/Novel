@@ -4,7 +4,7 @@ import sqlite3
 from pathlib import Path
 
 root = Path(__file__).resolve().parents[2]
-db = root / "02_SCENE_DATABASE" / "data" / "research_scenes.sqlite"
+db = root / "02_REFERENCE_LIBRARY" / "research_scenes.sqlite"
 out = root / "09_WORKFLOW_TESTS" / "research_library" / "_retrieval.txt"
 conn = sqlite3.connect(db)
 conn.row_factory = sqlite3.Row

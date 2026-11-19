@@ -1,3 +1,5 @@
+import sys
+raise SystemExit('RETIRED 2026-11-17: not a writing entry. Use 00_CONTROL/ACTIVE_MANIFEST.md')
 # -*- coding: utf-8 -*-
 """Block official Final Execution while the four opening facts are unset.
 

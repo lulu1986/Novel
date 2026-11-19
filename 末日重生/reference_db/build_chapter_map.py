@@ -1,3 +1,5 @@
+import sys
+raise SystemExit('RETIRED 2026-11-17: not a writing entry. Use 00_CONTROL/ACTIVE_MANIFEST.md')
 """Mechanical chapter index for the six local reference novels.
 
 Writes BOOK_REGISTRY.md and CHAPTER_MAP.csv. Does not summarize plots.

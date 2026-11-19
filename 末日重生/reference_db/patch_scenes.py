@@ -1,3 +1,5 @@
+import sys
+raise SystemExit('RETIRED 2026-11-17: not a writing entry. Use 00_CONTROL/ACTIVE_MANIFEST.md')
 """Patch scene cards with chapters opened in this pass."""
 
 import json

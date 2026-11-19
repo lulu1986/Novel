@@ -1,3 +1,5 @@
+import sys
+raise SystemExit('RETIRED 2026-11-17: not a writing entry. Use 00_CONTROL/ACTIVE_MANIFEST.md')
 """Write scene cards and reading-chain notes from verified notes.
 
 verification:

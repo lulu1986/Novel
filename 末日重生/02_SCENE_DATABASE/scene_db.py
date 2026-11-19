@@ -2,7 +2,7 @@
 
 Tag overlap returns candidates only. It is not a Scene Match.
 Records here use verification_status DEMO and must not enter a real chapter.
-Research cards live in data/research_scenes.sqlite, built by import_research.py.
+Research cards live in 02_REFERENCE_LIBRARY/research_scenes.sqlite.
 This file never reads or writes that database.
 """
 

@@ -1,0 +1,16 @@
+---
+description: 原著必须读到，黄金和时间要核账，WARNING按四级补证。不替代剧情设计。
+alwaysApply: true
+---
+
+# 参考、账目与 WARNING
+
+检索、校验或执行已批准剧情时，先读 `00_CONTROL/ACTIVE_MANIFEST.md` 和作者锁的「当前有效」，再按指定书名和章节重开原文。研究库只查 `02_REFERENCE_LIBRARY/research_scenes.sqlite`。没读过的章节不标已验证。关键词命中不是完整事件链。
+
+每条引用要能回答：哪本书、哪几章、从起因到结果发生了什么、用了哪一条机制。不复制人名、连续场景、对白和原文句子。七本都没有的衔接标原创桥接。只有一个可靠来源时如实写。某一本书的人物和剧情不写入 `02_REFERENCE_LIBRARY/` 的通用条目。
+
+黄金和药剂数量来自已经读到的探索、交易或夺取。不按倒计时或人数反推。没有击杀掉落。未到账的钱不是余额。正式余额与候选分开，见 `05_LEDGER/RESOURCE_LEDGER.md`。新规则未批准前不写入作者锁，不写正文。
+
+正文只在批准后写入 `07_MANUSCRIPT/`。下笔前核对已批准大纲、该章写作卡和前后连续性。
+
+作者粘贴 WARNING 时，按 `00_CONTROL/WARNING_FIX_PROTOCOL.md` 补证，不重写全书。结果只标 RESOLVED、PARTIAL、NOT_FOUND、DESIGN_DECISION_REQUIRED。一段相似情节不算 RESOLVED。已经 RESOLVED 的不重复研究。找不到就标 NOT_FOUND 并停止。

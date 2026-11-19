@@ -1,0 +1,27 @@
+---
+description: ChatGPT设计，Cursor执行。作者锁优先。候选不得写入正式文件。
+alwaysApply: true
+---
+
+# 执行
+
+作者决定创作方向。ChatGPT 设计剧情、审核并写正文。Cursor 检索、改已批准的文件、核账。完整格式在 `00_CONTROL/CURSOR_EXECUTION_PROTOCOL.md`。
+
+没有作者明确要求时，不新写 100 章，不改已给出的事件结果，不加黄金、能力、物资、药剂或重要人物，不改作者锁。违反硬性设定时，指出文件、规则和冲突，给出计算或已读事实，不另写替代剧情。
+
+同一任务按状态分开：
+
+- `APPROVED`：可改正式总纲、写作卡、正式账和索引。
+- `CANDIDATE`：只存候选。不进作者锁、正式余额、有效写作卡。
+- `REFERENCE_REQUEST`：只检索，不设计情节。
+- `VALIDATION_REQUEST`：只报告账、日期、规则和引用，不改剧情。
+
+现行事实只以 `00_CONTROL/AUTHOR_LOCKS.md` 的「当前有效」为准。归档里的 18 万、60 克、200 克和 17,000 元不能写进现行剧情。入口只使用 `00_CONTROL/ACTIVE_MANIFEST.md`。未批准总纲不是已批准。候选不能自行改标成 APPROVED。
+
+日常只读入口、作者锁的当前有效节、该章写作卡、相关正式账、对应原著和已有正文。不自动打开全部历史交接和旧卡。文件体系不再主动重组，除非写作被技术故障挡住。
+
+CH001–CH003 已有批准卡。CH004–CH010 仍是旧版。没有新的逐章批准时，不重写后面的卡。CH011–CH100 的重复模板已撤下，见 `04_STORY_OUTLINE/WRITING_CARDS/STATUS.md`。
+
+交接只写 `08_QA/CHATGPT_HANDOFF.md`。覆盖前复制到 `08_QA/history/`。普通交接只写本轮任务、改过的文件、冲突、新证据、账目和未决问题。写作指令按 `CHAPTER_COMMAND.md` 写完整写作包，不缩成路径。
+
+作者说「生成接下来N章的写作指令」或指定章范围时，只按 `00_CONTROL/CHAPTER_COMMAND.md`。先判断该章是已验收、未验收、已批准未写、候选还是停用。Cursor 只提供原著证据和已批准事件，不决定怎样模仿。没有 APPROVED 剧情就只报告缺口，不补事件，不把候选升成批准，不运行已停用的 `begin_official_chapter.py`。

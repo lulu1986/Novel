@@ -12,6 +12,7 @@ import json
 import os
 import re
 import sqlite3
+import sys
 from pathlib import Path
 
 LINE_RE = re.compile(r"L(\d+)(?:\s*[–\-]\s*L?(\d+))?")
@@ -471,10 +472,15 @@ def write_sample(root: Path, rows: list[dict], chapters: dict, out_path: Path) -
 
 
 def main() -> None:
+    if "--rebuild" not in sys.argv:
+        raise SystemExit(
+            "停用：不加 --rebuild 不会覆盖研究库。"
+            "权威文件是 02_REFERENCE_LIBRARY/research_scenes.sqlite"
+        )
     root = project_root()
     jsonl_path = root / "reference_db" / "SCENE_DATABASE.jsonl"
     map_path = root / "reference_db" / "CHAPTER_MAP.csv"
-    db_path = root / "02_SCENE_DATABASE" / "data" / "research_scenes.sqlite"
+    db_path = root / "02_REFERENCE_LIBRARY" / "research_scenes.sqlite"
     demo_path = root / "02_SCENE_DATABASE" / "data" / "scenes.sqlite"
     verdict_path = root / "09_WORKFLOW_TESTS" / "evidence_verdicts.json"
     report_path = root / "09_WORKFLOW_TESTS" / "RESEARCH_DB_REPORT.md"
@@ -506,7 +512,7 @@ def main() -> None:
         "",
         f"- jsonl 行：{len(rows)}",
         f"- 章节行：{len(chapters)}",
-        f"- 数据库：`02_SCENE_DATABASE/data/research_scenes.sqlite`",
+        f"- 数据库：`02_REFERENCE_LIBRARY/research_scenes.sqlite`",
         f"- 演示库未写入：`02_SCENE_DATABASE/data/scenes.sqlite`",
         "",
         "## 原文访问",
