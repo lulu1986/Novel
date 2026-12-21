@@ -6312,6 +6312,26 @@
       "modified": "2026-11-17T06:48:29.392Z",
       "backup_status": "NOT_CHECKED",
       "review_route": "作品历史文本：内容审核后同步，非现行依据"
+    },
+    {
+      "id": "1nfwXB_-M8egG2JWBCHKdKl84s5xuWU9sTgy0fHpM2BY",
+      "parent": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+      "path": "【归档恢复基线·禁止作为现行】执行与审核清单_精简前原生快照",
+      "kind": "file",
+      "mime": "application/vnd.google-apps.document",
+      "bytes": null,
+      "url": "https://docs.google.com/document/d/1nfwXB_-M8egG2JWBCHKdKl84s5xuWU9sTgy0fHpM2BY/edit?usp=drivesdk",
+      "modified": "2026-12-21T18:54:02.073Z",
+      "backup_status": "NATIVE_RECOVERY_COPY_VERIFIED",
+      "review_route": "隔离原生恢复快照，非独立现行源件",
+      "backup_reference": {
+        "source_id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
+        "source_commit": "b10ac62c23ea07e954f291b240f0c0576a8a31a7",
+        "source_blob": "187a474667f29cec3bb4846154785484c8a98b27",
+        "paragraphs": 1195,
+        "characters": 266917,
+        "verification": "原生复制后段落文字、段落样式类型及列表标识逐段相同；原清单零批注；未验证全量视觉、嵌入链接或原修订链恢复。"
+      }
     }
   ],
   "subfolder_recursion": "COMPLETE",
@@ -6324,14 +6344,15 @@
     "note": "匹配原始Drive ID，避免重复迁移。登记中的旧验收不是本轮逐份回读。"
   },
   "classification": {
-    "basis": "原始ID与既有登记交叉匹配；其余按文件名和MIME初筛。分类不等于内容审核、哈希去重或迁移完成。",
+    "basis": "原始ID与既有登记交叉匹配；其余按文件名和MIME初筛。分类不等于内容审核、哈希去重或迁移完成。 新增隔离原生恢复快照1份，非原453份历史源件之一，不计入原385份待审。",
     "counts": {
       "作品历史文本：内容审核后同步，非现行依据": 340,
       "历史原件已同步Git；不可作为现行依据": 5,
       "二进制或表格：先哈希、结构和内容审查": 26,
       "既有正文版本链": 50,
       "工具代码：先安全与路径审查，禁止执行旧脚本": 19,
-      "既有Git登记，待按需复核": 13
+      "既有Git登记，待按需复核": 13,
+      "隔离原生恢复快照，非独立现行源件": 1
     }
   }
 }
