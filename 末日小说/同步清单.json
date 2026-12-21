@@ -4,12 +4,12 @@
     {
       "id": "1SuWVtzsjO9lRRJBcEK9CIKOP4XZgkoTKGvf3TjN_-yk",
       "path": "末日小说/末日小说创作与维护总规程.md",
-      "revision": "AIABs59PNc2RKqfGE7tilNr1_HMc-pi9vvXYhr9RU3V8XRlOE50_c9WQF1Zkp2IYt1hVq0yivrWc6eKIkFKEkTa-UcFak_8PN6NwXrOXbyw",
+      "revision": "AIABs58Kjw7myrc6rdLPXD7h74BdjlqGAgRffXo0OCixeYPhsTm6dk4F_NVnb_mD2dgWDkngBLL5C5tF9QgM-XIqN5pShOlswNAmnMB7Klo",
       "paragraphs": 28,
-      "characters": 5357,
-      "representation": "现行段落全文；已同步历史资产分类和通用规则去重断点",
-      "modified_time": "2026-12-21T17:13:22.342Z",
-      "verified_commit": "2b3e80ba7bbf867ad34f450060ca27a501296b00"
+      "characters": 6079,
+      "representation": "现行段落全文；审核清单精简和Office快照恢复验证断点",
+      "modified_time": "2026-12-21T18:34:41.719Z",
+      "verified_commit": "5587761fc7d601b0ef819418319804d0efab7116"
     },
     {
       "id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
@@ -495,10 +495,26 @@
     {
       "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
       "path": "末日小说/第一本－末世：我的房车无限强化/审核与当前任务/执行与审核清单.md",
-      "revision": "AIABs5_gsCRNzfGQ5iFoNN0LS0b1r9AOOJ6D1XbB5XMfw8f65c5-csm0aRsYERwT6HKK7qb8biSTeNqH-fNDOOdtcQrhWyERYME24Mkcsoc",
-      "paragraphs": 1195,
-      "characters": 266917,
-      "representation": "Google Docs段落文本；非原生格式快照"
+      "revision": "AIABs5-K_2AG0QTOnBXZKKccfa6alwOgOpS7BVDtW_uMSQ0Mhgaj9-Jkstqm2RQJ68MXqwsagfnvbs-crereYdtgTEuTV5PXM--FSRdXeFI",
+      "paragraphs": 1181,
+      "characters": 247848,
+      "representation": "现行段落全文；已结案专项15回执归档，原其他1180段逐段一致",
+      "modified_time": "2026-12-21T13:57:52.652Z",
+      "verified_commit": "08f36ac501a94bf92aa85f3b1f0b1f3985e43813",
+      "history_recovery": {
+        "old_commit": "b10ac62c23ea07e954f291b240f0c0576a8a31a7",
+        "old_blob": "187a474667f29cec3bb4846154785484c8a98b27",
+        "source_paragraph_range": [
+          62,
+          76
+        ],
+        "current_index_paragraph": 62,
+        "old_paragraphs": 1195,
+        "old_characters": 266917,
+        "reconstruction_exact": true,
+        "native_copy_id": "1nfwXB_-M8egG2JWBCHKdKl84s5xuWU9sTgy0fHpM2BY",
+        "native_copy_paragraph_style_match": true
+      }
     },
     {
       "id": "1WXDCxuY_SEiT7u78hx9Mx1n6qByHsxKzdUKtyJrOylw",
@@ -919,8 +935,20 @@
       "other_existing_registry": 13,
       "new_exact_backups": 5,
       "remaining": 385,
-      "receipt_commit": "676a41e21870540083ccb52dee2d0e668145839e"
+      "receipt_commit": "ef54b3cd17806cc786bea41e14fe79a1697f94ab",
+      "native_recovery_copies": 1,
+      "total_including_native_recovery": 454
     },
     "note": "分类和源ID匹配不等于本轮逐份内容核验；未删除Drive原件。"
+  },
+  "office_recovery": {
+    "receipt_commit": "e840e22d6bf979eaab4093dc1f6a32690524239a",
+    "status": "PASS_WITH_LIMIT",
+    "files": 3,
+    "zip_crc_pass": 80,
+    "worksheets": 18,
+    "hidden": 7,
+    "formula_cells": 697,
+    "limitations": "实际解码/解包/CRC及核心XML验证，未Office重算、视觉核验或原生导入、历史及权限恢复。"
   }
 }
