@@ -605,7 +605,15 @@
       "bytes": 109833,
       "url": "https://drive.google.com/file/d/1QpecnGRZz0C6y-IZHP3xe5WA2VhsPogY/view?usp=drivesdk",
       "modified": "2026-12-19T10:23:36.001Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/审核回执.txt",
+        "commit": "0b70977a730bdd3c32c762d8cb18f4763c90f448",
+        "source_bytes": 109833,
+        "saved_bytes": 109833,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "15e7ooYOxYEybWasmp4mTzJ5Co3cuza86",
@@ -616,7 +624,15 @@
       "bytes": 979411,
       "url": "https://drive.google.com/file/d/15e7ooYOxYEybWasmp4mTzJ5Co3cuza86/view?usp=drivesdk",
       "modified": "2026-12-19T10:23:02.013Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "62330a7d3e898de07a5cb4fc9fcf00171c547baa",
+        "source_bytes": 979411,
+        "saved_bytes": 979411,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1kE4PhztgHXgWVtZeTKDPETYfl1y8n2iL",
@@ -627,7 +643,15 @@
       "bytes": 979167,
       "url": "https://drive.google.com/file/d/1kE4PhztgHXgWVtZeTKDPETYfl1y8n2iL/view?usp=drivesdk",
       "modified": "2026-12-19T10:22:48.854Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/候选正文.txt",
+        "commit": "981e5f38318a14a138a1a4919bc8edad25dfd98e",
+        "source_bytes": 979167,
+        "saved_bytes": 979167,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1NM3-EzpPHD56jBwcfasbhalk6Uu6hSfC",
@@ -638,7 +662,15 @@
       "bytes": 109689,
       "url": "https://drive.google.com/file/d/1NM3-EzpPHD56jBwcfasbhalk6Uu6hSfC/view?usp=drivesdk",
       "modified": "2026-12-19T10:04:38.577Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/审核回执.txt",
+        "commit": "567f029c3cb7296ca448226599e0e53bceac652d",
+        "source_bytes": 109689,
+        "saved_bytes": 109689,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1WvC3AxXnQoIz57mEqmHSd0fGjKYjCMU5",
@@ -649,7 +681,15 @@
       "bytes": 979373,
       "url": "https://drive.google.com/file/d/1WvC3AxXnQoIz57mEqmHSd0fGjKYjCMU5/view?usp=drivesdk",
       "modified": "2026-12-19T10:03:05.067Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "bdf2fe6783f9e466e7228043dc417b719ae775c2",
+        "source_bytes": 979373,
+        "saved_bytes": 979373,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1nhICqem6BOn9JNRt0N74GyuEcTEvgAEO",
@@ -660,7 +700,15 @@
       "bytes": 108004,
       "url": "https://drive.google.com/file/d/1nhICqem6BOn9JNRt0N74GyuEcTEvgAEO/view?usp=drivesdk",
       "modified": "2026-12-19T09:50:43.752Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/审核回执.txt",
+        "commit": "bdf2fe6783f9e466e7228043dc417b719ae775c2",
+        "source_bytes": 108004,
+        "saved_bytes": 108004,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1kq3vDRizMQ6pC3F__GDhKpn1Qmg1_-t6",
@@ -671,7 +719,15 @@
       "bytes": 979530,
       "url": "https://drive.google.com/file/d/1kq3vDRizMQ6pC3F__GDhKpn1Qmg1_-t6/view?usp=drivesdk",
       "modified": "2026-12-19T09:49:17.123Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "ff3af13ed4e116c4bb102496fd96a9477268c443",
+        "source_bytes": 979530,
+        "saved_bytes": 979530,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1o8_Yw7Zz5XlBJUnj7-WrF3c0c7PhEYhS",
@@ -682,7 +738,15 @@
       "bytes": 108063,
       "url": "https://drive.google.com/file/d/1o8_Yw7Zz5XlBJUnj7-WrF3c0c7PhEYhS/view?usp=drivesdk",
       "modified": "2026-12-19T09:30:56.492Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/审核回执.txt",
+        "commit": "ff3af13ed4e116c4bb102496fd96a9477268c443",
+        "source_bytes": 108063,
+        "saved_bytes": 108063,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1NURVo0m0EvQXSDJOQzmUwzvde9MH9lAb",
@@ -693,7 +757,15 @@
       "bytes": 984689,
       "url": "https://drive.google.com/file/d/1NURVo0m0EvQXSDJOQzmUwzvde9MH9lAb/view?usp=drivesdk",
       "modified": "2026-12-19T09:29:00.260Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "b57c8abf98b595ee33fe58d0dde28e726569e1d4",
+        "source_bytes": 984689,
+        "saved_bytes": 984689,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1bNvT1p_FH5oiauJkVkVjkY95kgY9iDb-",
@@ -704,7 +776,15 @@
       "bytes": 109108,
       "url": "https://drive.google.com/file/d/1bNvT1p_FH5oiauJkVkVjkY95kgY9iDb-/view?usp=drivesdk",
       "modified": "2026-12-19T09:18:17.939Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/审核回执.txt",
+        "commit": "b57c8abf98b595ee33fe58d0dde28e726569e1d4",
+        "source_bytes": 109108,
+        "saved_bytes": 109108,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1PF6f3TXp_jSn9DPZZ6EyAX1JoijZfCeg",
@@ -715,7 +795,15 @@
       "bytes": 984372,
       "url": "https://drive.google.com/file/d/1PF6f3TXp_jSn9DPZZ6EyAX1JoijZfCeg/view?usp=drivesdk",
       "modified": "2026-12-19T09:17:02.463Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "4a72a459eda9166efa11d5641fec5aeb4a40e2af",
+        "source_bytes": 984372,
+        "saved_bytes": 984372,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "10rlauxKmD5GZOrCsHOG0GhRVKSujQvaW",
@@ -726,7 +814,15 @@
       "bytes": 977833,
       "url": "https://drive.google.com/file/d/10rlauxKmD5GZOrCsHOG0GhRVKSujQvaW/view?usp=drivesdk",
       "modified": "2026-12-19T09:05:03.981Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "33a6d7a130d5d3153d009b10f5c757cc36c601fb",
+        "source_bytes": 977833,
+        "saved_bytes": 977833,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "13hotQFjsgWay9E8fAgTyFqJeHBV8efDh",
@@ -737,7 +833,15 @@
       "bytes": 106385,
       "url": "https://drive.google.com/file/d/13hotQFjsgWay9E8fAgTyFqJeHBV8efDh/view?usp=drivesdk",
       "modified": "2026-12-19T08:54:06.827Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/审核回执.txt",
+        "commit": "33a6d7a130d5d3153d009b10f5c757cc36c601fb",
+        "source_bytes": 106385,
+        "saved_bytes": 106385,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1qwtX730d05ZCIrYwRTxyoAa0JBcZcKoA",
@@ -748,7 +852,15 @@
       "bytes": 977482,
       "url": "https://drive.google.com/file/d/1qwtX730d05ZCIrYwRTxyoAa0JBcZcKoA/view?usp=drivesdk",
       "modified": "2026-12-19T08:53:08.697Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "df25bc0ebe0b915a872eef299d00aa455ebb4436",
+        "source_bytes": 977482,
+        "saved_bytes": 977482,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "19Dl66UShVbHtLza2eRs5E3vl1FEe1I2I",
@@ -759,7 +871,15 @@
       "bytes": 104120,
       "url": "https://drive.google.com/file/d/19Dl66UShVbHtLza2eRs5E3vl1FEe1I2I/view?usp=drivesdk",
       "modified": "2026-12-19T07:51:57.830Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/审核回执.txt",
+        "commit": "df25bc0ebe0b915a872eef299d00aa455ebb4436",
+        "source_bytes": 104120,
+        "saved_bytes": 104120,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1WocDgeeKCk8_1hDOWGgZkxSK-2PEfUfe",
@@ -770,7 +890,15 @@
       "bytes": 976327,
       "url": "https://drive.google.com/file/d/1WocDgeeKCk8_1hDOWGgZkxSK-2PEfUfe/view?usp=drivesdk",
       "modified": "2026-12-19T07:50:38.915Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "98e506094d5af58b169e228222ee106dd0b8704b",
+        "source_bytes": 976327,
+        "saved_bytes": 976327,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1SsjIcSGs19JW6FwAdFuFcMKfUZzUOikC",
@@ -781,7 +909,15 @@
       "bytes": 102090,
       "url": "https://drive.google.com/file/d/1SsjIcSGs19JW6FwAdFuFcMKfUZzUOikC/view?usp=drivesdk",
       "modified": "2026-12-18T22:28:02.752Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/审核回执.txt",
+        "commit": "98e506094d5af58b169e228222ee106dd0b8704b",
+        "source_bytes": 102090,
+        "saved_bytes": 102090,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1s-eL0l6AqMkylF9wOA2t9Z7ythRwwlKU",
@@ -792,7 +928,15 @@
       "bytes": 975091,
       "url": "https://drive.google.com/file/d/1s-eL0l6AqMkylF9wOA2t9Z7ythRwwlKU/view?usp=drivesdk",
       "modified": "2026-12-18T22:26:53.249Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "fdeed498289d0f401fc0dc776b3f2020fe6dd762",
+        "source_bytes": 975091,
+        "saved_bytes": 975091,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "16RcyvzcUpmSsGU8gcd1k0cLTdt1Lbb7K",
@@ -803,7 +947,15 @@
       "bytes": 100259,
       "url": "https://drive.google.com/file/d/16RcyvzcUpmSsGU8gcd1k0cLTdt1Lbb7K/view?usp=drivesdk",
       "modified": "2026-12-18T22:19:06.390Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/审核回执.txt",
+        "commit": "fdeed498289d0f401fc0dc776b3f2020fe6dd762",
+        "source_bytes": 100259,
+        "saved_bytes": 100259,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1Mz_Y99lMEGlg8XGYuNdHkH0BkeywYGMR",
@@ -814,7 +966,15 @@
       "bytes": 974991,
       "url": "https://drive.google.com/file/d/1Mz_Y99lMEGlg8XGYuNdHkH0BkeywYGMR/view?usp=drivesdk",
       "modified": "2026-12-18T22:18:11.907Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "c7c32d62f172eb22a7b09163312838210dee9646",
+        "source_bytes": 974991,
+        "saved_bytes": 974991,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1WDI23kDE5DF-bMyMCtILpxnvHfOo9yld",
@@ -825,7 +985,15 @@
       "bytes": 99601,
       "url": "https://drive.google.com/file/d/1WDI23kDE5DF-bMyMCtILpxnvHfOo9yld/view?usp=drivesdk",
       "modified": "2026-12-18T21:39:22.654Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/审核回执.txt",
+        "commit": "c7c32d62f172eb22a7b09163312838210dee9646",
+        "source_bytes": 99601,
+        "saved_bytes": 99601,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1UlPUd8VkZ8fE2DejHSMxfQpL_WAkmcZJ",
@@ -836,7 +1004,15 @@
       "bytes": 972917,
       "url": "https://drive.google.com/file/d/1UlPUd8VkZ8fE2DejHSMxfQpL_WAkmcZJ/view?usp=drivesdk",
       "modified": "2026-12-18T21:35:41.222Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "ca5baaa0cd6e3604d7e45f56cde704632ac21d0a",
+        "source_bytes": 972917,
+        "saved_bytes": 972917,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1exFJHZvfyDkd5wUo5FJc3YncP1F4Vs5O",
@@ -847,7 +1023,15 @@
       "bytes": 97607,
       "url": "https://drive.google.com/file/d/1exFJHZvfyDkd5wUo5FJc3YncP1F4Vs5O/view?usp=drivesdk",
       "modified": "2026-12-18T21:29:01.580Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/审核回执.txt",
+        "commit": "ca5baaa0cd6e3604d7e45f56cde704632ac21d0a",
+        "source_bytes": 97607,
+        "saved_bytes": 97607,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1hLQe-2is4RUrMjSO0V8JMMkuZHJzg_-h",
@@ -858,7 +1042,15 @@
       "bytes": 971406,
       "url": "https://drive.google.com/file/d/1hLQe-2is4RUrMjSO0V8JMMkuZHJzg_-h/view?usp=drivesdk",
       "modified": "2026-12-18T21:27:37.892Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "74b1e4d40601a7ff88be520a7b1f0aec4f41693d",
+        "source_bytes": 971406,
+        "saved_bytes": 971406,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1IRhxHcECxGpYmrVhEvNr1F2cuuxuGB0P",
@@ -869,7 +1061,15 @@
       "bytes": 97562,
       "url": "https://drive.google.com/file/d/1IRhxHcECxGpYmrVhEvNr1F2cuuxuGB0P/view?usp=drivesdk",
       "modified": "2026-12-18T21:15:15.524Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/审核回执.txt",
+        "commit": "74b1e4d40601a7ff88be520a7b1f0aec4f41693d",
+        "source_bytes": 97562,
+        "saved_bytes": 97562,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1mfHiEgmphmH1-5kbzZXofzjEvNgFT4rR",
@@ -880,7 +1080,15 @@
       "bytes": 970409,
       "url": "https://drive.google.com/file/d/1mfHiEgmphmH1-5kbzZXofzjEvNgFT4rR/view?usp=drivesdk",
       "modified": "2026-12-18T21:14:00.553Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "c55e79dbc0ca7bf044cb9ce0e42786b41a94df89",
+        "source_bytes": 970409,
+        "saved_bytes": 970409,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1JIZYqa1f3ECva000qhM7XcG_YBT9z8As",
@@ -891,7 +1099,15 @@
       "bytes": 95810,
       "url": "https://drive.google.com/file/d/1JIZYqa1f3ECva000qhM7XcG_YBT9z8As/view?usp=drivesdk",
       "modified": "2026-12-18T20:51:56.742Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/审核回执.txt",
+        "commit": "c55e79dbc0ca7bf044cb9ce0e42786b41a94df89",
+        "source_bytes": 95810,
+        "saved_bytes": 95810,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1v2Fj_WjkeCLw2tf9qCvvBbNpHqLHK0Db",
@@ -902,7 +1118,15 @@
       "bytes": 968274,
       "url": "https://drive.google.com/file/d/1v2Fj_WjkeCLw2tf9qCvvBbNpHqLHK0Db/view?usp=drivesdk",
       "modified": "2026-12-18T20:49:44.042Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "c763f55a5da5a2cd01c88f0b0edd9eaceedddd06",
+        "source_bytes": 968274,
+        "saved_bytes": 968274,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1aFaaxwtQX0v4XjPmaQLBcnFS4FvYt98F",
@@ -913,7 +1137,15 @@
       "bytes": 94355,
       "url": "https://drive.google.com/file/d/1aFaaxwtQX0v4XjPmaQLBcnFS4FvYt98F/view?usp=drivesdk",
       "modified": "2026-12-18T20:42:51.877Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/审核回执.txt",
+        "commit": "c763f55a5da5a2cd01c88f0b0edd9eaceedddd06",
+        "source_bytes": 94355,
+        "saved_bytes": 94355,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1YgDsZFaA9p3Aha970qrSvo33L0uKG7Gy",
@@ -924,7 +1156,15 @@
       "bytes": 966281,
       "url": "https://drive.google.com/file/d/1YgDsZFaA9p3Aha970qrSvo33L0uKG7Gy/view?usp=drivesdk",
       "modified": "2026-12-18T20:41:13.265Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "d70bd3ecb1808e4b684c05e42f88af54f648b0d9",
+        "source_bytes": 966281,
+        "saved_bytes": 966281,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1HoZZGlgG1WafrhYF4wx8p9x_BfMPFz8M",
@@ -935,7 +1175,15 @@
       "bytes": 92964,
       "url": "https://drive.google.com/file/d/1HoZZGlgG1WafrhYF4wx8p9x_BfMPFz8M/view?usp=drivesdk",
       "modified": "2026-12-18T20:34:32.197Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/审核回执.txt",
+        "commit": "d70bd3ecb1808e4b684c05e42f88af54f648b0d9",
+        "source_bytes": 92964,
+        "saved_bytes": 92964,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1GwIHNqQRmN8a-zP6qxUhqW9_AjBJbTLA",
@@ -946,7 +1194,15 @@
       "bytes": 964868,
       "url": "https://drive.google.com/file/d/1GwIHNqQRmN8a-zP6qxUhqW9_AjBJbTLA/view?usp=drivesdk",
       "modified": "2026-12-18T20:33:09.190Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "5d41252e2a9a0e150f883f44406c3db6fccdf2ea",
+        "source_bytes": 964868,
+        "saved_bytes": 964868,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1NgzYhDoe5HiM9auKYtk4DoIeNdaTm7mmuRCR3FcVayk",
@@ -957,7 +1213,15 @@
       "bytes": 488414,
       "url": "https://docs.google.com/document/d/1NgzYhDoe5HiM9auKYtk4DoIeNdaTm7mmuRCR3FcVayk/edit?usp=drivesdk",
       "modified": "2026-12-18T20:32:14.322Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/候选正文.txt",
+        "commit": "46a8e834e08575aa86d67d449ab3d34d422c187c",
+        "source_bytes": 488414,
+        "saved_bytes": 952951,
+        "representation": "Docs段落文本，非原生格式恢复"
+      }
     },
     {
       "id": "1TUx3MlB9VN7PRPfBdMA0jV5tfK-qftTX",
@@ -968,7 +1232,15 @@
       "bytes": 90509,
       "url": "https://drive.google.com/file/d/1TUx3MlB9VN7PRPfBdMA0jV5tfK-qftTX/view?usp=drivesdk",
       "modified": "2026-12-18T18:05:43.904Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/审核回执.txt",
+        "commit": "57b119c4fe69fc57890aff59af15b2dc621b7eb4",
+        "source_bytes": 90509,
+        "saved_bytes": 90509,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1doqqn461R1yO5RbXf7gXW8uH7DnTZhh_",
@@ -979,7 +1251,15 @@
       "bytes": 955819,
       "url": "https://drive.google.com/file/d/1doqqn461R1yO5RbXf7gXW8uH7DnTZhh_/view?usp=drivesdk",
       "modified": "2026-12-18T18:01:48.593Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "c3bafe95cd17caf4c75a37a5dd0280c01ca1747e",
+        "source_bytes": 955819,
+        "saved_bytes": 955819,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "14Lixkb8SZas701EAXiy9r1jH4C76nvnf",
@@ -990,7 +1270,15 @@
       "bytes": 966152,
       "url": "https://drive.google.com/file/d/14Lixkb8SZas701EAXiy9r1jH4C76nvnf/view?usp=drivesdk",
       "modified": "2026-12-18T15:26:04.358Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "ac2b61237fe0ab6d3ef0af94f4a4fc44eb447b02",
+        "source_bytes": 966152,
+        "saved_bytes": 966152,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1-FZuLlDruMLZAVZnkvvTczwg5CvJbMA5",
@@ -1001,7 +1289,15 @@
       "bytes": 959535,
       "url": "https://drive.google.com/file/d/1-FZuLlDruMLZAVZnkvvTczwg5CvJbMA5/view?usp=drivesdk",
       "modified": "2026-12-18T11:30:44.776Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "08cbefa45daa115f0609350d3450ac1281c7446a",
+        "source_bytes": 959535,
+        "saved_bytes": 959535,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1CNS_ymXFAVJnst-GtQbR8tTJ4RoTXoyu",
@@ -1012,7 +1308,15 @@
       "bytes": 960515,
       "url": "https://drive.google.com/file/d/1CNS_ymXFAVJnst-GtQbR8tTJ4RoTXoyu/view?usp=drivesdk",
       "modified": "2026-12-18T11:00:01.349Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "d9fff04a73f22159d6c4df2481f933b75ba05d0d",
+        "source_bytes": 960515,
+        "saved_bytes": 960515,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1Wdi7Vs5qs27LfEHRC93c5zCKApa9D6Wj",
@@ -1023,7 +1327,15 @@
       "bytes": 962681,
       "url": "https://drive.google.com/file/d/1Wdi7Vs5qs27LfEHRC93c5zCKApa9D6Wj/view?usp=drivesdk",
       "modified": "2026-12-18T10:53:00.603Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "717ef6c994883a485e3639cd1a360eebc93c7f30",
+        "source_bytes": 962681,
+        "saved_bytes": 962681,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1M8DCnZ4_P-3RKPITuqLKNeZjeS3xL7I6",
@@ -1034,7 +1346,15 @@
       "bytes": 960035,
       "url": "https://drive.google.com/file/d/1M8DCnZ4_P-3RKPITuqLKNeZjeS3xL7I6/view?usp=drivesdk",
       "modified": "2026-12-18T09:24:59.816Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "a74c8430d9fdfa9feab1b64cd19f17534714191d",
+        "source_bytes": 960035,
+        "saved_bytes": 960035,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1mozBfxHrBQ3tMfs4UgNoxm5lIgnxxwur",
@@ -1045,7 +1365,15 @@
       "bytes": 940710,
       "url": "https://drive.google.com/file/d/1mozBfxHrBQ3tMfs4UgNoxm5lIgnxxwur/view?usp=drivesdk",
       "modified": "2026-12-17T22:02:39.117Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "e860f5140b1681fa1f7c32bedd72b227049e794d",
+        "source_bytes": 940710,
+        "saved_bytes": 940710,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1gH4So70on9S_xqXMte-5sSL0yUcbA6dv",
@@ -1056,7 +1384,15 @@
       "bytes": 934434,
       "url": "https://drive.google.com/file/d/1gH4So70on9S_xqXMte-5sSL0yUcbA6dv/view?usp=drivesdk",
       "modified": "2026-12-17T21:38:38.083Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "7e45e0443c9aa309a425d7c72cfbf2e04f84bfd3",
+        "source_bytes": 934434,
+        "saved_bytes": 934434,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1TpM8iOxHfYuPhIqrRLnF-13zFW2l1cCk",
@@ -1067,7 +1403,15 @@
       "bytes": 934321,
       "url": "https://drive.google.com/file/d/1TpM8iOxHfYuPhIqrRLnF-13zFW2l1cCk/view?usp=drivesdk",
       "modified": "2026-12-17T21:29:35.094Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "926a81dc5f531fa09a179a705dfe65538539fe2f",
+        "source_bytes": 934321,
+        "saved_bytes": 934321,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1ZJ207m4FA1gc5DuWucSuoxSiWU4pETIw",
@@ -1078,7 +1422,15 @@
       "bytes": 931142,
       "url": "https://drive.google.com/file/d/1ZJ207m4FA1gc5DuWucSuoxSiWU4pETIw/view?usp=drivesdk",
       "modified": "2026-12-17T21:05:58.400Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "f494198683b841af410237e7c1df5f94ec120a05",
+        "source_bytes": 931142,
+        "saved_bytes": 931142,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1KVcwKpwklYm_q2YgcaPOtUDkn4c5wAH5",
@@ -1089,7 +1441,15 @@
       "bytes": 935500,
       "url": "https://drive.google.com/file/d/1KVcwKpwklYm_q2YgcaPOtUDkn4c5wAH5/view?usp=drivesdk",
       "modified": "2026-12-17T15:06:57.077Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "6689679f91ad06019c29afb0bac1aa5a9797278b",
+        "source_bytes": 935500,
+        "saved_bytes": 935500,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "177-oyyLemw7BoZrfHXSeVqk7_ZDUFmLp",
@@ -1100,7 +1460,15 @@
       "bytes": 942334,
       "url": "https://drive.google.com/file/d/177-oyyLemw7BoZrfHXSeVqk7_ZDUFmLp/view?usp=drivesdk",
       "modified": "2026-12-17T13:38:26.219Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "5e74b3b1a4e6c6321b86645b789fb1fdd59d516d",
+        "source_bytes": 942334,
+        "saved_bytes": 942334,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1jMetHGCQSBUYVMIZlC6ZyD0WwWMxsE_x",
@@ -1111,7 +1479,15 @@
       "bytes": 959381,
       "url": "https://drive.google.com/file/d/1jMetHGCQSBUYVMIZlC6ZyD0WwWMxsE_x/view?usp=drivesdk",
       "modified": "2026-12-17T11:59:51.600Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "2b4bbe8cfdaafee9f6e8b6b2000a11df3cc0b8ca",
+        "source_bytes": 959381,
+        "saved_bytes": 959381,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1kWfz62tnj0HGmTASHn3SdQi8s7iMTpi-",
@@ -1122,7 +1498,15 @@
       "bytes": 920489,
       "url": "https://drive.google.com/file/d/1kWfz62tnj0HGmTASHn3SdQi8s7iMTpi-/view?usp=drivesdk",
       "modified": "2026-12-17T08:57:13.026Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "54f25e2b349aaa106d2c561f67b7e1b426fe1394",
+        "source_bytes": 920489,
+        "saved_bytes": 920489,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "17HeccNevdSQYty8TR075787-5YzGXFjq",
@@ -1133,7 +1517,15 @@
       "bytes": 916887,
       "url": "https://drive.google.com/file/d/17HeccNevdSQYty8TR075787-5YzGXFjq/view?usp=drivesdk",
       "modified": "2026-12-17T08:30:51.917Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "c0c886bdec27bb05979ff7150154a1f91bebccb2",
+        "source_bytes": 916887,
+        "saved_bytes": 916887,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1l_AXp4YvT7TljBIKJKYNftPMNmvtZqcj",
@@ -1144,7 +1536,15 @@
       "bytes": 807263,
       "url": "https://drive.google.com/file/d/1l_AXp4YvT7TljBIKJKYNftPMNmvtZqcj/view?usp=drivesdk",
       "modified": "2026-12-16T20:20:46.009Z",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "HISTORY_BRANCH_REGISTERED",
+      "history": {
+        "branch": "第一本正文历史",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "commit": "8d95846b4329fab130a1d126ef3d3e104abc4361",
+        "source_bytes": 807263,
+        "saved_bytes": 807263,
+        "representation": "完整UTF-8文本"
+      }
     },
     {
       "id": "1xwGceBXdH5kOQXNiBVVmFuiwO_pw4Zac",
@@ -5338,5 +5738,13 @@
       "backup_status": "NOT_CHECKED"
     }
   ],
-  "subfolder_recursion": "COMPLETE"
+  "subfolder_recursion": "COMPLETE",
+  "existing_history": {
+    "branch": "第一本正文历史",
+    "registry_path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/历史来源登记.json",
+    "records": 50,
+    "matched_archive_entries": 50,
+    "prior_verification": "50份均已在各迁移批次从对应Git提交回读并与读取的源文本完全一致；49份TXT按源字节长度核对，1份Google Docs为完整段落文本快照。未验证Google Docs原生格式及权限恢复。原件保留Drive。",
+    "note": "匹配原始Drive ID，避免重复迁移。登记中的旧验收不是本轮逐份回读。"
+  }
 }
