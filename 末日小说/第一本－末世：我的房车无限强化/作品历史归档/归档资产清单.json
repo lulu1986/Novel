@@ -2087,14 +2087,22 @@
       "bytes": 4958,
       "url": "https://docs.google.com/document/d/1gdOSMj8VYfCKdNKOuU-ZS8DqBosojZ5p/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T08:26:23.632Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据",
+      "backup_status": "GIT_EXACT_READBACK",
+      "review_route": "历史原件已同步Git；不可作为现行依据",
       "sha256": "a8b766bd5fc131fa44b26ef022cbeaa176e267c68e531ced21dfa969fe441d42",
       "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
       "hash_verified_modified": "2026-12-01T08:26:23.632Z",
       "content_identity_group": "a8b766bd5fc131fa44b26ef022cbeaa176e267c68e531ced21dfa969fe441d42",
       "content_identity_canonical_id": "1gdOSMj8VYfCKdNKOuU-ZS8DqBosojZ5p",
-      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。",
+      "backup_reference": {
+        "source_id": "1gdOSMj8VYfCKdNKOuU-ZS8DqBosojZ5p",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/网盘根目录旧版资料/撞角与黄金唯一点源_参考地图及同步验收_V6.md",
+        "ref": "208d26f34339a9d378d474ca5829be852414aeab",
+        "git_blob": "c2c1039fb6d72a7848631a3787190c090e582db7",
+        "bytes": 4958,
+        "representation": "已读全文，源字节长度核对，Git逐字回读一致"
+      }
     },
     {
       "id": "1uLbcjaz2snsD0yRgjBKD4YW03EVp2arQ",
@@ -4110,14 +4118,23 @@
       "bytes": 4958,
       "url": "https://docs.google.com/document/d/1gwTCO1mkuxSQVWATuBj46WuAxChdgRL9/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T08:29:00.376Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据",
+      "backup_status": "GIT_HASH_ALIAS_VERIFIED",
+      "review_route": "既有Git完整内容的SHA256别名；历史原件保留",
       "sha256": "a8b766bd5fc131fa44b26ef022cbeaa176e267c68e531ced21dfa969fe441d42",
       "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
       "hash_verified_modified": "2026-12-01T08:29:00.376Z",
       "content_identity_group": "a8b766bd5fc131fa44b26ef022cbeaa176e267c68e531ced21dfa969fe441d42",
       "content_identity_canonical_id": "1gdOSMj8VYfCKdNKOuU-ZS8DqBosojZ5p",
-      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。",
+      "backup_reference": {
+        "source_id": "1gdOSMj8VYfCKdNKOuU-ZS8DqBosojZ5p",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/网盘根目录旧版资料/撞角与黄金唯一点源_参考地图及同步验收_V6.md",
+        "ref": "208d26f34339a9d378d474ca5829be852414aeab",
+        "git_blob": "c2c1039fb6d72a7848631a3787190c090e582db7",
+        "bytes": 4958,
+        "representation": "原件两份Drive SHA256与大小一致，代表原件全文已读并与Git回读一致；别名未再次下载",
+        "sha256": "a8b766bd5fc131fa44b26ef022cbeaa176e267c68e531ced21dfa969fe441d42"
+      }
     },
     {
       "id": "1bBQVOh427KNHfTS6oUI7UiDoElQkjT7Z",
@@ -6409,14 +6426,22 @@
       "bytes": 3060,
       "url": "https://docs.google.com/document/d/1f0Fa59LofX0MU7x5XrnFGI4rGQ0rb845/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-15T21:18:07.348Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据",
+      "backup_status": "GIT_EXACT_READBACK",
+      "review_route": "历史原件已同步Git；不可作为现行依据",
       "sha256": "c08c20a673b0ec4e9e27a47be9d9e82d21e4fc5eaba2c0255c4cda916db1c952",
       "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
       "hash_verified_modified": "2026-11-15T21:18:07.348Z",
       "content_identity_group": "c08c20a673b0ec4e9e27a47be9d9e82d21e4fc5eaba2c0255c4cda916db1c952",
       "content_identity_canonical_id": "1f0Fa59LofX0MU7x5XrnFGI4rGQ0rb845",
-      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。",
+      "backup_reference": {
+        "source_id": "1f0Fa59LofX0MU7x5XrnFGI4rGQ0rb845",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/AUTHOR_LOCKS_pre_space_weight_20261117.md",
+        "ref": "e794f9d47dd7588886859f9b21740a3ec82c91ec",
+        "git_blob": "c0e44aec14a04643b4f8def773a33e8f720d724a",
+        "bytes": 3060,
+        "representation": "已读全文，源字节长度核对，Git逐字回读一致"
+      }
     },
     {
       "id": "1c6JS6JcyJjBsW6ifPZ_AN9F5WV53KCnC",
@@ -6427,14 +6452,23 @@
       "bytes": 3060,
       "url": "https://docs.google.com/document/d/1c6JS6JcyJjBsW6ifPZ_AN9F5WV53KCnC/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-15T21:18:07.348Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据",
+      "backup_status": "GIT_HASH_ALIAS_VERIFIED",
+      "review_route": "既有Git完整内容的SHA256别名；历史原件保留",
       "sha256": "c08c20a673b0ec4e9e27a47be9d9e82d21e4fc5eaba2c0255c4cda916db1c952",
       "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
       "hash_verified_modified": "2026-11-15T21:18:07.348Z",
       "content_identity_group": "c08c20a673b0ec4e9e27a47be9d9e82d21e4fc5eaba2c0255c4cda916db1c952",
       "content_identity_canonical_id": "1f0Fa59LofX0MU7x5XrnFGI4rGQ0rb845",
-      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。",
+      "backup_reference": {
+        "source_id": "1f0Fa59LofX0MU7x5XrnFGI4rGQ0rb845",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/AUTHOR_LOCKS_pre_space_weight_20261117.md",
+        "ref": "e794f9d47dd7588886859f9b21740a3ec82c91ec",
+        "git_blob": "c0e44aec14a04643b4f8def773a33e8f720d724a",
+        "bytes": 3060,
+        "representation": "原件两份Drive SHA256与大小一致，代表原件全文已读并与Git回读一致；别名未再次下载",
+        "sha256": "c08c20a673b0ec4e9e27a47be9d9e82d21e4fc5eaba2c0255c4cda916db1c952"
+      }
     },
     {
       "id": "1v-euPGBnXZ2er9lU9b7s_-FzWDML9YtM",
@@ -6637,11 +6671,11 @@
   "classification": {
     "basis": "原始ID与既有登记交叉匹配；其余按文件名和MIME初筛。分类不等于内容审核、哈希去重或迁移完成。 新增隔离原生恢复快照1份，非原453份历史源件之一，不计入原385份待审。",
     "counts": {
-      "作品历史文本：内容审核后同步，非现行依据": 338,
-      "历史原件已同步Git；不可作为现行依据": 5,
+      "作品历史文本：内容审核后同步，非现行依据": 334,
+      "历史原件已同步Git；不可作为现行依据": 7,
       "二进制或表格：先哈希、结构和内容审查": 25,
       "既有正文版本链": 50,
-      "既有Git完整内容的SHA256别名；历史原件保留": 3,
+      "既有Git完整内容的SHA256别名；历史原件保留": 5,
       "工具代码：先安全与路径审查，禁止执行旧脚本": 19,
       "既有Git登记，待按需复核": 13,
       "隔离原生恢复快照，非独立现行源件": 1
