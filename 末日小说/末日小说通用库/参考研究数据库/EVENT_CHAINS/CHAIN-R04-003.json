@@ -1,0 +1,32 @@
+{
+  "id": "CHAIN-R04-003",
+  "record_type": "chain",
+  "book_id": "R04",
+  "book_title": "全民公路求生：我的房车无限进化",
+  "chapter_spans": ["R04-C0009", "R04-C0064"],
+  "source_file_hash": "3bd981d2fde26257d42c88fdf53905b421f442ac063bc89f9d553739ee728699",
+  "evidence_status": "INCOMPLETE_CHAIN",
+  "verified_at": "2026-11-15",
+  "reader": "phase3-heads-tails-keywords",
+  "applicable_genres": ["队伍组建", "专业分工", "信任"],
+  "causal_chain": {
+    "trigger": "远程交易，以及后来各自的载具、组织和实验都撑不住。",
+    "goal": "得到主角不会的修理、远程判断和医疗。",
+    "obstacle": "每个人先有自己的立场；有的人控制危险，不该直接上车；没有工作的人会占位置。",
+    "action": "先交易；危险现场证明能修；用治疗换情报；拒绝没有当前工作的人，改介绍去外围。",
+    "turn": "留下的理由是一件做成的事或一个只有这辆车能处理的伤口，不是同情。",
+    "cost": "位置有限；错误的人上车会改变车的用途。",
+    "reward": "三套不重叠的专业，并在第64章被说清。",
+    "consequence": "下一场的陷阱、路线和治疗分别有人负责。"
+  },
+  "dramatic_function": "信任来自交易和不可替代的行动，编制随工作存在。",
+  "payoff_type": "队伍分工",
+  "pacing": {"setup_chapters": [9, 10, 16, 22, 27], "payoff_chapters": [19, 29, 49, 64]},
+  "character_roles": ["技术", "远程与谈判", "医疗", "被拒的额外交易对象"],
+  "world_dependencies": ["原作用专精面板解释职业，面板本身不可迁移"],
+  "hard_limits": ["三人在第64章之后是否还在车上，没有读到"],
+  "do_not_copy": ["专精面板", "原作人名", "浪漫段", "把女人写成收藏", "狙击职业和抗生素治怪病的组合"],
+  "related_ids": ["CHAIN-R04-004"],
+  "adaptation_ideas": ["技术先警告再动手", "第二人来自对家并带伤交换", "第三人先被拒绝再用治疗换位置", "没有工作的人不上车"],
+  "notes": "分工句已读到。最终去留未关闭，所以整条人物命运仍是 INCOMPLETE_CHAIN。"
+}

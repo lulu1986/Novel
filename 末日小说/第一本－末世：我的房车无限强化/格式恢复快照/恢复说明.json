@@ -1,0 +1,91 @@
+{
+  "说明": "Office兼容导出的Base64文本快照。检出后Base64解码并去掉.base64后缀，即得到原导出文件。字节编码完整回读；不等同Google原生对象、批注、历史和权限的完整恢复。Drive仍唯一现行工作区。",
+  "files": [
+    {
+      "name": "统一创作数据库.xlsx",
+      "id": "1R0dGsBD3-6EVKB2DlQnCuG7mA1P63pxSjI2P2U2D3Q0",
+      "size": 287985,
+      "sha": "12b40eb8231daedd787551889315e39bb9fc3dcb",
+      "verified": true
+    },
+    {
+      "name": "第一卷收尾与第二卷北岭篇大纲.docx",
+      "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
+      "size": 368611,
+      "sha": "fba81e217a4e91e5232669746fadf0c13199943f",
+      "verified": true,
+      "source_state": "现行1691段大纲；原1951段格式快照见历史提交"
+    },
+    {
+      "name": "作者设定锁.docx",
+      "id": "1uzFsCHne4-rqLEJvrFIYqgze5VyABUbt87HD22p1xrI",
+      "size": 146772,
+      "sha": "02cff4eac5f830a0014c6addaee6ff07311ced2f",
+      "verified": true
+    }
+  ],
+  "recovery_test": {
+    "status": "PASS_WITH_LIMIT",
+    "method": "实际从Git固定blob读取Base64文本，解码原始Office字节并遍历ZIP中央目录、逐成员DEFLATE展开，按原目录CRC32与未压缩长度校验，再读取核心OOXML结构；非Office GUI打开或原生Google文档恢复。",
+    "total_archive_members": 80,
+    "all_members_crc_pass": 80,
+    "files": [
+      {
+        "name": "统一创作数据库.xlsx",
+        "bytes": 287985,
+        "git_blob": "12b40eb8231daedd787551889315e39bb9fc3dcb",
+        "zip_entries": 62,
+        "crc_pass": 62,
+        "unpacked_bytes": 1101057,
+        "worksheets": 18,
+        "hidden": 7,
+        "formula_cells": 697,
+        "formula_counts_in_sheet_order": [
+          0,
+          0,
+          100,
+          152,
+          50,
+          150,
+          2,
+          243,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "styles": true,
+        "shared_strings": true
+      },
+      {
+        "name": "第一卷收尾与第二卷北岭篇大纲.docx",
+        "bytes": 368611,
+        "git_blob": "fba81e217a4e91e5232669746fadf0c13199943f",
+        "zip_entries": 9,
+        "crc_pass": 9,
+        "unpacked_bytes": 1575916,
+        "xml_paragraph_elements": 1753,
+        "xml_text_elements": 1691,
+        "styles": true
+      },
+      {
+        "name": "作者设定锁.docx",
+        "bytes": 146772,
+        "git_blob": "02cff4eac5f830a0014c6addaee6ff07311ced2f",
+        "zip_entries": 9,
+        "crc_pass": 9,
+        "unpacked_bytes": 471156,
+        "xml_paragraph_elements": 356,
+        "xml_text_elements": 271,
+        "styles": true
+      }
+    ],
+    "boundaries": "全部内容类型及根关系文件可读。XML段落和文字节点计数不等于Docs提取段数；未验证公式逐格语义及重算结果、所有样式视觉、图片图表、批注、权限或原生历史；未导入新Docs/Sheets，不覆盖现行源件。"
+  }
+}

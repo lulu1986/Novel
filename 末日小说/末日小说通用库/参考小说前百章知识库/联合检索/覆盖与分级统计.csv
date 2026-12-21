@@ -1,0 +1,8 @@
+﻿book_id,title,version,chapter_count,chapter_hash_pass,chapters_with_evidence,chapters_with_fact_or_candidate,chapters_with_source_review_fact,fact_index_records,chapter_only_candidates,evidence_unique_ranges,raw_entities,canonical_entities,relations,ledger_observations,accounts,editorial_mechanisms,risks
+R04,全民公路求生：我的房车无限进化,V15,100,100,100,100,100,378,112,978,151,138,80,46,2,10,5
+R01,全球冰封：我打造了末日安全屋,V27,100,100,100,100,100,191,0,708,44,44,29,69,12,9,15
+R02,暴雪末日：废土避难所求生,V18,100,100,100,100,100,126,0,437,39,39,25,58,11,9,8
+R03,每天三次解析，我在末世解析神明,V20,100,100,100,100,100,178,0,980,67,67,41,91,10,10,11
+R05,末世降临：18楼全员恶人,V22,100,100,100,100,100,175,0,639,35,35,28,112,12,10,15
+R07,末日手艺人：斩诡强化万物,V24,100,100,100,100,100,212,0,527,47,47,25,145,12,10,11
+R06,移动城市，神级资源批发商,V26,100,100,100,100,100,278,0,942,60,59,32,241,12,10,12

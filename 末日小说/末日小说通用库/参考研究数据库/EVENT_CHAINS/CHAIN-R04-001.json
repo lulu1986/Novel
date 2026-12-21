@@ -1,0 +1,32 @@
+{
+  "id": "CHAIN-R04-001",
+  "record_type": "chain",
+  "book_id": "R04",
+  "book_title": "全民公路求生：我的房车无限进化",
+  "chapter_spans": ["R04-C0007", "R04-C0013"],
+  "source_file_hash": "3bd981d2fde26257d42c88fdf53905b421f442ac063bc89f9d553739ee728699",
+  "evidence_status": "VERIFIED_THIS_ROUND",
+  "verified_at": "2026-11-15",
+  "reader": "phase3-heads-tails-keywords",
+  "applicable_genres": ["载具成长", "末世公路", "资源争夺"],
+  "causal_chain": {
+    "trigger": "载具即将被毁掉，只剩几分钟。",
+    "goal": "让车能走，并带走下一处的材料。",
+    "obstacle": "时间不够、后来的货装不下、一支把此车当成软目标的队伍。",
+    "action": "先升级并立刻使用；再用交易买坐标；把来抢的人引进更危险的场；货装不下时再升级。",
+    "turn": "猎人死在他们以为能收割的场子里，主角的新问题变成带不走。",
+    "cost": "原有空间被货占满；升级会暂时不能再替他存材料。",
+    "reward": "两级车身、下一张图纸、一份尚未使用的身体药剂、超出预期的材料。",
+    "consequence": "车能装之后，他才进入下一场更高的危险。"
+  },
+  "dramatic_function": "升级由即将失去和装不下逼出，并在下一场立刻使用。",
+  "payoff_type": "载具防护与装载",
+  "pacing": {"setup_chapters": [7, 8, 9, 10], "payoff_chapters": [7, 11, 13]},
+  "character_roles": ["驾驶者", "卖坐标的交易对象", "把车的位置卖给公会的人", "来抢的公会"],
+  "world_dependencies": ["游戏化拆解和击杀掉落是原作规则，不是可迁移的世界事实"],
+  "hard_limits": ["橡胶清点与图纸检测不符的差额没有读到出处", "空间吞货的逐句过程没有逐行打开"],
+  "do_not_copy": ["无限燃油", "永不磨损", "空间折叠", "击杀掉落", "直升机与兵工厂的连续场景", "原作人名"],
+  "related_ids": ["CHAIN-R04-002", "CHAIN-R04-004"],
+  "adaptation_ideas": ["新壳的下一场必须使用它", "卖出的信息可以同时被卖给第三人", "装不下才构成下一次整车的理由"],
+  "notes": "阶段结果已读到：升级后驶出大门。详见 CHAIN_INDEX.md。2026-11-16 只入库，没有重开原文。"
+}

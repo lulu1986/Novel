@@ -1,0 +1,5 @@
+﻿book_id,chapter_no,source_table,record_id,old_value,new_value,reason
+R04,66,topic_facts,R04-FACT-018,SOURCE_ARITHMETIC_CONFLICT,CONFIRMED_LEDGER_CLOSED,原句账已闭合；源冲突表标RESOLVED_MULTI_CHAPTER_LEDGER，非未决冲突
+R02,89,r02_major_facts,R02-F0082,再吸收5枚二级核心后仍没达到三级或瓶颈,截至本章陆尸累计吸收五枚二级核心，尚未达到三级或瓶颈；不是本章新增五枚,原著明确“已经吸收了五枚”；账本CUMULATIVE_NOT_ADDITIVE
+R02,93,r02_unresolved_claims,R02-Q02,保留能力容量约三倍，不引入人类等级Lv2,78章类比；93章叙述和98章人物明确使用2级称谓。无统一面板，不否认已用称谓。,V28重读93/98章
+R03,99,curated_creative_mechanisms,R03-CUR10,林羽手臂重伤和精神枯竭，团体已有牺牲风险,手臂重伤、精神亏空，99章实际耗一滴灵液；五名幸存者献祭已完成；水妖最终死亡未证实,第99章复读及V20专题事实：实际献祭已完成，非仅风险

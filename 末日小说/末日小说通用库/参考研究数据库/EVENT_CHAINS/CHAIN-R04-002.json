@@ -1,0 +1,32 @@
+{
+  "id": "CHAIN-R04-002",
+  "record_type": "chain",
+  "book_id": "R04",
+  "book_title": "全民公路求生：我的房车无限进化",
+  "chapter_spans": ["R04-C0012", "R04-C0035"],
+  "source_file_hash": "3bd981d2fde26257d42c88fdf53905b421f442ac063bc89f9d553739ee728699",
+  "evidence_status": "VERIFIED_THIS_ROUND",
+  "verified_at": "2026-11-15",
+  "reader": "phase3-heads-tails-keywords",
+  "applicable_genres": ["身体强化", "稀缺资源", "队伍分配"],
+  "causal_chain": {
+    "trigger": "一份初级药剂先到手里，公开渠道正在高价收。",
+    "goal": "在不把自己打坏的前提下得到看得见的身体变化。",
+    "obstacle": "高一档有致死门槛；低档打到阈值后不再有新变化；公会要用身份和资源把药买走。",
+    "action": "离开现场才注射；门槛未到就收起高一档；低档无效后才用高一档；用合作换来一份，不按人头分配。",
+    "turn": "已经够用的份被拿去换合作；到顶之后再打没有意义。",
+    "cost": "剧痛；提前使用高一档可能死。",
+    "reward": "力量和隔门听觉。车仍然负责开路。",
+    "consequence": "下一场近身能看见差别，身体没有取代载具。"
+  },
+  "dramatic_function": "身体强化是一条独立成长，获取靠交换，使用有门槛。",
+  "payoff_type": "个人身体",
+  "pacing": {"setup_chapters": [12, 14, 15, 20], "payoff_chapters": [14, 20, 35]},
+  "character_roles": ["使用者", "递出药剂换合作的幸存者", "想收购的公会"],
+  "world_dependencies": ["原作的主要来源是击杀和通告，这两条不能迁到没有掉落的世界"],
+  "hard_limits": ["更高一档的使用章没有打开", "夜视和精确距离不作为可迁移效果"],
+  "do_not_copy": ["击杀掉落", "首杀奖励", "精神药剂", "夜视", "把原作的加值表写成别的书的规则"],
+  "related_ids": ["CHAIN-R04-001", "CHAIN-R04-003"],
+  "adaptation_ideas": ["可迁移的是交换取得、重复变弱、高档提前使用会致死、用完必须在下一场看见"],
+  "notes": "本段关闭在体魄明显跃迁。生产来源仍是原作的掉落体系，不能直接当成无掉落世界的解释。"
+}

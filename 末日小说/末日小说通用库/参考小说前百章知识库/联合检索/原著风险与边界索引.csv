@@ -1,0 +1,78 @@
+﻿risk_key,book_id,chapter_start,chapter_end,subject,issue,disposition,source_table,source_record_id
+source_conflicts:R04-CF-MED-066,R04,61,66,初级精神力药剂分配,第59章救援报酬实得2瓶、第61章拾取15瓶、第63章交易再得2瓶；第65章盘点合计19瓶，服用4瓶剩15瓶；第66章三名队友各分5瓶,2+15+2=19，19-4=15，三人各5瓶数量完全吻合；不可重复记账；RESOLVED_MULTI_CHAPTER_LEDGER；SOURCE_CONFLICT_REVIEWED,source_conflicts,R04-CF-MED-066
+source_conflicts:R04-CF-METAL-094,R04,94,94,超合金升级材料,第94章描写2000万废铁合成200单位超合金；同章升级界面检测库存超合金300单位,不能擅自修改升级消耗或者宣布库存平衡；UNRESOLVED_SOURCE_CONTRADICTION；SOURCE_CONFLICT_REVIEWED,source_conflicts,R04-CF-METAL-094
+source_conflicts:R04-CF-BOOK-098,R04,98,100,赵天霸生死状态,第98章占卜梦境中被暴君杀死；第99—100章现实中继续率领霸天盟行动,梦境不是现实死亡；须区分模拟与现实；RESOLVED_BY_CONTEXT；SOURCE_CONFLICT_REVIEWED,source_conflicts,R04-CF-BOOK-098
+source_conflicts:R04-CF-MOD-008,R04,8,94,自动驾驶模组归属,第8章自动驾驶模组系赵天霸抢先Lv3成就奖励；第94章主角的模组来源是曹晖Lv6载具拆解,相同物品类别但不同所有者，不可记为第8章主角获得；RESOLVED_DIFFERENT_OWNERS；SOURCE_CONFLICT_REVIEWED,source_conflicts,R04-CF-MOD-008
+source_conflicts:R04-CF-DRUG-065,R04,35,66,初级精神力药剂适用上限,第65章未觉醒主角初级药剂到精神50点上限；第66章觉醒专精的队友可以继续服用、阈值因人而异,不能套用单一50点上限给全部角色；RESOLVED_CONDITIONAL_RULE；SOURCE_CONFLICT_REVIEWED,source_conflicts,R04-CF-DRUG-065
+source_conflicts:R05-V21-C01,R05,28,32,空间增长,面积与容积扩大；每日使用时间未随首次扩容增加,不能把容量当时长升级；分开记录；BOUNDARY_OR_PENDING_NOT_NECESSARILY_CONTRADICTION,source_conflicts,R05-V21-C01
+source_conflicts:R05-V21-C02,R05,29,32,扩容机制,古董消失、珍木试验；灵性材料为推测，非穷尽规则,不得补出万能物质清单；保留推测及实测；BOUNDARY_OR_PENDING_NOT_NECESSARILY_CONTRADICTION,source_conflicts,R05-V21-C02
+source_conflicts:R05-V21-C03,R05,37,48,买米,250斤约定；38首笔、41后续实际带回、48回顾五次交易,后续批次需核对；按原约定推算250斤及50万元；未逐笔重述称重/付款；V22_RECONCILED_BY_RETROSPECTIVE,source_conflicts,R05-V21-C03
+source_conflicts:R05-V21-C04,R05,48,49,野猪交易,五头猎获、四头拟换；860斤米是行动累计非首笔之外另加,防重复计算；区分首笔与总额；BOUNDARY_OR_PENDING_NOT_NECESSARILY_CONTRADICTION,source_conflicts,R05-V21-C04
+source_conflicts:R05-V21-C05,R05,59,63,鱼获与狗粮,私人约2万斤鱼；团队鱼换狗粮另行分配,不得混记私人/集体；估算与实际成交分列；BOUNDARY_OR_PENDING_NOT_NECESSARILY_CONTRADICTION,source_conflicts,R05-V21-C05
+source_conflicts:R05-V21-C06,R05,73,88,保护粮,前世政策记忆；现世实际征粮要求,不同时间线及口径；不得合并；BOUNDARY_OR_PENDING_NOT_NECESSARILY_CONTRADICTION,source_conflicts,R05-V21-C06
+source_conflicts:R05-V21-C07,R05,75,98,空间活物,其他活物不能自行进入；姜在空间时可带霍进入且离开后被推出,限制是条件式而非绝对禁止；以98章实测补充；BOUNDARY_OR_PENDING_NOT_NECESSARILY_CONTRADICTION,source_conflicts,R05-V21-C07
+source_conflicts:R05-V21-C08,R05,86,86,动物进化,观测到体征变化；霍的进化解释,没有量化阶位或实验结论；标注人物推断；BOUNDARY_OR_PENDING_NOT_NECESSARILY_CONTRADICTION,source_conflicts,R05-V21-C08
+source_conflicts:R05-V21-C09,R05,98,100,后续结局,本轮守楼已解决；只进入组织宴会尚未结算最终行动,不能提前登记组织覆灭；截止100章；BOUNDARY_OR_PENDING_NOT_NECESSARILY_CONTRADICTION,source_conflicts,R05-V21-C09
+source_conflicts:R05-V22-C01,R05,33,33,逃生舱数量,舱内6座椅；实际只收一舱,避免把座椅数量当设备数；已修正；BOUNDARY_OR_RESOLVED,source_conflicts,R05-V22-C01
+source_conflicts:R05-V22-C02,R05,60,61,首次鱼狗粮,协议1500斤；实际称1600多斤，余鱼换20罐,防重复算两批鱼；已修正；BOUNDARY_OR_RESOLVED,source_conflicts,R05-V22-C02
+source_conflicts:R05-V22-C03,R05,67,67,葛粉碎米,100斤交易另赠5斤；同等重量碎米未明确是否含赠品,不能限定私人现金式库存余额；保留口径限制；BOUNDARY_OR_RESOLVED,source_conflicts,R05-V22-C03
+source_conflicts:R05-V22-C04,R05,63,63,分配术语,叙述写分猪肉；紧邻明确分狗粮与生鱼,不可新增猪肉收益；按实际后文记录；BOUNDARY_OR_RESOLVED,source_conflicts,R05-V22-C04
+source_conflicts:R05-V22-C05,R05,96,96,储电效率,对外称踩两小时；实在空间充约20分钟,禁止据两小时推算发电参数；明确秘密补电；BOUNDARY_OR_RESOLVED,source_conflicts,R05-V22-C05
+source_conflicts:R05-V22-C06,R05,97,98,霍肩伤原因,姜怀疑为救她受伤；霍否认，实际有防护撞击伤,不能确认因果；保留不确定；BOUNDARY_OR_RESOLVED,source_conflicts,R05-V22-C06
+source_conflicts:R07-V23-C01,R07,1,100,强化槽位和加速公式,单次/批量提示明确且可缩时；各类诡异、亲手击杀、工序占用的完整通式未证实,不能给跨书强化时间套固定倍率；实证样本与空位损失已补；通式未知；V24_REVIEWED_QUALIFIED; DO_NOT_INFER_BEYOND_SOURCE,source_conflicts,R07-V23-C01
+source_conflicts:R07-V23-C02,R07,33,59,雾病治疗边界,于泽称早期可用清雾药，晚期咬人不可治；顾满练功排出污物并自认根除,不能把个人判断推成所有阶段通用疗法；于泽陈述和主角个人实测已分离；通用医学规则未知；V24_REVIEWED_QUALIFIED; DO_NOT_INFER_BEYOND_SOURCE,source_conflicts,R07-V23-C02
+source_conflicts:R07-V23-C03,R07,46,49,山谷总成本,战斗约十三金币；阶段耗60张；登记另付一金币，非战斗成本,不能再次叠加六金币造成双算；13金、登记1金、报酬10符、装修4金分账；V24_REVIEWED_QUALIFIED; DO_NOT_INFER_BEYOND_SOURCE,source_conflicts,R07-V23-C03
+source_conflicts:R07-V23-C04,R07,58,83,仓库尺寸,计划宽6深10高4米；实际毛坯宽6深10高3米,计划尺寸不能当最终交工；计划4米/毛坯3米并存；V24_REVIEWED_QUALIFIED; DO_NOT_INFER_BEYOND_SOURCE,source_conflicts,R07-V23-C04
+source_conflicts:R07-V23-C05,R07,65,80,史逸职业等级,65、72、80章为中级百相伶；73章于泽对顾满说初级,人物披露不同，不改成真实初级；中级为读者掌握事实；初级为于泽披露；V24_REVIEWED_QUALIFIED; DO_NOT_INFER_BEYOND_SOURCE,source_conflicts,R07-V23-C05
+source_conflicts:R07-V23-C06,R07,65,73,刺客数量和身份,65章显示两个外观一致的史逸；67章伪装姐妹；71章一人树化，73章逃者被于泽杀死,避免凭外貌设立独立新身份或称皆未死；72章明确兄弟同名，71树化73死；雇主真身未知；V24_REVIEWED_QUALIFIED; DO_NOT_INFER_BEYOND_SOURCE,source_conflicts,R07-V23-C06
+source_conflicts:R07-V23-C07,R07,86,89,大蚯蚓生死,86章主体被分割；断尾逃离；后续四大一小行动,不能将首次击杀写成所有残体死亡；断尾逃后89章与四大蚯蚓一起被处置；V24_REVIEWED_QUALIFIED; DO_NOT_INFER_BEYOND_SOURCE,source_conflicts,R07-V23-C07
+source_conflicts:R07-V23-C08,R07,97,99,符纸布置和实耗,97章提前布四十多张，98章传播说豪掷四十张；至少八张明确燃尽，另两符拦截，剩余收回；另送5张,不可全计消耗四十张；8燃尽、2拦截、5赠送分立；准确耗量未明；V24_REVIEWED_QUALIFIED; DO_NOT_INFER_BEYOND_SOURCE,source_conflicts,R07-V23-C08
+source_conflicts:R07-V23-C09,R07,90,100,城门及城墙状态,90章主副城门安装，93章主城门开强化；99章强化完成，100章主门展示和测试未完成,不能提前写十米高墙已建，不能把广告当实测；90主副提示、93主门启动、99完成、100未测试；V24_REVIEWED_QUALIFIED; DO_NOT_INFER_BEYOND_SOURCE,source_conflicts,R07-V23-C09
+source_conflicts:R07-V23-C10,R07,94,99,种养收益,开垦一亩，种苗够五分地，菌室和蛆已布置；灰薯收成和菌稳定产量尚未证明,不能把规划规模自动转换成当季粮食；五分地实际插种、幼虫与菌丝生长；尚无稳定收成；V24_REVIEWED_QUALIFIED; DO_NOT_INFER_BEYOND_SOURCE,source_conflicts,R07-V23-C10
+source_conflicts:R07-V24-C11,R07,33,33,山髓诡雇佣报价原文数字冲突,于泽直接报价200金币，主角换算2000符；后段主角回顾60金币，未见中间降价,"避免将60视为实际成交或正式改价；保留两处叙述；直接报价200金，未成交；证据 R07-V24-E0107,R07-V24-E0108；V24_SOURCE_CONFLICT_OPEN",source_conflicts,R07-V24-C11
+source_conflicts:R06-CF25-01,R06,7,11,雷霆炮弹火药配方,第7章配方30火药；第11章叙述40火药,配方不能直接当唯一确定成本；保留两处证据，未判定后期改变；OPEN_SOURCE_CONFLICT,source_conflicts,R06-CF25-01
+source_conflicts:R06-CF25-02,R06,73,74,通讯会员收入,正式月费3688，340人两月算2507840；第74章仅称超过170万金币,后者是下限，非数学矛盾；不可固定为170万；保留原文下限和按费率推算；核对折扣与回款范围；UNRESOLVED_ACCOUNTING_SCOPE,source_conflicts,R06-CF25-02
+source_conflicts:R06-CF25-03,R06,2,39,单位暴击边界,第2章称无法作用于单位或打包；第39章矿物可按1单位为基底,适用对象语境不同，不能泛化任何资源可整批暴击；区分可单件识别的矿物与聚合计量；具体边界待复核；BOUNDARY,source_conflicts,R06-CF25-03
+source_conflicts:R06-CF25-04,R06,64,65,万物暴击Lv2保底,可选数量恒100或品质恒10；实际选数量恒100,不是100到1000倍，也不能同时拥有两个分支；严格遵循已选分支；RESOLVED,source_conflicts,R06-CF25-04
+source_conflicts:R06-CF25-05,R06,75,79,二升三倍率,6倍失败、9倍成功；79章主角归纳需8倍以上,不能推断任何种类部件的绝对门槛；标记人物经验归纳；BOUNDARY,source_conflicts,R06-CF25-05
+source_conflicts:R06-CF25-06,R06,76,78,无尽能源,两个能量块预计近40年；新成品经百倍暴击可再次扩充能源,面板为预计值，仍占用每日暴击及设备；不能按现实永动机或无投入计算；BOUNDARY,source_conflicts,R06-CF25-06
+source_conflicts:R06-CF25-07,R06,86,88,奇点币汇率,86章能耗估值1:36金币；88章官方兑换1:35,估值与实际兑换概念不同；不得混用两价格；RESOLVED,source_conflicts,R06-CF25-07
+source_conflicts:R06-CF25-08,R06,93,100,建城令及新城,93章原件加百倍新物共101枚；99章明确消耗5枚；100章已有代号与管理支持,按已知流量估算余96枚但全段未穷尽库存，五城未满配；新增与现存、使用、实际建设及后续运营分离；BOUNDARY,source_conflicts,R06-CF25-08
+source_conflicts:R06-CF25-09,R06,95,100,活化金属副作用,双向共鸣伤害被报告；100章仍计划扩展使用,不能把后续使用视作副作用已解决；报告与验证待续；OPEN,source_conflicts,R06-CF25-09
+source_conflicts:R06-CF25-10,R06,100,100,悬赏状态,巨额悬赏及交易规则公布；北风号高层通过决议并出发,非主角已出发或已兑付；保留未结算边界；OPEN,source_conflicts,R06-CF25-10
+source_conflicts:R06-CF26-11,R06,48,52,通行证库存计数,48章71张归还1张，49章盒内70张挂牌50张；51章称原先余21张，再购1张43倍后共44张、留10张,旧票20/21无法闭合；43新增+原件44在同章清楚；保留两口径；105售罄及结算单独采用；原件是否额外计数按各场景；OPEN_SOURCE_COUNT,source_conflicts,R06-CF26-11
+source_conflicts:R06-CF26-12,R06,49,52,匿名手续费与单笔提示,49章单价50万、卖方手续费1%、匿名100每单；50章494900每张及37张18311300，51章出现+495000提示,累计51964500恰为105×494900；单次提示口径不同；使用最终累计入账；不推定匿名费免除或精确额外余额；OPEN_ACCOUNTING_SCOPE,source_conflicts,R06-CF26-12
+source_conflicts:R01-V27-CONFLICT01,R01,1,2,前世持续时间,1章：那一个月的经历；2章：经历了六个月的寒冰末世,可能影响回溯及实体归并；同时保留原文术语，不擅自确定；OPEN_SOURCE_VARIANT,source_conflicts,R01-V27-CONFLICT01
+source_conflicts:R01-V27-CONFLICT02,R01,89,100,21号楼势力称呼,89章：天狼帮；100章：狂狼帮,可能影响回溯及实体归并；同时保留原文术语，不擅自确定；OPEN_SOURCE_VARIANT,source_conflicts,R01-V27-CONFLICT02
+source_conflicts:R01-V27-CONFLICT03,R01,100,100,值班者名称,李斌；李成斌,可能影响回溯及实体归并；同时保留原文术语，不擅自确定；OPEN_SOURCE_VARIANT,source_conflicts,R01-V27-CONFLICT03
+r01_v27_risks:R01-V27-RISK01,R01,1,2,前世持续时间,原著矛盾；1章称寒冰经历一个月，2章称六个月,不据此统一前世持续时间,r01_v27_risks,R01-V27-RISK01
+r01_v27_risks:R01-V27-RISK02,R01,6,6,民间融资本金与借据,数值阶段；实际到账400万；文中保留700万元借据,不能根据到账重算借据或利息,r01_v27_risks,R01-V27-RISK02
+r01_v27_risks:R01-V27-RISK03,R01,11,59,安全屋宣传与实测,陈述与实测；99.5%保温、300摄像头属承包方陈述；围攻中门墙窗实测另记,不能推断绝对不会突破,r01_v27_risks,R01-V27-RISK03
+r01_v27_risks:R01-V27-RISK04,R01,4,97,异空间边界,特定实验及经验；鱼死亡；独立性受限；主角收放大型设备及物资,不能补造容量公式、活体规则、无限储物,r01_v27_risks,R01-V27-RISK04
+r01_v27_risks:R01-V27-RISK05,R01,7,100,物资余量,复合账未闭合；保存独立快照、实际交易与回顾消耗,不算完整弹药、燃料、粮食余额,r01_v27_risks,R01-V27-RISK05
+r01_v27_risks:R01-V27-RISK06,R01,42,63,尸体处置,推测及报告；42章搬尸可见，食用用途为推测；后续报告需保留说话人,不把推测当观察或精确数量,r01_v27_risks,R01-V27-RISK06
+r01_v27_risks:R01-V27-RISK07,R01,43,44,刘甜甜结局,未目击；群内求援、后果不明确,不标已死亡,r01_v27_risks,R01-V27-RISK07
+r01_v27_risks:R01-V27-RISK08,R01,66,69,陈正豪团伙死亡时间,后续回证；66章叙述极难存活；69章见十具尸体,不重复累计死亡，不精确推定每人死亡时点,r01_v27_risks,R01-V27-RISK08
+r01_v27_risks:R01-V27-RISK09,R01,72,93,林小虎死因,人物相互冲突；尤继光描述缺药；93章周可儿提出其他可能,不将人物说法确定为真实归因,r01_v27_risks,R01-V27-RISK09
+r01_v27_risks:R01-V27-RISK10,R01,89,100,21号楼势力名称,原著用词异文；89章天狼帮，77/100章狂狼帮，王强等相同,不擅自统一原著或重复建两支势力,r01_v27_risks,R01-V27-RISK10
+r01_v27_risks:R01-V27-RISK11,R01,100,100,李斌与李成斌,可能简称或异文；同章出现两种名称,不强行建立第二人物，暂存歧义,r01_v27_risks,R01-V27-RISK11
+r01_v27_risks:R01-V27-RISK12,R01,100,100,情报泄露与进攻,未兑现；张奕推断泄密者；十名反击结果已确认，发起下轮进攻命令,内应身份及21号楼进攻结果未完成,r01_v27_risks,R01-V27-RISK12
+r02_unresolved_claims:R02-Q01,R02,2,45,辐射防护,初期面板的避难所范围不受辐射影响，后文解释是降低而不消灭环境物质辐射；应区分对人保护与土水净化,分别按章节事实保存，禁止宣传独立核心能完全清除土水辐射,r02_unresolved_claims,R02-Q01
+r02_unresolved_claims:R02-Q02,R02,6,78,人类能力等级,第78章“像一级到二级腐尸”是能力增长类比，没有看到人类等级统一面板,78章类比；93章叙述和98章人物明确使用2级称谓。无统一面板，不否认已用称谓。,r02_unresolved_claims,R02-Q02
+r02_unresolved_claims:R02-Q03,R02,23,100,任务奖励,任务卡发布与第44章部分进展有证据，尚未核对全部任务最终结算,没有收款证据前一律不记为主角收入,r02_unresolved_claims,R02-Q03
+r02_unresolved_claims:R02-Q04,R02,53,89,腐尸培养等级,陆尸第53章确实突破二级，但第89章增强后不能当成达到三级,账目记录为二级与后续强化，不虚构三级,r02_unresolved_claims,R02-Q04
+r02_unresolved_claims:R02-Q05,R02,96,97,野外变异巨象,冰堡被巨象摧毁有实证，但未识别到巨象统一系统阶级面板,怪物图鉴中记录类型、攻击结果，阶位字段标未知,r02_unresolved_claims,R02-Q05
+r02_unresolved_claims:R02-Q06,R02,1,100,原创相似度,第一本和本书中均可出现避难、资源、强敌等功能，但不能复刻柳枝集资+聚集地分红的独特连续情节,只用通用机制抽象，重新设计本书独立人物目的、行动与结果,r02_unresolved_claims,R02-Q06
+r03_ambiguities:R03-A01,R03,1,1,LEGACY_EXTRACTION_ERROR,旧场景卡将主角信息优势误称“重生式”，但原文第1章是末世半年后觉醒解析,旧场景卡不得作为重生设定检索依据；SOURCE_ISSUE_REGISTERED_FOR_TARGETED_RECHECK,r03_ambiguities,R03-A01
+r03_ambiguities:R03-A02,R03,30,75,TERMINOLOGY_VARIANTS,同一旅人导航能力存在前途清晰、前路清晰、前途未卜等写法；不同拼写尚不证明不同能力,暂映射为同一导航能力的原文名称变体，遇到不同效果需复核；SOURCE_ISSUE_REGISTERED_FOR_TARGETED_RECHECK,r03_ambiguities,R03-A02
+r03_ambiguities:R03-A03,R03,40,74,SOURCE_CONFLICT,沈随所属途径被称真理途径，后又被叙述称审判途径,保留并列出处，不能擅自确定唯一途径名；SOURCE_ISSUE_REGISTERED_FOR_TARGETED_RECHECK,r03_ambiguities,R03-A03
+r03_ambiguities:R03-A04,R03,65,66,NARRATIVE_REVERSAL_NOT_CONFLICT,血色十字架的死亡判定在后章被圣洁净化解除,最终人物状态=存活，不将上一章角色哀悼记成现实死亡；SOURCE_ISSUE_REGISTERED_FOR_TARGETED_RECHECK,r03_ambiguities,R03-A04
+r03_ambiguities:R03-A05,R03,83,84,LIMITED_ADVANCE,林羽获得并服用序列9窥秘魔药，明确下一序列8方向但没有实际晋升,状态仍是序列9旅人；序列8冒险家仅是待兑现目标；SOURCE_ISSUE_REGISTERED_FOR_TARGETED_RECHECK,r03_ambiguities,R03-A05
+r03_ambiguities:R03-A06,R03,97,98,NARRATOR_CONFIRMED_DEATH_ARTIFACT_UNKNOWN,第97章叙述明确鬼童身死，沈娴吸收其能量；沈随事后疑问仅为角色认知缺口。沈娴是否本体、木梳后续状态仍未解。,击杀已实现；不确认沈娴存在方式或木梳后续上限；V20_CORRECTED,r03_ambiguities,R03-A06
+r03_ambiguities:R03-A07,R03,99,100,OPEN_END,最终金色雷电袭击水妖所在湖面，结算/击杀/奖励需要第101章核实,第100章阶段终点尚未结算，禁止发明奖励；SOURCE_ISSUE_REGISTERED_FOR_TARGETED_RECHECK,r03_ambiguities,R03-A07
+r03_ambiguities:R03-A08,R03,97,99,SOURCE_CONFLICT,第97章右臂骨折，第99章称左臂。,伤势与治疗已确认，左右不统一；V20_SOURCE_CONFLICT_OR_ALIAS,r03_ambiguities,R03-A08
+r03_ambiguities:R03-A09,R03,57,81,TERMINOLOGY_VARIANTS,第57章猎魔左轮，81章驱魔左轮；同一柄借出且归还的有限弹药武器。,按同一物品的原文名称变体索引，非两把枪；V20_SOURCE_CONFLICT_OR_ALIAS,r03_ambiguities,R03-A09
+r03_ambiguities:R03-A10,R03,95,97,TERMINOLOGY_VARIANTS,第95章怨童、第97章诡童。,同一遭遇，名称变体保留；V20_SOURCE_CONFLICT_OR_ALIAS,r03_ambiguities,R03-A10
+r03_ambiguities:R03-A11,R03,8,8,NAME_VARIANTS,吴翰自报与叙述吴瀚不同。,同一商务车主，规范检索吴瀚/吴翰；V20_SOURCE_CONFLICT_OR_ALIAS,r03_ambiguities,R03-A11
+V28_SOURCE_RECHECK:R02-FREE-100,R02,50,51,100币免费条件与实付,50章说明价格不超过100可免费；51章明写花费100币购买,并列保留；实际付款叙述作为观察，不推断原因或额外扣费,V28_SOURCE_RECHECK,R02-FREE-100
+V28_SOURCE_RECHECK:R02-TASK,R02,23,100,猎杀任务结算,23章发布50币奖励；44章尚需两只二级腐尸；扫描23—100章任务/奖励相关文本未取得明确到账证据,未闭合；不能记50币已得,V28_SOURCE_RECHECK,R02-TASK

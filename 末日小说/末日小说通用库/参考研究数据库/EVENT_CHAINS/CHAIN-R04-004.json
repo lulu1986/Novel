@@ -1,0 +1,32 @@
+{
+  "id": "CHAIN-R04-004",
+  "record_type": "chain",
+  "book_id": "R04",
+  "book_title": "全民公路求生：我的房车无限进化",
+  "chapter_spans": ["R04-C0009", "R04-C0055"],
+  "source_file_hash": "3bd981d2fde26257d42c88fdf53905b421f442ac063bc89f9d553739ee728699",
+  "evidence_status": "INCOMPLETE_CHAIN",
+  "verified_at": "2026-11-15",
+  "reader": "phase3-heads-tails-keywords",
+  "applicable_genres": ["长期反派", "势力改策略", "载具升级"],
+  "causal_chain": {
+    "trigger": "公会先收材料、招人，再抢一辆看起来富的车。",
+    "goal": "拿到下一次升级所需，并弄清对方要怎样收割路上的人。",
+    "obstacle": "对方从硬抢改成假合作、诬陷、设卡和过路费。",
+    "action": "让对方先承担危险；材料满足后短时升级；不再硬追，改用对方的通讯设伏。",
+    "turn": "问出的计划是先让散人攒货，再一次性收割。升级的下一场立刻是付费任务。",
+    "cost": "正面硬碰会损掉一部分收获；头目逃走，势力还在。",
+    "reward": "下一级车身，以及对方的收割计划。",
+    "consequence": "下一个目标从材料变成一辆更高级的、被势力垄断的载具。"
+  },
+  "dramatic_function": "同一对手失败后改策略；升级接工作，不接游行。",
+  "payoff_type": "载具升级与情报",
+  "pacing": {"setup_chapters": [9, 21, 36, 39], "payoff_chapters": [12, 26, 31, 43, 55]},
+  "character_roles": ["主角一方", "假借安全旗号的小队", "会设卡的公会", "负责破译的同伴"],
+  "world_dependencies": ["原作用图纸和合成决定能否升级，这两条是原作系统"],
+  "hard_limits": ["该公会没有在第55章灭亡", "材料面板与清点不符的差额不补"],
+  "do_not_copy": ["雷达", "无限合成", "自动修复", "公会战场面", "原作组织名"],
+  "related_ids": ["CHAIN-R04-001", "CHAIN-R04-005"],
+  "adaptation_ideas": ["失败后的对手改收过路费或收信息", "升级完成的下一场必须换成一笔资源"],
+  "notes": "第55章的阶段结果已读到。作为势力的终局未到，故标未关闭。"
+}

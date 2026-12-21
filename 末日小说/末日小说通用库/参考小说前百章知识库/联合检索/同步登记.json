@@ -1,0 +1,271 @@
+{
+  "说明": "V28派生研究索引、坐标、校验和工具共25份；原件及内部ID不改。大量逐字证据和含摘录的SQLite原库仅保留在Drive，采用同哈希独立归档备份，不直接上Git。历史证据等级不升级。",
+  "files": [
+    {
+      "id": "1D8HkbKCYJFAo7FgxhuWxixxHHD04gRye",
+      "source": "V28_七书联合验收报告.md",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/联合验收报告.md",
+      "bytes": 3692,
+      "source_url": "https://docs.google.com/document/d/1D8HkbKCYJFAo7FgxhuWxixxHHD04gRye/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
+      "modified_time": "2026-11-20T09:24:20.582Z"
+    },
+    {
+      "id": "11EtaRskGEGKg0BpUKZJM2YKel7xHp0Hb",
+      "source": "V28_七书覆盖与分级统计.csv",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/覆盖与分级统计.csv",
+      "bytes": 1011,
+      "source_url": "https://drive.google.com/file/d/11EtaRskGEGKg0BpUKZJM2YKel7xHp0Hb/view?usp=drivesdk",
+      "modified_time": "2026-11-20T09:25:01.493Z"
+    },
+    {
+      "id": "1QjZYFVeqK0nfKS6Ub9HRgyvP81jpXL4C",
+      "source": "V28_七书原著清单.csv",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/原著清单.csv",
+      "bytes": 2244,
+      "source_url": "https://drive.google.com/file/d/1QjZYFVeqK0nfKS6Ub9HRgyvP81jpXL4C/view?usp=drivesdk",
+      "modified_time": "2026-11-20T09:24:58.071Z"
+    },
+    {
+      "id": "1QlRwonzf__i1f-n3-T9Ds1yHxR-tshxB",
+      "source": "V28_700章剧情索引.csv",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/逐章剧情索引.csv",
+      "bytes": 353864,
+      "source_url": "https://drive.google.com/file/d/1QlRwonzf__i1f-n3-T9Ds1yHxR-tshxB/view?usp=drivesdk",
+      "modified_time": "2026-11-20T09:24:54.368Z"
+    },
+    {
+      "id": "1rFX4_W_omvUtc5QAfTHLRkrXlv4MwkHQ",
+      "source": "V28_68条跨书创作机制.csv",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/跨书创作机制.csv",
+      "bytes": 58126,
+      "source_url": "https://drive.google.com/file/d/1rFX4_W_omvUtc5QAfTHLRkrXlv4MwkHQ/view?usp=drivesdk",
+      "modified_time": "2026-11-20T09:24:50.987Z"
+    },
+    {
+      "id": "19-G4NQhjY1x--t2k-LJpRd75zk6Vk_A1",
+      "source": "V28_统一事实索引.csv",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/统一事实索引.csv",
+      "bytes": 517128,
+      "source_url": "https://drive.google.com/file/d/19-G4NQhjY1x--t2k-LJpRd75zk6Vk_A1/view?usp=drivesdk",
+      "modified_time": "2026-11-20T09:25:32.775Z"
+    },
+    {
+      "id": "1-O5gqwMjeTikmQNUEk9k2_MW_4eMxqEc",
+      "source": "V28_原著风险与边界索引.csv",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/原著风险与边界索引.csv",
+      "bytes": 20440,
+      "source_url": "https://drive.google.com/file/d/1-O5gqwMjeTikmQNUEk9k2_MW_4eMxqEc/view?usp=drivesdk",
+      "modified_time": "2026-11-20T09:25:11.058Z"
+    },
+    {
+      "id": "1WmEp0cLd8ybzzIgSu7360ZtzWM4OMYsW",
+      "source": "V28_跨书标签字典.csv",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/跨书标签字典.csv",
+      "bytes": 2837,
+      "source_url": "https://drive.google.com/file/d/1WmEp0cLd8ybzzIgSu7360ZtzWM4OMYsW/view?usp=drivesdk",
+      "modified_time": "2026-11-20T09:25:45.829Z"
+    },
+    {
+      "id": "14oRlu-LYebciY_UD5hXmqBE-NluFvOh3",
+      "source": "V28_联合验收门槛.csv",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/联合验收门槛.csv",
+      "bytes": 1472,
+      "source_url": "https://drive.google.com/file/d/14oRlu-LYebciY_UD5hXmqBE-NluFvOh3/view?usp=drivesdk",
+      "modified_time": "2026-11-20T09:24:43.327Z"
+    },
+    {
+      "id": "1N-xIEExjBY2BOIo0ij0g5Sk8NPvDh8uk",
+      "source": "V28_作品独有专题目录.csv",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/作品独有专题目录.csv",
+      "bytes": 16469,
+      "source_url": "https://drive.google.com/file/d/1N-xIEExjBY2BOIo0ij0g5Sk8NPvDh8uk/view",
+      "modified_time": "2026-11-20T09:25:52.112Z"
+    },
+    {
+      "id": "1EXYJAmOh3QLQQwcDH2acB6-HF8P-dYwX",
+      "source": "V28_跨章实证账索引.csv",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/跨章实证账索引.csv",
+      "bytes": 24772,
+      "source_url": "https://drive.google.com/file/d/1EXYJAmOh3QLQQwcDH2acB6-HF8P-dYwX/view",
+      "modified_time": "2026-11-20T09:25:49.069Z"
+    },
+    {
+      "id": "1YpRg-GGtIDHuKh-4-OogwYzivj0N3z5i",
+      "source": "V28_资源与能力流水索引.csv",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/资源与能力流水索引.csv",
+      "bytes": 211646,
+      "source_url": "https://drive.google.com/file/d/1YpRg-GGtIDHuKh-4-OogwYzivj0N3z5i/view",
+      "modified_time": "2026-11-20T09:25:42.422Z"
+    },
+    {
+      "id": "1AxgC-oM5pxVaJ6O_3QAfId72jzOS0A3n",
+      "source": "V28_记录证据关联.csv",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/记录证据关联.csv",
+      "bytes": 732181,
+      "source_url": "https://drive.google.com/file/d/1AxgC-oM5pxVaJ6O_3QAfId72jzOS0A3n/view",
+      "modified_time": "2026-11-20T09:25:39.108Z"
+    },
+    {
+      "id": "15tyHYiq7ds59Y-gYQAx39w8X_2unCKeB",
+      "source": "V28_联合验收语义修正留痕.csv",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/联合验收语义修正留痕.csv",
+      "bytes": 1026,
+      "source_url": "https://drive.google.com/file/d/15tyHYiq7ds59Y-gYQAx39w8X_2unCKeB/view",
+      "modified_time": "2026-11-20T09:25:35.963Z"
+    },
+    {
+      "id": "1Yq6z3VglgQJSr-a5wb8eDRZSaNxSrgna",
+      "source": "V28_机制标签关联.csv",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/机制标签关联.csv",
+      "bytes": 10947,
+      "source_url": "https://drive.google.com/file/d/1Yq6z3VglgQJSr-a5wb8eDRZSaNxSrgna/view",
+      "modified_time": "2026-11-20T09:25:29.577Z"
+    },
+    {
+      "id": "1wM7oRDK_FzOhYhgON_f8PCw7ZEG29nOq",
+      "source": "V28_实体身份索引.csv",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/实体身份索引.csv",
+      "bytes": 98554,
+      "source_url": "https://drive.google.com/file/d/1wM7oRDK_FzOhYhgON_f8PCw7ZEG29nOq/view",
+      "modified_time": "2026-11-20T09:25:18.125Z"
+    },
+    {
+      "id": "1ymBXEj_uOsvSU1jIF6sib4yZxUY1bxES",
+      "source": "V28_关系变化索引.csv",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/关系变化索引.csv",
+      "bytes": 59999,
+      "source_url": "https://drive.google.com/file/d/1ymBXEj_uOsvSU1jIF6sib4yZxUY1bxES/view",
+      "modified_time": "2026-11-20T09:25:04.615Z"
+    },
+    {
+      "id": "1Uv-krKyp7dHmJoQqzX0Oki7AMZeiLY-i",
+      "source": "V28_检索实测.md",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/检索实测.md",
+      "bytes": 820,
+      "source_url": "https://drive.google.com/file/d/1Uv-krKyp7dHmJoQqzX0Oki7AMZeiLY-i/view",
+      "modified_time": "2026-11-20T09:24:30.438Z"
+    },
+    {
+      "id": "14XGzMR7MOGhPao6OKmnAVbz5LzBUZoJ7",
+      "source": "V28_参考来源地图模板.md",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/参考来源地图模板.md",
+      "bytes": 1534,
+      "source_url": "https://drive.google.com/file/d/14XGzMR7MOGhPao6OKmnAVbz5LzBUZoJ7/view",
+      "modified_time": "2026-11-20T09:24:26.946Z"
+    },
+    {
+      "id": "10PtCXKYioJNCF9NUoDdKYi4se-0SIriD",
+      "source": "V28_ChatGPT与Cursor共用检索写作规范.md",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/共同检索写作规范.md",
+      "bytes": 6265,
+      "source_url": "https://drive.google.com/file/d/10PtCXKYioJNCF9NUoDdKYi4se-0SIriD/view",
+      "modified_time": "2026-11-20T09:24:23.509Z"
+    },
+    {
+      "id": "13geI3u7KAYxkaTiz1LZ1ObO2tN8gJ3MJ",
+      "source": "V28_旧坐标重定位明细.csv",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/旧坐标重定位明细.csv",
+      "bytes": 120157,
+      "source_url": "https://drive.google.com/file/d/13geI3u7KAYxkaTiz1LZ1ObO2tN8gJ3MJ/view",
+      "commit": "b04b94a54b0b3bf4f6602cf6d50e5f4abc755c6d",
+      "readback": "EXACT"
+    },
+    {
+      "id": "1RcVkPsSe1SgF5H3JBSYbqQmfg-LP4j4A",
+      "source": "V28_原文坐标与旧记录映射.csv",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/原文坐标与旧记录映射.csv",
+      "bytes": 935704,
+      "source_url": "https://drive.google.com/file/d/1RcVkPsSe1SgF5H3JBSYbqQmfg-LP4j4A/view",
+      "commit": "19cbae136d490683fce1ff57bab6e46b714be09d",
+      "readback": "EXACT"
+    },
+    {
+      "id": "1APhqTZqRfHdpOf1kwigF0DboCFq0bGdz",
+      "source": "V28_统计与校验.json",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/统计与校验.json",
+      "bytes": 7278,
+      "source_url": "https://drive.google.com/file/d/1APhqTZqRfHdpOf1kwigF0DboCFq0bGdz/view",
+      "commit": "0459f18abbf6560b8cdb4ada3c4c60a8f032e470",
+      "readback": "EXACT"
+    },
+    {
+      "id": "160pBKMofOVVVJuN9SvGb1QECw4b3AF-k",
+      "source": "build_v28.py",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/build_v28.py",
+      "bytes": 47226,
+      "source_url": "https://drive.google.com/file/d/160pBKMofOVVVJuN9SvGb1QECw4b3AF-k/view",
+      "commit": "787001f3154a897d3c053fd8e2bcecc198dd26cb",
+      "readback": "EXACT"
+    },
+    {
+      "id": "15oo6BDVIDG0Sg_NrdUgyxx6I5TSz-js0",
+      "source": "search_v28.py",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/search_v28.py",
+      "bytes": 4469,
+      "source_url": "https://drive.google.com/file/d/15oo6BDVIDG0Sg_NrdUgyxx6I5TSz-js0/view",
+      "commit": "dc75380301e1971a1ee4af4830230a0d9946f77b",
+      "readback": "EXACT"
+    }
+  ],
+  "drive_only_recovery": [
+    {
+      "source_id": "1lW_7dSP0Wlbua8UN2Ne6ubOqF7TItNq8",
+      "backup_id": "1OQ6HJcYFMMaUTpPlYizPbT9PRhnHFQvv",
+      "source_title": "七本小说前100章_七书联合验收_V28.sqlite",
+      "bytes": 23183360,
+      "sha256": "1abb705f7a0885a4aa032a8bf3d0159476171dac80a0c835a688c0d4bff3cffa",
+      "source_download_hash_match": true,
+      "integrity_check": "ok",
+      "foreign_key_check": 0,
+      "tables": 130,
+      "views": 24,
+      "counts": {
+        "v28_books": 7,
+        "v28_chapters": 700,
+        "v28_facts": 1538,
+        "v28_evidence": 5211,
+        "v28_evidence_alias": 6791,
+        "v28_ready_mechanisms": 68,
+        "v28_record_evidence": 7575
+      },
+      "verbatim_excerpt_chars": 1000583,
+      "backup_metadata_hash_match": true,
+      "backup_role": "仅恢复，非现行入口",
+      "backup_download_verified": true,
+      "backup_byte_identical": true,
+      "backup_integrity_check": "ok",
+      "backup_foreign_key_check": 0
+    },
+    {
+      "source_id": "1ZCWn2mcNTjgCjB3-P8ZRHthiYQeF-Km_",
+      "backup_id": "1hhfToUg2RE838eNmKXbXP88zxg9r1CSV",
+      "source_title": "V28_去重原文证据索引.csv",
+      "bytes": 3370206,
+      "sha256": "cf20d4099deb3b9564d476b437bce8902114cf80f383a853f3a4bcdfa3bcbc96",
+      "backup_metadata_hash_match": true,
+      "backup_role": "仅恢复，非现行入口"
+    }
+  ],
+  "tool_verification": {
+    "build_v28": "独立重建实验成功（退出码0）",
+    "search_v28": "原库coverage检索及恢复副本mechanism检索实际运行成功"
+  },
+  "rebuild_verification": {
+    "base_drive_id": "1KCXpvMvHQ_NlDrsnBP2b3_4CjLxGEUmn",
+    "base_sha256": "de89f2c99afc56f03d197d68c18a616b819d0ef32372a9e83fbbfd1c0ab0a71a",
+    "source_file_sha256_matches": 7,
+    "normalized_source_hash_matches": 7,
+    "build_exit_code": 0,
+    "rebuilt_bytes": 23183360,
+    "rebuilt_sha256": "fde90a9957017b46dcbc7953670b828d1d2842d42a77082d74271adc2ca69f87",
+    "binary_identical": false,
+    "schema_objects_equal": 174,
+    "table_rows_multiset_equal": 130,
+    "view_rows_multiset_equal": 24,
+    "data_differences": 0,
+    "integrity_check": "ok",
+    "foreign_key_errors": 0,
+    "statistics_json_byte_identical": true,
+    "disclaimer": "重建逻辑一致，不等同原库字节相同；原库精确恢复依靠同哈希Drive备份。历史证据等级不变。"
+  }
+}

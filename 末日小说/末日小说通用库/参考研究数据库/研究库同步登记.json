@@ -1,0 +1,165 @@
+{
+  "source_folder": "1rT8MAjB7VMZLN4-s5OVZjYLuh6x9Nxau",
+  "source_files": 21,
+  "verified": 21,
+  "source_bytes": 2433790,
+  "sqlite": {
+    "sha256": "c7f4157de9f2d900e5382425afcaf01a7db0149dfa5db38e541933924b366b6d",
+    "integrity": "ok",
+    "books": 7,
+    "chapters": 7680,
+    "scenes": 283,
+    "verified_old": 30,
+    "prior_notes": 253
+  },
+  "notes": "本轮未重新研读原著，不升格任何证据。旧路径需要映射，R08不在SQLite中。此登记仅覆盖该目录21个源文件，不代表其他研究归档已经迁移。",
+  "records": [
+    {
+      "path": "README.md",
+      "drive_id": "1eTvvY16JkrD0B7E4gDMZhyp96MaklL2O",
+      "bytes": 2788,
+      "git_blob": "aa6fa35826749e676d932550fff5bf70f23c5d08",
+      "verification": "全文回读一致"
+    },
+    {
+      "path": "LIBRARY_SEARCH_EXAMPLES.md",
+      "drive_id": "1aV-XFUmhCUQANdRMV3faprLSbjnrZ_yi",
+      "bytes": 2782,
+      "git_blob": "6b378c57b7459ed9bc1b39610020a785dc1cfe49",
+      "verification": "全文回读一致"
+    },
+    {
+      "path": "SCHEMA_场景图书馆规范.md",
+      "drive_id": "1AmDduvZQUyhE9JOvZCRj5NtFnFxAkeGq",
+      "bytes": 2525,
+      "git_blob": "74d8cc9f0b4bfd78b157f38e43de1a5f693de9ce",
+      "verification": "全文回读一致"
+    },
+    {
+      "path": "BOOK_REGISTRY.md",
+      "drive_id": "1eyUjCbDPn6YhPGX2Dpy5Exz55_rXXF0Y",
+      "bytes": 1032,
+      "git_blob": "8a197f30a44c18dd5a51aaaab7cb796767c914d1",
+      "verification": "全文回读一致"
+    },
+    {
+      "path": "research_scenes.sqlite",
+      "drive_id": "1OoRkkw1zGyB2wjpaexZnvYgMPMwRGteX",
+      "bytes": 1789952,
+      "git_blob": "2295e289ba90a98d7e9f64d7910c9874037bdbd7",
+      "verification": "Drive原件重新生成Git blob，与远程对象一致；本地SQLite integrity_check=ok"
+    },
+    {
+      "path": "VERIFY_LOG/HASH_CHECK_20261115.md",
+      "drive_id": "13qJBgRClr2FYcItvtt--6h7XmB0JNW4R",
+      "bytes": 1779,
+      "git_blob": "44ff1f232984577a6b5c3ca56a1ac72ba5b12114",
+      "verification": "全文回读一致"
+    },
+    {
+      "path": "SCENE_CARDS/README.md",
+      "drive_id": "1YpiXcg8u4EHMjxIFxlIFAA-m69i2UKJQ",
+      "bytes": 311,
+      "git_blob": "2592d8245d406e176489a2414d0931c2c59d833b",
+      "verification": "全文回读一致"
+    },
+    {
+      "path": "PACING/README.md",
+      "drive_id": "1j5nqSgrjqAYZrAi7kSA_hTTmxhLezsK8",
+      "bytes": 392,
+      "git_blob": "3107a7033941f2e931c060d6f500cd5297cc0871",
+      "verification": "全文回读一致"
+    },
+    {
+      "path": "NARRATIVE/TECHNIQUE_INDEX.md",
+      "drive_id": "1C80dwiNkCiJbrSYV4XrNzBlH-CPFnvOE",
+      "bytes": 9615,
+      "git_blob": "8d44390be68d63c3ae616e2fb12f7dd1ca909a4e",
+      "verification": "全文回读一致"
+    },
+    {
+      "path": "PATTERNS/PATTERN_INDEX.md",
+      "drive_id": "1mMs9JNlafWEwQsqhp-3rx7xadIBGObw_",
+      "bytes": 2451,
+      "git_blob": "1e23b2986b72fff4e0442bd19965011060551dc3",
+      "verification": "全文回读一致"
+    },
+    {
+      "path": "EVENT_CHAINS/CHAIN_STATUS.md",
+      "drive_id": "1-8unTrosGdvxpaQabl5cTW7Q0hyIsJeY",
+      "bytes": 1022,
+      "git_blob": "af14b93f6d7d8705aa2ea3bdb6e10cca7719c8eb",
+      "verification": "全文回读一致"
+    },
+    {
+      "path": "EVENT_CHAINS/CHAIN_INDEX.md",
+      "drive_id": "1ZY9IBqk9IMplFhtI5BF9kSwRde5FWC_4",
+      "bytes": 7384,
+      "git_blob": "370b48e0e4f4642bc31f7a5276a0d15bc717565b",
+      "verification": "全文回读一致"
+    },
+    {
+      "path": "EVENT_CHAINS/CHAIN-R04-005.json",
+      "drive_id": "1Uxsg2FKapzzyjTj5KauvqF39glD2epMn",
+      "bytes": 2175,
+      "git_blob": "3bf7170d115264e297406d295456b2c81119f6c6",
+      "verification": "全文回读一致"
+    },
+    {
+      "path": "EVENT_CHAINS/CHAIN-R04-004.json",
+      "drive_id": "10dHxuv6B3p4GcGmzwuYhCLMIgVg9oNeL",
+      "bytes": 2186,
+      "git_blob": "dab0025bd12a7f4fe76d1865da79da7848f01733",
+      "verification": "全文回读一致"
+    },
+    {
+      "path": "EVENT_CHAINS/CHAIN-R04-003.json",
+      "drive_id": "1uI30hxST1nr2e3TWaM2uLXlGNk6R28iI",
+      "bytes": 2208,
+      "git_blob": "99241147d4f5e8164967924a0bb950cb4ff95ed2",
+      "verification": "全文回读一致"
+    },
+    {
+      "path": "EVENT_CHAINS/CHAIN-R04-002.json",
+      "drive_id": "1TbfnY871UNXnoOhl7WNAuzmAOkaqLEMi",
+      "bytes": 2248,
+      "git_blob": "ff58dca7e152fb66c0b6a743f3ef4047ea2dcd26",
+      "verification": "全文回读一致"
+    },
+    {
+      "path": "EVENT_CHAINS/CHAIN-R04-001.json",
+      "drive_id": "1jPfoEL3Uyrrl-uaYERze7WPBupqVIB2m",
+      "bytes": 2316,
+      "git_blob": "37c4976ac2aec00630001ac570e26fed7297c291",
+      "verification": "全文回读一致"
+    },
+    {
+      "path": "EVENT_CHAINS/TEMPLATE_事件链.json",
+      "drive_id": "1Jyfksa-9bXxBsM7jt2RPEyGPAbFeiVcj",
+      "bytes": 746,
+      "git_blob": "362bb57c0611cb93a25995d0dec4354b0026845c",
+      "verification": "全文回读一致"
+    },
+    {
+      "path": "INDEXES/可检索场景目录.csv",
+      "drive_id": "1mtwxuZTPLxtXVKMuHqiwGddDiXWdZOk0",
+      "bytes": 200408,
+      "git_blob": "04843113eeebb32bb64a95b2957bea9a797d285c",
+      "verification": "全文回读一致"
+    },
+    {
+      "path": "INDEXES/剧情功能检索索引.md",
+      "drive_id": "1Gg0Cp_Yj7JTEaTs_-LYklyTvLWWmHXit",
+      "bytes": 77726,
+      "git_blob": "b18d68b57c2bf39f02b7b31bfc84aa97acc398f6",
+      "verification": "全文回读一致"
+    },
+    {
+      "path": "INDEXES/可检索场景目录.jsonl",
+      "drive_id": "1iNf__8njrzSf5c55UNhAwrJkyJnvZcAj",
+      "bytes": 321744,
+      "git_blob": "4110c85e61f67f70486801772546ba42be47c8fd",
+      "verification": "全文回读一致"
+    }
+  ]
+}
