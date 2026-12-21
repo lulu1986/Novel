@@ -4,9 +4,13 @@
     {
       "name": "统一创作数据库.xlsx",
       "id": "1R0dGsBD3-6EVKB2DlQnCuG7mA1P63pxSjI2P2U2D3Q0",
-      "size": 287985,
-      "sha": "12b40eb8231daedd787551889315e39bb9fc3dcb",
-      "verified": true
+      "size": 287803,
+      "sha": "38682e1bab87b34e308bcc4333671b80c458ed1a",
+      "verified": true,
+      "sha256": "85903c61910a959ace2b2ef9249f329578bf3cda11a011407c7354e5e877c8d6",
+      "source_modified": "2026-12-21T21:18:03.144Z",
+      "verified_commit": "8b199bad08ea02b0cfcb28b8dd65b17363c8a2e2",
+      "source_state": "含D89/H89两格40发修复后的当前数据，旧快照由Git历史e840e22d6bf979eaab4093dc1f6a32690524239a保留"
     },
     {
       "name": "第一卷收尾与第二卷北岭篇大纲.docx",
@@ -25,67 +29,171 @@
     }
   ],
   "recovery_test": {
-    "status": "PASS_WITH_LIMIT",
-    "method": "实际从Git固定blob读取Base64文本，解码原始Office字节并遍历ZIP中央目录、逐成员DEFLATE展开，按原目录CRC32与未压缩长度校验，再读取核心OOXML结构；非Office GUI打开或原生Google文档恢复。",
-    "total_archive_members": 80,
-    "all_members_crc_pass": 80,
-    "files": [
+    "status": "PASS_SCOPED_OFFICE_CONTENT; NATIVE_RESTORE_LIMIT",
+    "method": "实际Git Base64读回解码SHA256，与本地导出原件完全一致；两份DOCX旧Git压缩成员和当前真实导出逐字节一致（仅ZIP元数据不同）；本地DOCX解析和LibreOffice渲染；XLSX实际artifact_tool导入、关键区域渲染；按共享公式基准格展开引用，并以非空格位置、类型和值/公式的规范JSON计算逐表SHA256，18张表全匹配Git和Drive；六张含公式表独立重新计算全部697条公式并与现行Google计算值比较。",
+    "word": [
       {
-        "name": "统一创作数据库.xlsx",
-        "bytes": 287985,
-        "git_blob": "12b40eb8231daedd787551889315e39bb9fc3dcb",
-        "zip_entries": 62,
-        "crc_pass": 62,
-        "unpacked_bytes": 1101057,
-        "worksheets": 18,
-        "hidden": 7,
-        "formula_cells": 697,
-        "formula_counts_in_sheet_order": [
-          0,
-          0,
-          100,
-          152,
-          50,
-          150,
-          2,
-          243,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        "styles": true,
-        "shared_strings": true
+        "name": "作者设定锁.docx",
+        "archive_members": 9,
+        "compressed_members_identical": 9,
+        "pages": 82,
+        "non_whitespace_source_chars": 135704,
+        "non_whitespace_render_chars": 135704,
+        "empty_pages": 0,
+        "outside_text_blocks": 0,
+        "replacement_char_pages": 0,
+        "char_multiset_equal": true,
+        "visual_samples": "实际打开首屏，未逐页人工验收"
       },
       {
         "name": "第一卷收尾与第二卷北岭篇大纲.docx",
-        "bytes": 368611,
-        "git_blob": "fba81e217a4e91e5232669746fadf0c13199943f",
-        "zip_entries": 9,
-        "crc_pass": 9,
-        "unpacked_bytes": 1575916,
-        "xml_paragraph_elements": 1753,
-        "xml_text_elements": 1691,
-        "styles": true
-      },
-      {
-        "name": "作者设定锁.docx",
-        "bytes": 146772,
-        "git_blob": "02cff4eac5f830a0014c6addaee6ff07311ced2f",
-        "zip_entries": 9,
-        "crc_pass": 9,
-        "unpacked_bytes": 471156,
-        "xml_paragraph_elements": 356,
-        "xml_text_elements": 271,
-        "styles": true
+        "archive_members": 9,
+        "compressed_members_identical": 9,
+        "pages": 219,
+        "non_whitespace_source_chars": 342139,
+        "non_whitespace_render_chars": 342139,
+        "empty_pages": 0,
+        "outside_text_blocks": 0,
+        "replacement_char_pages": 0,
+        "char_multiset_equal": true,
+        "visual_samples": "实际打开第110页，未逐页人工验收"
       }
     ],
-    "boundaries": "全部内容类型及根关系文件可读。XML段落和文字节点计数不等于Docs提取段数；未验证公式逐格语义及重算结果、所有样式视觉、图片图表、批注、权限或原生历史；未导入新Docs/Sheets，不覆盖现行源件。"
+    "workbook": {
+      "worksheets": 18,
+      "hidden": 7,
+      "formula_cells": 697,
+      "formula_recalculation_match": 697,
+      "formula_recalculation_diff": 0,
+      "nonempty_cells": 8820,
+      "live_grid_compared_cells": 8928,
+      "all_sheet_data_digest_match": 18,
+      "cached_formula_errors": 0,
+      "automatic_check_false": 0,
+      "chapter_check_abnormal": 0,
+      "rendered_ranges": [
+        "自动校验 A1:F5",
+        "01_逐章成长 A88:H89"
+      ],
+      "rendered_ranges_visual_checked": true,
+      "sha256_current": "85903c61910a959ace2b2ef9249f329578bf3cda11a011407c7354e5e877c8d6",
+      "canonical_columns": [
+        "row_1_based",
+        "col_1_based",
+        "type n/b/f/s",
+        "value"
+      ],
+      "sheet_sha256": [
+        [
+          "强化定价",
+          71,
+          0,
+          "2e0022f3e0232d21802269089df67674de8190239427a76f73ca4815963e3ee0"
+        ],
+        [
+          "能力路线",
+          36,
+          0,
+          "842bf785e010aaac494c19f8ff27f23ee9ce37096c34814184e2cc7eab929b48"
+        ],
+        [
+          "黄金流水",
+          364,
+          100,
+          "93180f5d348c1fcb23c40a371b6b8363cf83e97bc7bb3d305f4ced852d83406e"
+        ],
+        [
+          "强化点流水",
+          312,
+          152,
+          "0d795a1cb2aaee60f813b1bcc2f27eb74e54afe048e51c61d19af1e6cdc63227"
+        ],
+        [
+          "逐章计划",
+          255,
+          50,
+          "9f93d534e7d26c43b5f9d503f38b33dbc7d8f5baacc21b522d50fd521b308037"
+        ],
+        [
+          "自动校验",
+          306,
+          150,
+          "61d4c4202a7becc1e43cb365f3d8854c88dad12fb4890fa78b13a0e0391b378c"
+        ],
+        [
+          "00_现行入口",
+          166,
+          2,
+          "3b1fe2a1e09f15276475a6438513486219559c2b2663dfb72d1babfa535dece6"
+        ],
+        [
+          "01_逐章成长",
+          2110,
+          243,
+          "bf510080a7b093c2dc649a1480322fbe7ae7c24654bbdbf2f9dab39b2dd84a34"
+        ],
+        [
+          "02_专精九阶",
+          130,
+          0,
+          "b430a2ce7b48d6c10990517733e10902ed85a849ce55c0b1d1cdf07d20d4133c"
+        ],
+        [
+          "03_反派档案",
+          130,
+          0,
+          "547f2b7c1e8abbc1be91233ca872e8491171087267adb70a569c408e5c8414b1"
+        ],
+        [
+          "04_反派事件",
+          513,
+          0,
+          "dd70f6976d0fd07070e99220b98de2bfb2ea299a393cd2990fe1185500faeb9f"
+        ],
+        [
+          "05_超凡物品",
+          136,
+          0,
+          "9396610bc722b3670ad434b37b0d8319b99fecd2fcaa4db86c6d4ade3b8971a4"
+        ],
+        [
+          "06_情报规则",
+          84,
+          0,
+          "af7d8b60a7d2f5ac95c5e7c6178c7b2c20c3a526e704d7a16d6b4e42a097b573"
+        ],
+        [
+          "07_参考警告",
+          491,
+          0,
+          "ec9e304f47414fe94583c8be76199536a13295b315ee417c85cfc432256a6d1e"
+        ],
+        [
+          "08_长期分线",
+          159,
+          0,
+          "8000db472c6f9409e299b25f9c3895fa4371818b6fee0a33fb6e3d9977ac6d6c"
+        ],
+        [
+          "09_资源实物",
+          60,
+          0,
+          "6a00cb2d2c73e8bf5e170218ca6cc7dc4c66451533bb061733f4ca070709baf5"
+        ],
+        [
+          "10_势力档案",
+          120,
+          0,
+          "0837f4cb2031bc11a77603f7d01b6b04cbda942d6a0016e1f3877ea3b7245efe"
+        ],
+        [
+          "98_V6历史快照",
+          3377,
+          0,
+          "497675ad38ace71a7441178b1b66884994bf18ebe802635f1e5d8af73bb7c99e"
+        ]
+      ]
+    },
+    "boundaries": "没有覆盖现行Google原件；Office实际打开/抽样渲染、值公式恢复和独立计算通过。DOCX PDF提取个别箭头/比较号读取顺序变化，字符总量和多重集完全一致，不宣称逐字顺序或所有页视觉一致。XLSX初次实际导入/渲染成功；重复启动超时，最终更新快照的实际解码哈希和全表指纹再次确认。未测试微软原生Excel/Word界面、原生Google重新导入及其权限、批注、版本历史和全量视觉；已知原件保留Drive，禁止删除；不等于创作质量或真实剧情资源前置通过。"
   }
 }
