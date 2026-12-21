@@ -1938,7 +1938,13 @@
       "url": "https://docs.google.com/spreadsheets/d/1LKMfkXOM75piEKjdHdBbTNL6ugmO3ZxE/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T08:26:41.650Z",
       "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查"
+      "review_route": "二进制或表格：先哈希、结构和内容审查",
+      "sha256": "2bbd59c65cd7731f8e4f8c975b98ac149f1f96d4d109718b2ffd2c71b954ff71",
+      "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
+      "hash_verified_modified": "2026-12-01T08:26:41.650Z",
+      "content_identity_group": "2bbd59c65cd7731f8e4f8c975b98ac149f1f96d4d109718b2ffd2c71b954ff71",
+      "content_identity_canonical_id": "1LKMfkXOM75piEKjdHdBbTNL6ugmO3ZxE",
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
     },
     {
       "id": "1t8qROP7z8heeVTV7AtEYWytnZUkmMyj7",
@@ -1950,7 +1956,13 @@
       "url": "https://docs.google.com/spreadsheets/d/1t8qROP7z8heeVTV7AtEYWytnZUkmMyj7/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T08:26:38.715Z",
       "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查"
+      "review_route": "二进制或表格：先哈希、结构和内容审查",
+      "sha256": "2bbd59c65cd7731f8e4f8c975b98ac149f1f96d4d109718b2ffd2c71b954ff71",
+      "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
+      "hash_verified_modified": "2026-12-01T08:26:38.715Z",
+      "content_identity_group": "2bbd59c65cd7731f8e4f8c975b98ac149f1f96d4d109718b2ffd2c71b954ff71",
+      "content_identity_canonical_id": "1LKMfkXOM75piEKjdHdBbTNL6ugmO3ZxE",
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
     },
     {
       "id": "1IfuiM-5JJSqb5npYhIz_eu_87nvE7d1s",
@@ -3934,7 +3946,13 @@
       "url": "https://docs.google.com/spreadsheets/d/13faB_vXHCW8glcUp2NhxDx5DssXoVuXl/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T08:29:24.059Z",
       "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查"
+      "review_route": "二进制或表格：先哈希、结构和内容审查",
+      "sha256": "2bbd59c65cd7731f8e4f8c975b98ac149f1f96d4d109718b2ffd2c71b954ff71",
+      "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
+      "hash_verified_modified": "2026-12-01T08:29:24.059Z",
+      "content_identity_group": "2bbd59c65cd7731f8e4f8c975b98ac149f1f96d4d109718b2ffd2c71b954ff71",
+      "content_identity_canonical_id": "1LKMfkXOM75piEKjdHdBbTNL6ugmO3ZxE",
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
     },
     {
       "id": "1ly91S9MUEevdfhYYLKui3dJL9iRMtyY4",
@@ -3982,7 +4000,13 @@
       "url": "https://docs.google.com/spreadsheets/d/1bHyw9F8r_EI0mZOxCBPdIO-Yy1xbkVBf/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T08:29:06.481Z",
       "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查"
+      "review_route": "二进制或表格：先哈希、结构和内容审查",
+      "sha256": "2bbd59c65cd7731f8e4f8c975b98ac149f1f96d4d109718b2ffd2c71b954ff71",
+      "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
+      "hash_verified_modified": "2026-12-01T08:29:06.481Z",
+      "content_identity_group": "2bbd59c65cd7731f8e4f8c975b98ac149f1f96d4d109718b2ffd2c71b954ff71",
+      "content_identity_canonical_id": "1LKMfkXOM75piEKjdHdBbTNL6ugmO3ZxE",
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
     },
     {
       "id": "1tB93i8ZLmWYnH_Pfqqwd6QjBoUaKJg_1",
@@ -3994,7 +4018,13 @@
       "url": "https://docs.google.com/spreadsheets/d/1tB93i8ZLmWYnH_Pfqqwd6QjBoUaKJg_1/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T08:29:03.613Z",
       "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查"
+      "review_route": "二进制或表格：先哈希、结构和内容审查",
+      "sha256": "2bbd59c65cd7731f8e4f8c975b98ac149f1f96d4d109718b2ffd2c71b954ff71",
+      "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
+      "hash_verified_modified": "2026-12-01T08:29:03.613Z",
+      "content_identity_group": "2bbd59c65cd7731f8e4f8c975b98ac149f1f96d4d109718b2ffd2c71b954ff71",
+      "content_identity_canonical_id": "1LKMfkXOM75piEKjdHdBbTNL6ugmO3ZxE",
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
     },
     {
       "id": "1gwTCO1mkuxSQVWATuBj46WuAxChdgRL9",
@@ -4072,7 +4102,13 @@
       "url": "https://docs.google.com/spreadsheets/d/1wDAMmQnEcxIFCTiUuAhXJQSavZhNsHfR/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T08:28:38.269Z",
       "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查"
+      "review_route": "二进制或表格：先哈希、结构和内容审查",
+      "sha256": "2bbd59c65cd7731f8e4f8c975b98ac149f1f96d4d109718b2ffd2c71b954ff71",
+      "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
+      "hash_verified_modified": "2026-12-01T08:28:38.269Z",
+      "content_identity_group": "2bbd59c65cd7731f8e4f8c975b98ac149f1f96d4d109718b2ffd2c71b954ff71",
+      "content_identity_canonical_id": "1LKMfkXOM75piEKjdHdBbTNL6ugmO3ZxE",
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
     },
     {
       "id": "1ePDA6tVz6yEaxZw4Reon7iMvoREsQI14",
@@ -6254,7 +6290,10 @@
       "review_route": "作品历史文本：内容审核后同步，非现行依据",
       "sha256": "38fd00918782a13414dea07391b5cc8248233d4a1a0f36b71210e91974b47638",
       "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
-      "hash_verified_modified": "2026-11-15T21:32:58.844Z"
+      "hash_verified_modified": "2026-11-15T21:32:58.844Z",
+      "content_identity_group": "38fd00918782a13414dea07391b5cc8248233d4a1a0f36b71210e91974b47638",
+      "content_identity_canonical_id": "1GFwmofEgF7oVc7VUNnQr_rCNSUuZzb-H",
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
     },
     {
       "id": "12qMbSRUcPi3IHvyjFeExxkS5Vn8WiB67",
@@ -6266,7 +6305,13 @@
       "url": "https://docs.google.com/document/d/12qMbSRUcPi3IHvyjFeExxkS5Vn8WiB67/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-15T21:32:58.844Z",
       "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "review_route": "作品历史文本：内容审核后同步，非现行依据",
+      "sha256": "38fd00918782a13414dea07391b5cc8248233d4a1a0f36b71210e91974b47638",
+      "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
+      "hash_verified_modified": "2026-11-15T21:32:58.844Z",
+      "content_identity_group": "38fd00918782a13414dea07391b5cc8248233d4a1a0f36b71210e91974b47638",
+      "content_identity_canonical_id": "1GFwmofEgF7oVc7VUNnQr_rCNSUuZzb-H",
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
     },
     {
       "id": "1f0Fa59LofX0MU7x5XrnFGI4rGQ0rb845",
@@ -6517,7 +6562,7 @@
   "hash_deduplication": {
     "basis": "Drive原件SHA256元数据及文件大小一致；不将同大小视为同内容，不将分组视为备份完成。",
     "candidate_files": 45,
-    "metadata_verified": 28,
+    "metadata_verified": 35,
     "duplicate_groups": [
       {
         "sha256": "c08c20a673b0ec4e9e27a47be9d9e82d21e4fc5eaba2c0255c4cda916db1c952",
@@ -6626,6 +6671,28 @@
         "source_ids": [
           "1ORZih0Hi250oSdXZTrOM0E-8HoftgAO2",
           "1cTVTrAXYXJ1Cnhnpj1ypjpHFXszvGmkT"
+        ]
+      },
+      {
+        "sha256": "38fd00918782a13414dea07391b5cc8248233d4a1a0f36b71210e91974b47638",
+        "bytes": 58075,
+        "canonical_id": "1GFwmofEgF7oVc7VUNnQr_rCNSUuZzb-H",
+        "source_ids": [
+          "1GFwmofEgF7oVc7VUNnQr_rCNSUuZzb-H",
+          "12qMbSRUcPi3IHvyjFeExxkS5Vn8WiB67"
+        ]
+      },
+      {
+        "sha256": "2bbd59c65cd7731f8e4f8c975b98ac149f1f96d4d109718b2ffd2c71b954ff71",
+        "bytes": 77608,
+        "canonical_id": "1LKMfkXOM75piEKjdHdBbTNL6ugmO3ZxE",
+        "source_ids": [
+          "1LKMfkXOM75piEKjdHdBbTNL6ugmO3ZxE",
+          "1t8qROP7z8heeVTV7AtEYWytnZUkmMyj7",
+          "13faB_vXHCW8glcUp2NhxDx5DssXoVuXl",
+          "1bHyw9F8r_EI0mZOxCBPdIO-Yy1xbkVBf",
+          "1tB93i8ZLmWYnH_Pfqqwd6QjBoUaKJg_1",
+          "1wDAMmQnEcxIFCTiUuAhXJQSavZhNsHfR"
         ]
       }
     ]
