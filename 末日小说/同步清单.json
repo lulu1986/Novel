@@ -4,15 +4,15 @@
     {
       "id": "1SuWVtzsjO9lRRJBcEK9CIKOP4XZgkoTKGvf3TjN_-yk",
       "path": "末日小说/末日小说创作与维护总规程.md",
-      "revision": "AIABs5-QdIGLNmAUpWvriUErQnzFVyu-B8SrniGtc5pH40Yj5kivRGiXQGACeTI-KW1FUzGguIBSOndO3hGTOjNbc0oQRGFASDHhDLbyhrU",
+      "revision": "AIABs59f9znAbw5dNS1U__rrfecfGZG6pwncp2lNTmg4emIG0uk5aCapVzyIWLYHO-qqPVL6L3dEk3_ZKqH5ipJOKjhrxxYq7hVZrBY_awE",
       "paragraphs": 28,
-      "characters": 3390,
-      "representation": "现行V5，15份归档回执继承通过；其余历史诊断及实际证据回归待核",
-      "modified_time": "2026-12-21T21:21:41.303Z",
-      "verified_commit": "881378d81543e45ea0affedb1993083b4c839cf6",
+      "characters": 3499,
+      "representation": "现行V6，历史承接追踪完成，旧执行统计纠错，原校验器与恢复回归待核",
+      "modified_time": "2026-12-21T21:22:47.129Z",
+      "verified_commit": "d3b512f8d5e3e6b8b0266f113f109cfd45553ba8",
       "prior_full_snapshot": "b0200a08e87ab7a1174a253e294888a48d19e40c",
-      "current_version": "V5",
-      "git_blob": "556c2bba239b206359c86a64b6957a6a0fadd9dd"
+      "current_version": "V6",
+      "git_blob": "d1110e7fe732cd308820da53e5112a9425867e0a"
     },
     {
       "id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
@@ -206,12 +206,12 @@
     {
       "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
       "path": "末日小说/第一本－末世：我的房车无限强化/审核与当前任务/执行与审核清单.md",
-      "revision": "AIABs59VuN94MWWVCyACc3H0AhinC2NagV-VGwlRJlMDgelkCrp_k2jUh5p3-GU668zPh_b2OTyca3YUgvZR_L8Fs5iptB6foZlTuLik7Is",
+      "revision": "AIABs598WmuplBIFYrwi4dsr_aVdAzelbV-SVK5-1qoBdbcYQg2q_aKVnBeslN_-WegCVTV4ni8CnTzj00NyTOozDEcgGUYDGHlYE5ow6SQ",
       "paragraphs": 1182,
-      "characters": 248281,
-      "representation": "新增继承HOLD入口；原1181段文字及样式逐段不变",
-      "modified_time": "2026-12-21T18:54:41.897Z",
-      "verified_commit": "1019266880d148eafefe1a391884382b6abd3677",
+      "characters": 248422,
+      "representation": "仅替换现行继承门禁段，原1181段保留；018统计纠错、校验脚本待恢复",
+      "modified_time": "2026-12-21T21:00:26.726Z",
+      "verified_commit": "baf9b9dd274cae442f7f736d5ab9a2828e78700c",
       "history_recovery": {
         "old_commit": "b10ac62c23ea07e954f291b240f0c0576a8a31a7",
         "old_blob": "187a474667f29cec3bb4846154785484c8a98b27",
@@ -226,7 +226,7 @@
         "native_copy_id": "1nfwXB_-M8egG2JWBCHKdKl84s5xuWU9sTgy0fHpM2BY",
         "native_copy_paragraph_style_match": true
       },
-      "git_blob": "cf0cb2c8d8679087ca94c6c9a9794044639f6484"
+      "git_blob": "d95b024e008b5a0012ecd4a076aee675f17759ca"
     },
     {
       "id": "1WXDCxuY_SEiT7u78hx9Mx1n6qByHsxKzdUKtyJrOylw",
@@ -706,8 +706,8 @@
   "maintenance_policy": {
     "authority_document_id": "1SuWVtzsjO9lRRJBcEK9CIKOP4XZgkoTKGvf3TjN_-yk",
     "authority_path": "末日小说/末日小说创作与维护总规程.md",
-    "current_version": "V5",
-    "verified_commit": "881378d81543e45ea0affedb1993083b4c839cf6",
+    "current_version": "V6",
+    "verified_commit": "d3b512f8d5e3e6b8b0266f113f109cfd45553ba8",
     "scope": "一文件一个现行版本，一主题一个权威入口；通用研究入口与维护方法分工，两书导航统一引用，三份流程QA引用合并；剩余作者锁、混合规则、历史清单与恢复待核",
     "status": "LOSSLESS_REGRESSION_HOLD; CLEANUP_PAUSED; NO_CREATIVE_RELEASE",
     "current_cleanup": {
@@ -721,7 +721,7 @@
       "scope": "无损迁移回归；暂停进一步精简；不改正文、大纲、作者锁、创作数据库，不解除门禁",
       "qa17": "PASS: 断句修复并回读",
       "joint_recovery_pointer": "PASS: 同步清单新增权威登记直达入口",
-      "remaining": "实际按原R9执行账及证据接管回归、核剩余数据库冲突、Office恢复与旧路径兼容；历史诊断迁移继承追踪已完成，但正式A12及D6质量不放行。",
+      "remaining": "恢复或明确重建辅助校验工具，实际执行账及证据接管回归；核剩余数据库冲突、Office恢复（含当前2格差异）及旧路径兼容；暂停进一步精简。历史诊断继承追踪已完成，不代表正式质量关闭。",
       "historical_inheritance": {
         "status": "HISTORICAL_INHERITANCE_TRACE_PASS; QUALITY_CLOSURE_HOLD",
         "principle": "仅完成历史行到当前旧锚的可追溯映射，任何旧问题不得因有新章卡自动关闭；下一轮A12逐条据原诊断、当前实际内容、资源、原著及作者锁复判，给修前后证据或明确延后。旧评分非现行分，不按阅读新号误映射。",
@@ -8095,9 +8095,310 @@
           "severity": "MAJOR",
           "status": "HOLD",
           "source": "接管与恢复",
-          "detail": "原R9统一规程明确为人为可核验记录门禁，不是自动后台脚本或不可绕过技术锁；本轮14项模拟不是生产自动校验。须实际按原执行账/证据回归、完整原著取证/正式全量D6与W4、原生Office打开重算/视觉恢复/旧路径兼容及历史唯一资产审查。"
+          "detail": "R9人工证据门禁另有历史check_xid.py辅助校验记录；原件尚未定位。已按真实旧执行账复算018：12码登记，DONE至多11/12、明示专项质量5/12；原回执保留，现行入口已纠错。原工具/新工具实际回归、完整原著取证/正式全量D6与W4、原生Office打开重算/视觉恢复/旧路径兼容及历史唯一资产审查仍待。"
+        },
+        {
+          "id": "MIG-REG-06",
+          "severity": "MAJOR",
+          "status": "PASS_SCOPED",
+          "detail": "旧018把12码登记数写成执行覆盖12/12；原回执03 PARTIAL。按现行口径纠错，审核入口与总规程已修正，历史原件保留；不是现行批次质量复评。",
+          "verified_commit": "baf9b9dd274cae442f7f736d5ab9a2828e78700c"
         }
-      ]
+      ],
+      "actual_ledger_regression": {
+        "status": "SOURCE_RECEIPT_RECOUNT_PASS; ORIGINAL_VALIDATOR_SOURCE_HOLD; FULL_EXECUTION_HOLD",
+        "authority": "现行通用创作流程XID01—17及执行覆盖/合格率差集口径",
+        "source": {
+          "path": "末日小说/第一本－末世：我的房车无限强化/审核与当前任务/执行与审核清单.md",
+          "commit": "baf9b9dd274cae442f7f736d5ab9a2828e78700c",
+          "blob": "d95b024e008b5a0012ecd4a076aee675f17759ca"
+        },
+        "plan_018": {
+          "line": 35,
+          "expected": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "recorded": [
+            [
+              1,
+              "DONE",
+              "REWORK"
+            ],
+            [
+              2,
+              "DONE",
+              "PASS"
+            ],
+            [
+              3,
+              "PARTIAL",
+              "REWORK"
+            ],
+            [
+              4,
+              "DONE",
+              "REWORK"
+            ],
+            [
+              5,
+              "DONE",
+              "REWORK"
+            ],
+            [
+              6,
+              "DONE",
+              "PASS"
+            ],
+            [
+              7,
+              "DONE",
+              "REWORK"
+            ],
+            [
+              8,
+              "DONE",
+              "REWORK"
+            ],
+            [
+              9,
+              "DONE",
+              "PASS"
+            ],
+            [
+              10,
+              "DONE",
+              "PASS"
+            ],
+            [
+              11,
+              "DONE",
+              "REWORK"
+            ],
+            [
+              12,
+              "DONE",
+              "PASS"
+            ]
+          ],
+          "recorded_done": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "explicit_quality_pass": [
+            2,
+            6,
+            9,
+            10,
+            12
+          ],
+          "not_done": [
+            3
+          ],
+          "not_pass": [
+            1,
+            3,
+            4,
+            5,
+            7,
+            8,
+            11
+          ],
+          "reported_status_count": 12,
+          "recorded_done_percent": 91.6666666667,
+          "explicit_pass_percent": 41.6666666667,
+          "qualification": "仅历史回执字面复算；DONE有效性仍需逐证据核，5 PASS含12本次工作稿写回范围，不是现行全量质量；后续局部返工不自动补03或D6。12/12旧记录已存在精简前固定Git b10ac62c23ea07e954f291b240f0c0576a8a31a7，不是迁移引起。"
+        },
+        "old_scoped_write": {
+          "lines": [
+            117,
+            123
+          ],
+          "recorded_rows": [
+            [
+              118,
+              [
+                "13",
+                "DONE",
+                "PASS"
+              ]
+            ],
+            [
+              119,
+              [
+                "14",
+                "DONE",
+                "PASS"
+              ]
+            ],
+            [
+              120,
+              [
+                "15",
+                "DONE",
+                "PASS"
+              ]
+            ],
+            [
+              121,
+              [
+                "16",
+                "DONE",
+                "PASS"
+              ]
+            ],
+            [
+              122,
+              [
+                "17",
+                "DONE",
+                "PASS"
+              ]
+            ]
+          ],
+          "status": "历史明确专项5/5，登记滞后，不视为新规实时全合格、全卷D6/W4通过"
+        },
+        "old_scoped_plan": {
+          "lines": [
+            125,
+            140
+          ],
+          "recorded_rows": [
+            [
+              127,
+              [
+                "01",
+                "DONE",
+                "PASS"
+              ]
+            ],
+            [
+              128,
+              [
+                "02",
+                "DONE",
+                "PASS"
+              ]
+            ],
+            [
+              129,
+              [
+                "03",
+                "DONE",
+                "PASS"
+              ]
+            ],
+            [
+              130,
+              [
+                "04",
+                "DONE",
+                "PASS"
+              ]
+            ],
+            [
+              131,
+              [
+                "05",
+                "DONE",
+                "PASS"
+              ]
+            ],
+            [
+              132,
+              [
+                "06",
+                "DONE",
+                "PASS"
+              ]
+            ],
+            [
+              133,
+              [
+                "07",
+                "DONE",
+                "PASS"
+              ]
+            ],
+            [
+              134,
+              [
+                "08",
+                "DONE",
+                "PASS"
+              ]
+            ],
+            [
+              135,
+              [
+                "09",
+                "DONE",
+                "PASS"
+              ]
+            ],
+            [
+              136,
+              [
+                "10",
+                "DONE",
+                "PASS"
+              ]
+            ],
+            [
+              137,
+              [
+                "11",
+                "DONE",
+                "PASS"
+              ]
+            ],
+            [
+              138,
+              [
+                "12",
+                "DONE",
+                "PASS"
+              ]
+            ]
+          ],
+          "status": "历史明确专项12/12，非全卷；136行记check_xid.py及139行原反例回执；本次只读旧实际记录未重跑原脚本"
+        },
+        "original_validator": {
+          "filename": "check_xid.py",
+          "historical_source_lines": [
+            136,
+            139
+          ],
+          "status": "NOT_LOCATED",
+          "searched": [
+            "Drive exact/contains xid 名称",
+            "Git main/末日小说迁移/第一本正文历史当前树递归495/679/664条且无截断",
+            "当前Project/Library名称",
+            "当前容器/mnt/data名称",
+            "原对话检索"
+          ],
+          "limitation": "未穷尽所有历史Git提交、ZIP内文件或旧账号本地文件；原脚本原件未确认，不能称永久丢失。若找不到，依据原合同明确重建辅助校验工具并标新工具，不能替代人工质量判定或称原件。"
+        }
+      }
     }
   }
 }
