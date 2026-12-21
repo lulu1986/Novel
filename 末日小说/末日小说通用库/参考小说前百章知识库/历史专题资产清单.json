@@ -2525,7 +2525,15 @@
       "modified": "2026-11-21T06:44:33.873Z",
       "role": "历史或专项源件（未逐件内容验收）",
       "review_route": "二进制或表格：先哈希、结构和内容审查",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "NOT_CHECKED",
+      "integrity_verification": {
+        "method": "实际原件下载、ZIP全部内部文件CRC检查、SHA256",
+        "sha256": "bccd0b78acc22dca45d0bb970bcf1eacbeec1e54ad113823562495e161ce007e",
+        "members": 43,
+        "crc": "PASS",
+        "xid_file_found": false,
+        "note": "含参考研究或摘录风险，原件保留Drive；非独立备份、未同步原文"
+      }
     },
     {
       "group": "累计库及专项",
@@ -2539,7 +2547,15 @@
       "modified": "2026-11-20T22:41:44.514Z",
       "role": "历史或专项源件（未逐件内容验收）",
       "review_route": "二进制或表格：先哈希、结构和内容审查",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "NOT_CHECKED",
+      "integrity_verification": {
+        "method": "实际原件下载、ZIP全部内部文件CRC检查、SHA256",
+        "sha256": "30c5c68ee9a2deb82b288f70c9dc1074fb3194f0105a78942399dc4c1c7c5475",
+        "members": 40,
+        "crc": "PASS",
+        "xid_file_found": false,
+        "note": "含参考研究或摘录风险，原件保留Drive；非独立备份、未同步原文"
+      }
     },
     {
       "group": "累计库及专项",
@@ -3186,7 +3202,15 @@
       "modified": "2026-11-19T18:47:08.666Z",
       "role": "历史或专项源件（未逐件内容验收）",
       "review_route": "二进制或表格：先哈希、结构和内容审查",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "NOT_CHECKED",
+      "integrity_verification": {
+        "method": "实际原件下载、ZIP全部内部文件CRC检查、SHA256",
+        "sha256": "148d87089b145559e49afb2911c724148a2f90b47ae37505e53a45b9a07e4ed2",
+        "members": 54,
+        "crc": "PASS",
+        "xid_file_found": false,
+        "note": "含参考研究或摘录风险，原件保留Drive；非独立备份、未同步原文"
+      }
     },
     {
       "group": "R04",
@@ -3774,7 +3798,15 @@
       "modified": "2026-11-19T18:47:16.239Z",
       "role": "历史或专项源件（未逐件内容验收）",
       "review_route": "二进制或表格：先哈希、结构和内容审查",
-      "backup_status": "NOT_CHECKED"
+      "backup_status": "NOT_CHECKED",
+      "integrity_verification": {
+        "method": "实际原件下载、ZIP全部内部文件CRC检查、SHA256",
+        "sha256": "74fc8b17820ebacda5eb6176162524b3a414422d5b57b684a1fe32fc660a998b",
+        "members": 21,
+        "crc": "PASS",
+        "xid_file_found": false,
+        "note": "含参考研究或摘录风险，原件保留Drive；非独立备份、未同步原文"
+      }
     },
     {
       "group": "R01",
@@ -5190,5 +5222,18 @@
       "原文证据风险：留Drive，后续核实仅索引或摘录": 61,
       "原件与独立恢复备份留Drive": 1
     }
+  },
+  "source_presence_audit": {
+    "status": "PASS_METADATA",
+    "parents": 24,
+    "entries": 367,
+    "files": 350,
+    "folders": 17,
+    "missing": 0,
+    "metadata_mismatch": 0,
+    "extra": 0,
+    "truncated": 0,
+    "method": "逐目录真实重新列出，按清单ID、名称、MIME及返回的大小匹配；不冒称全部内容或权限验证",
+    "scope": "全原清单（V28现行独立目录另有验收）"
   }
 }
