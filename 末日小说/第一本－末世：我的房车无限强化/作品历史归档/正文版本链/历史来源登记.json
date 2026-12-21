@@ -179,6 +179,16 @@
       "saved_bytes": 952951,
       "representation": "Docs段落文本，非原生格式恢复",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/候选正文.txt",
+      "commit": "46a8e834e08575aa86d67d449ab3d34d422c187c"
+    },
+    {
+      "id": "1GwIHNqQRmN8a-zP6qxUhqW9_AjBJbTLA",
+      "source": "正式发布正文_R9.109_第17至18章精修前备份.txt",
+      "modified": "2026-12-18T20:33:09.190Z",
+      "source_bytes": 964868,
+      "saved_bytes": 964868,
+      "representation": "完整UTF-8文本",
+      "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
       "commit": null
     }
   ]
