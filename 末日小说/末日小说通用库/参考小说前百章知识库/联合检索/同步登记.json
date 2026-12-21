@@ -1,0 +1,77 @@
+{
+  "说明": "V28衍生研究索引，原文件及内部ID不改。原著与大体量逐字证据留Drive；本批不是23MB SQLite完整备份，不升级原有证据等级。",
+  "files": [
+    {
+      "id": "1D8HkbKCYJFAo7FgxhuWxixxHHD04gRye",
+      "source": "V28_七书联合验收报告.md",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/联合验收报告.md",
+      "bytes": 3692,
+      "source_url": "https://docs.google.com/document/d/1D8HkbKCYJFAo7FgxhuWxixxHHD04gRye/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
+      "modified_time": "2026-11-20T09:24:20.582Z"
+    },
+    {
+      "id": "11EtaRskGEGKg0BpUKZJM2YKel7xHp0Hb",
+      "source": "V28_七书覆盖与分级统计.csv",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/覆盖与分级统计.csv",
+      "bytes": 1011,
+      "source_url": "https://drive.google.com/file/d/11EtaRskGEGKg0BpUKZJM2YKel7xHp0Hb/view?usp=drivesdk",
+      "modified_time": "2026-11-20T09:25:01.493Z"
+    },
+    {
+      "id": "1QjZYFVeqK0nfKS6Ub9HRgyvP81jpXL4C",
+      "source": "V28_七书原著清单.csv",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/原著清单.csv",
+      "bytes": 2244,
+      "source_url": "https://drive.google.com/file/d/1QjZYFVeqK0nfKS6Ub9HRgyvP81jpXL4C/view?usp=drivesdk",
+      "modified_time": "2026-11-20T09:24:58.071Z"
+    },
+    {
+      "id": "1QlRwonzf__i1f-n3-T9Ds1yHxR-tshxB",
+      "source": "V28_700章剧情索引.csv",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/逐章剧情索引.csv",
+      "bytes": 353864,
+      "source_url": "https://drive.google.com/file/d/1QlRwonzf__i1f-n3-T9Ds1yHxR-tshxB/view?usp=drivesdk",
+      "modified_time": "2026-11-20T09:24:54.368Z"
+    },
+    {
+      "id": "1rFX4_W_omvUtc5QAfTHLRkrXlv4MwkHQ",
+      "source": "V28_68条跨书创作机制.csv",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/跨书创作机制.csv",
+      "bytes": 58126,
+      "source_url": "https://drive.google.com/file/d/1rFX4_W_omvUtc5QAfTHLRkrXlv4MwkHQ/view?usp=drivesdk",
+      "modified_time": "2026-11-20T09:24:50.987Z"
+    },
+    {
+      "id": "19-G4NQhjY1x--t2k-LJpRd75zk6Vk_A1",
+      "source": "V28_统一事实索引.csv",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/统一事实索引.csv",
+      "bytes": 517128,
+      "source_url": "https://drive.google.com/file/d/19-G4NQhjY1x--t2k-LJpRd75zk6Vk_A1/view?usp=drivesdk",
+      "modified_time": "2026-11-20T09:25:32.775Z"
+    },
+    {
+      "id": "1-O5gqwMjeTikmQNUEk9k2_MW_4eMxqEc",
+      "source": "V28_原著风险与边界索引.csv",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/原著风险与边界索引.csv",
+      "bytes": 20440,
+      "source_url": "https://drive.google.com/file/d/1-O5gqwMjeTikmQNUEk9k2_MW_4eMxqEc/view?usp=drivesdk",
+      "modified_time": "2026-11-20T09:25:11.058Z"
+    },
+    {
+      "id": "1WmEp0cLd8ybzzIgSu7360ZtzWM4OMYsW",
+      "source": "V28_跨书标签字典.csv",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/跨书标签字典.csv",
+      "bytes": 2837,
+      "source_url": "https://drive.google.com/file/d/1WmEp0cLd8ybzzIgSu7360ZtzWM4OMYsW/view?usp=drivesdk",
+      "modified_time": "2026-11-20T09:25:45.829Z"
+    },
+    {
+      "id": "14oRlu-LYebciY_UD5hXmqBE-NluFvOh3",
+      "source": "V28_联合验收门槛.csv",
+      "path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/联合验收门槛.csv",
+      "bytes": 1472,
+      "source_url": "https://drive.google.com/file/d/14oRlu-LYebciY_UD5hXmqBE-NluFvOh3/view?usp=drivesdk",
+      "modified_time": "2026-11-20T09:24:43.327Z"
+    }
+  ]
+}
