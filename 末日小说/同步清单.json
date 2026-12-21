@@ -4,15 +4,15 @@
     {
       "id": "1SuWVtzsjO9lRRJBcEK9CIKOP4XZgkoTKGvf3TjN_-yk",
       "path": "末日小说/末日小说创作与维护总规程.md",
-      "revision": "AIABs59f9znAbw5dNS1U__rrfecfGZG6pwncp2lNTmg4emIG0uk5aCapVzyIWLYHO-qqPVL6L3dEk3_ZKqH5ipJOKjhrxxYq7hVZrBY_awE",
+      "revision": "AIABs5-M55CWJwP8YO2E8Awe-kxKrQP-L8EnT7HhIVFMEtLRdcPUOH9eC8IguU7UnoQRZ6trG-JXIgtYkNT9eJZBNzpVUthFcsmzq91CwEY",
       "paragraphs": 28,
-      "characters": 3499,
+      "characters": 3431,
       "representation": "现行V6，历史承接追踪完成，旧执行统计纠错，原校验器与恢复回归待核",
-      "modified_time": "2026-12-21T21:22:47.129Z",
-      "verified_commit": "d3b512f8d5e3e6b8b0266f113f109cfd45553ba8",
+      "modified_time": "2026-12-21T21:50:44.722Z",
+      "verified_commit": "56d0738758327c27af8e5d0d183a2a4231e877f3",
       "prior_full_snapshot": "b0200a08e87ab7a1174a253e294888a48d19e40c",
-      "current_version": "V6",
-      "git_blob": "d1110e7fe732cd308820da53e5112a9425867e0a"
+      "current_version": "V7",
+      "git_blob": "da54942cf8139f0ea2acd0a4d4f61eab5ba93882"
     },
     {
       "id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
@@ -706,8 +706,8 @@
   "maintenance_policy": {
     "authority_document_id": "1SuWVtzsjO9lRRJBcEK9CIKOP4XZgkoTKGvf3TjN_-yk",
     "authority_path": "末日小说/末日小说创作与维护总规程.md",
-    "current_version": "V6",
-    "verified_commit": "d3b512f8d5e3e6b8b0266f113f109cfd45553ba8",
+    "current_version": "V7",
+    "verified_commit": "56d0738758327c27af8e5d0d183a2a4231e877f3",
     "scope": "一文件一个现行版本，一主题一个权威入口；通用研究入口与维护方法分工，两书导航统一引用，三份流程QA引用合并；剩余作者锁、混合规则、历史清单与恢复待核",
     "status": "LOSSLESS_REGRESSION_HOLD; CLEANUP_PAUSED; NO_CREATIVE_RELEASE",
     "current_cleanup": {
@@ -721,7 +721,7 @@
       "scope": "无损迁移回归；暂停进一步精简；不改正文、大纲、作者锁、创作数据库，不解除门禁",
       "qa17": "PASS: 断句修复并回读",
       "joint_recovery_pointer": "PASS: 同步清单新增权威登记直达入口",
-      "remaining": "恢复或明确重建辅助校验工具，实际执行账及证据接管回归；核剩余数据库冲突、Office恢复（含当前2格差异）及旧路径兼容；暂停进一步精简。历史诊断继承追踪已完成，不代表正式质量关闭。",
+      "remaining": "新辅助工具接入实际新RUN冻结与证据回归；核剩余数据库冲突、Office恢复（含当前2格差异）及旧路径兼容；暂停进一步精简。历史诊断继承追踪已完成，不代表正式质量关闭。",
       "historical_inheritance": {
         "status": "HISTORICAL_INHERITANCE_TRACE_PASS; QUALITY_CLOSURE_HOLD",
         "principle": "仅完成历史行到当前旧锚的可追溯映射，任何旧问题不得因有新章卡自动关闭；下一轮A12逐条据原诊断、当前实际内容、资源、原著及作者锁复判，给修前后证据或明确延后。旧评分非现行分，不按阅读新号误映射。",
@@ -8095,7 +8095,7 @@
           "severity": "MAJOR",
           "status": "HOLD",
           "source": "接管与恢复",
-          "detail": "R9人工证据门禁另有历史check_xid.py辅助校验记录；原件尚未定位。已按真实旧执行账复算018：12码登记，DONE至多11/12、明示专项质量5/12；原回执保留，现行入口已纠错。原工具/新工具实际回归、完整原著取证/正式全量D6与W4、原生Office打开重算/视觉恢复/旧路径兼容及历史唯一资产审查仍待。"
+          "detail": "已按现行合同明确重建新XID结构辅助工具并实际运行16项正反例；历史018回执重新解析得12码登记、DONE至多11/12、明示质量5/12。原check_xid.py未定位，不冒称原件。新RUN端到端、完整原著取证/正式全量D6与W4、原生Office打开重算/视觉恢复/旧路径兼容及历史唯一资产审查仍待。"
         },
         {
           "id": "MIG-REG-06",
@@ -8106,7 +8106,7 @@
         }
       ],
       "actual_ledger_regression": {
-        "status": "SOURCE_RECEIPT_RECOUNT_PASS; ORIGINAL_VALIDATOR_SOURCE_HOLD; FULL_EXECUTION_HOLD",
+        "status": "REBUILT_STRUCTURAL_TOOL_TESTED; HISTORICAL_RECOUNT_PASS; ORIGINAL_SOURCE_AND_LIVE_RUN_HOLD",
         "authority": "现行通用创作流程XID01—17及执行覆盖/合格率差集口径",
         "source": {
           "path": "末日小说/第一本－末世：我的房车无限强化/审核与当前任务/执行与审核清单.md",
@@ -8397,6 +8397,44 @@
             "原对话检索"
           ],
           "limitation": "未穷尽所有历史Git提交、ZIP内文件或旧账号本地文件；原脚本原件未确认，不能称永久丢失。若找不到，依据原合同明确重建辅助校验工具并标新工具，不能替代人工质量判定或称原件。"
+        },
+        "rebuilt_validator": {
+          "status": "REBUILT_STRUCTURAL_TOOL_TESTED; ORIGINAL_SOURCE_NOT_LOCATED; LIVE_RUN_PENDING",
+          "path": "末日小说/末日小说通用库/创作模板与工具/xid_structure_validator.mjs",
+          "commit": "b7ad7e180957fd6b88009a6fd16981a8b17369db",
+          "blob": "f011c820df562dd777e3e9be1eb9ccd759d6daeb",
+          "version": "V1",
+          "source_contract": "通用创作流程15—35行；历史R9.106回执136/139；018真实回执35行",
+          "self_tests": {
+            "passed": 16,
+            "total": 16,
+            "runtime": "JS函数实际运行，Git全文读回一致；未单独启动Node CLI",
+            "cases": [
+              "positive",
+              "missing04",
+              "duplicate04",
+              "historical_duplicate",
+              "out_of_scope",
+              "no_evidence07",
+              "quality_FAIL08",
+              "partial03",
+              "reduced_expected",
+              "chapter_missing",
+              "card_missing",
+              "reference_mismatch",
+              "skip_no_reason",
+              "blocker",
+              "write_without_approval",
+              "write_with_approval"
+            ]
+          },
+          "historical_recount": {
+            "source_blob": "d95b024e008b5a0012ecd4a076aee675f17759ca",
+            "recorded": 12,
+            "done_upper_bound": 11,
+            "explicit_pass": 5
+          },
+          "limitations": "结构和证据字段校验，不验证原始证据真假、冻结时间真实性或原著质量；不自动放行；新RUN端到端未执行；原脚本尚未定位。"
         }
       }
     }
