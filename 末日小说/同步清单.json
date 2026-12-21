@@ -4,12 +4,13 @@
     {
       "id": "1SuWVtzsjO9lRRJBcEK9CIKOP4XZgkoTKGvf3TjN_-yk",
       "path": "末日小说/末日小说创作与维护总规程.md",
-      "revision": "AIABs59VbbT4dGPOkb0A17w383jQW8XNxESB6rPNVOxfVCyCOLG8w2lUUenkB9OIAXjJD2w649k99_neA9m4IjHSKQtxO1_jSuWvzpd72TE",
+      "revision": "AIABs58DW9KM32qzwZcByRZ1xIYpkcJ6i3bcQUTWbZ8SGUGhs3VT-PXq-sw1qr9OhRnR5AxcNMVNVSQ5pwoK1s3s0wNuqbS0YnNn8_fMd7E",
       "paragraphs": 28,
-      "characters": 6095,
-      "representation": "现行段落全文；历史资产SHA256去重、原件与恢复别名断点",
-      "modified_time": "2026-12-21T18:58:58.299Z",
-      "verified_commit": "b0200a08e87ab7a1174a253e294888a48d19e40c"
+      "characters": 3846,
+      "representation": "现行V1；一文件一版本、一主题一权威入口、AI接管顺序；历史详细验收保留旧固定提交",
+      "modified_time": "2026-12-21T19:15:26.652Z",
+      "verified_commit": "4fbc272165e40615c7272d4af408685b49ecb3fe",
+      "prior_full_snapshot": "b0200a08e87ab7a1174a253e294888a48d19e40c"
     },
     {
       "id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
@@ -957,5 +958,13 @@
     "hidden": 7,
     "formula_cells": 697,
     "limitations": "实际解码/解包/CRC及核心XML验证，未Office重算、视觉核验或原生导入、历史及权限恢复。"
+  },
+  "maintenance_policy": {
+    "authority_document_id": "1SuWVtzsjO9lRRJBcEK9CIKOP4XZgkoTKGvf3TjN_-yk",
+    "authority_path": "末日小说/末日小说创作与维护总规程.md",
+    "current_version": "V1",
+    "verified_commit": "4fbc272165e40615c7272d4af408685b49ecb3fe",
+    "scope": "所有末日小说及AI接管；现行一文件一个版本，一主题一个权威入口，历史由Git维护；稳定路径、原ID、章节/规则/证据/任务编号及有效作者锁保留",
+    "status": "RULE_ACTIVE; EXISTING_DOCUMENT_CLEANUP_PENDING"
   }
 }
