@@ -169,6 +169,16 @@
       "saved_bytes": 90509,
       "representation": "完整UTF-8文本",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/审核回执.txt",
+      "commit": "57b119c4fe69fc57890aff59af15b2dc621b7eb4"
+    },
+    {
+      "id": "1NgzYhDoe5HiM9auKYtk4DoIeNdaTm7mmuRCR3FcVayk",
+      "source": "R9.110候选_第17至18章战斗爽点精修_全文暂存",
+      "modified": "2026-12-18T20:32:14.322Z",
+      "source_bytes": 488414,
+      "saved_bytes": 952951,
+      "representation": "Docs段落文本，非原生格式恢复",
+      "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/候选正文.txt",
       "commit": null
     }
   ]
