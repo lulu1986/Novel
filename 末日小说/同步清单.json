@@ -4,11 +4,12 @@
     {
       "id": "1SuWVtzsjO9lRRJBcEK9CIKOP4XZgkoTKGvf3TjN_-yk",
       "path": "末日小说/末日小说创作与维护总规程.md",
-      "revision": "AIABs59AYi8OaXwpMjGGtEsMlC7jZpW6WfIohDnSnRmsJVR8ijZbVZkB8tEfVRcWJwkF8_Jbru8gW7mmxEw073hq3-QEPXwVZGTWJ3cxoSU",
+      "revision": "AIABs59PNc2RKqfGE7tilNr1_HMc-pi9vvXYhr9RU3V8XRlOE50_c9WQF1Zkp2IYt1hVq0yivrWc6eKIkFKEkTa-UcFak_8PN6NwXrOXbyw",
       "paragraphs": 28,
-      "characters": 4094,
-      "representation": "现行段落全文；双研究库分工、专题索引同步及未闭项",
-      "modified_time": "2026-12-21T16:10:05.164Z"
+      "characters": 5357,
+      "representation": "现行段落全文；已同步历史资产分类和通用规则去重断点",
+      "modified_time": "2026-12-21T17:13:22.342Z",
+      "verified_commit": "2b3e80ba7bbf867ad34f450060ca27a501296b00"
     },
     {
       "id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
@@ -64,35 +65,416 @@
     {
       "id": "1hCK5WgBlxiEmWy_xE2KazcoZp6bIdXHzu63rBQeZZPA",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品专用创作流程/大纲创作流程.md",
-      "revision": "AIABs5_5ba-FSbY7T3xvNA3G_EemUgOQ35oXDtsCCtid3o6cDNnPJW6Dzo5wZFrkJeyBNpp1Xi_BYne-y_n4bi_scNAImUPM1xUkIQ3GUqU",
+      "revision": "AIABs5-i1FB3vw2hWY6EjDCBizQkZCK5TtP41p10_bwa6dsvuuzbar9fFvt6zFNOAaelZfURV-pVKzdQ3NCxK7OKIjjT7NRSvvT91XrKwsM",
       "paragraphs": 256,
-      "characters": 23507,
-      "representation": "Google Docs段落文本；非原生格式快照"
+      "characters": 22992,
+      "representation": "现行段落全文；逐字相同通用规则改为权威引用，其他段落逐段一致",
+      "verified_commit": "bdee03dd24bbd0343c7c3312f666491735f671f5",
+      "previous_blob": "ed8d45a7b5bdfc251cf77fdc428cdcb3e9a08cf4",
+      "dedup_audit": {
+        "old_characters": 23507,
+        "changed_paragraphs": 16,
+        "unchanged_paragraphs": 240,
+        "mapping": [
+          {
+            "original_paragraph": 3,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 50
+          },
+          {
+            "original_paragraph": 4,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 51
+          },
+          {
+            "original_paragraph": 5,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 52
+          },
+          {
+            "original_paragraph": 6,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 53
+          },
+          {
+            "original_paragraph": 7,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 54
+          },
+          {
+            "original_paragraph": 8,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 55
+          },
+          {
+            "original_paragraph": 9,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 56
+          },
+          {
+            "original_paragraph": 10,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 57
+          },
+          {
+            "original_paragraph": 12,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 59
+          },
+          {
+            "original_paragraph": 13,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 60
+          },
+          {
+            "original_paragraph": 14,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 61
+          },
+          {
+            "original_paragraph": 15,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 62
+          },
+          {
+            "original_paragraph": 17,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 64
+          },
+          {
+            "original_paragraph": 18,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 65
+          },
+          {
+            "original_paragraph": 20,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 87
+          },
+          {
+            "original_paragraph": 21,
+            "source_doc_id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
+            "source_paragraph": 36
+          }
+        ]
+      }
     },
     {
       "id": "1kV53UlByj3n051lunN-fxGV4DPBGTNtXfi5w4f3L67g",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品专用创作流程/正文创作流程.md",
-      "revision": "AIABs59a73KFQhvryDpATq6Tyd8KcpVjqoo0sxFQj4JfYPAbMTRv8cHrUuw5xeH0lL-ttPYFcErywYzpjo1eGRmUGNAIFqrseotTxrAkTm0",
+      "revision": "AIABs58zQQYPlUao3RVfRob0AYfTD7GYZ4VpSJ-5lyTy7JEUK4myEwY4Ad_xIPkus3nbdxUGOp6nHeh6JzO3qbfdcELzqEZvqrbEYOdv-TA",
       "paragraphs": 247,
-      "characters": 22497,
-      "representation": "Google Docs段落文本；非原生格式快照"
+      "characters": 21936,
+      "representation": "现行段落全文；逐字相同通用规则改为权威引用，其他段落逐段一致",
+      "verified_commit": "03dcf1c03e0d6678323af3dc34a96abde3aaffec",
+      "previous_blob": "43d8a508de109bc5ddab62f3c445d7ca512e985a",
+      "dedup_audit": {
+        "old_characters": 22497,
+        "changed_paragraphs": 21,
+        "unchanged_paragraphs": 226,
+        "mapping": [
+          {
+            "original_paragraph": 3,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 50
+          },
+          {
+            "original_paragraph": 4,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 51
+          },
+          {
+            "original_paragraph": 5,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 52
+          },
+          {
+            "original_paragraph": 6,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 53
+          },
+          {
+            "original_paragraph": 7,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 54
+          },
+          {
+            "original_paragraph": 8,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 55
+          },
+          {
+            "original_paragraph": 9,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 56
+          },
+          {
+            "original_paragraph": 10,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 57
+          },
+          {
+            "original_paragraph": 12,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 59
+          },
+          {
+            "original_paragraph": 13,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 60
+          },
+          {
+            "original_paragraph": 14,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 61
+          },
+          {
+            "original_paragraph": 15,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 62
+          },
+          {
+            "original_paragraph": 17,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 64
+          },
+          {
+            "original_paragraph": 18,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 65
+          },
+          {
+            "original_paragraph": 20,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 87
+          },
+          {
+            "original_paragraph": 21,
+            "source_doc_id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
+            "source_paragraph": 36
+          },
+          {
+            "original_paragraph": 175,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 97
+          },
+          {
+            "original_paragraph": 176,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 98
+          },
+          {
+            "original_paragraph": 177,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 99
+          },
+          {
+            "original_paragraph": 178,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 100
+          },
+          {
+            "original_paragraph": 180,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 102
+          }
+        ]
+      }
     },
     {
       "id": "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品专用创作流程/统一执行规程.md",
-      "revision": null,
+      "revision": "AIABs5-OEf2RATBedco9suBRTJMFZlV_kmIfe6R2TBDhon6yzLDegY17zOzSBHNJPF0JfTrjVQpEmcuXOtwLwDH0Nx5dG7V21Uo_Q6IFulk",
       "paragraphs": 223,
-      "characters": 66840,
-      "representation": "Drive段落文本，修订后已原生回读；文本导出复核（专用规程逐字一致、导出换行差异已区分），非原生格式快照",
-      "modified_time": "2026-12-21T14:53:04.051Z"
+      "characters": 65064,
+      "representation": "现行段落全文；逐字相同通用规则改为权威引用，其他段落逐段一致",
+      "modified_time": "2026-12-21T14:53:04.051Z",
+      "verified_commit": "2999f2a7c40aea0e1caa32957974639550b1a917",
+      "previous_blob": "eb8459a5d200e8e1afabab511c7acedb5c4e8b2a",
+      "dedup_audit": {
+        "old_characters": 66840,
+        "changed_paragraphs": 12,
+        "unchanged_paragraphs": 211,
+        "mapping": [
+          {
+            "original_paragraph": 19,
+            "source_doc_id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
+            "source_paragraph": 42
+          },
+          {
+            "original_paragraph": 20,
+            "source_doc_id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
+            "source_paragraph": 43
+          },
+          {
+            "original_paragraph": 58,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 89
+          },
+          {
+            "original_paragraph": 59,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 90
+          },
+          {
+            "original_paragraph": 60,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 91
+          },
+          {
+            "original_paragraph": 63,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 94
+          },
+          {
+            "original_paragraph": 76,
+            "source_doc_id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
+            "source_paragraph": 52
+          },
+          {
+            "original_paragraph": 77,
+            "source_doc_id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
+            "source_paragraph": 53
+          },
+          {
+            "original_paragraph": 82,
+            "source_doc_id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
+            "source_paragraph": 58
+          },
+          {
+            "original_paragraph": 205,
+            "source_doc_id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
+            "source_paragraph": 38
+          },
+          {
+            "original_paragraph": 207,
+            "source_doc_id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
+            "source_paragraph": 39
+          },
+          {
+            "original_paragraph": 209,
+            "source_doc_id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
+            "source_paragraph": 40
+          }
+        ]
+      }
     },
     {
       "id": "1XZwuAOc-KZzUIyjKdzh65SYQtYNYwnusoxaGSGDWAdU",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品专用创作流程/章节创作指令.md",
-      "revision": "AIABs58ZoAjMygLF_12KxLCQw2oTAkSzG36Qt2He1seDeDhZwguq-J9Kih_548C5n307e3a67VDI2oiyp4IBeQ1qrhjG-hWoiUfO1uvPv5U",
+      "revision": "AIABs5-53zhfJLwv7ftt0rPLbdrSPodmnr89Wmc17ZVlWczbWEo5FXeVIDc4K-MwYZPcd2tRXSJipf6SnolwHCHC3mibWyIf47nLSNPtbRo",
       "paragraphs": 176,
-      "characters": 30528,
-      "representation": "Google Docs段落文本；非原生格式快照"
+      "characters": 29516,
+      "representation": "现行段落全文；逐字相同通用规则改为权威引用，其他段落逐段一致",
+      "verified_commit": "ce3151d28afa22ff243a741869c2c74927cf0175",
+      "previous_blob": "4d93eee7eeed9f970617dc7f5d0e281e51187239",
+      "dedup_audit": {
+        "old_characters": 30528,
+        "changed_paragraphs": 20,
+        "unchanged_paragraphs": 156,
+        "mapping": [
+          {
+            "original_paragraph": 3,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 50
+          },
+          {
+            "original_paragraph": 4,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 51
+          },
+          {
+            "original_paragraph": 5,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 52
+          },
+          {
+            "original_paragraph": 6,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 53
+          },
+          {
+            "original_paragraph": 7,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 54
+          },
+          {
+            "original_paragraph": 8,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 55
+          },
+          {
+            "original_paragraph": 9,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 56
+          },
+          {
+            "original_paragraph": 10,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 57
+          },
+          {
+            "original_paragraph": 12,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 59
+          },
+          {
+            "original_paragraph": 13,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 60
+          },
+          {
+            "original_paragraph": 14,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 61
+          },
+          {
+            "original_paragraph": 15,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 62
+          },
+          {
+            "original_paragraph": 17,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 64
+          },
+          {
+            "original_paragraph": 18,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 65
+          },
+          {
+            "original_paragraph": 20,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 87
+          },
+          {
+            "original_paragraph": 21,
+            "source_doc_id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
+            "source_paragraph": 36
+          },
+          {
+            "original_paragraph": 27,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 89
+          },
+          {
+            "original_paragraph": 28,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 90
+          },
+          {
+            "original_paragraph": 29,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 91
+          },
+          {
+            "original_paragraph": 32,
+            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "source_paragraph": 94
+          }
+        ]
+      }
     },
     {
       "id": "177VHTO6mQyp_LTlC4dkK2FKcWGwzj8x63LJPHbL8SH8",
@@ -523,5 +905,22 @@
       ],
       "scope": "仅已有研究资产的迁移；证据等级不变；前百章分书目录与其他归档尚待迁移"
     }
+  },
+  "history_classification": {
+    "reference": {
+      "files": 350,
+      "verified_existing_drive_recovery": 1,
+      "remaining": 349,
+      "receipt_commit": "d9b2777e36956622d87497d948077877b07c820b"
+    },
+    "book": {
+      "files": 453,
+      "prior_history_branch": 50,
+      "other_existing_registry": 13,
+      "new_exact_backups": 5,
+      "remaining": 385,
+      "receipt_commit": "676a41e21870540083ccb52dee2d0e668145839e"
+    },
+    "note": "分类和源ID匹配不等于本轮逐份内容核验；未删除Drive原件。"
   }
 }
