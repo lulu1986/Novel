@@ -4,11 +4,11 @@
     {
       "id": "1SuWVtzsjO9lRRJBcEK9CIKOP4XZgkoTKGvf3TjN_-yk",
       "path": "末日小说/末日小说创作与维护总规程.md",
-      "revision": "AIABs58EZxXa6MZwKp1qyLUtVC2Qr3Ax-vXxR1ceKFplCVDM6zTx0dLlDZVYso4A5XwsvQSU5blLfYnJobeUqlrKwZk_n95ZItuiyt78FLI",
-      "paragraphs": 24,
-      "characters": 3543,
-      "representation": "现行段落全文；含Git提交和迁移进展",
-      "modified_time": "2026-12-21T15:14:01.799Z"
+      "revision": "AIABs5_yYJCvCw8oyPhIsOIn8yEBNLrKWXTJIb6BPTAvmIfuSTHxC9nS5JBZMfDnl0xC0NmKC9jLtWKZ5UM2Z30Xisb6J_gKAokaMLoWd7M",
+      "paragraphs": 26,
+      "characters": 4467,
+      "representation": "现行段落全文；含21+13研究源文件迁移验收",
+      "modified_time": "2026-12-21T15:33:20.732Z"
     },
     {
       "id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
@@ -205,5 +205,113 @@
       "98_V6历史快照"
     ],
     "representation": "完整网格值及公式JSON，含所有隐藏标签；非原生格式快照"
+  },
+  "reference_research": {
+    "active": {
+      "source_folder": "1rT8MAjB7VMZLN4-s5OVZjYLuh6x9Nxau",
+      "source_files": 21,
+      "receipt": "末日小说/末日小说通用库/参考研究数据库/研究库同步登记.json",
+      "verified_commit": "ed15e55dcf55f7b711cf3d8df11fe462cd2a4f8b"
+    },
+    "historical": {
+      "source_folder": "1leE9trGO3Tqcfu8CyQ6-MYRBXtbpmrBM",
+      "source_files": 13,
+      "verified_commit": "bca489b2513caf61708147b6d15536ee6629822b",
+      "files": [
+        {
+          "drive_id": "1WB720rbn3bDx0FARtLU9J0PxIuHa9sQ-",
+          "path": "末日小说/末日小说通用库/原有研究保留/场景卡_原始.jsonl",
+          "bytes": 760355,
+          "git_blob": "6353d268b1def36aaefd8820730139778081e280",
+          "verification": "全文回读一致"
+        },
+        {
+          "drive_id": "157vGkfmkJpQGvCvECfrCwELCEXdz6Xmv",
+          "path": "末日小说/末日小说通用库/原有研究保留/人性冲突研究_原始.md",
+          "bytes": 4050,
+          "git_blob": "f6591d796a4d803c70055e244022e79f3c1a64a1",
+          "verification": "全文回读一致"
+        },
+        {
+          "drive_id": "1dv7xd8uZPxDZvOj4kA0eNwXYCy7VRCcZ",
+          "path": "末日小说/末日小说通用库/原有研究保留/节奏样本库_原始.md",
+          "bytes": 50891,
+          "git_blob": "4d43b89df0016872999e590898e742e90e3fdaa4",
+          "verification": "全文回读一致"
+        },
+        {
+          "drive_id": "1k9PpSSIFTv2rYnSWdxKOKpQ8axB-LS9b",
+          "path": "末日小说/末日小说通用库/原有研究保留/八步事件链_原始.md",
+          "bytes": 269485,
+          "git_blob": "e3c494ffa222681f3667402d0d074b8eb20721c1",
+          "verification": "全文回读一致"
+        },
+        {
+          "drive_id": "1_3S_MDz275QezVXp1HRtbabCeLThM-Xd",
+          "path": "末日小说/末日小说通用库/原有研究保留/书目登记_原始.md",
+          "bytes": 4058,
+          "git_blob": "e9b74180b1685696a4b782a4ba1440e4b99a01c7",
+          "verification": "全文回读一致"
+        },
+        {
+          "drive_id": "11ANXnIG4RDkhWUssN_rL5CnLMRQmxbxv",
+          "path": "末日小说/末日小说通用库/原有研究保留/功能标签索引_原始.md",
+          "bytes": 2487,
+          "git_blob": "7dfc250c38f329e896931aae98807d7b5e7997bb",
+          "verification": "全文回读一致"
+        },
+        {
+          "drive_id": "1JzxfXw1KUCnoj9043cc8rugR27GjhvEd",
+          "path": "末日小说/末日小说通用库/原有研究保留/覆盖情况研究_原始.md",
+          "bytes": 5056,
+          "git_blob": "508da798a93895d13ed909e5eb4a54c5a8607c90",
+          "verification": "全文回读一致"
+        },
+        {
+          "drive_id": "1O_xoAM5gCd6Wo57_ItSqxtaCj4Fop3LE",
+          "path": "末日小说/末日小说通用库/原有研究保留/跨书证据卡_原始.md",
+          "bytes": 17078,
+          "git_blob": "b0ed8b4f628f0142bb53888f0aba9d7be3b5cdd1",
+          "verification": "全文回读一致"
+        },
+        {
+          "drive_id": "1PUZTTnjp8yaSdfYRfz2JP2duelw5EOAU",
+          "path": "末日小说/末日小说通用库/原有研究保留/原文章节位置映射_原始.csv",
+          "bytes": 615665,
+          "git_blob": "8580df1682c49d61bec5a56a3d63f55087730d1b",
+          "verification": "全文回读一致"
+        },
+        {
+          "drive_id": "1l3Y0Lpm88KHwalOXUAR_g49ImPbLP6VK",
+          "path": "末日小说/末日小说通用库/原有研究保留/经济压力研究_原始.md",
+          "bytes": 4384,
+          "git_blob": "bf0ed9d17164dba9b8c91abfd4bfa186a793c236",
+          "verification": "全文回读一致"
+        },
+        {
+          "drive_id": "1OF54G5fUeboq0Qc82C6OySYQ6gFGMP_i",
+          "path": "末日小说/末日小说通用库/原有研究保留/原著画像_原始.md",
+          "bytes": 5965,
+          "git_blob": "3b87cb090f7718c6f4ba9ba211cf45436c5c8020",
+          "verification": "全文回读一致"
+        },
+        {
+          "drive_id": "1gHsulAqf2HH4xboCCYazWYl63zB9t7og",
+          "path": "末日小说/末日小说通用库/原有研究保留/节奏机制研究_原始.md",
+          "bytes": 9159,
+          "git_blob": "d84c26dd96c68d41851db0c9f7493c57079ab76f",
+          "verification": "全文回读一致"
+        },
+        {
+          "drive_id": "1e2YA7WOS0acu_eXVvNhdJBynehUfscI_",
+          "path": "末日小说/末日小说通用库/原有研究保留/升级节奏研究_原始.md",
+          "bytes": 3446,
+          "git_blob": "dbcf45e7eca20e7e591c50a99145dc4c0db2a88c",
+          "verification": "全文回读一致"
+        }
+      ]
+    },
+    "path_map": "末日小说/末日小说通用库/数据库规范与索引/旧研究路径及证据优先级.md",
+    "evidence_status": "旧283条reread不得覆盖现行30历史VERIFIED/253 PRIOR_NOTES；未进行新原文实读"
   }
 }
