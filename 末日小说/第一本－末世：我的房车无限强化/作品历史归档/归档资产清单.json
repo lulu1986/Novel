@@ -232,8 +232,17 @@
       "bytes": 200,
       "url": "https://drive.google.com/file/d/1mLqv8aduj5oVps68pJXcUxEaHARGKbbX/view?usp=drivesdk",
       "modified": "2026-11-15T21:20:05.829Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "GIT_EXACT_READBACK",
+      "review_route": "历史原件已同步Git；不可作为现行依据",
+      "backup_reference": {
+        "source_id": "1mLqv8aduj5oVps68pJXcUxEaHARGKbbX",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/DO_NOT_EXECUTE.txt",
+        "branch": "末日小说迁移",
+        "commit": "46c4f9c4bc537b36ff28f779d734c38ad57db275",
+        "git_blob": "39ba7477e6f685ea3dd1ac0752ac979bcf2db934",
+        "bytes": 200,
+        "representation": "完整原始UTF-8文本；已实际读取、源长度匹配、Git全文回读一致"
+      }
     },
     {
       "id": "1kOu1Ogc9JioPli7twzVzFKm8x_X7aFJC",
@@ -244,8 +253,17 @@
       "bytes": 1778,
       "url": "https://docs.google.com/document/d/1kOu1Ogc9JioPli7twzVzFKm8x_X7aFJC/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-15T21:19:37.242Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "GIT_EXACT_READBACK",
+      "review_route": "历史原件已同步Git；不可作为现行依据",
+      "backup_reference": {
+        "source_id": "1kOu1Ogc9JioPli7twzVzFKm8x_X7aFJC",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/ARCHIVE_INDEX.md",
+        "branch": "末日小说迁移",
+        "commit": "d6e68d2ee9c5c2bcc40d369cc4c55b6e71c87d29",
+        "git_blob": "043d4ed2d5bb2c885b7ec448396c9f24c6d63507",
+        "bytes": 1778,
+        "representation": "完整原始UTF-8文本；已实际读取、源长度匹配、Git全文回读一致"
+      }
     },
     {
       "id": "1uTNWpjfd0qlqFhIR2LCM99HB8Awz2nDlABHuGrPNCjI",
@@ -316,8 +334,17 @@
       "bytes": 4816,
       "url": "https://drive.google.com/file/d/1yBMSIX2cCn8km0GiADqa_4bRb_eDqDid/view?usp=drivesdk",
       "modified": "2026-12-17T08:38:50.976Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "GIT_EXACT_READBACK",
+      "review_route": "历史原件已同步Git；不可作为现行依据",
+      "backup_reference": {
+        "source_id": "1yBMSIX2cCn8km0GiADqa_4bRb_eDqDid",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/旧版方案与研究记录/末日房车_R9.97_精修交接与验收.txt",
+        "branch": "末日小说迁移",
+        "commit": "2cf0aa978bacb3b0347b90875adad1dfc1de8038",
+        "git_blob": "9db2dd72f60ea7c507914c6b4597851b61cfc4a6",
+        "bytes": 4816,
+        "representation": "完整原始UTF-8文本；已实际读取、源长度匹配、Git全文回读一致"
+      }
     },
     {
       "id": "11ouR3hwEgXvoYonXaDCC52nK7_VLXjmyrkRF0dzxxHw",
@@ -544,8 +571,17 @@
       "bytes": 4835,
       "url": "https://drive.google.com/file/d/1Ufy-rFT13jXC2Zcv2jleCnfEbnXQwecJ/view?usp=drivesdk",
       "modified": "2026-12-09T08:02:44.577Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "GIT_EXACT_READBACK",
+      "review_route": "历史原件已同步Git；不可作为现行依据",
+      "backup_reference": {
+        "source_id": "1Ufy-rFT13jXC2Zcv2jleCnfEbnXQwecJ",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/旧版方案与研究记录/V12.34_战力价格无人机专项复核.md",
+        "branch": "末日小说迁移",
+        "commit": "dc5ebafcdab8bdd3b4dfa9ab61fc43d5a666c158",
+        "git_blob": "7eb8c6c223f3828d12e793c5d9882177215f8fa6",
+        "bytes": 4835,
+        "representation": "完整原始UTF-8文本；已实际读取、源长度匹配、Git全文回读一致"
+      }
     },
     {
       "id": "1giZjIyqr6k78IoNxQzmf8a9wFdmz5v8t",
@@ -556,8 +592,17 @@
       "bytes": 3177,
       "url": "https://drive.google.com/file/d/1giZjIyqr6k78IoNxQzmf8a9wFdmz5v8t/view?usp=drivesdk",
       "modified": "2026-12-09T06:12:58.657Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "GIT_EXACT_READBACK",
+      "review_route": "历史原件已同步Git；不可作为现行依据",
+      "backup_reference": {
+        "source_id": "1giZjIyqr6k78IoNxQzmf8a9wFdmz5v8t",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/旧版方案与研究记录/V12.31_矿口战修订记录.md",
+        "branch": "末日小说迁移",
+        "commit": "685d44a66ac2871b4d00f2dacd1701b1c3dbfdea",
+        "git_blob": "5631c703aa2ee225ca4be5644d2fe5722e599f16",
+        "bytes": 3177,
+        "representation": "完整原始UTF-8文本；已实际读取、源长度匹配、Git全文回读一致"
+      }
     },
     {
       "id": "1qdMgcvU_iMvvLLoKYt3k_mfjPquAB463",
@@ -6281,7 +6326,8 @@
   "classification": {
     "basis": "原始ID与既有登记交叉匹配；其余按文件名和MIME初筛。分类不等于内容审核、哈希去重或迁移完成。",
     "counts": {
-      "作品历史文本：内容审核后同步，非现行依据": 345,
+      "作品历史文本：内容审核后同步，非现行依据": 340,
+      "历史原件已同步Git；不可作为现行依据": 5,
       "二进制或表格：先哈希、结构和内容审查": 26,
       "既有正文版本链": 50,
       "工具代码：先安全与路径审查，禁止执行旧脚本": 19,
