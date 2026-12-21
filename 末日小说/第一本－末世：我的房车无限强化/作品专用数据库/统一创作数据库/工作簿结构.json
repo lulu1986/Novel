@@ -1,0 +1,218 @@
+{
+  "spreadsheetId": "1R0dGsBD3-6EVKB2DlQnCuG7mA1P63pxSjI2P2U2D3Q0",
+  "properties": {
+    "title": "统一创作数据库",
+    "locale": "en_GB",
+    "timeZone": "Etc/GMT"
+  },
+  "sheets": [
+    {
+      "sheetId": 0,
+      "title": "强化定价",
+      "index": 0,
+      "sheetType": "GRID",
+      "hidden": true,
+      "gridProperties": {
+        "rowCount": 1000,
+        "columnCount": 26,
+        "frozenRowCount": 1
+      }
+    },
+    {
+      "sheetId": 1,
+      "title": "能力路线",
+      "index": 1,
+      "sheetType": "GRID",
+      "hidden": true,
+      "gridProperties": {
+        "rowCount": 1000,
+        "columnCount": 26,
+        "frozenRowCount": 1
+      }
+    },
+    {
+      "sheetId": 2,
+      "title": "黄金流水",
+      "index": 2,
+      "sheetType": "GRID",
+      "hidden": true,
+      "gridProperties": {
+        "rowCount": 1000,
+        "columnCount": 26,
+        "frozenRowCount": 1
+      }
+    },
+    {
+      "sheetId": 3,
+      "title": "强化点流水",
+      "index": 3,
+      "sheetType": "GRID",
+      "hidden": true,
+      "gridProperties": {
+        "rowCount": 1000,
+        "columnCount": 26,
+        "frozenRowCount": 1
+      }
+    },
+    {
+      "sheetId": 4,
+      "title": "逐章计划",
+      "index": 4,
+      "sheetType": "GRID",
+      "hidden": true,
+      "gridProperties": {
+        "rowCount": 1000,
+        "columnCount": 26,
+        "frozenRowCount": 1
+      }
+    },
+    {
+      "sheetId": 5,
+      "title": "自动校验",
+      "index": 5,
+      "sheetType": "GRID",
+      "hidden": true,
+      "gridProperties": {
+        "rowCount": 1000,
+        "columnCount": 26,
+        "frozenRowCount": 1
+      }
+    },
+    {
+      "sheetId": 100,
+      "title": "00_现行入口",
+      "index": 6,
+      "sheetType": "GRID",
+      "gridProperties": {
+        "rowCount": 100,
+        "columnCount": 3,
+        "frozenRowCount": 1
+      }
+    },
+    {
+      "sheetId": 101,
+      "title": "01_逐章成长",
+      "index": 7,
+      "sheetType": "GRID",
+      "gridProperties": {
+        "rowCount": 121,
+        "columnCount": 18,
+        "frozenRowCount": 1,
+        "frozenColumnCount": 3
+      }
+    },
+    {
+      "sheetId": 102,
+      "title": "02_专精九阶",
+      "index": 8,
+      "sheetType": "GRID",
+      "gridProperties": {
+        "rowCount": 100,
+        "columnCount": 13,
+        "frozenRowCount": 1
+      }
+    },
+    {
+      "sheetId": 103,
+      "title": "03_反派档案",
+      "index": 9,
+      "sheetType": "GRID",
+      "gridProperties": {
+        "rowCount": 100,
+        "columnCount": 10,
+        "frozenRowCount": 1
+      }
+    },
+    {
+      "sheetId": 104,
+      "title": "04_反派事件",
+      "index": 10,
+      "sheetType": "GRID",
+      "gridProperties": {
+        "rowCount": 100,
+        "columnCount": 9,
+        "frozenRowCount": 1
+      }
+    },
+    {
+      "sheetId": 105,
+      "title": "05_超凡物品",
+      "index": 11,
+      "sheetType": "GRID",
+      "gridProperties": {
+        "rowCount": 100,
+        "columnCount": 8,
+        "frozenRowCount": 1
+      }
+    },
+    {
+      "sheetId": 106,
+      "title": "06_情报规则",
+      "index": 12,
+      "sheetType": "GRID",
+      "gridProperties": {
+        "rowCount": 100,
+        "columnCount": 6,
+        "frozenRowCount": 1
+      }
+    },
+    {
+      "sheetId": 107,
+      "title": "07_参考警告",
+      "index": 13,
+      "sheetType": "GRID",
+      "gridProperties": {
+        "rowCount": 100,
+        "columnCount": 7,
+        "frozenRowCount": 1
+      }
+    },
+    {
+      "sheetId": 108,
+      "title": "08_长期分线",
+      "index": 14,
+      "sheetType": "GRID",
+      "gridProperties": {
+        "rowCount": 100,
+        "columnCount": 3,
+        "frozenRowCount": 1
+      }
+    },
+    {
+      "sheetId": 109,
+      "title": "09_资源实物",
+      "index": 15,
+      "sheetType": "GRID",
+      "gridProperties": {
+        "rowCount": 100,
+        "columnCount": 3,
+        "frozenRowCount": 1
+      }
+    },
+    {
+      "sheetId": 110,
+      "title": "10_势力档案",
+      "index": 16,
+      "sheetType": "GRID",
+      "gridProperties": {
+        "rowCount": 50,
+        "columnCount": 10,
+        "frozenRowCount": 1,
+        "frozenColumnCount": 2
+      }
+    },
+    {
+      "sheetId": 198,
+      "title": "98_V6历史快照",
+      "index": 17,
+      "sheetType": "GRID",
+      "hidden": true,
+      "gridProperties": {
+        "rowCount": 430,
+        "columnCount": 13,
+        "frozenRowCount": 1
+      }
+    }
+  ],
+  "representation": "全网格范围公式及原始值JSON；不含完整格式、评论和原生快照；共18标签，分两次提交"
+}
