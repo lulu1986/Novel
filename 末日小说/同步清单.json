@@ -4,10 +4,10 @@
     {
       "id": "1SuWVtzsjO9lRRJBcEK9CIKOP4XZgkoTKGvf3TjN_-yk",
       "path": "末日小说/末日小说创作与维护总规程.md",
-      "revision": "AIABs581XrAC3s8FauNr5NmhqP7eM5Zg8HJq_6eCM4sxRHxZkDI8pVcsE-fS_b1NYkSHCiHk5A35HuG0DOShounOVK5YhjyBHa3RGpEXRms",
-      "paragraphs": 27,
-      "characters": 3647,
-      "representation": "现行段落全文；三十模块审查合同已恢复，历史状态由Git保存",
+      "revision": "AIABs59AYi8OaXwpMjGGtEsMlC7jZpW6WfIohDnSnRmsJVR8ijZbVZkB8tEfVRcWJwkF8_Jbru8gW7mmxEw073hq3-QEPXwVZGTWJ3cxoSU",
+      "paragraphs": 28,
+      "characters": 4094,
+      "representation": "现行段落全文；双研究库分工、专题索引同步及未闭项",
       "modified_time": "2026-12-21T16:10:05.164Z"
     },
     {
@@ -30,10 +30,10 @@
     {
       "id": "1yxyNUvTDm5FEIW48pp6DaGoSbIeRz3qze-_UrqswG_M",
       "path": "末日小说/末日小说通用库/数据库规范与索引/通用资料库维护与引用规则.md",
-      "revision": null,
-      "paragraphs": 11,
-      "characters": 1014,
-      "representation": "Drive段落文本，修订后已原生回读；文本导出复核（专用规程逐字一致、导出换行差异已区分），非原生格式快照",
+      "revision": "AIABs5_oOWfivXNzmhcBbyOJlJPYLqCNyT0OthNt_reBSl1mq9xLRevaylkqXZhazVzcukTZ-JciLYz_Haq7OjnRaHxhW8QE_clGin6tKg4",
+      "paragraphs": 13,
+      "characters": 1886,
+      "representation": "现行段落全文；双研究库分工、专题索引同步及未闭项",
       "modified_time": "2026-12-21T14:55:47.437Z"
     },
     {
@@ -180,6 +180,14 @@
       "bytes": 979167,
       "chapters": 117,
       "representation": "UTF-8文本读取，字节数及连续章号一致"
+    },
+    {
+      "id": "1Pqt_nN9WzKzcmBeR0zGl23dTWkmQn2l3XwjqhsZeWec",
+      "path": "末日小说/末日小说通用库/数据库规范与索引/通用库权威数据入口与去重规则.md",
+      "revision": "AIABs5-638Ioz0kxvQERLWS3fGHrH7WesZsgLBRwAuJ-a0I5DF_RPBtuiulJC9wZq-YfsIUFAbXUyvpvO3xKpudH3XmCiP5B_ZTPmrbw_PY",
+      "paragraphs": 27,
+      "characters": 2703,
+      "representation": "现行段落全文；双研究库分工、专题索引同步及未闭项"
     }
   ],
   "workbook": {
