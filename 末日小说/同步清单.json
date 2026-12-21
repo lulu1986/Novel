@@ -4,23 +4,26 @@
     {
       "id": "1SuWVtzsjO9lRRJBcEK9CIKOP4XZgkoTKGvf3TjN_-yk",
       "path": "末日小说/末日小说创作与维护总规程.md",
-      "revision": "AIABs5-M55CWJwP8YO2E8Awe-kxKrQP-L8EnT7HhIVFMEtLRdcPUOH9eC8IguU7UnoQRZ6trG-JXIgtYkNT9eJZBNzpVUthFcsmzq91CwEY",
+      "revision": "AIABs589RhKd9tPRMIZU4AiRDn33SlAcrhztSh8vLyPA2RiMtxjQEAU-o_UNvoZ-U7qv8HPy9fJcEhnjal3EZHvJGja4EFOOaJzsstVG5dk",
       "paragraphs": 28,
-      "characters": 3431,
+      "characters": 3558,
       "representation": "现行V6，历史承接追踪完成，旧执行统计纠错，原校验器与恢复回归待核",
-      "modified_time": "2026-12-21T21:50:44.722Z",
-      "verified_commit": "56d0738758327c27af8e5d0d183a2a4231e877f3",
+      "modified_time": "2026-12-21T22:15:43.570Z",
+      "verified_commit": "8fc452863c80b93a77b8a0153278e35531baa65d",
       "prior_full_snapshot": "b0200a08e87ab7a1174a253e294888a48d19e40c",
       "current_version": "V7",
-      "git_blob": "da54942cf8139f0ea2acd0a4d4f61eab5ba93882"
+      "git_blob": "84e22fd5edd85b6563b31f87a02c1a7ddcb8ae52"
     },
     {
       "id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
       "path": "末日小说/末日小说通用库/通用创作流程/末日小说通用创作流程.md",
-      "revision": "AIABs5_0SyTD1dFVTw4L7tDNLZ-tckQORS7EvpR59PTlAyEPWq2XzcAUARMTL0fK9BcLc8pw5io7WkBm2ioiFmHIT4qKccPyuov7ctBD2Rw",
+      "revision": "AIABs5_yqubjfXcv_PD9a-IGMq6IwE5ST6hWx1SiIK4Bgxem1nEe_HQ-RM8Co3Cf9Ky0YWnEoGk8jT5azdXyHRLuDIcvc4wivdUvf_3mz90",
       "paragraphs": 69,
-      "characters": 9423,
-      "representation": "Google Docs段落文本；非原生格式快照"
+      "characters": 9692,
+      "representation": "Google Docs段落文本；非原生格式快照",
+      "verified_commit": "7110d204d63d62e494635dee61e6666ac6ae972d",
+      "git_blob": "0203e1e36f8eba925c528bffd421b6f7813c6592",
+      "modified_time": "2026-12-21T14:50:01.337Z"
     },
     {
       "id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
@@ -206,12 +209,12 @@
     {
       "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
       "path": "末日小说/第一本－末世：我的房车无限强化/审核与当前任务/执行与审核清单.md",
-      "revision": "AIABs598WmuplBIFYrwi4dsr_aVdAzelbV-SVK5-1qoBdbcYQg2q_aKVnBeslN_-WegCVTV4ni8CnTzj00NyTOozDEcgGUYDGHlYE5ow6SQ",
+      "revision": "AIABs58y72GL6oRDKegKWatyYg9bDbtoLXOK5fY-RFKSc-ppQro-I4LNJo3qo6p9781Bd1ppX0ionSzE25VTaubT18wiEiWt2ELsQ1-qi88",
       "paragraphs": 1182,
-      "characters": 248422,
+      "characters": 248484,
       "representation": "仅替换现行继承门禁段，原1181段保留；018统计纠错、校验脚本待恢复",
-      "modified_time": "2026-12-21T21:00:26.726Z",
-      "verified_commit": "baf9b9dd274cae442f7f736d5ab9a2828e78700c",
+      "modified_time": "2026-12-21T21:49:56.680Z",
+      "verified_commit": "1073fcd31eaccaeb48b96722ceba6102325f7224",
       "history_recovery": {
         "old_commit": "b10ac62c23ea07e954f291b240f0c0576a8a31a7",
         "old_blob": "187a474667f29cec3bb4846154785484c8a98b27",
@@ -226,7 +229,7 @@
         "native_copy_id": "1nfwXB_-M8egG2JWBCHKdKl84s5xuWU9sTgy0fHpM2BY",
         "native_copy_paragraph_style_match": true
       },
-      "git_blob": "d95b024e008b5a0012ecd4a076aee675f17759ca"
+      "git_blob": "353ea2c9971658404efcb26b62003910141aff35"
     },
     {
       "id": "1WXDCxuY_SEiT7u78hx9Mx1n6qByHsxKzdUKtyJrOylw",
@@ -344,7 +347,13 @@
       ],
       "verification": "仅2处值改动，243公式及其余2176格未变；目标原格式保留。"
     },
-    "recovery_note": "旧XLSX恢复快照为本次2格修正前基线，精确当前恢复须应用本次Git差异或新导出；不得将历史快照称当前原生文件。"
+    "recovery_note": "当前XLSX快照含D89/H89纠错；18表8820非空格与697公式精确恢复，独立复算697/697。",
+    "current_snapshot": {
+      "commit": "8b199bad08ea02b0cfcb28b8dd65b17363c8a2e2",
+      "blob": "38682e1bab87b34e308bcc4333671b80c458ed1a",
+      "bytes": 287803,
+      "sha256": "85903c61910a959ace2b2ef9249f329578bf3cda11a011407c7354e5e877c8d6"
+    }
   },
   "reference_research": {
     "active": {
@@ -671,15 +680,21 @@
       "files": 350,
       "verified_existing_drive_recovery": 1,
       "remaining": 349,
-      "receipt_commit": "d9b2777e36956622d87497d948077877b07c820b"
+      "receipt_commit": "0c6583c1df8316bb26e6a9d39c94931d34e894fb",
+      "source_presence": {
+        "objects": 367,
+        "files": 350,
+        "folders": 17,
+        "missing": 0
+      }
     },
     "book": {
       "files": 453,
       "prior_history_branch": 50,
       "other_existing_registry": 13,
       "new_exact_backups": 7,
-      "remaining": 378,
-      "receipt_commit": "77d5f9fcda4d6a167f1e4b879bab42d1e3826b0d",
+      "remaining": 371,
+      "receipt_commit": "66ba1f1f204026b6aaa1060bca6cbfc21e38dd73",
       "native_recovery_copies": 1,
       "total_including_native_recovery": 454,
       "sha256_size_candidates": 45,
@@ -687,29 +702,39 @@
       "duplicate_groups": 19,
       "duplicate_group_members": 43,
       "duplicate_aliases": 24,
-      "verified_git_recovery_aliases": 5,
-      "hash_deduplication_note": "19组43件为Drive原件SHA256元数据+大小相等；其中三组Git全文重算SHA256和大小一致，另两组代表已全文回读；其余分组不等于备份。"
+      "verified_git_recovery_aliases": 12,
+      "hash_deduplication_note": "19组43件为Drive原件SHA256元数据+大小相等；其中三组Git全文重算SHA256和大小一致，另两组代表已全文回读；其余分组不等于备份。",
+      "source_presence": {
+        "objects": 483,
+        "files": 454,
+        "folders": 29,
+        "missing": 0
+      },
+      "existing_main_additional_verified": 7
     },
-    "note": "分类和源ID匹配不等于本轮逐份内容核验；未删除Drive原件。"
+    "note": "850对象均按原登记重列复核，无缺失；10 ZIP共248内部文件CRC通过；720历史源件内容级独立备份/复核仍待，原件保留，禁止删除；不存在全量独立备份证明。"
   },
   "office_recovery": {
-    "receipt_commit": "e840e22d6bf979eaab4093dc1f6a32690524239a",
-    "status": "PASS_WITH_LIMIT",
+    "receipt_commit": "98c0f7c8f6ca5b7e58a0e99ebecb35f38d8443d1",
+    "status": "PASS_SCOPED_OFFICE_CONTENT; NATIVE_RESTORE_LIMIT",
     "files": 3,
     "zip_crc_pass": 80,
     "worksheets": 18,
     "hidden": 7,
     "formula_cells": 697,
-    "limitations": "实际解码/解包/CRC及核心XML验证，未Office重算、视觉核验或原生导入、历史及权限恢复。",
-    "current_workbook_snapshot_status": "PRE_D89_H89_FIX_BASELINE; RESTORE_AND_APPLY_VERIFIED_GIT_DELTA_OR_REEXPORT"
+    "limitations": "两份DOCX实际打开渲染及抽样目验，非全页人工视觉；Excel兼容读取和独立公式计算，非微软应用实测。Google原生权限、批注、历史和重新导入尚未完整恢复。",
+    "current_workbook_snapshot_status": "CURRENT_VERIFIED",
+    "nonempty_cells": 8820,
+    "formula_recalculation_pass": 697,
+    "docx_rendered_pages": 301
   },
   "maintenance_policy": {
     "authority_document_id": "1SuWVtzsjO9lRRJBcEK9CIKOP4XZgkoTKGvf3TjN_-yk",
     "authority_path": "末日小说/末日小说创作与维护总规程.md",
-    "current_version": "V7",
-    "verified_commit": "56d0738758327c27af8e5d0d183a2a4231e877f3",
-    "scope": "一文件一个现行版本，一主题一个权威入口；通用研究入口与维护方法分工，两书导航统一引用，三份流程QA引用合并；剩余作者锁、混合规则、历史清单与恢复待核",
-    "status": "LOSSLESS_REGRESSION_HOLD; CLEANUP_PAUSED; NO_CREATIVE_RELEASE",
+    "current_version": "V8",
+    "verified_commit": "8fc452863c80b93a77b8a0153278e35531baa65d",
+    "scope": "现行核心无损回归专项完成；不降低任何创作门禁，归档原件保留，暂不继续拆分或删除。",
+    "status": "CORE_WORKFLOW_REGRESSION_PASS_SCOPED; ARCHIVE_NATIVE_RESTORE_HOLD; CLEANUP_PAUSED; NO_CREATIVE_RELEASE",
     "current_cleanup": {
       "documents": 8,
       "net_characters_removed": 3685,
@@ -721,7 +746,7 @@
       "scope": "无损迁移回归；暂停进一步精简；不改正文、大纲、作者锁、创作数据库，不解除门禁",
       "qa17": "PASS: 断句修复并回读",
       "joint_recovery_pointer": "PASS: 同步清单新增权威登记直达入口",
-      "remaining": "新辅助工具接入实际新RUN冻结与证据回归；核剩余数据库冲突、Office恢复（含当前2格差异）及旧路径兼容；暂停进一步精简。历史诊断继承追踪已完成，不代表正式质量关闭。",
+      "remaining": "实际新RUN冻结与原证据核验；正式A12、D6/W4等质量审核仍未通过。371作品与349参考历史源件待内容级独立备份/复核；原生Google权限、批注、版本历史及全部视觉未完整恢复，剩余混合规程未拆分；不运行旧发布程序，不删原件。",
       "historical_inheritance": {
         "status": "HISTORICAL_INHERITANCE_TRACE_PASS; QUALITY_CLOSURE_HOLD",
         "principle": "仅完成历史行到当前旧锚的可追溯映射，任何旧问题不得因有新章卡自动关闭；下一轮A12逐条据原诊断、当前实际内容、资源、原著及作者锁复判，给修前后证据或明确延后。旧评分非现行分，不按阅读新号误映射。",
@@ -8076,7 +8101,7 @@
         {
           "id": "MIG-REG-03",
           "severity": "MAJOR",
-          "status": "HOLD",
+          "status": "TRACE_PASS_SCOPED; QUALITY_HOLD",
           "source": "D6R2/017及15份旧专项",
           "detail": "15份回执逐字保留；122/122 R2定向承接复核、129/129 017事件/章卡/FUN及原诊断交叉核对。111旧N全部保留、24FUN全部保留、51处章卡未直接标N但现行事件账及双号可定位；全部旧诊断正式质量闭合仍HOLD。"
         },
@@ -8093,9 +8118,9 @@
         {
           "id": "MIG-REG-05",
           "severity": "MAJOR",
-          "status": "HOLD",
+          "status": "CORE_RECOVERY_PASS_SCOPED; NATIVE_ARCHIVE_LIVE_RUN_HOLD",
           "source": "接管与恢复",
-          "detail": "已按现行合同明确重建新XID结构辅助工具并实际运行16项正反例；历史018回执重新解析得12码登记、DONE至多11/12、明示质量5/12。原check_xid.py未定位，不冒称原件。新RUN端到端、完整原著取证/正式全量D6与W4、原生Office打开重算/视觉恢复/旧路径兼容及历史唯一资产审查仍待。"
+          "detail": "新辅助工具17例通过，历史018回执复算完成；23核心源、3份Office内容恢复、18表公式重算、49旧路径定位、850归档对象存续专项通过。原脚本未定位；新RUN端到端、完整原生Google恢复、720源件内容级复核、旧发布脚本执行和正式创作质量仍未完成。"
         },
         {
           "id": "MIG-REG-06",
@@ -8396,45 +8421,463 @@
             "当前容器/mnt/data名称",
             "原对话检索"
           ],
-          "limitation": "未穷尽所有历史Git提交、ZIP内文件或旧账号本地文件；原脚本原件未确认，不能称永久丢失。若找不到，依据原合同明确重建辅助校验工具并标新工具，不能替代人工质量判定或称原件。"
+          "limitation": "未穷尽所有历史Git提交、ZIP内文件或旧账号本地文件；原脚本原件未确认，不能称永久丢失。若找不到，依据原合同明确重建辅助校验工具并标新工具，不能替代人工质量判定或称原件。",
+          "additional_search": "3固定Git快照及10历史ZIP的248内部文件名均已核；仍未定位，不能断定永久丢失。"
         },
         "rebuilt_validator": {
-          "status": "REBUILT_STRUCTURAL_TOOL_TESTED; ORIGINAL_SOURCE_NOT_LOCATED; LIVE_RUN_PENDING",
-          "path": "末日小说/末日小说通用库/创作模板与工具/xid_structure_validator.mjs",
-          "commit": "b7ad7e180957fd6b88009a6fd16981a8b17369db",
-          "blob": "f011c820df562dd777e3e9be1eb9ccd759d6daeb",
-          "version": "V1",
-          "source_contract": "通用创作流程15—35行；历史R9.106回执136/139；018真实回执35行",
+          "status": "CURRENT_STRUCTURAL_HELPER_TESTED; LIVE_RUN_PENDING",
+          "path": "末日小说/末日小说通用库/创作模板与工具/xid_check.mjs",
+          "commit": "f4dad9352776ce0e4f785719878b7ee11ea2e95a",
+          "blob": "848379e9b0ec217d201df977fbefe11868a7d281",
           "self_tests": {
-            "passed": 16,
-            "total": 16,
-            "runtime": "JS函数实际运行，Git全文读回一致；未单独启动Node CLI",
-            "cases": [
-              "positive",
-              "missing04",
-              "duplicate04",
-              "historical_duplicate",
-              "out_of_scope",
-              "no_evidence07",
-              "quality_FAIL08",
-              "partial03",
-              "reduced_expected",
-              "chapter_missing",
-              "card_missing",
-              "reference_mismatch",
-              "skip_no_reason",
-              "blocker",
-              "write_without_approval",
-              "write_with_approval"
-            ]
+            "passed": 17,
+            "total": 17,
+            "runtime": "实际执行JS核心函数；Git全文一致；CLI包装未单独启动。"
           },
           "historical_recount": {
-            "source_blob": "d95b024e008b5a0012ecd4a076aee675f17759ca",
             "recorded": 12,
             "done_upper_bound": 11,
-            "explicit_pass": 5
+            "explicit_pass": 5,
+            "valid_done": 0,
+            "note": "仅旧回执复算，没有重新逐项查证，不计现行有效DONE。"
           },
-          "limitations": "结构和证据字段校验，不验证原始证据真假、冻结时间真实性或原著质量；不自动放行；新RUN端到端未执行；原脚本尚未定位。"
+          "limitations": "原脚本非本工具；人工核原证据与质量必需，不能自动放行。旧16例原型仅历史，不作第二现行入口。",
+          "superseded_prototype": {
+            "path": "末日小说/末日小说通用库/创作模板与工具/xid_structure_validator.mjs",
+            "commit": "b7ad7e180957fd6b88009a6fd16981a8b17369db",
+            "blob": "f011c820df562dd777e3e9be1eb9ccd759d6daeb"
+          }
+        }
+      },
+      "core_integrity": {
+        "status": "PASS_SCOPED",
+        "core_sources": 23,
+        "docs_exact": 22,
+        "formal_txt_exact": true,
+        "formal_txt_bytes": 979167,
+        "formal_txt_sha256": "f3d4e5db3b6566903b18c028b5b5ac72b6adbde7eaf68312c1da8700e5287a1e",
+        "formal_chapters": 117,
+        "outline_blob": "8fb9b7907929ab389ba2567b69151c6ca970ce85",
+        "author_lock_blob": "4434c1c30e34b6d0ad1a07d8e096c9a27b40c3b0",
+        "scope": "全23源重新回读；之后维护总规程、清单、通用流程更新并再次全文验证。正文、大纲、作者锁未改。"
+      },
+      "path_compatibility": {
+        "status": "LOCATION_PASS_SCOPED; LEGACY_EXECUTION_NOT_TESTED",
+        "source_log_id": "18zuyBpp03sAf5NJH6ZFAShKpnuPtVHrF",
+        "located": 49,
+        "rows": [
+          {
+            "action": "move",
+            "old_path": "04_OUTLINES/CURRENT_DIRECTION.md",
+            "logged_destination": "90_ARCHIVE/legacy_v3/CURRENT_DIRECTION.md",
+            "drive_id": "1GnNT6R4xbhhG0x-pbXcqXz2tCx91BrxB",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "04_OUTLINES/V3_ANCHOR_MAP.md",
+            "logged_destination": "90_ARCHIVE/legacy_v3/V3_ANCHOR_MAP.md",
+            "drive_id": "1q1ERq37AVIQjWRV_PRr3Q6cS8AJs_U9l",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "04_OUTLINES/V3_CANON.md",
+            "logged_destination": "90_ARCHIVE/legacy_v3/V3_CANON.md",
+            "drive_id": "1TZVpUCw-f-wZUj5j4DcMbnOi-J4V-VrK",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "04_OUTLINES/V3_CHANGELOG_AND_DECISIONS.md",
+            "logged_destination": "90_ARCHIVE/legacy_v3/V3_CHANGELOG_AND_DECISIONS.md",
+            "drive_id": "1kafxIyUIRZ28bWienBajNNAnUtDXz3gC",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "04_OUTLINES/V3_CHAPTERS_01_24.md",
+            "logged_destination": "90_ARCHIVE/legacy_v3/V3_CHAPTERS_01_24.md",
+            "drive_id": "1XWr3_51i81c4rcMX69KQKLkYn8rwKGgP",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "04_OUTLINES/V3_DAY_DENSITY.md",
+            "logged_destination": "90_ARCHIVE/legacy_v3/V3_DAY_DENSITY.md",
+            "drive_id": "1MFoK4JUCIgaOEAEFUmF4lbQrie9LehoG",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "04_OUTLINES/V3_NUMBER_BALANCE.md",
+            "logged_destination": "90_ARCHIVE/legacy_v3/V3_NUMBER_BALANCE.md",
+            "drive_id": "1S5ltVND67hCGc18K21Aa34BFfiS1TVyq",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "04_OUTLINES/V3_SCENE_MAP.md",
+            "logged_destination": "90_ARCHIVE/legacy_v3/V3_SCENE_MAP.md",
+            "drive_id": "1Jq2Bq8RNekbKIq6eguJE7FWfEPVbYLl4",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "04_OUTLINES/末日房车_前100章审查稿_待审核.md",
+            "logged_destination": "90_ARCHIVE/mixed_review_20261115/末日房车_前100章审查稿_待审核.md",
+            "drive_id": "1xS5TQmWsdfcyQRIvN2dwfSkENuy4gREY",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "05_POWER_SYSTEM_DESIGN/ABILITY_CATEGORIES.md",
+            "logged_destination": "90_ARCHIVE/legacy_power_system/ABILITY_CATEGORIES.md",
+            "drive_id": "1ydhaeD0lhRpW6Y9zW1_s6NHMGX22k0xV",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "05_POWER_SYSTEM_DESIGN/DECISIONS_REQUIRED.md",
+            "logged_destination": "90_ARCHIVE/legacy_power_system/DECISIONS_REQUIRED.md",
+            "drive_id": "1btG9y0Hsx9USm-CrT5My1reNrfx7kBzz",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "05_POWER_SYSTEM_DESIGN/GENE_SERUM_SYSTEM.md",
+            "logged_destination": "90_ARCHIVE/legacy_power_system/GENE_SERUM_SYSTEM.md",
+            "drive_id": "1QM5vq2r1tTKZkC4i6bvUat1zOTnUvR5q",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "05_POWER_SYSTEM_DESIGN/INSCRIPTION_SYSTEM.md",
+            "logged_destination": "90_ARCHIVE/legacy_power_system/INSCRIPTION_SYSTEM.md",
+            "drive_id": "1lP2Tdw978atPpnGaj8SqmDpIch-JOcAY",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "05_POWER_SYSTEM_DESIGN/MONSTER_EVOLUTION_SYSTEM.md",
+            "logged_destination": "90_ARCHIVE/legacy_power_system/MONSTER_EVOLUTION_SYSTEM.md",
+            "drive_id": "1BMBvIGFQMkLihLsOXifDzXGDJNinfXxR",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "05_POWER_SYSTEM_DESIGN/NINE_STAGE_LIFE_SYSTEM.md",
+            "logged_destination": "90_ARCHIVE/legacy_power_system/NINE_STAGE_LIFE_SYSTEM.md",
+            "drive_id": "1-rONHIwq9BlZ5O50c8jGmVKrACpg6mZ2",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "05_POWER_SYSTEM_DESIGN/POWER_PROGRESSION_120W.md",
+            "logged_destination": "90_ARCHIVE/legacy_power_system/POWER_PROGRESSION_120W.md",
+            "drive_id": "128TI29sbumlWgCzKChqTWRgHVfex3FSN",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "05_POWER_SYSTEM_DESIGN/PROTAGONIST_GROWTH.md",
+            "logged_destination": "90_ARCHIVE/legacy_power_system/PROTAGONIST_GROWTH.md",
+            "drive_id": "1tXpFTYxfDnaxWiYzh8OoAeHRJlp2w5pZ",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "05_POWER_SYSTEM_DESIGN/REFERENCE_POWER_RESEARCH.md",
+            "logged_destination": "90_ARCHIVE/legacy_power_system/REFERENCE_POWER_RESEARCH.md",
+            "drive_id": "16nqRQhHxT-wqMU29FfCF407sQKkbQJtT",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "05_POWER_SYSTEM_DESIGN/SHELTER_VEHICLE_UPGRADES.md",
+            "logged_destination": "90_ARCHIVE/legacy_power_system/SHELTER_VEHICLE_UPGRADES.md",
+            "drive_id": "1Iojs33wgJoAThXmhdmE2gowhWhusiSsz",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "05_POWER_SYSTEM_DESIGN/SYSTEM_STRESS_TEST.md",
+            "logged_destination": "90_ARCHIVE/legacy_power_system/SYSTEM_STRESS_TEST.md",
+            "drive_id": "1A8QUH1OouRAXkY8uiXAqGWShLXQ_NWK5",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "05_POWER_SYSTEM_DESIGN/WORLD_ENERGY_OPTIONS.md",
+            "logged_destination": "90_ARCHIVE/legacy_power_system/WORLD_ENERGY_OPTIONS.md",
+            "drive_id": "12vHMSM5fwtKD4IARGRIYLV4jEh8bAnPq",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "03_WORLD_BIBLE/CHARACTER_CHENMO.md",
+            "logged_destination": "90_ARCHIVE/legacy_world_bible/CHARACTER_CHENMO.md",
+            "drive_id": "1yHU0sqtzLf3EvF_J3MfEcXmNDMN77svp",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "03_WORLD_BIBLE/STATE_LEDGERS.md",
+            "logged_destination": "90_ARCHIVE/legacy_world_bible/STATE_LEDGERS.md",
+            "drive_id": "1SWrdlPtag2NGDI8ZDAie9W4gtKfNyX9m",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "03_WORLD_BIBLE/七本参考小说剧情机制索引.md",
+            "logged_destination": "90_ARCHIVE/legacy_world_bible/七本参考小说剧情机制索引.md",
+            "drive_id": "1EOsZFVx479rV26xoHUR7wTdfbnxR7IgU",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "03_WORLD_BIBLE/末日房车世界观总设定.md",
+            "logged_destination": "90_ARCHIVE/legacy_world_bible/末日房车世界观总设定.md",
+            "drive_id": "1886qi91Kh8Tcm9-1N5eP-5FxZQSvSfxE",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "03_WORLD_BIBLE/末日房车升级路线.md",
+            "logged_destination": "90_ARCHIVE/legacy_world_bible/末日房车升级路线.md",
+            "drive_id": "1mGcw3T9gJobwGSofDFDnEg-iC-DX6sSU",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "03_WORLD_BIBLE/末日房车队友与势力档案.md",
+            "logged_destination": "90_ARCHIVE/legacy_world_bible/末日房车队友与势力档案.md",
+            "drive_id": "1BlyY_agWPf7YQV1lTF0ojUU4xsk4MU1h",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "05_CHAPTER_PREP/CH01_10/CH01_10_MASTER_LOCK.md",
+            "logged_destination": "90_ARCHIVE/legacy_locks/CH01_10_MASTER_LOCK.md",
+            "drive_id": "165ZNGuA0Z-3NG8f3AIqoE_BapfywU2w-",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "copy",
+            "old_path": "02_SCENE_DATABASE/data/research_scenes.sqlite",
+            "logged_destination": "02_REFERENCE_LIBRARY/research_scenes.sqlite",
+            "drive_id": "1OoRkkw1zGyB2wjpaexZnvYgMPMwRGteX",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "copy",
+            "old_path": "02_SCENE_DATABASE/data/scenes.sqlite",
+            "logged_destination": "90_ARCHIVE/demo_isolated/scenes.sqlite",
+            "drive_id": "1uYDtP7Uym8_rWZM2Of7tCLAizoA7VSER",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "copy",
+            "old_path": "reference_db/SCENE_DATABASE.jsonl",
+            "logged_destination": "02_REFERENCE_LIBRARY/SCENE_CARDS/SCENE_DATABASE.jsonl",
+            "drive_id": "16iVgW7qG4RxuJEZ3lbSPLm0HBpPvd-WM",
+            "status": "VERIFIED_HISTORICAL_ALIAS_RECOVERY"
+          },
+          {
+            "action": "copy",
+            "old_path": "9CE6A588E8A6_B8E796BAE6A5B8E58280E5BEB9E986/01_参考资料馆/SCHEMA_场景图书馆规范.md",
+            "logged_destination": "02_REFERENCE_LIBRARY/SCHEMA_场景图书馆规范.md",
+            "drive_id": "1AmDduvZQUyhE9JOvZCRj5NtFnFxAkeGq",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "copy",
+            "old_path": "9CE6A588E8A6_B8E796BAE6A5B8E58280E5BEB9E986/01_参考资料馆/可检索场景目录.csv",
+            "logged_destination": "02_REFERENCE_LIBRARY/INDEXES/可检索场景目录.csv",
+            "drive_id": "1mtwxuZTPLxtXVKMuHqiwGddDiXWdZOk0",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "copy",
+            "old_path": "9CE6A588E8A6_B8E796BAE6A5B8E58280E5BEB9E986/01_参考资料馆/可检索场景目录.jsonl",
+            "logged_destination": "02_REFERENCE_LIBRARY/INDEXES/可检索场景目录.jsonl",
+            "drive_id": "1iNf__8njrzSf5c55UNhAwrJkyJnvZcAj",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "copy",
+            "old_path": "9CE6A588E8A6_B8E796BAE6A5B8E58280E5BEB9E986/01_参考资料馆/剧情功能检索索引.md",
+            "logged_destination": "02_REFERENCE_LIBRARY/INDEXES/剧情功能检索索引.md",
+            "drive_id": "1Gg0Cp_Yj7JTEaTs_-LYklyTvLWWmHXit",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "copy",
+            "old_path": "9CE6A588E8A6_B8E796BAE6A5B8E58280E5BEB9E986/01_参考资料馆/BOOK_REGISTRY_统一.md",
+            "logged_destination": "02_REFERENCE_LIBRARY/BOOK_REGISTRY.md",
+            "drive_id": "1eyUjCbDPn6YhPGX2Dpy5Exz55_rXXF0Y",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "copy",
+            "old_path": "9CE6A588E8A6_B8E796BAE6A5B8E58280E5BEB9E986/01_参考资料馆/TEMPLATE_事件链.json",
+            "logged_destination": "02_REFERENCE_LIBRARY/EVENT_CHAINS/TEMPLATE_事件链.json",
+            "drive_id": "1Jyfksa-9bXxBsM7jt2RPEyGPAbFeiVcj",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "copy",
+            "old_path": "9CE6A588E8A6_B8E796BAE6A5B8E58280E5BEB9E986/02_项目接管/02_主编设计裁决与前100章骨架.md",
+            "logged_destination": "00_CONTROL/MASTER_EDITOR_DESIGN.md",
+            "drive_id": "1o_jRbnxxqS2Lg010FPpy_pwZFZbwif1i",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "09_WORKFLOW_TESTS/_backup_once.py",
+            "logged_destination": "99_TOOLS/this_round/_backup_once.py",
+            "drive_id": "1hDQKNF8PnTO6Lu60EwdI4i3Ti-GSoS_y",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "09_WORKFLOW_TESTS/_lib_stats.py",
+            "logged_destination": "99_TOOLS/this_round/_lib_stats.py",
+            "drive_id": "1y5kU8_Jmya-5NOsATr04eBcZapDU4Lov",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "09_WORKFLOW_TESTS/_lib_stats_out.txt",
+            "logged_destination": "99_TOOLS/this_round/_lib_stats_out.txt",
+            "drive_id": "1oJir4IMKq_mWG-Gc5zOessR96Modf8fS",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "09_WORKFLOW_TESTS/_counts.py",
+            "logged_destination": "99_TOOLS/this_round/_counts.py",
+            "drive_id": "1zJ-SJjpV-TsENGODTWFfME5WG77ITib2",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "09_WORKFLOW_TESTS/_counts.txt",
+            "logged_destination": "99_TOOLS/this_round/_counts.txt",
+            "drive_id": "1g9a0EenVQjFBLDQC-Oue3E5y92PDEPfi",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "09_WORKFLOW_TESTS/_hits.py",
+            "logged_destination": "99_TOOLS/this_round/_hits.py",
+            "drive_id": "1njoxD76Hy9qIeNTqulD3E-XoayrmnqM3",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "09_WORKFLOW_TESTS/_hits.txt",
+            "logged_destination": "99_TOOLS/this_round/_hits.txt",
+            "drive_id": "1olA5q1mIfTCaKK2MBRI_bhh5BwjeK9DG",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "09_WORKFLOW_TESTS/_migrate_round.py",
+            "logged_destination": "99_TOOLS/this_round/_migrate_round.py",
+            "drive_id": "1BtnwicwR9fXGh-QZ5IzMoPO3S8UpBov6",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "09_WORKFLOW_TESTS/_build_mainline.py",
+            "logged_destination": "99_TOOLS/this_round/_build_mainline.py",
+            "drive_id": "1pGdFphiqtzMJ4gl8cCLmgtRoqLzkC-qF",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "09_WORKFLOW_TESTS/_verify_round.py",
+            "logged_destination": "99_TOOLS/this_round/_verify_round.py",
+            "drive_id": "1yCxfueiwe0OOPMQXoR_CMrlX3Ru-vKSg",
+            "status": "LOCATION_VERIFIED"
+          },
+          {
+            "action": "move",
+            "old_path": "09_WORKFLOW_TESTS/_verify_out.txt",
+            "logged_destination": "99_TOOLS/this_round/_verify_out.txt",
+            "drive_id": "1w4kCz7VofmZYoQFqWYNYPGpDlsEZm9F_",
+            "status": "LOCATION_VERIFIED"
+          }
+        ],
+        "scope": "原49条移动/复制记录定位现存文件或已核SHA256的历史恢复别名；非49条内容重新计算哈希，不表示旧路径字符串仍可执行。",
+        "folder_map": [
+          [
+            "00_CONTROL",
+            "作品管理与原始流程",
+            "1Cd7CWxexcNresQkyCRC59yP5eLCboo-R"
+          ],
+          [
+            "04_STORY_OUTLINE",
+            "剧情总纲与分卷大纲",
+            "1ne99B9CJz5FJedcxbpo3Ze_1pmHAaFJL"
+          ],
+          [
+            "05_LEDGER",
+            "作品专用数据库",
+            "169RPLb1JaWK1fguqItZzmdGaEywfXAI1"
+          ],
+          [
+            "06_FINAL_EXECUTION",
+            "旧执行模板",
+            "1tOh7MlGaeblqN5sj1NLZYn-1lNEFgSlh"
+          ],
+          [
+            "07_MANUSCRIPT",
+            "正式正文",
+            "1n-q2eTpPcl4pUh7L-KMyint2j6ml5pDt"
+          ],
+          [
+            "08_QA",
+            "历史审核资料",
+            "1pyj9i_HQUYSqOkn8f8DPvcg9pgJJJJD1"
+          ],
+          [
+            "09_WORKFLOW_TESTS",
+            "流程测试与证据",
+            "13CdjuZj7I8pLv-Qwtgi3R7Flf3Ycwt_i"
+          ],
+          [
+            "90_ARCHIVE",
+            "作品历史归档",
+            "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH"
+          ],
+          [
+            "01_REFERENCES",
+            "参考小说原文",
+            "1nDwllyExTysnr0na4tfFU1edfY0vwl_2"
+          ],
+          [
+            "02_REFERENCE_LIBRARY",
+            "参考研究数据库",
+            "1rT8MAjB7VMZLN4-s5OVZjYLuh6x9Nxau"
+          ],
+          [
+            "reference_db",
+            "历史参考数据库",
+            "1rmx3vacmwMzD1HnoLQgp8Di5nlI4TlqG"
+          ]
+        ],
+        "publication": {
+          "formal_txt_id": "1ypf-oSvbI1-yuyUPdcVJcJLa8q5I4jji",
+          "parent": "1YXdHGCLbVcSxKb5Eg_JOC5PilFqiRgOJ",
+          "notebook_id": "1NEumQGEMW95NSWNE9tE0tuoeHXM28FIe",
+          "notebook_ast_valid_cells": 7,
+          "notebook_path": "/content/drive/MyDrive/番茄云端发布/正式发布正文.txt",
+          "legacy_py_id": "1GwuC9SFkwoch5kqh03zMTSK4bqXlgSYy",
+          "legacy_path": "正文_2026-11-30.txt",
+          "legacy_archived_id": "1tfg1pzxrClEGJvUguqtPMZC9MJCm1z_C",
+          "status": "现行正式发布源位置保留；旧相对路径脚本禁止直接执行；未运行发布或读取凭证。"
         }
       }
     }
