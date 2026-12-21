@@ -2174,7 +2174,15 @@
       "url": "https://drive.google.com/file/d/1rN_OSUAzew6A2FLDdY-ANYYkYNAFROfN/view?usp=drivesdk",
       "modified": "2026-12-01T08:22:43.066Z",
       "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查"
+      "review_route": "二进制或表格：先哈希、结构和内容审查",
+      "integrity_verification": {
+        "method": "实际原件下载、ZIP全部内部文件CRC检查、SHA256",
+        "sha256": "f349c0f70f134bb33097b9de880f497aade93097ca6c1ceef93d96948e16c319",
+        "members": 22,
+        "crc": "PASS",
+        "xid_file_found": false,
+        "note": "不等于独立备份或版权/安全审查，原件保留"
+      }
     },
     {
       "id": "1P4NSRpMxLsaE5qzcehPe4-q3W9n5N4VT",
@@ -2293,7 +2301,15 @@
       "url": "https://drive.google.com/file/d/1oJVxAA7AIdgo7y9Fap40IUp7MFeXHuJy/view?usp=drivesdk",
       "modified": "2026-11-30T22:39:35.725Z",
       "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查"
+      "review_route": "二进制或表格：先哈希、结构和内容审查",
+      "integrity_verification": {
+        "method": "实际原件下载、ZIP全部内部文件CRC检查、SHA256",
+        "sha256": "66b4fb7326da0c7b471f5148d379535ad7f052e428357b0c8f9aebf13b9e68fc",
+        "members": 13,
+        "crc": "PASS",
+        "xid_file_found": false,
+        "note": "不等于独立备份或版权/安全审查，原件保留"
+      }
     },
     {
       "id": "1tfg1pzxrClEGJvUguqtPMZC9MJCm1z_C",
@@ -2317,7 +2333,15 @@
       "url": "https://drive.google.com/file/d/1tsPztw7bfzfA5sfkN-b_bSVEQ0RP_-p5/view?usp=drivesdk",
       "modified": "2026-11-30T22:07:50.391Z",
       "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查"
+      "review_route": "二进制或表格：先哈希、结构和内容审查",
+      "integrity_verification": {
+        "method": "实际原件下载、ZIP全部内部文件CRC检查、SHA256",
+        "sha256": "1e34265aaac98dd1643c0d33090efb36ad426c55ae68ef1cf24413aa4bc8e718",
+        "members": 12,
+        "crc": "PASS",
+        "xid_file_found": false,
+        "note": "不等于独立备份或版权/安全审查，原件保留"
+      }
     },
     {
       "id": "1BoSEZd_-eEGpV5u1FBH8ysVA6SHg9nfE",
@@ -2329,7 +2353,15 @@
       "url": "https://drive.google.com/file/d/1BoSEZd_-eEGpV5u1FBH8ysVA6SHg9nfE/view?usp=drivesdk",
       "modified": "2026-11-30T21:53:44.890Z",
       "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查"
+      "review_route": "二进制或表格：先哈希、结构和内容审查",
+      "integrity_verification": {
+        "method": "实际原件下载、ZIP全部内部文件CRC检查、SHA256",
+        "sha256": "5b3da69d5599d582abf3847a7174142ebe4ddabab6e2819f1e92adc2256914f1",
+        "members": 10,
+        "crc": "PASS",
+        "xid_file_found": false,
+        "note": "不等于独立备份或版权/安全审查，原件保留"
+      }
     },
     {
       "id": "1UUwk--MCfuuV-EVbFwGuejiqax0596J0",
@@ -2341,7 +2373,15 @@
       "url": "https://drive.google.com/file/d/1UUwk--MCfuuV-EVbFwGuejiqax0596J0/view?usp=drivesdk",
       "modified": "2026-11-30T21:45:09.729Z",
       "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查"
+      "review_route": "二进制或表格：先哈希、结构和内容审查",
+      "integrity_verification": {
+        "method": "实际原件下载、ZIP全部内部文件CRC检查、SHA256",
+        "sha256": "28d1d1d8944e5ea9914500e1d84b2ba56155535e7dcdb26dd098df7a4124e5a3",
+        "members": 10,
+        "crc": "PASS",
+        "xid_file_found": false,
+        "note": "不等于独立备份或版权/安全审查，原件保留"
+      }
     },
     {
       "id": "17dfLjWHaeT3c4Hn_R8MbZzY-GYmtmUPZ",
@@ -3851,14 +3891,22 @@
       "bytes": 1789952,
       "url": "https://drive.google.com/file/d/1NpIT1JcXca4NfOYjpeZkEkY-epHS2zKv/view?usp=drivesdk",
       "modified": "2026-11-07T20:04:39.390Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查",
+      "backup_status": "GIT_HASH_ALIAS_VERIFIED",
+      "review_route": "既有Git完整内容的SHA256别名；历史原件保留",
       "sha256": "c7f4157de9f2d900e5382425afcaf01a7db0149dfa5db38e541933924b366b6d",
       "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
       "hash_verified_modified": "2026-11-07T20:04:39.390Z",
       "content_identity_group": "c7f4157de9f2d900e5382425afcaf01a7db0149dfa5db38e541933924b366b6d",
       "content_identity_canonical_id": "1NpIT1JcXca4NfOYjpeZkEkY-epHS2zKv",
-      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。",
+      "backup_reference": {
+        "path": "末日小说/末日小说通用库/参考研究数据库/research_scenes.sqlite",
+        "ref": "3ba3649755e37ece79a0a93e4b950405896b2912",
+        "git_blob": "2295e289ba90a98d7e9f64d7910c9874037bdbd7",
+        "sha256": "c7f4157de9f2d900e5382425afcaf01a7db0149dfa5db38e541933924b366b6d",
+        "bytes": 1789952,
+        "representation": "既有main固定文件Base64解码后实际重算SHA256和字节数，与Drive源元数据一致；未新增原文/二进制到Git、未改变main。"
+      }
     },
     {
       "id": "16iVgW7qG4RxuJEZ3lbSPLm0HBpPvd-WM",
@@ -3921,7 +3969,15 @@
       "url": "https://drive.google.com/file/d/19yfU8lb6VQg8pyQISpNQVpCed0STZnS4/view?usp=drivesdk",
       "modified": "2026-12-01T08:29:45.963Z",
       "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查"
+      "review_route": "二进制或表格：先哈希、结构和内容审查",
+      "integrity_verification": {
+        "method": "实际原件下载、ZIP全部内部文件CRC检查、SHA256",
+        "sha256": "27533d9742ecd065c98e30ba5d238dc56f51c15fb89fc9a1f8ac1a134e824f4b",
+        "members": 23,
+        "crc": "PASS",
+        "xid_file_found": false,
+        "note": "不等于独立备份或版权/安全审查，原件保留"
+      }
     },
     {
       "id": "1OOp_n91fn6DYRQ3DZU1pzKfphSRVycpD",
@@ -4868,8 +4924,17 @@
       "bytes": 746,
       "url": "https://drive.google.com/file/d/1sJY-_oK2alvCMQkkcKwkjwHn89ldQT7x/view?usp=drivesdk",
       "modified": "2026-11-15T21:08:34.294Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "GIT_HASH_ALIAS_VERIFIED",
+      "review_route": "既有Git完整内容的SHA256别名；历史原件保留",
+      "sha256": "88466e260d8f9dd1a3bc0c749949b76bba62967270d8542647e3be9018d16117",
+      "backup_reference": {
+        "path": "末日小说/末日小说通用库/参考研究数据库/EVENT_CHAINS/TEMPLATE_事件链.json",
+        "ref": "3ba3649755e37ece79a0a93e4b950405896b2912",
+        "git_blob": "362bb57c0611cb93a25995d0dec4354b0026845c",
+        "sha256": "88466e260d8f9dd1a3bc0c749949b76bba62967270d8542647e3be9018d16117",
+        "bytes": 746,
+        "representation": "既有main固定文件Base64解码后实际重算SHA256和字节数，与Drive源元数据一致；未新增原文/二进制到Git、未改变main。"
+      }
     },
     {
       "id": "1iSQsHbaEoexqWxo1fkw0Ovb8O9bZjq68",
@@ -4880,8 +4945,17 @@
       "bytes": 200408,
       "url": "https://drive.google.com/file/d/1iSQsHbaEoexqWxo1fkw0Ovb8O9bZjq68/view?usp=drivesdk",
       "modified": "2026-11-15T21:08:34.269Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "GIT_HASH_ALIAS_VERIFIED",
+      "review_route": "既有Git完整内容的SHA256别名；历史原件保留",
+      "sha256": "7e483f4794b12b93e689a6767f6af8ef362a9415eea28bb8c489242826eaa6f5",
+      "backup_reference": {
+        "path": "末日小说/末日小说通用库/参考研究数据库/INDEXES/可检索场景目录.csv",
+        "ref": "3ba3649755e37ece79a0a93e4b950405896b2912",
+        "git_blob": "04843113eeebb32bb64a95b2957bea9a797d285c",
+        "sha256": "7e483f4794b12b93e689a6767f6af8ef362a9415eea28bb8c489242826eaa6f5",
+        "bytes": 200408,
+        "representation": "既有main固定文件Base64解码后实际重算SHA256和字节数，与Drive源元数据一致；未新增原文/二进制到Git、未改变main。"
+      }
     },
     {
       "id": "1yzgFwB3pkccXiDe-CiUAIm-RUFPDlPiy",
@@ -4892,8 +4966,17 @@
       "bytes": 77726,
       "url": "https://docs.google.com/document/d/1yzgFwB3pkccXiDe-CiUAIm-RUFPDlPiy/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-15T21:08:34.241Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "GIT_HASH_ALIAS_VERIFIED",
+      "review_route": "既有Git完整内容的SHA256别名；历史原件保留",
+      "sha256": "a8de5b01cdff8efac60b044327d354967bff20b08a50e8d251ee7f60d22add48",
+      "backup_reference": {
+        "path": "末日小说/末日小说通用库/参考研究数据库/INDEXES/剧情功能检索索引.md",
+        "ref": "3ba3649755e37ece79a0a93e4b950405896b2912",
+        "git_blob": "b18d68b57c2bf39f02b7b31bfc84aa97acc398f6",
+        "sha256": "a8de5b01cdff8efac60b044327d354967bff20b08a50e8d251ee7f60d22add48",
+        "bytes": 77726,
+        "representation": "既有main固定文件Base64解码后实际重算SHA256和字节数，与Drive源元数据一致；未新增原文/二进制到Git、未改变main。"
+      }
     },
     {
       "id": "1YkLRwo784WuYIbQVKaWlWTGVlu4WqCDe",
@@ -4904,8 +4987,17 @@
       "bytes": 321744,
       "url": "https://drive.google.com/file/d/1YkLRwo784WuYIbQVKaWlWTGVlu4WqCDe/view?usp=drivesdk",
       "modified": "2026-11-15T21:08:34.218Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查"
+      "backup_status": "GIT_HASH_ALIAS_VERIFIED",
+      "review_route": "既有Git完整内容的SHA256别名；历史原件保留",
+      "sha256": "785c0187ae0d616599722aab28db9f7d7b43ef9aedafbef0d03352f78c724b19",
+      "backup_reference": {
+        "path": "末日小说/末日小说通用库/参考研究数据库/INDEXES/可检索场景目录.jsonl",
+        "ref": "3ba3649755e37ece79a0a93e4b950405896b2912",
+        "git_blob": "4110c85e61f67f70486801772546ba42be47c8fd",
+        "sha256": "785c0187ae0d616599722aab28db9f7d7b43ef9aedafbef0d03352f78c724b19",
+        "bytes": 321744,
+        "representation": "既有main固定文件Base64解码后实际重算SHA256和字节数，与Drive源元数据一致；未新增原文/二进制到Git、未改变main。"
+      }
     },
     {
       "id": "1D3Vs4wbI9dq-mID4Xi6k4oW9ZnJ-RZil",
@@ -4916,14 +5008,22 @@
       "bytes": 1789952,
       "url": "https://drive.google.com/file/d/1D3Vs4wbI9dq-mID4Xi6k4oW9ZnJ-RZil/view?usp=drivesdk",
       "modified": "2026-11-15T21:08:34.190Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查",
+      "backup_status": "GIT_HASH_ALIAS_VERIFIED",
+      "review_route": "既有Git完整内容的SHA256别名；历史原件保留",
       "sha256": "c7f4157de9f2d900e5382425afcaf01a7db0149dfa5db38e541933924b366b6d",
       "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
       "hash_verified_modified": "2026-11-15T21:08:34.190Z",
       "content_identity_group": "c7f4157de9f2d900e5382425afcaf01a7db0149dfa5db38e541933924b366b6d",
       "content_identity_canonical_id": "1NpIT1JcXca4NfOYjpeZkEkY-epHS2zKv",
-      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。",
+      "backup_reference": {
+        "path": "末日小说/末日小说通用库/参考研究数据库/research_scenes.sqlite",
+        "ref": "3ba3649755e37ece79a0a93e4b950405896b2912",
+        "git_blob": "2295e289ba90a98d7e9f64d7910c9874037bdbd7",
+        "sha256": "c7f4157de9f2d900e5382425afcaf01a7db0149dfa5db38e541933924b366b6d",
+        "bytes": 1789952,
+        "representation": "既有main固定文件Base64解码后实际重算SHA256和字节数，与Drive源元数据一致；未新增原文/二进制到Git、未改变main。"
+      }
     },
     {
       "id": "1iSyUlmYEYe3DVz97uoSHbDl973ahJHTx",
@@ -4934,8 +5034,17 @@
       "bytes": 2525,
       "url": "https://docs.google.com/document/d/1iSyUlmYEYe3DVz97uoSHbDl973ahJHTx/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-15T21:08:34.158Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "GIT_HASH_ALIAS_VERIFIED",
+      "review_route": "既有Git完整内容的SHA256别名；历史原件保留",
+      "sha256": "78cde123a9eebde070b3e60e59a0a4932113654c135004c07505d47e7a0663e9",
+      "backup_reference": {
+        "path": "末日小说/末日小说通用库/参考研究数据库/SCHEMA_场景图书馆规范.md",
+        "ref": "3ba3649755e37ece79a0a93e4b950405896b2912",
+        "git_blob": "74d8cc9f0b4bfd78b157f38e43de1a5f693de9ce",
+        "sha256": "78cde123a9eebde070b3e60e59a0a4932113654c135004c07505d47e7a0663e9",
+        "bytes": 2525,
+        "representation": "既有main固定文件Base64解码后实际重算SHA256和字节数，与Drive源元数据一致；未新增原文/二进制到Git、未改变main。"
+      }
     },
     {
       "id": "1gKg1c1hurOzVBda1LxnZD5U7YWdiiuZ8",
@@ -6669,13 +6778,13 @@
     "note": "匹配原始Drive ID，避免重复迁移。登记中的旧验收不是本轮逐份回读。"
   },
   "classification": {
-    "basis": "原始ID与既有登记交叉匹配；其余按文件名和MIME初筛。分类不等于内容审核、哈希去重或迁移完成。 新增隔离原生恢复快照1份，非原453份历史源件之一，不计入原385份待审。",
+    "basis": "旧ID登记和分类；源件存续全部通过。7份额外main既有文件实际字节重算SHA256并匹配，6个ZIP CRC通过不等于独立备份；仍唯一原件不删。",
     "counts": {
-      "作品历史文本：内容审核后同步，非现行依据": 334,
+      "作品历史文本：内容审核后同步，非现行依据": 330,
       "历史原件已同步Git；不可作为现行依据": 7,
-      "二进制或表格：先哈希、结构和内容审查": 25,
+      "二进制或表格：先哈希、结构和内容审查": 22,
       "既有正文版本链": 50,
-      "既有Git完整内容的SHA256别名；历史原件保留": 5,
+      "既有Git完整内容的SHA256别名；历史原件保留": 12,
       "工具代码：先安全与路径审查，禁止执行旧脚本": 19,
       "既有Git登记，待按需复核": 13,
       "隔离原生恢复快照，非独立现行源件": 1
@@ -6863,37 +6972,36 @@
         ]
       }
     ],
-    "verified_git_aliases": [
-      {
-        "canonical": "1WB720rbn3bDx0FARtLU9J0PxIuHa9sQ-",
-        "path": "末日小说/末日小说通用库/原有研究保留/场景卡_原始.jsonl",
-        "ref": "末日小说迁移",
-        "blob": "6353d268b1def36aaefd8820730139778081e280",
-        "bytes": 760355,
-        "expected": "da95ba62eca2557bf34b19e27ae3f3fe70a1e89a0dc80193d520bcc235b52943",
-        "actual": "da95ba62eca2557bf34b19e27ae3f3fe70a1e89a0dc80193d520bcc235b52943",
-        "exact": true
-      },
-      {
-        "canonical": "17HeccNevdSQYty8TR075787-5YzGXFjq",
-        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
-        "ref": "c0c886bdec27bb05979ff7150154a1f91bebccb2",
-        "blob": "bfc126e3bf19306daea4461edd9e403ebe2f25af",
-        "bytes": 916887,
-        "expected": "d325432c05be2374117d159e75349bfb59ed45186859994ecba1fc26b9e64f4e",
-        "actual": "d325432c05be2374117d159e75349bfb59ed45186859994ecba1fc26b9e64f4e",
-        "exact": true
-      },
-      {
-        "canonical": "1kE4PhztgHXgWVtZeTKDPETYfl1y8n2iL",
-        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/候选正文.txt",
-        "ref": "981e5f38318a14a138a1a4919bc8edad25dfd98e",
-        "blob": "73118215f1509c867b2b2bf9bace1493786bf287",
-        "bytes": 979167,
-        "expected": "f3d4e5db3b6566903b18c028b5b5ac72b6adbde7eaf68312c1da8700e5287a1e",
-        "actual": "f3d4e5db3b6566903b18c028b5b5ac72b6adbde7eaf68312c1da8700e5287a1e",
-        "exact": true
-      }
-    ]
+    "verified_git_aliases": 12
+  },
+  "source_presence_audit": {
+    "status": "PASS_METADATA",
+    "parents": 30,
+    "entries": 483,
+    "files": 454,
+    "original_files": 453,
+    "isolated_recovery_files": 1,
+    "folders": 29,
+    "missing": 0,
+    "metadata_mismatch": 0,
+    "extra": 0,
+    "truncated": 0,
+    "method": "逐目录真实重新列出，按清单ID、名称、MIME及返回的大小匹配；不冒称全部内容或权限验证",
+    "scope": "全原清单"
+  },
+  "existing_main_hash_verified": {
+    "ref": "3ba3649755e37ece79a0a93e4b950405896b2912",
+    "files": 7,
+    "unique_blobs": 6,
+    "source_ids": [
+      "1sJY-_oK2alvCMQkkcKwkjwHn89ldQT7x",
+      "1iSQsHbaEoexqWxo1fkw0Ovb8O9bZjq68",
+      "1yzgFwB3pkccXiDe-CiUAIm-RUFPDlPiy",
+      "1YkLRwo784WuYIbQVKaWlWTGVlu4WqCDe",
+      "1iSyUlmYEYe3DVz97uoSHbDl973ahJHTx",
+      "1NpIT1JcXca4NfOYjpeZkEkY-epHS2zKv",
+      "1D3Vs4wbI9dq-mID4Xi6k4oW9ZnJ-RZil"
+    ],
+    "note": "不新增重复文件；已存在Git原库的内容不自动成为通用现行权威。"
   }
 }
