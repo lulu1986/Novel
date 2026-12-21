@@ -1,0 +1,32 @@
+{
+  "id": "CHAIN-R04-005",
+  "record_type": "chain",
+  "book_id": "R04",
+  "book_title": "全民公路求生：我的房车无限进化",
+  "chapter_spans": ["R04-C0054", "R04-C0100"],
+  "source_file_hash": "3bd981d2fde26257d42c88fdf53905b421f442ac063bc89f9d553739ee728699",
+  "evidence_status": "INCOMPLETE_CHAIN",
+  "verified_at": "2026-11-15",
+  "reader": "phase3-heads-tails-keywords",
+  "applicable_genres": ["卷末高潮", "势力火并", "升级时机"],
+  "causal_chain": {
+    "trigger": "下一级的关键物已经在几支大势力手里，进城要交重税。",
+    "goal": "取得那件不拿到就不能进入下一级的东西。",
+    "obstacle": "人数远超一方；散人头目准备卖掉多数人；盟友随时会变成敌人。",
+    "action": "不加入联盟；只打那一个必须拆的目标；在两支主力已经靠近时升级。",
+    "turn": "更强的盟友为自保，当场攻击旧伙伴。",
+    "cost": "新能力立刻带来新的消耗；旧对手没有被确认死亡。",
+    "reward": "下一级载具，以及一个被打散但未结清的旧组织。",
+    "consequence": "章末强者还在，下一卷的对手就是这个翻脸的人。"
+  },
+  "dramatic_function": "高潮同时结算成长、旧敌和仍活着的强敌。",
+  "payoff_type": "阶段高潮",
+  "pacing": {"setup_chapters": [64, 72, 75], "payoff_chapters": [90, 95, 100]},
+  "character_roles": ["不加入联盟的驾驶者", "想卖掉同胞的散人头目", "旧对手", "翻脸的强盟友"],
+  "world_dependencies": ["原作的下一级来自拆掉一辆更高级的载具，这是原作系统"],
+  "hard_limits": ["第100章章末带头者仍在他的车上", "章题表明场景还有后续，没有读到"],
+  "do_not_copy": ["导弹", "近防炮", "履带", "公会名", "把章末写成已经安全", "原作人名"],
+  "related_ids": ["CHAIN-R04-004"],
+  "adaptation_ideas": ["目标是自己的下一次成长，不是替一方打仗", "升级发生时两边已经在场", "旧对手被削弱，强敌留下"],
+  "notes": "未关闭。不得把带头者写成已死，也不得写成该势力从此消失。"
+}
