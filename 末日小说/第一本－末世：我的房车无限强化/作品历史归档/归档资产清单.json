@@ -1902,7 +1902,13 @@
       "url": "https://docs.google.com/document/d/1dSzoL8F0X0P3tVyaMwp-8IyUGk-c4kpt/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T08:26:48.225Z",
       "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "review_route": "作品历史文本：内容审核后同步，非现行依据",
+      "sha256": "a47220306393f69020666a95884aaa5cb1c5b00026aaf06ad1c843f6b5d8644a",
+      "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
+      "hash_verified_modified": "2026-12-01T08:26:48.225Z",
+      "content_identity_group": "a47220306393f69020666a95884aaa5cb1c5b00026aaf06ad1c843f6b5d8644a",
+      "content_identity_canonical_id": "1dSzoL8F0X0P3tVyaMwp-8IyUGk-c4kpt",
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
     },
     {
       "id": "1O7TptTUADk4I0L3tNBjemXSpLRonR9V_",
@@ -2034,7 +2040,13 @@
       "url": "https://docs.google.com/document/d/1H7arCGWQp5u_ig42QvzKcekuqvw0g6Dt/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T08:26:17.104Z",
       "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "review_route": "作品历史文本：内容审核后同步，非现行依据",
+      "sha256": "0eda8af6fbe2ecd91f8d67466ddd2fb8131092d735f96b4b76ea6aa58bc087eb",
+      "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
+      "hash_verified_modified": "2026-12-01T08:26:17.104Z",
+      "content_identity_group": "0eda8af6fbe2ecd91f8d67466ddd2fb8131092d735f96b4b76ea6aa58bc087eb",
+      "content_identity_canonical_id": "1H7arCGWQp5u_ig42QvzKcekuqvw0g6Dt",
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
     },
     {
       "id": "1m627rAO9zvRRa7_oQLjWzY59oqEEbvSc",
@@ -3637,7 +3649,10 @@
       "url": "https://docs.google.com/document/d/165ZNGuA0Z-3NG8f3AIqoE_BapfywU2w-/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-13T20:31:12.638Z",
       "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "review_route": "作品历史文本：内容审核后同步，非现行依据",
+      "sha256": "4e6ba10f5baa4e21b85a5c3d35cb5f11f49b2ef206a93cf0b1d00299d73aea63",
+      "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
+      "hash_verified_modified": "2026-11-13T20:31:12.638Z"
     },
     {
       "id": "1L14XwO56AVSN57CheW9LQ_Yu_dm6iv8W",
@@ -3961,7 +3976,13 @@
       "url": "https://docs.google.com/document/d/1bBQVOh427KNHfTS6oUI7UiDoElQkjT7Z/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T08:28:57.433Z",
       "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "review_route": "作品历史文本：内容审核后同步，非现行依据",
+      "sha256": "a47220306393f69020666a95884aaa5cb1c5b00026aaf06ad1c843f6b5d8644a",
+      "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
+      "hash_verified_modified": "2026-12-01T08:28:57.433Z",
+      "content_identity_group": "a47220306393f69020666a95884aaa5cb1c5b00026aaf06ad1c843f6b5d8644a",
+      "content_identity_canonical_id": "1dSzoL8F0X0P3tVyaMwp-8IyUGk-c4kpt",
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
     },
     {
       "id": "1KCgE0sRDevY7tp2EREZ5Pk-tVKa8DvDu",
@@ -3973,7 +3994,13 @@
       "url": "https://docs.google.com/document/d/1KCgE0sRDevY7tp2EREZ5Pk-tVKa8DvDu/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T08:28:54.804Z",
       "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "review_route": "作品历史文本：内容审核后同步，非现行依据",
+      "sha256": "0eda8af6fbe2ecd91f8d67466ddd2fb8131092d735f96b4b76ea6aa58bc087eb",
+      "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
+      "hash_verified_modified": "2026-12-01T08:28:54.804Z",
+      "content_identity_group": "0eda8af6fbe2ecd91f8d67466ddd2fb8131092d735f96b4b76ea6aa58bc087eb",
+      "content_identity_canonical_id": "1H7arCGWQp5u_ig42QvzKcekuqvw0g6Dt",
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
     },
     {
       "id": "1eO9TFBkDsDXc-2NdvyBUhAT7aYD8hMrj",
@@ -4141,7 +4168,13 @@
       "url": "https://docs.google.com/document/d/1vOOVZWv0ycTNpMAS_fE1zmNdUSEYTPH0/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-18T22:16:52.058Z",
       "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "review_route": "作品历史文本：内容审核后同步，非现行依据",
+      "sha256": "0c1160023a2c09fc15af0bd54488c1aed208d21507ee2fa2ab97a63c06c9adf1",
+      "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
+      "hash_verified_modified": "2026-11-18T22:16:52.058Z",
+      "content_identity_group": "0c1160023a2c09fc15af0bd54488c1aed208d21507ee2fa2ab97a63c06c9adf1",
+      "content_identity_canonical_id": "1vOOVZWv0ycTNpMAS_fE1zmNdUSEYTPH0",
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
     },
     {
       "id": "1IXLXQN8YpDIGrbV6yfnPg6m_FWamFErQ",
@@ -4318,7 +4351,13 @@
       "url": "https://docs.google.com/document/d/1WneyU3LWzZBtAQZBSKoZ2mnHPr0EfhJZ/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-18T22:16:52.058Z",
       "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "review_route": "作品历史文本：内容审核后同步，非现行依据",
+      "sha256": "0c1160023a2c09fc15af0bd54488c1aed208d21507ee2fa2ab97a63c06c9adf1",
+      "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
+      "hash_verified_modified": "2026-11-18T22:16:52.058Z",
+      "content_identity_group": "0c1160023a2c09fc15af0bd54488c1aed208d21507ee2fa2ab97a63c06c9adf1",
+      "content_identity_canonical_id": "1vOOVZWv0ycTNpMAS_fE1zmNdUSEYTPH0",
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
     },
     {
       "id": "18uaPosbR08dHP7NywJbr_yxAHynwN093",
@@ -6397,7 +6436,7 @@
   "hash_deduplication": {
     "basis": "Drive原件SHA256元数据及文件大小一致；不将同大小视为同内容，不将分组视为备份完成。",
     "candidate_files": 45,
-    "metadata_verified": 7,
+    "metadata_verified": 14,
     "duplicate_groups": [
       {
         "sha256": "c08c20a673b0ec4e9e27a47be9d9e82d21e4fc5eaba2c0255c4cda916db1c952",
@@ -6424,6 +6463,33 @@
         "source_ids": [
           "1uLbcjaz2snsD0yRgjBKD4YW03EVp2arQ",
           "1Ktmt5sNPnPqQM0eDeIhGCZR8vUMuJec5"
+        ]
+      },
+      {
+        "sha256": "a47220306393f69020666a95884aaa5cb1c5b00026aaf06ad1c843f6b5d8644a",
+        "bytes": 7727,
+        "canonical_id": "1dSzoL8F0X0P3tVyaMwp-8IyUGk-c4kpt",
+        "source_ids": [
+          "1dSzoL8F0X0P3tVyaMwp-8IyUGk-c4kpt",
+          "1bBQVOh427KNHfTS6oUI7UiDoElQkjT7Z"
+        ]
+      },
+      {
+        "sha256": "0eda8af6fbe2ecd91f8d67466ddd2fb8131092d735f96b4b76ea6aa58bc087eb",
+        "bytes": 7784,
+        "canonical_id": "1H7arCGWQp5u_ig42QvzKcekuqvw0g6Dt",
+        "source_ids": [
+          "1H7arCGWQp5u_ig42QvzKcekuqvw0g6Dt",
+          "1KCgE0sRDevY7tp2EREZ5Pk-tVKa8DvDu"
+        ]
+      },
+      {
+        "sha256": "0c1160023a2c09fc15af0bd54488c1aed208d21507ee2fa2ab97a63c06c9adf1",
+        "bytes": 8322,
+        "canonical_id": "1vOOVZWv0ycTNpMAS_fE1zmNdUSEYTPH0",
+        "source_ids": [
+          "1vOOVZWv0ycTNpMAS_fE1zmNdUSEYTPH0",
+          "1WneyU3LWzZBtAQZBSKoZ2mnHPr0EfhJZ"
         ]
       }
     ]
