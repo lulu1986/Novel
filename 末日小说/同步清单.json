@@ -4,15 +4,15 @@
     {
       "id": "1SuWVtzsjO9lRRJBcEK9CIKOP4XZgkoTKGvf3TjN_-yk",
       "path": "末日小说/末日小说创作与维护总规程.md",
-      "revision": "AIABs592XoRpkzRZ68Xldsnu3vbWewDhnJ6MpoMzR7giW7kw8vobpj4CYIoBturSLzGgE65aKb1zel0uo4-8vqQmH-a-V6yuuhyD6Y1hi7A",
+      "revision": "AIABs5-QdIGLNmAUpWvriUErQnzFVyu-B8SrniGtc5pH40Yj5kivRGiXQGACeTI-KW1FUzGguIBSOndO3hGTOjNbc0oQRGFASDHhDLbyhrU",
       "paragraphs": 28,
-      "characters": 3327,
-      "representation": "现行V3：暂停进一步精简，修复数据冲突及完成无损回归后再继续",
-      "modified_time": "2026-12-21T20:39:51.003Z",
-      "verified_commit": "ca0d8ed47b0dcd504c54aa191441e1d9842532a3",
+      "characters": 3390,
+      "representation": "现行V5，15份归档回执继承通过；其余历史诊断及实际证据回归待核",
+      "modified_time": "2026-12-21T21:21:41.303Z",
+      "verified_commit": "881378d81543e45ea0affedb1993083b4c839cf6",
       "prior_full_snapshot": "b0200a08e87ab7a1174a253e294888a48d19e40c",
-      "current_version": "V3",
-      "git_blob": "7835b6f4235908d507606a78cea6c4514cb9a3a6"
+      "current_version": "V5",
+      "git_blob": "556c2bba239b206359c86a64b6957a6a0fadd9dd"
     },
     {
       "id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
@@ -706,8 +706,8 @@
   "maintenance_policy": {
     "authority_document_id": "1SuWVtzsjO9lRRJBcEK9CIKOP4XZgkoTKGvf3TjN_-yk",
     "authority_path": "末日小说/末日小说创作与维护总规程.md",
-    "current_version": "V3",
-    "verified_commit": "ca0d8ed47b0dcd504c54aa191441e1d9842532a3",
+    "current_version": "V5",
+    "verified_commit": "881378d81543e45ea0affedb1993083b4c839cf6",
     "scope": "一文件一个现行版本，一主题一个权威入口；通用研究入口与维护方法分工，两书导航统一引用，三份流程QA引用合并；剩余作者锁、混合规则、历史清单与恢复待核",
     "status": "LOSSLESS_REGRESSION_HOLD; CLEANUP_PAUSED; NO_CREATIVE_RELEASE",
     "current_cleanup": {
@@ -721,7 +721,7 @@
       "scope": "无损迁移回归；暂停进一步精简；不改正文、大纲、作者锁、创作数据库，不解除门禁",
       "qa17": "PASS: 断句修复并回读",
       "joint_recovery_pointer": "PASS: 同步清单新增权威登记直达入口",
-      "remaining": "继续历史诊断实质复审、生产/实际接管回归、Office恢复（含当前2格差异）及旧路径兼容；暂停进一步精简。",
+      "remaining": "继续其余86个R2槽与129个017历史语义复审，实际按原执行账/证据回归、核剩余数据库冲突、Office恢复（含当前2格差异）及旧路径兼容；暂停进一步精简。",
       "historical_inheritance": {
         "status": "LOCATOR_PASS; SEMANTIC_CLOSURE_HOLD",
         "principle": "仅完成历史行到当前旧锚的可追溯映射，任何旧问题不得因有新章卡自动关闭；下一轮A12逐条据原诊断、当前实际内容、资源、原著及作者锁复判，给修前后证据或明确延后。旧评分非现行分，不按阅读新号误映射。",
@@ -3224,7 +3224,113 @@
             "两项参考率未全量复验",
             "正式全卷D6/W4未完成",
             "历史逐章事实及库存须按现行账核；不以最新总余额代替每章证据"
-          ]
+          ],
+          "status": "PASS_EXACT_INHERITANCE",
+          "current_author_lock": {
+            "id": "1uzFsCHne4-rqLEJvrFIYqgze5VyABUbt87HD22p1xrI",
+            "path": "末日小说/第一本－末世：我的房车无限强化/作者设定与专用规则/作者设定锁.md",
+            "blob": "4434c1c30e34b6d0ad1a07d8e096c9a27b40c3b0",
+            "verified_at_commit": "881378d81543e45ea0affedb1993083b4c839cf6",
+            "columns": [
+              "历史清单行",
+              "版本",
+              "作者锁行",
+              "字符数"
+            ],
+            "rows": [
+              [
+                62,
+                "R9.124",
+                7,
+                1438
+              ],
+              [
+                63,
+                "R9.123",
+                8,
+                1517
+              ],
+              [
+                64,
+                "R9.122",
+                9,
+                1649
+              ],
+              [
+                65,
+                "R9.121",
+                10,
+                1470
+              ],
+              [
+                66,
+                "R9.119",
+                11,
+                1222
+              ],
+              [
+                67,
+                "R9.118",
+                12,
+                1272
+              ],
+              [
+                68,
+                "R9.117",
+                13,
+                1190
+              ],
+              [
+                69,
+                "R9.116",
+                14,
+                1076
+              ],
+              [
+                70,
+                "R9.115",
+                15,
+                1430
+              ],
+              [
+                71,
+                "R9.114",
+                16,
+                1460
+              ],
+              [
+                72,
+                "R9.113",
+                17,
+                1274
+              ],
+              [
+                73,
+                "R9.112",
+                18,
+                1232
+              ],
+              [
+                74,
+                "R9.111",
+                19,
+                1060
+              ],
+              [
+                75,
+                "R9.110",
+                20,
+                887
+              ],
+              [
+                76,
+                "R9.109",
+                21,
+                1611
+              ]
+            ],
+            "verification": "15段全文逐字一致；作者锁Drive/Git全文一致。原始未闭门禁依旧，不把回执保留当全量Map/D6/W4通过。"
+          }
         },
         "priority_low_review": {
           "scope": "36个历史低分槽，按原评分理由与现行章卡针对性修订摘读；未重新精读全部原著、未执行完整A12、未重评分；所有仍HOLD/REWORK",
@@ -3644,7 +3750,7 @@
             204,
             227
           ],
-          "status": "36/36定向继承复核，0项正式关闭；其余86个R2及129个017、15份回执仍待逐行语义复审（与36个存在重叠，不累加独立问题数）"
+          "status": "36/36定向继承复核，0项正式关闭；其余86个R2及129个017仍待逐行语义复审（与36个存在重叠）；15份回执继承另已逐字通过。"
         }
       },
       "gate_simulation": {
@@ -3739,7 +3845,7 @@
           "severity": "MAJOR",
           "status": "HOLD",
           "source": "D6R2/017及15份旧专项",
-          "detail": "251条定位已通过；36个R2低分槽含5个零分已定向核对现行修订与剩余前置，未正式关闭；其余86 R2、129 017及15份历史专项仍需逐条实质复审，不继承旧分。"
+          "detail": "15份旧专项回执在作者锁逐字保留，继承核验通过；251条诊断定位通过，36个R2低分槽定向核对但未正式关闭；其余86 R2、129 017仍需逐条实质复审，不继承旧分。"
         },
         {
           "id": "MIG-REG-04",
@@ -3756,7 +3862,7 @@
           "severity": "MAJOR",
           "status": "HOLD",
           "source": "接管与恢复",
-          "detail": "生产校验器实际回归、完整原著取证/正式全量D6与W4、原生Office打开重算/视觉恢复/旧路径兼容及历史唯一资产审查仍未完成。"
+          "detail": "原R9统一规程明确为人为可核验记录门禁，不是自动后台脚本或不可绕过技术锁；本轮14项模拟不是生产自动校验。须实际按原执行账/证据回归、完整原著取证/正式全量D6与W4、原生Office打开重算/视觉恢复/旧路径兼容及历史唯一资产审查。"
         }
       ]
     }
