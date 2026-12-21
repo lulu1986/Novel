@@ -29,7 +29,9 @@
     "1LB_h-1ud7x9ctSOZjVXjaAawnCZfSiXz",
     "1sRanC1Hzd56SHKE809G61OMTZ_WduwaV",
     "1pfHbASJrhTS8ZJzfrBS9Rg3NmnGIwWZm",
-    "1NanMzNbKzfc_RZZLw8SI-fsR0t-ZCN-3"
+    "1NanMzNbKzfc_RZZLw8SI-fsR0t-ZCN-3",
+    "1JF9A2z-DUvtLY10jnZvxxSmmR5kJ58lC",
+    "1SoIsV63I9YRGZbRHCYP0sSKc8KArNl3m"
   ],
   "errors": [],
   "entries": [
@@ -5191,7 +5193,150 @@
       "url": "https://docs.google.com/document/d/1c6JS6JcyJjBsW6ifPZ_AN9F5WV53KCnC/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-15T21:18:07.348Z",
       "backup_status": "NOT_CHECKED"
+    },
+    {
+      "id": "1v-euPGBnXZ2er9lU9b7s_-FzWDML9YtM",
+      "parent": "1JF9A2z-DUvtLY10jnZvxxSmmR5kJ58lC",
+      "path": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/V38_pre_20261118/RESOURCE_LEDGER.md",
+      "kind": "file",
+      "mime": "text/markdown",
+      "bytes": 5742,
+      "url": "https://docs.google.com/document/d/1v-euPGBnXZ2er9lU9b7s_-FzWDML9YtM/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
+      "modified": "2026-11-18T13:35:36.670Z",
+      "backup_status": "NOT_CHECKED"
+    },
+    {
+      "id": "1elyf6xOa8fZJTRMSpSQ7AePM2GvXM-DW",
+      "parent": "1JF9A2z-DUvtLY10jnZvxxSmmR5kJ58lC",
+      "path": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/V38_pre_20261118/AUTHOR_LOCKS.md",
+      "kind": "file",
+      "mime": "text/markdown",
+      "bytes": 3495,
+      "url": "https://docs.google.com/document/d/1elyf6xOa8fZJTRMSpSQ7AePM2GvXM-DW/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
+      "modified": "2026-11-18T13:35:36.663Z",
+      "backup_status": "NOT_CHECKED"
+    },
+    {
+      "id": "1tDz0WXCjrg5_46E1vbeivSb9XbJ2jVep",
+      "parent": "1JF9A2z-DUvtLY10jnZvxxSmmR5kJ58lC",
+      "path": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/V38_pre_20261118/CHATGPT_HANDOFF.md",
+      "kind": "file",
+      "mime": "text/markdown",
+      "bytes": 16409,
+      "url": "https://docs.google.com/document/d/1tDz0WXCjrg5_46E1vbeivSb9XbJ2jVep/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
+      "modified": "2026-11-17T21:44:58.528Z",
+      "backup_status": "NOT_CHECKED"
+    },
+    {
+      "id": "1Cxlr1-slIwO5Lw-YuE6HzUFfWFrsNDG9",
+      "parent": "1JF9A2z-DUvtLY10jnZvxxSmmR5kJ58lC",
+      "path": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/V38_pre_20261118/chatgpt指令4到6章.md",
+      "kind": "file",
+      "mime": "text/markdown",
+      "bytes": 16409,
+      "url": "https://docs.google.com/document/d/1Cxlr1-slIwO5Lw-YuE6HzUFfWFrsNDG9/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
+      "modified": "2026-11-17T21:44:58.528Z",
+      "backup_status": "NOT_CHECKED"
+    },
+    {
+      "id": "1qvNME9CYtLJ1SKuRsmgC4jJD16RhEkS6",
+      "parent": "1JF9A2z-DUvtLY10jnZvxxSmmR5kJ58lC",
+      "path": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/V38_pre_20261118/CH006.md",
+      "kind": "file",
+      "mime": "text/markdown",
+      "bytes": 2731,
+      "url": "https://docs.google.com/document/d/1qvNME9CYtLJ1SKuRsmgC4jJD16RhEkS6/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
+      "modified": "2026-11-17T21:43:28.759Z",
+      "backup_status": "NOT_CHECKED"
+    },
+    {
+      "id": "1MKjSiL4UqURyTa2scAvtYRXpR1vFZEXn",
+      "parent": "1JF9A2z-DUvtLY10jnZvxxSmmR5kJ58lC",
+      "path": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/V38_pre_20261118/CH005.md",
+      "kind": "file",
+      "mime": "text/markdown",
+      "bytes": 1942,
+      "url": "https://docs.google.com/document/d/1MKjSiL4UqURyTa2scAvtYRXpR1vFZEXn/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
+      "modified": "2026-11-17T21:43:17.561Z",
+      "backup_status": "NOT_CHECKED"
+    },
+    {
+      "id": "1U0vwura3BbzBisEoXbtdXKFzzMCF_Dlw",
+      "parent": "1JF9A2z-DUvtLY10jnZvxxSmmR5kJ58lC",
+      "path": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/V38_pre_20261118/CH004.md",
+      "kind": "file",
+      "mime": "text/markdown",
+      "bytes": 2204,
+      "url": "https://docs.google.com/document/d/1U0vwura3BbzBisEoXbtdXKFzzMCF_Dlw/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
+      "modified": "2026-11-17T21:43:10.386Z",
+      "backup_status": "NOT_CHECKED"
+    },
+    {
+      "id": "1cIv-PewSsCSEvSiEnJL0Zf4aXEuSraYj",
+      "parent": "1JF9A2z-DUvtLY10jnZvxxSmmR5kJ58lC",
+      "path": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/V38_pre_20261118/正文.txt",
+      "kind": "file",
+      "mime": "text/plain",
+      "bytes": 33602,
+      "url": "https://drive.google.com/file/d/1cIv-PewSsCSEvSiEnJL0Zf4aXEuSraYj/view?usp=drivesdk",
+      "modified": "2026-11-17T21:34:27.044Z",
+      "backup_status": "NOT_CHECKED"
+    },
+    {
+      "id": "1tWRjE2wJhmhdTh5vfN-X_AT9mtwZTJCJ",
+      "parent": "1JF9A2z-DUvtLY10jnZvxxSmmR5kJ58lC",
+      "path": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/V38_pre_20261118/CH002.md",
+      "kind": "file",
+      "mime": "text/markdown",
+      "bytes": 2327,
+      "url": "https://docs.google.com/document/d/1tWRjE2wJhmhdTh5vfN-X_AT9mtwZTJCJ/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
+      "modified": "2026-11-17T20:00:17.286Z",
+      "backup_status": "NOT_CHECKED"
+    },
+    {
+      "id": "1qDW1LY9J_HorZ08EKVjQFDKW32a_Oenw",
+      "parent": "1SoIsV63I9YRGZbRHCYP0sSKc8KArNl3m",
+      "path": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/V_CH007_009_pre/CHATGPT_HANDOFF.md",
+      "kind": "file",
+      "mime": "text/markdown",
+      "bytes": 2402,
+      "url": "https://docs.google.com/document/d/1qDW1LY9J_HorZ08EKVjQFDKW32a_Oenw/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
+      "modified": "2026-11-18T13:36:48.450Z",
+      "backup_status": "NOT_CHECKED"
+    },
+    {
+      "id": "1cvrprIPyap_aIoVej0dM-wSZM4uXBfjJ",
+      "parent": "1SoIsV63I9YRGZbRHCYP0sSKc8KArNl3m",
+      "path": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/V_CH007_009_pre/CH009.md",
+      "kind": "file",
+      "mime": "text/markdown",
+      "bytes": 1954,
+      "url": "https://docs.google.com/document/d/1cvrprIPyap_aIoVej0dM-wSZM4uXBfjJ/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
+      "modified": "2026-11-17T06:48:29.393Z",
+      "backup_status": "NOT_CHECKED"
+    },
+    {
+      "id": "1ofWXTrWsZZH6Pim03vRI-Z6TpK6RBDx2",
+      "parent": "1SoIsV63I9YRGZbRHCYP0sSKc8KArNl3m",
+      "path": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/V_CH007_009_pre/CH007.md",
+      "kind": "file",
+      "mime": "text/markdown",
+      "bytes": 1641,
+      "url": "https://docs.google.com/document/d/1ofWXTrWsZZH6Pim03vRI-Z6TpK6RBDx2/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
+      "modified": "2026-11-17T06:48:29.392Z",
+      "backup_status": "NOT_CHECKED"
+    },
+    {
+      "id": "13uJEUHc7ndSmxWHYsBJNfga4y_ZoDsvL",
+      "parent": "1SoIsV63I9YRGZbRHCYP0sSKc8KArNl3m",
+      "path": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/V_CH007_009_pre/CH008.md",
+      "kind": "file",
+      "mime": "text/markdown",
+      "bytes": 1608,
+      "url": "https://docs.google.com/document/d/13uJEUHc7ndSmxWHYsBJNfga4y_ZoDsvL/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
+      "modified": "2026-11-17T06:48:29.392Z",
+      "backup_status": "NOT_CHECKED"
     }
   ],
-  "subfolder_recursion": "PENDING"
+  "subfolder_recursion": "COMPLETE"
 }
