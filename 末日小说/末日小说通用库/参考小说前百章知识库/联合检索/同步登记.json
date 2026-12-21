@@ -230,7 +230,11 @@
       },
       "verbatim_excerpt_chars": 1000583,
       "backup_metadata_hash_match": true,
-      "backup_role": "仅恢复，非现行入口"
+      "backup_role": "仅恢复，非现行入口",
+      "backup_download_verified": true,
+      "backup_byte_identical": true,
+      "backup_integrity_check": "ok",
+      "backup_foreign_key_check": 0
     },
     {
       "source_id": "1ZCWn2mcNTjgCjB3-P8ZRHthiYQeF-Km_",
@@ -243,7 +247,25 @@
     }
   ],
   "tool_verification": {
-    "build_v28": "Python编译通过，完整重建尚未执行",
-    "search_v28": "Python编译通过，原库只读coverage检索成功（7条匹配）"
+    "build_v28": "独立重建实验成功（退出码0）",
+    "search_v28": "原库coverage检索及恢复副本mechanism检索实际运行成功"
+  },
+  "rebuild_verification": {
+    "base_drive_id": "1KCXpvMvHQ_NlDrsnBP2b3_4CjLxGEUmn",
+    "base_sha256": "de89f2c99afc56f03d197d68c18a616b819d0ef32372a9e83fbbfd1c0ab0a71a",
+    "source_file_sha256_matches": 7,
+    "normalized_source_hash_matches": 7,
+    "build_exit_code": 0,
+    "rebuilt_bytes": 23183360,
+    "rebuilt_sha256": "fde90a9957017b46dcbc7953670b828d1d2842d42a77082d74271adc2ca69f87",
+    "binary_identical": false,
+    "schema_objects_equal": 174,
+    "table_rows_multiset_equal": 130,
+    "view_rows_multiset_equal": 24,
+    "data_differences": 0,
+    "integrity_check": "ok",
+    "foreign_key_errors": 0,
+    "statistics_json_byte_identical": true,
+    "disclaimer": "重建逻辑一致，不等同原库字节相同；原库精确恢复依靠同哈希Drive备份。历史证据等级不变。"
   }
 }
