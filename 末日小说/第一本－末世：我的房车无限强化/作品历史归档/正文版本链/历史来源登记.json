@@ -499,7 +499,8 @@
       "saved_bytes": 109833,
       "representation": "完整UTF-8文本",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/审核回执.txt",
-      "commit": null
+      "commit": "0b70977a730bdd3c32c762d8cb18f4763c90f448"
     }
-  ]
+  ],
+  "验收": "50份均已在各迁移批次从对应Git提交回读并与读取的源文本完全一致；49份TXT按源字节长度核对，1份Google Docs为完整段落文本快照。未验证Google Docs原生格式及权限恢复。原件保留Drive。"
 }
