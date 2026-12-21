@@ -1,0 +1,77 @@
+﻿topic_id,book_id,topic_name,topic_type,definition,applicability,verification,book_title
+R04-T01,R04,载具进化与防御,专有设定,房车升级、装甲、武器、修复与升级材料,仅R04当前已证实存在；其他书不自动生成,CURATED_FROM_V10_ENTITY_TYPES,全民公路求生：我的房车无限进化
+R04-T02,R04,专精与金色词条,专有设定,专精、超凡词条、金色词条的获得、限制与兑现,仅R04当前已证实存在；其他书不自动生成,CURATED_FROM_V10_ENTITY_TYPES,全民公路求生：我的房车无限进化
+R04-T03,R04,怪物阶位与掉落,专有设定,怪物等级、能力、弱点与掉落,仅R04当前已证实存在；其他书不自动生成,CURATED_FROM_V10_ENTITY_TYPES,全民公路求生：我的房车无限进化
+R04-T04,R04,阶段任务与系统规则,专有设定,系统任务、时限、惩罚、灰雾等规则,仅R04当前已证实存在；其他书不自动生成,CURATED_FROM_V10_ENTITY_TYPES,全民公路求生：我的房车无限进化
+R04-T05,R04,武器与物资经济,专有设定,武器、弹药、材料、药剂与稀有物品,仅R04当前已证实存在；其他书不自动生成,CURATED_FROM_V10_ENTITY_TYPES,全民公路求生：我的房车无限进化
+R04-T06,R04,人物与势力,通用入口,人物与势力及关系事件,仅R04当前已证实存在；其他书不自动生成,CURATED_FROM_V10_ENTITY_TYPES,全民公路求生：我的房车无限进化
+R01-T01,R01,重生记忆与时间优势,book_specific,前世事件的主角记忆、灾前倒计时和已兑现/未兑现信息,CONFIRMED_PRESENT_IN_CH001_100,SOURCE_CHECKED_KEY_EVENTS,全球冰封：我打造了末日安全屋
+R01-T02,R01,异空间储物与能力边界,book_specific,收放对象、使用限制、先后出现、是否实测及可靠性,CONFIRMED_PRESENT_IN_CH001_100,SOURCE_CHECKED_KEY_EVENTS,全球冰封：我打造了末日安全屋
+R01-T03,R01,安全屋结构与防御,book_specific,安保施工、钢板、窗门、监控、独立电源、防守验证,CONFIRMED_PRESENT_IN_CH001_100,SOURCE_CHECKED_KEY_EVENTS,全球冰封：我打造了末日安全屋
+R01-T04,R01,极寒环境与社会功能衰退,book_specific,降温、暴雪、基础设施停摆、冻伤、供水供电,CONFIRMED_PRESENT_IN_CH001_100,SOURCE_CHECKED_KEY_EVENTS,全球冰封：我打造了末日安全屋
+R01-T05,R01,物资来源与实际流转,book_specific,采购、仓库取得、消费/配给、药品、弹药、燃料等,CONFIRMED_PRESENT_IN_CH001_100,SOURCE_CHECKED_KEY_EVENTS,全球冰封：我打造了末日安全屋
+R01-T06,R01,装备战斗与异常精准能力,book_specific,弩枪狙击、实战验证与精准射击能力出现,CONFIRMED_PRESENT_IN_CH001_100,SOURCE_CHECKED_KEY_EVENTS,全球冰封：我打造了末日安全屋
+R01-T07,R01,人物与幸存者关系变化,book_specific,旧关系、医生、退伍保安、友敌和势力控制,CONFIRMED_PRESENT_IN_CH001_100,SOURCE_CHECKED_KEY_EVENTS,全球冰封：我打造了末日安全屋
+R01-T08,R01,社区势力和组织博弈,book_specific,楼内集体、陈正豪团伙、天合帮、狂狼帮、跨楼接触,CONFIRMED_PRESENT_IN_CH001_100,SOURCE_CHECKED_KEY_EVENTS,全球冰封：我打造了末日安全屋
+R02-T01,R02,求生世界观与辐射时限,book_specific,开局规则、天气、辐射窗口、夜间变化及灾害公告,SUPPORTED_BY_SOURCE_001_100,KEY_EVENTS_SOURCE_CHECKED_NOT_EXHAUSTIVE,暴雪末日：废土避难所求生
+R02-T02,R02,求生收音机与商品任务,book_specific,通讯50km、避难所页面、每日商店刷新、求生币、任务卡和特殊刷新,SUPPORTED_BY_SOURCE_001_100,KEY_EVENTS_SOURCE_CHECKED_NOT_EXHAUSTIVE,暴雪末日：废土避难所求生
+R02-T03,R02,个人天赋与能力开发,book_specific,天赋觉醒、凝实能力牵引物质/能量、使用消耗、药剂强化,SUPPORTED_BY_SOURCE_001_100,KEY_EVENTS_SOURCE_CHECKED_NOT_EXHAUSTIVE,暴雪末日：废土避难所求生
+R02-T04,R02,避难所核心与建筑防护,book_specific,初始洞穴、独立核心、冰砖堡垒、列车车厢、地下空间、面积与效果边界,SUPPORTED_BY_SOURCE_001_100,KEY_EVENTS_SOURCE_CHECKED_NOT_EXHAUSTIVE,暴雪末日：废土避难所求生
+R02-T05,R02,怪物阶位与辐射核心,book_specific,腐尸、二级腐尸、黑蠕竹节虫、雪猫、变异植物、巨象、战利品或风险,SUPPORTED_BY_SOURCE_001_100,KEY_EVENTS_SOURCE_CHECKED_NOT_EXHAUSTIVE,暴雪末日：废土避难所求生
+R02-T06,R02,资源经济与制造交易,book_specific,核心兑换、粮食、绒草、木材、蜡烛、工具制作、付款与实物交付,SUPPORTED_BY_SOURCE_001_100,KEY_EVENTS_SOURCE_CHECKED_NOT_EXHAUSTIVE,暴雪末日：废土避难所求生
+R02-T07,R02,人物与组队关系,book_specific,陆深、石磊、薛雅、赵忠阳、胡林宇等人物合作与冲突变化,SUPPORTED_BY_SOURCE_001_100,KEY_EVENTS_SOURCE_CHECKED_NOT_EXHAUSTIVE,暴雪末日：废土避难所求生
+R02-T08,R02,聚集地建设与治理,book_specific,景宁镇变异柳枝、聚集地施工、收益比例、房舍商铺租金、治理正当性,SUPPORTED_BY_SOURCE_001_100,KEY_EVENTS_SOURCE_CHECKED_NOT_EXHAUSTIVE,暴雪末日：废土避难所求生
+R02-T09,R02,驯化腐尸与生物伙伴,book_specific,雪猫捕猎、陆尸购买及辐射能量强化、等级成长限制,SUPPORTED_BY_SOURCE_001_100,KEY_EVENTS_SOURCE_CHECKED_NOT_EXHAUSTIVE,暴雪末日：废土避难所求生
+R02-T10,R02,农业种植与辐射清除,book_specific,深层土、净辐水、变异柳汁、阴沉木、种植土豆玉米与肥力问题,SUPPORTED_BY_SOURCE_001_100,KEY_EVENTS_SOURCE_CHECKED_NOT_EXHAUSTIVE,暴雪末日：废土避难所求生
+R03-T01,R03,【选择】规则、副本与强制机制,BOOK_SPECIFIC_DYNAMIC,选择奖励、群体/唯一/强制、审判、公平和邪恶副本类型,ONLY_THIS_BOOK_WHEN_SOURCE_SUPPORTED,CHAPTER_KEY_WINDOWS_AND_SOURCE_ANCHORS;NOT_EXHAUSTIVE,每天三次解析，我在末世解析神明
+R03-T02,R03,每日三次解析与信息边界,BOOK_SPECIFIC_DYNAMIC,解析次数每日补发、可累积、能解析的目标、错误/耗尽风险、隐瞒身份,ONLY_THIS_BOOK_WHEN_SOURCE_SUPPORTED,CHAPTER_KEY_WINDOWS_AND_SOURCE_ANCHORS;NOT_EXHAUSTIVE,每天三次解析，我在末世解析神明
+R03-T03,R03,非凡途径、序列与污染限制,BOOK_SPECIFIC_DYNAMIC,旅人、精神医师、血肉学徒、铁人、电工及序列等级、晋级条件和失控,ONLY_THIS_BOOK_WHEN_SOURCE_SUPPORTED,CHAPTER_KEY_WINDOWS_AND_SOURCE_ANCHORS;NOT_EXHAUSTIVE,每天三次解析，我在末世解析神明
+R03-T04,R03,非凡载具与车队机动,BOOK_SPECIFIC_DYNAMIC,魔灵兔滑板、普通重装皮卡、车队所有权、逃亡与隐藏行迹,ONLY_THIS_BOOK_WHEN_SOURCE_SUPPORTED,CHAPTER_KEY_WINDOWS_AND_SOURCE_ANCHORS;NOT_EXHAUSTIVE,每天三次解析，我在末世解析神明
+R03-T05,R03,非凡武器、禁忌物与预言道具,BOOK_SPECIFIC_DYNAMIC,木梳、人皮大刀、左轮、血色十字架、嗜血刀、笔记本及复苏风险,ONLY_THIS_BOOK_WHEN_SOURCE_SUPPORTED,CHAPTER_KEY_WINDOWS_AND_SOURCE_ANCHORS;NOT_EXHAUSTIVE,每天三次解析，我在末世解析神明
+R03-T06,R03,药剂与人物强化,BOOK_SPECIFIC_DYNAMIC,F级基因强化液、觉醒药剂、非凡窥秘魔药、序列进阶及治疗液,ONLY_THIS_BOOK_WHEN_SOURCE_SUPPORTED,CHAPTER_KEY_WINDOWS_AND_SOURCE_ANCHORS;NOT_EXHAUSTIVE,每天三次解析，我在末世解析神明
+R03-T07,R03,怪物、诡异、污染与阶位,BOOK_SPECIFIC_DYNAMIC,蟑螂、魔灵兔、怨尸、食尸鬼、噬魂鼠、污染触手、鬼童、血树与实战边界,ONLY_THIS_BOOK_WHEN_SOURCE_SUPPORTED,CHAPTER_KEY_WINDOWS_AND_SOURCE_ANCHORS;NOT_EXHAUSTIVE,每天三次解析，我在末世解析神明
+R03-T08,R03,人物、队友与势力关系,BOOK_SPECIFIC_DYNAMIC,沈随队、翟光敌意与缓和、苏曼刀疤主管、月笙、贪狼团与队伍更名,ONLY_THIS_BOOK_WHEN_SOURCE_SUPPORTED,CHAPTER_KEY_WINDOWS_AND_SOURCE_ANCHORS;NOT_EXHAUSTIVE,每天三次解析，我在末世解析神明
+R03-T09,R03,物资经济、战利品与分配,BOOK_SPECIFIC_DYNAMIC,面包大米汽油青霉素、上缴三分之一、献祭奖品和交易,ONLY_THIS_BOOK_WHEN_SOURCE_SUPPORTED,CHAPTER_KEY_WINDOWS_AND_SOURCE_ANCHORS;NOT_EXHAUSTIVE,每天三次解析，我在末世解析神明
+R03-T10,R03,神明与多世界副本,BOOK_SPECIFIC_DYNAMIC,圣洁、命运、异世界、虚空角斗场、哥布林商人及选择本身的规则,ONLY_THIS_BOOK_WHEN_SOURCE_SUPPORTED,CHAPTER_KEY_WINDOWS_AND_SOURCE_ANCHORS;NOT_EXHAUSTIVE,每天三次解析，我在末世解析神明
+R05-V21-T01,R05,空间,本书专有/通用,储物空间、保鲜、时长、扩容、带人规则,仅适用于已核实的R05原文状态,KEY_WINDOW_REVIEW_NOT_EXHAUSTIVE,末世降临：18楼全员恶人
+R05-V21-T02,R05,重生,本书专有/通用,前世记忆与本轮时间线，区分实际及预知,仅适用于已核实的R05原文状态,KEY_WINDOW_REVIEW_NOT_EXHAUSTIVE,末世降临：18楼全员恶人
+R05-V21-T03,R05,资源,本书专有/通用,采购、搜集、交换、库存与共享归属,仅适用于已核实的R05原文状态,KEY_WINDOW_REVIEW_NOT_EXHAUSTIVE,末世降临：18楼全员恶人
+R05-V21-T04,R05,防护,本书专有/通用,楼层防御、保暖供电、储水设施,仅适用于已核实的R05原文状态,KEY_WINDOW_REVIEW_NOT_EXHAUSTIVE,末世降临：18楼全员恶人
+R05-V21-T05,R05,关系,本书专有/通用,邻里协作、技能互补、互惠、背叛,仅适用于已核实的R05原文状态,KEY_WINDOW_REVIEW_NOT_EXHAUSTIVE,末世降临：18楼全员恶人
+R05-V21-T06,R05,种养,本书专有/通用,植物、牲畜、时间与环境限制,仅适用于已核实的R05原文状态,KEY_WINDOW_REVIEW_NOT_EXHAUSTIVE,末世降临：18楼全员恶人
+R05-V21-T07,R05,灾变,本书专有/通用,台风洪水极寒与公共救济,仅适用于已核实的R05原文状态,KEY_WINDOW_REVIEW_NOT_EXHAUSTIVE,末世降临：18楼全员恶人
+R05-V21-T08,R05,人物,本书专有/通用,身份、自述、伤势与死亡,仅适用于已核实的R05原文状态,KEY_WINDOW_REVIEW_NOT_EXHAUSTIVE,末世降临：18楼全员恶人
+R05-V21-T09,R05,装备,本书专有/通用,运输、捕鱼、钟家技术与完成状态,仅适用于已核实的R05原文状态,KEY_WINDOW_REVIEW_NOT_EXHAUSTIVE,末世降临：18楼全员恶人
+R05-V21-T10,R05,生态,本书专有/通用,动物适应观察和推测,仅适用于已核实的R05原文状态,KEY_WINDOW_REVIEW_NOT_EXHAUSTIVE,末世降临：18楼全员恶人
+R05-V21-T11,R05,势力,本书专有/通用,组织与强征、冲突进程及未结算结果,仅适用于已核实的R05原文状态,KEY_WINDOW_REVIEW_NOT_EXHAUSTIVE,末世降临：18楼全员恶人
+R07-V23-T01,R07,强化手表与时间,ABILITY,单次及批量强化、失败、修复、击杀缩时、完成效果；不预设通用公式,R07_NATIVE_ONLY,V23_TARGETED_EXCERPT_REVIEW; NOT_FULL_CHAPTER_CLOSE_READ,末日手艺人：斩诡强化万物
+R07-V23-T02,R07,诡异生态与克制,THREAT,残/凶/祸级、实体诡影、规则类、寄生、残体；依不同证据确定范围,R07_NATIVE_ONLY,V23_TARGETED_EXCERPT_REVIEW; NOT_FULL_CHAPTER_CLOSE_READ,末日手艺人：斩诡强化万物
+R07-V23-T03,R07,防诡防护与耐久,DEFENSE,尸油灯、防盗门、屋顶、石屋、城门的实际耐久及防护边界,R07_NATIVE_ONLY,V23_TARGETED_EXCERPT_REVIEW; NOT_FULL_CHAPTER_CLOSE_READ,末日手艺人：斩诡强化万物
+R07-V23-T04,R07,职业者、雾病与八部金刚功,POWER,等级、职业者身份、灰雾污染、练体循环和个人实测,R07_NATIVE_ONLY,V23_TARGETED_EXCERPT_REVIEW; NOT_FULL_CHAPTER_CLOSE_READ,末日手艺人：斩诡强化万物
+R07-V23-T05,R07,制符炼油与废土手艺,PRODUCTION,原料、制符纸、尸油膏、食品、药材及养殖；不写成万能制造,R07_NATIVE_ONLY,V23_TARGETED_EXCERPT_REVIEW; NOT_FULL_CHAPTER_CLOSE_READ,末日手艺人：斩诡强化万物
+R07-V23-T06,R07,交易、货币与资源状态,ECONOMY,金币/银币/铜币、报价、成交、支付、库存、佣工和季节购买力,R07_NATIVE_ONLY,V23_TARGETED_EXCERPT_REVIEW; NOT_FULL_CHAPTER_CLOSE_READ,末日手艺人：斩诡强化万物
+R07-V23-T07,R07,装备与工具改造,EQUIPMENT,原型制造、强化成品、效果实测及维修成本,R07_NATIVE_ONLY,V23_TARGETED_EXCERPT_REVIEW; NOT_FULL_CHAPTER_CLOSE_READ,末日手艺人：斩诡强化万物
+R07-V23-T08,R07,山谷产权、工程与生态生产,BASE,确权、住房、施工、供水、城墙、城门、开垦和种养,R07_NATIVE_ONLY,V23_TARGETED_EXCERPT_REVIEW; NOT_FULL_CHAPTER_CLOSE_READ,末日手艺人：斩诡强化万物
+R07-V23-T09,R07,人物、合作及势力冲突,RELATION,同伴、交易方、杀手、幕后委托及信息差,R07_NATIVE_ONLY,V23_TARGETED_EXCERPT_REVIEW; NOT_FULL_CHAPTER_CLOSE_READ,末日手艺人：斩诡强化万物
+R07-V23-T10,R07,灰雾、诡潮与冬季,WORLD,灾变压力、灰雾、预警、季节变化及村民应对,R07_NATIVE_ONLY,V23_TARGETED_EXCERPT_REVIEW; NOT_FULL_CHAPTER_CLOSE_READ,末日手艺人：斩诡强化万物
+R06-T01,R06,世界,本书专属专题,区域差异与定居规则,APPLIES_TO_R06,FIRST_PASS_SOURCE_ANCHORED,移动城市，神级资源批发商
+R06-T02,R06,交易,本书专属专题,市场、价格、手续费、仓租、交付、悬赏与分红,APPLIES_TO_R06,FIRST_PASS_SOURCE_ANCHORED,移动城市，神级资源批发商
+R06-T03,R06,人口,本书专属专题,人口容量、安置、招募与实际录用,APPLIES_TO_R06,FIRST_PASS_SOURCE_ANCHORED,移动城市，神级资源批发商
+R06-T04,R06,人才,本书专属专题,职业与技能、天赋强化、概率限制,APPLIES_TO_R06,FIRST_PASS_SOURCE_ANCHORED,移动城市，神级资源批发商
+R06-T05,R06,人物,本书专属专题,身份、选择与证据边界,APPLIES_TO_R06,FIRST_PASS_SOURCE_ANCHORED,移动城市，神级资源批发商
+R06-T06,R06,任务,本书专属专题,晋升、合作委托与悬赏状态,APPLIES_TO_R06,FIRST_PASS_SOURCE_ANCHORED,移动城市，神级资源批发商
+R06-T07,R06,关系,本书专属专题,合作、信任、分配、敌对关系,APPLIES_TO_R06,FIRST_PASS_SOURCE_ANCHORED,移动城市，神级资源批发商
+R06-T08,R06,农业,本书专属专题,食物单位、农田及高产种子,APPLIES_TO_R06,FIRST_PASS_SOURCE_ANCHORED,移动城市，神级资源批发商
+R06-T09,R06,势力,本书专属专题,城市及组织关系,APPLIES_TO_R06,FIRST_PASS_SOURCE_ANCHORED,移动城市，神级资源批发商
+R06-T10,R06,城市,本书专属专题,移动城市仓储、部件条件、等级、定居与建城令,APPLIES_TO_R06,FIRST_PASS_SOURCE_ANCHORED,移动城市，神级资源批发商
+R06-T11,R06,怪物,本书专属专题,虫群生态与首领关系,APPLIES_TO_R06,FIRST_PASS_SOURCE_ANCHORED,移动城市，神级资源批发商
+R06-T12,R06,战斗,本书专属专题,冲突与成果、损失和阶段状态,APPLIES_TO_R06,FIRST_PASS_SOURCE_ANCHORED,移动城市，神级资源批发商
+R06-T13,R06,灾害,本书专属专题,副本危险及报告,APPLIES_TO_R06,FIRST_PASS_SOURCE_ANCHORED,移动城市，神级资源批发商
+R06-T14,R06,物资,本书专属专题,获取消耗转换与存量；区分库存估计,APPLIES_TO_R06,FIRST_PASS_SOURCE_ANCHORED,移动城市，神级资源批发商
+R06-T15,R06,生产,本书专属专题,熔炼比例、制造系统及实际下单,APPLIES_TO_R06,FIRST_PASS_SOURCE_ANCHORED,移动城市，神级资源批发商
+R06-T16,R06,科技,本书专属专题,通讯网络、活化金属及副作用,APPLIES_TO_R06,FIRST_PASS_SOURCE_ANCHORED,移动城市，神级资源批发商
+R06-T17,R06,能力,本书专属专题,数量/品质暴击、每日机会、目标限制、Lv2分支及升级试验,APPLIES_TO_R06,FIRST_PASS_SOURCE_ANCHORED,移动城市，神级资源批发商
+R06-T18,R06,能源,本书专属专题,熵转化、能量块、能源货币、能源消耗,APPLIES_TO_R06,FIRST_PASS_SOURCE_ANCHORED,移动城市，神级资源批发商
+R06-T19,R06,装备,本书专属专题,改装、蓝图与成品、功效与限制,APPLIES_TO_R06,FIRST_PASS_SOURCE_ANCHORED,移动城市，神级资源批发商
+R06-T20,R06,规则,本书专属专题,人口惩罚、区域、城市晋升任务、系统认证,APPLIES_TO_R06,FIRST_PASS_SOURCE_ANCHORED,移动城市，神级资源批发商
+R06-T21,R06,资源,本书专属专题,消耗速率与日常生产,APPLIES_TO_R06,FIRST_PASS_SOURCE_ANCHORED,移动城市，神级资源批发商
