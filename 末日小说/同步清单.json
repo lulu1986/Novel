@@ -4,15 +4,15 @@
     {
       "id": "1SuWVtzsjO9lRRJBcEK9CIKOP4XZgkoTKGvf3TjN_-yk",
       "path": "末日小说/末日小说创作与维护总规程.md",
-      "revision": "AIABs5_dBpHJDAyuaHsH2_rWNAK_WH_QvFbFcn0UNxlpzjXrbe9DavGsL8IkYE3GC4Jh3xR7orjuJzshmfk-GgI-Xl-YvUB7mhAiF4E8tlU",
+      "revision": "AIABs592XoRpkzRZ68Xldsnu3vbWewDhnJ6MpoMzR7giW7kw8vobpj4CYIoBturSLzGgE65aKb1zel0uo4-8vqQmH-a-V6yuuhyD6Y1hi7A",
       "paragraphs": 28,
-      "characters": 3328,
-      "representation": "现行Google Docs段落文本，Drive/Git全文回读一致；保留未删除段落样式；唯一维护与接管入口，状态按权威位置引用",
-      "modified_time": "2026-12-21T20:19:52.134Z",
-      "verified_commit": "a5835f6693eab12a2f8ca3a3eaadf711f82b0e19",
+      "characters": 3327,
+      "representation": "现行V3：暂停进一步精简，修复数据冲突及完成无损回归后再继续",
+      "modified_time": "2026-12-21T20:39:51.003Z",
+      "verified_commit": "ca0d8ed47b0dcd504c54aa191441e1d9842532a3",
       "prior_full_snapshot": "b0200a08e87ab7a1174a253e294888a48d19e40c",
-      "current_version": "V2",
-      "git_blob": "b22aed44efddf2e249be1b6c021c46b202bd9ee3"
+      "current_version": "V3",
+      "git_blob": "7835b6f4235908d507606a78cea6c4514cb9a3a6"
     },
     {
       "id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
@@ -206,12 +206,12 @@
     {
       "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
       "path": "末日小说/第一本－末世：我的房车无限强化/审核与当前任务/执行与审核清单.md",
-      "revision": "AIABs5-K_2AG0QTOnBXZKKccfa6alwOgOpS7BVDtW_uMSQ0Mhgaj9-Jkstqm2RQJ68MXqwsagfnvbs-crereYdtgTEuTV5PXM--FSRdXeFI",
-      "paragraphs": 1181,
-      "characters": 247848,
-      "representation": "现行段落全文；已结案专项15回执归档，原其他1180段逐段一致",
-      "modified_time": "2026-12-21T13:57:52.652Z",
-      "verified_commit": "08f36ac501a94bf92aa85f3b1f0b1f3985e43813",
+      "revision": "AIABs59VuN94MWWVCyACc3H0AhinC2NagV-VGwlRJlMDgelkCrp_k2jUh5p3-GU668zPh_b2OTyca3YUgvZR_L8Fs5iptB6foZlTuLik7Is",
+      "paragraphs": 1182,
+      "characters": 248281,
+      "representation": "新增继承HOLD入口；原1181段文字及样式逐段不变",
+      "modified_time": "2026-12-21T18:54:41.897Z",
+      "verified_commit": "1019266880d148eafefe1a391884382b6abd3677",
       "history_recovery": {
         "old_commit": "b10ac62c23ea07e954f291b240f0c0576a8a31a7",
         "old_blob": "187a474667f29cec3bb4846154785484c8a98b27",
@@ -225,7 +225,8 @@
         "reconstruction_exact": true,
         "native_copy_id": "1nfwXB_-M8egG2JWBCHKdKl84s5xuWU9sTgy0fHpM2BY",
         "native_copy_paragraph_style_match": true
-      }
+      },
+      "git_blob": "cf0cb2c8d8679087ca94c6c9a9794044639f6484"
     },
     {
       "id": "1WXDCxuY_SEiT7u78hx9Mx1n6qByHsxKzdUKtyJrOylw",
@@ -691,10 +692,10 @@
   "maintenance_policy": {
     "authority_document_id": "1SuWVtzsjO9lRRJBcEK9CIKOP4XZgkoTKGvf3TjN_-yk",
     "authority_path": "末日小说/末日小说创作与维护总规程.md",
-    "current_version": "V2",
-    "verified_commit": "a5835f6693eab12a2f8ca3a3eaadf711f82b0e19",
+    "current_version": "V3",
+    "verified_commit": "ca0d8ed47b0dcd504c54aa191441e1d9842532a3",
     "scope": "一文件一个现行版本，一主题一个权威入口；通用研究入口与维护方法分工，两书导航统一引用，三份流程QA引用合并；剩余作者锁、混合规则、历史清单与恢复待核",
-    "status": "RULE_ACTIVE; LOSSLESS_AUDIT_IN_PROGRESS; TWO_LINKAGE_DEFECTS_CORRECTED; NO_CREATIVE_RELEASE",
+    "status": "LOSSLESS_REGRESSION_HOLD; CLEANUP_PAUSED; NO_CREATIVE_RELEASE",
     "current_cleanup": {
       "documents": 8,
       "net_characters_removed": 3685,
@@ -706,7 +707,7 @@
       "scope": "无损迁移回归；暂停进一步精简；不改正文、大纲、作者锁、创作数据库，不解除门禁",
       "qa17": "PASS: 断句修复并回读",
       "joint_recovery_pointer": "PASS: 同步清单新增权威登记直达入口",
-      "remaining": "历史未决项逐条继承、接管模拟、原生恢复与路径兼容",
+      "remaining": "优先修复第88章数据库现行简述冲突；完成历史语义复审及生产/实际接管回归；完成原生恢复、路径兼容后才继续精简。",
       "historical_inheritance": {
         "status": "LOCATOR_PASS; SEMANTIC_CLOSURE_HOLD",
         "principle": "仅完成历史行到当前旧锚的可追溯映射，任何旧问题不得因有新章卡自动关闭；下一轮A12逐条据原诊断、当前实际内容、资源、原著及作者锁复判，给修前后证据或明确延后。旧评分非现行分，不按阅读新号误映射。",
@@ -3211,7 +3212,116 @@
             "历史逐章事实及库存须按现行账核；不以最新总余额代替每章证据"
           ]
         }
-      }
+      },
+      "gate_simulation": {
+        "type": "根据现行规则手工实现的独立内存测试，非生产校验器、非真实D6/W4、不把虚拟凭证当实际",
+        "xid": 17,
+        "qa": 18,
+        "module_rows_exact": 30,
+        "tests": [
+          [
+            "完整PLAN模拟正例",
+            "ALLOW",
+            "ALLOW"
+          ],
+          [
+            "漏04",
+            "DENY",
+            "DENY"
+          ],
+          [
+            "重复06",
+            "DENY",
+            "DENY"
+          ],
+          [
+            "越界13",
+            "DENY",
+            "DENY"
+          ],
+          [
+            "06缺凭证",
+            "DENY",
+            "DENY"
+          ],
+          [
+            "D6质量HOLD",
+            "DENY",
+            "DENY"
+          ],
+          [
+            "总分84",
+            "DENY",
+            "DENY"
+          ],
+          [
+            "关键维7.9",
+            "DENY",
+            "DENY"
+          ],
+          [
+            "参考率B89",
+            "DENY",
+            "DENY"
+          ],
+          [
+            "参考率A80政策未澄清",
+            "DENY",
+            "DENY"
+          ],
+          [
+            "BLOCKER即使高分",
+            "DENY",
+            "DENY"
+          ],
+          [
+            "完整WRITE模拟正例",
+            "ALLOW",
+            "ALLOW"
+          ],
+          [
+            "现行118候选未批",
+            "DENY",
+            "DENY"
+          ],
+          [
+            "W4质量未过",
+            "DENY",
+            "DENY"
+          ]
+        ],
+        "passed": 14,
+        "total": 14,
+        "real_dry_run": {
+          "formal_body": "1—117完整Git快照；实际读117章L26633—26812，末句看这里；Drive源979167字节，SHA256 f3d4e5db3b6566903b18c028b5b5ac72b6adbde7eaf68312c1da8700e5287a1e",
+          "plan118": "当前旧锚118接同一录像；陆未入队，具体识别与专业成果、库存及W05待证；不能直接写正文。原著R04第159/167/34章坐标可定位，未完成新一轮完整事件链实读。",
+          "ledger117": "01_逐章成长与00_现行入口读回108.1kg/456、MG13940/原炮43/电磁101958/叶160普通0穿甲；未修改任何单元格。",
+          "sample_W4": "实际读117章，核身份查证→独立路线证据→两方各自利益→普通急救对方耗材、无偿→录像钩子；仅样本阅读和连续性，不是文学评分或完整W4。"
+        }
+      },
+      "open_defects": [
+        {
+          "id": "MIG-REG-03",
+          "severity": "MAJOR",
+          "status": "HOLD",
+          "source": "D6R2/017及15份旧专项",
+          "detail": "定位通过，251条逐行语义复审及历史逐章证据继承仍未完成；36低分含5零分和125旧HOLD/REWORK均不能自动关闭。"
+        },
+        {
+          "id": "MIG-REG-04",
+          "severity": "MAJOR",
+          "status": "REWORK",
+          "source": "统一创作数据库 01_逐章成长 第88章（D、H字段）",
+          "detail": "D/H简述旧240发，I/R最新R9.122与正式正文实际40发一致；旧值不能作现行。修复须先核实际单元格及作者锁、原始证据，保持历史和所有公式/正式正文不变。本轮只登记不改数据库。"
+        },
+        {
+          "id": "MIG-REG-05",
+          "severity": "MAJOR",
+          "status": "HOLD",
+          "source": "接管与恢复",
+          "detail": "生产校验器实际回归、完整原著取证/正式全量D6与W4、原生Office打开重算/视觉恢复/旧路径兼容及历史唯一资产审查仍未完成。"
+        }
+      ]
     }
   }
 }
