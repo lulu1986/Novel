@@ -259,7 +259,7 @@
       "saved_bytes": 97562,
       "representation": "完整UTF-8文本",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/审核回执.txt",
-      "commit": null
+      "commit": "74b1e4d40601a7ff88be520a7b1f0aec4f41693d"
     },
     {
       "id": "1hLQe-2is4RUrMjSO0V8JMMkuZHJzg_-h",
@@ -267,6 +267,26 @@
       "modified": "2026-12-18T21:27:37.892Z",
       "source_bytes": 971406,
       "saved_bytes": 971406,
+      "representation": "完整UTF-8文本",
+      "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+      "commit": "74b1e4d40601a7ff88be520a7b1f0aec4f41693d"
+    },
+    {
+      "id": "1exFJHZvfyDkd5wUo5FJc3YncP1F4Vs5O",
+      "source": "全书爽点表现力专项_116章累计精修回执_R9.114.txt",
+      "modified": "2026-12-18T21:29:01.580Z",
+      "source_bytes": 97607,
+      "saved_bytes": 97607,
+      "representation": "完整UTF-8文本",
+      "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/审核回执.txt",
+      "commit": null
+    },
+    {
+      "id": "1UlPUd8VkZ8fE2DejHSMxfQpL_WAkmcZJ",
+      "source": "正式发布正文_R9.114_寻宝资源专项精修前备份.txt",
+      "modified": "2026-12-18T21:35:41.222Z",
+      "source_bytes": 972917,
+      "saved_bytes": 972917,
       "representation": "完整UTF-8文本",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
       "commit": null
