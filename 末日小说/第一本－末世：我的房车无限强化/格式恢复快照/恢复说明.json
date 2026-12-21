@@ -1,0 +1,26 @@
+{
+  "说明": "Office兼容导出的Base64文本快照。检出后Base64解码并去掉.base64后缀，即得到原导出文件。字节编码完整回读；不等同Google原生对象、批注、历史和权限的完整恢复。Drive仍唯一现行工作区。",
+  "files": [
+    {
+      "name": "统一创作数据库.xlsx",
+      "id": "1R0dGsBD3-6EVKB2DlQnCuG7mA1P63pxSjI2P2U2D3Q0",
+      "size": 287985,
+      "sha": "12b40eb8231daedd787551889315e39bb9fc3dcb",
+      "verified": true
+    },
+    {
+      "name": "第一卷收尾与第二卷北岭篇大纲.docx",
+      "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
+      "size": 384940,
+      "sha": "bbe61f6ee261ae98adc5c2ad409f2a7455b53d2c",
+      "verified": true
+    },
+    {
+      "name": "作者设定锁.docx",
+      "id": "1uzFsCHne4-rqLEJvrFIYqgze5VyABUbt87HD22p1xrI",
+      "size": 146772,
+      "sha": "02cff4eac5f830a0014c6addaee6ff07311ced2f",
+      "verified": true
+    }
+  ]
+}
