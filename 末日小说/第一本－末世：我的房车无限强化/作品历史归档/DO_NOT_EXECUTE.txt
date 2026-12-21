@@ -1,0 +1,3 @@
+DO_NOT_EXECUTE
+本目录是历史归档。不要把这里的文件当作现行大纲、现行世界观或现行锁。
+恢复方法见同级 ARCHIVE_INDEX.md 与项目根目录 MIGRATION_LOG.csv。
