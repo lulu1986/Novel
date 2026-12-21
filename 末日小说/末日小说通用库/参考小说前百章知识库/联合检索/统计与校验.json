@@ -1,0 +1,277 @@
+{
+  "counts": {
+    "v28_books": 7,
+    "v28_topics": 76,
+    "v28_chapters": 700,
+    "v28_facts": 1538,
+    "v28_fact_lookup": 1426,
+    "v28_evidence": 5211,
+    "v28_evidence_alias": 6791,
+    "v28_record_evidence": 7575,
+    "v28_ledgers": 762,
+    "v28_accounts": 71,
+    "v28_entities": 443,
+    "v28_canonical_entities": 429,
+    "v28_relations": 260,
+    "v28_mechanisms": 68,
+    "v28_mechanism_tags": 204,
+    "v28_tag_dictionary": 34,
+    "v28_risks": 77,
+    "v28_legacy_candidates": 201,
+    "v28_corrections": 4
+  },
+  "realigned": 829,
+  "unchanged_tables": 113,
+  "all_source_link_checks": {
+    "r01_v27_record_evidence": 868,
+    "r01_v27_fact_links": 215,
+    "r05_v22_evidence_links": 214,
+    "r05_v21_chain_evidence": 76,
+    "r06_v25_record_evidence": 1698,
+    "r06_v25_chain_evidence": 164,
+    "r06_v26_cross_links": 405,
+    "r07_v23_record_evidence": 625,
+    "r07_v23_chain_evidence": 126
+  },
+  "coordinate_by_table": [
+    {
+      "table": "V28_SOURCE_RECHECK",
+      "status": "SOURCE_SLICE_ONLY",
+      "count": 20
+    },
+    {
+      "table": "chapter_evidence",
+      "status": "EXACT_RANGE",
+      "count": 3080
+    },
+    {
+      "table": "chapter_evidence",
+      "status": "RELOCATED_UNIQUE_EXACT",
+      "count": 382
+    },
+    {
+      "table": "compound_event_evidence",
+      "status": "EXACT_RANGE",
+      "count": 56
+    },
+    {
+      "table": "event_evidence_reaudit",
+      "status": "EXACT_RANGE",
+      "count": 128
+    },
+    {
+      "table": "event_semantic_review",
+      "status": "EXACT_RANGE",
+      "count": 128
+    },
+    {
+      "table": "evidence_windows",
+      "status": "EXACT_RANGE",
+      "count": 1359
+    },
+    {
+      "table": "evidence_windows",
+      "status": "RELOCATED_UNIQUE_EXACT",
+      "count": 447
+    },
+    {
+      "table": "late_chapter_confirmed_facts",
+      "status": "EXACT_RANGE",
+      "count": 69
+    },
+    {
+      "table": "monster_verified_profiles",
+      "status": "EXACT_RANGE",
+      "count": 9
+    },
+    {
+      "table": "r02_major_facts",
+      "status": "SOURCE_SLICE_ONLY",
+      "count": 122
+    },
+    {
+      "table": "r02_resource_ledger",
+      "status": "SOURCE_SLICE_ONLY",
+      "count": 58
+    },
+    {
+      "table": "r02_v18_mechanism_audit",
+      "status": "EXACT_RANGE",
+      "count": 36
+    },
+    {
+      "table": "r03_resource_ledger",
+      "status": "SOURCE_SLICE_ONLY",
+      "count": 91
+    },
+    {
+      "table": "r03_story_chains",
+      "status": "EXACT_RANGE",
+      "count": 64
+    },
+    {
+      "table": "r03_topic_facts",
+      "status": "SOURCE_SLICE_ONLY",
+      "count": 178
+    },
+    {
+      "table": "rule_evidence_catalog",
+      "status": "EXACT_RANGE",
+      "count": 51
+    },
+    {
+      "table": "topic_facts",
+      "status": "SOURCE_SLICE_ONLY",
+      "count": 507
+    },
+    {
+      "table": "vehicle_level_verified",
+      "status": "EXACT_RANGE",
+      "count": 6
+    }
+  ],
+  "books": [
+    {
+      "book_id": "R04",
+      "title": "全民公路求生：我的房车无限进化",
+      "version": "V15",
+      "chapter_count": 100,
+      "chapter_hash_pass": 100,
+      "chapters_with_evidence": 100,
+      "chapters_with_fact_or_candidate": 100,
+      "chapters_with_source_review_fact": 100,
+      "fact_index_records": 378,
+      "chapter_only_candidates": 112,
+      "evidence_unique_ranges": 978,
+      "raw_entities": 151,
+      "canonical_entities": 138,
+      "relations": 80,
+      "ledger_observations": 46,
+      "accounts": 2,
+      "editorial_mechanisms": 10,
+      "risks": 5
+    },
+    {
+      "book_id": "R01",
+      "title": "全球冰封：我打造了末日安全屋",
+      "version": "V27",
+      "chapter_count": 100,
+      "chapter_hash_pass": 100,
+      "chapters_with_evidence": 100,
+      "chapters_with_fact_or_candidate": 100,
+      "chapters_with_source_review_fact": 100,
+      "fact_index_records": 191,
+      "chapter_only_candidates": 0,
+      "evidence_unique_ranges": 708,
+      "raw_entities": 44,
+      "canonical_entities": 44,
+      "relations": 29,
+      "ledger_observations": 69,
+      "accounts": 12,
+      "editorial_mechanisms": 9,
+      "risks": 15
+    },
+    {
+      "book_id": "R02",
+      "title": "暴雪末日：废土避难所求生",
+      "version": "V18",
+      "chapter_count": 100,
+      "chapter_hash_pass": 100,
+      "chapters_with_evidence": 100,
+      "chapters_with_fact_or_candidate": 100,
+      "chapters_with_source_review_fact": 100,
+      "fact_index_records": 126,
+      "chapter_only_candidates": 0,
+      "evidence_unique_ranges": 437,
+      "raw_entities": 39,
+      "canonical_entities": 39,
+      "relations": 25,
+      "ledger_observations": 58,
+      "accounts": 11,
+      "editorial_mechanisms": 9,
+      "risks": 8
+    },
+    {
+      "book_id": "R03",
+      "title": "每天三次解析，我在末世解析神明",
+      "version": "V20",
+      "chapter_count": 100,
+      "chapter_hash_pass": 100,
+      "chapters_with_evidence": 100,
+      "chapters_with_fact_or_candidate": 100,
+      "chapters_with_source_review_fact": 100,
+      "fact_index_records": 178,
+      "chapter_only_candidates": 0,
+      "evidence_unique_ranges": 980,
+      "raw_entities": 67,
+      "canonical_entities": 67,
+      "relations": 41,
+      "ledger_observations": 91,
+      "accounts": 10,
+      "editorial_mechanisms": 10,
+      "risks": 11
+    },
+    {
+      "book_id": "R05",
+      "title": "末世降临：18楼全员恶人",
+      "version": "V22",
+      "chapter_count": 100,
+      "chapter_hash_pass": 100,
+      "chapters_with_evidence": 100,
+      "chapters_with_fact_or_candidate": 100,
+      "chapters_with_source_review_fact": 100,
+      "fact_index_records": 175,
+      "chapter_only_candidates": 0,
+      "evidence_unique_ranges": 639,
+      "raw_entities": 35,
+      "canonical_entities": 35,
+      "relations": 28,
+      "ledger_observations": 112,
+      "accounts": 12,
+      "editorial_mechanisms": 10,
+      "risks": 15
+    },
+    {
+      "book_id": "R07",
+      "title": "末日手艺人：斩诡强化万物",
+      "version": "V24",
+      "chapter_count": 100,
+      "chapter_hash_pass": 100,
+      "chapters_with_evidence": 100,
+      "chapters_with_fact_or_candidate": 100,
+      "chapters_with_source_review_fact": 100,
+      "fact_index_records": 212,
+      "chapter_only_candidates": 0,
+      "evidence_unique_ranges": 527,
+      "raw_entities": 47,
+      "canonical_entities": 47,
+      "relations": 25,
+      "ledger_observations": 145,
+      "accounts": 12,
+      "editorial_mechanisms": 10,
+      "risks": 11
+    },
+    {
+      "book_id": "R06",
+      "title": "移动城市，神级资源批发商",
+      "version": "V26",
+      "chapter_count": 100,
+      "chapter_hash_pass": 100,
+      "chapters_with_evidence": 100,
+      "chapters_with_fact_or_candidate": 100,
+      "chapters_with_source_review_fact": 100,
+      "fact_index_records": 278,
+      "chapter_only_candidates": 0,
+      "evidence_unique_ranges": 942,
+      "raw_entities": 60,
+      "canonical_entities": 59,
+      "relations": 32,
+      "ledger_observations": 241,
+      "accounts": 12,
+      "editorial_mechanisms": 10,
+      "risks": 12
+    }
+  ],
+  "full_text_verified": false,
+  "base_sha256": "de89f2c99afc56f03d197d68c18a616b819d0ef32372a9e83fbbfd1c0ab0a71a"
+}
