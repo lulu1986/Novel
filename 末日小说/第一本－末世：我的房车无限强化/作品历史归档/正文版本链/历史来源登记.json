@@ -1,0 +1,15 @@
+{
+  "说明": "迁移提交，按原Drive修改时间排序，不冒充原始Git历史或批准状态。正文备份、候选、审核回执分别固定路径。只在本历史分支，不覆盖正式正文。",
+  "records": [
+    {
+      "id": "1l_AXp4YvT7TljBIKJKYNftPMNmvtZqcj",
+      "source": "正式发布正文_R9.95_97章_势力修订前备份.txt",
+      "modified": "2026-12-16T20:20:46.009Z",
+      "source_bytes": 807263,
+      "saved_bytes": 807263,
+      "representation": "完整UTF-8文本",
+      "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+      "commit": null
+    }
+  ]
+}
