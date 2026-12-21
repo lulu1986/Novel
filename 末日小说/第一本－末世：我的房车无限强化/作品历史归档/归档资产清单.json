@@ -1697,14 +1697,23 @@
       "bytes": 979167,
       "url": "https://drive.google.com/file/d/1xwGceBXdH5kOQXNiBVVmFuiwO_pw4Zac/view?usp=drivesdk",
       "modified": "2026-12-19T20:35:50.115Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据",
+      "backup_status": "GIT_HASH_ALIAS_VERIFIED",
+      "review_route": "既有Git完整内容的SHA256别名；历史原件保留",
       "sha256": "f3d4e5db3b6566903b18c028b5b5ac72b6adbde7eaf68312c1da8700e5287a1e",
       "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
       "hash_verified_modified": "2026-12-19T20:35:50.115Z",
       "content_identity_group": "f3d4e5db3b6566903b18c028b5b5ac72b6adbde7eaf68312c1da8700e5287a1e",
       "content_identity_canonical_id": "1kE4PhztgHXgWVtZeTKDPETYfl1y8n2iL",
-      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。",
+      "backup_reference": {
+        "source_id": "1kE4PhztgHXgWVtZeTKDPETYfl1y8n2iL",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/候选正文.txt",
+        "ref": "981e5f38318a14a138a1a4919bc8edad25dfd98e",
+        "git_blob": "73118215f1509c867b2b2bf9bace1493786bf287",
+        "sha256": "f3d4e5db3b6566903b18c028b5b5ac72b6adbde7eaf68312c1da8700e5287a1e",
+        "bytes": 979167,
+        "representation": "Git全文UTF-8重新计算SHA256及字节数，与Drive两份源件元数据一致"
+      }
     },
     {
       "id": "1t1pHADWdN0doiLjdKz9WKU-VCm70yXyM",
@@ -1715,14 +1724,23 @@
       "bytes": 916887,
       "url": "https://drive.google.com/file/d/1t1pHADWdN0doiLjdKz9WKU-VCm70yXyM/view?usp=drivesdk",
       "modified": "2026-12-16T20:20:30.043Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据",
+      "backup_status": "GIT_HASH_ALIAS_VERIFIED",
+      "review_route": "既有Git完整内容的SHA256别名；历史原件保留",
       "sha256": "d325432c05be2374117d159e75349bfb59ed45186859994ecba1fc26b9e64f4e",
       "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
       "hash_verified_modified": "2026-12-16T20:20:30.043Z",
       "content_identity_group": "d325432c05be2374117d159e75349bfb59ed45186859994ecba1fc26b9e64f4e",
       "content_identity_canonical_id": "17HeccNevdSQYty8TR075787-5YzGXFjq",
-      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。",
+      "backup_reference": {
+        "source_id": "17HeccNevdSQYty8TR075787-5YzGXFjq",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "ref": "c0c886bdec27bb05979ff7150154a1f91bebccb2",
+        "git_blob": "bfc126e3bf19306daea4461edd9e403ebe2f25af",
+        "sha256": "d325432c05be2374117d159e75349bfb59ed45186859994ecba1fc26b9e64f4e",
+        "bytes": 916887,
+        "representation": "Git全文UTF-8重新计算SHA256及字节数，与Drive两份源件元数据一致"
+      }
     },
     {
       "id": "1Pu7IRA55BHwAq2Dg6xu7H-MO04EJXY0gZJLc0WFxpS0",
@@ -3843,14 +3861,23 @@
       "bytes": 760355,
       "url": "https://drive.google.com/file/d/16iVgW7qG4RxuJEZ3lbSPLm0HBpPvd-WM/view?usp=drivesdk",
       "modified": "2026-11-07T20:04:16.053Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查",
+      "backup_status": "GIT_HASH_ALIAS_VERIFIED",
+      "review_route": "既有Git完整内容的SHA256别名；历史原件保留",
       "sha256": "da95ba62eca2557bf34b19e27ae3f3fe70a1e89a0dc80193d520bcc235b52943",
       "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
       "hash_verified_modified": "2026-11-07T20:04:16.053Z",
       "content_identity_group": "da95ba62eca2557bf34b19e27ae3f3fe70a1e89a0dc80193d520bcc235b52943",
       "content_identity_canonical_id": "1WB720rbn3bDx0FARtLU9J0PxIuHa9sQ-",
-      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。",
+      "backup_reference": {
+        "source_id": "1WB720rbn3bDx0FARtLU9J0PxIuHa9sQ-",
+        "path": "末日小说/末日小说通用库/原有研究保留/场景卡_原始.jsonl",
+        "ref": "末日小说迁移",
+        "git_blob": "6353d268b1def36aaefd8820730139778081e280",
+        "sha256": "da95ba62eca2557bf34b19e27ae3f3fe70a1e89a0dc80193d520bcc235b52943",
+        "bytes": 760355,
+        "representation": "Git全文UTF-8重新计算SHA256及字节数，与Drive两份源件元数据一致"
+      }
     },
     {
       "id": "14tBFUJxrryN8rx-1lj1PBR-8EA4qHBlo",
@@ -6610,10 +6637,11 @@
   "classification": {
     "basis": "原始ID与既有登记交叉匹配；其余按文件名和MIME初筛。分类不等于内容审核、哈希去重或迁移完成。 新增隔离原生恢复快照1份，非原453份历史源件之一，不计入原385份待审。",
     "counts": {
-      "作品历史文本：内容审核后同步，非现行依据": 340,
+      "作品历史文本：内容审核后同步，非现行依据": 338,
       "历史原件已同步Git；不可作为现行依据": 5,
-      "二进制或表格：先哈希、结构和内容审查": 26,
+      "二进制或表格：先哈希、结构和内容审查": 25,
       "既有正文版本链": 50,
+      "既有Git完整内容的SHA256别名；历史原件保留": 3,
       "工具代码：先安全与路径审查，禁止执行旧脚本": 19,
       "既有Git登记，待按需复核": 13,
       "隔离原生恢复快照，非独立现行源件": 1
@@ -6799,6 +6827,38 @@
           "1NpIT1JcXca4NfOYjpeZkEkY-epHS2zKv",
           "1D3Vs4wbI9dq-mID4Xi6k4oW9ZnJ-RZil"
         ]
+      }
+    ],
+    "verified_git_aliases": [
+      {
+        "canonical": "1WB720rbn3bDx0FARtLU9J0PxIuHa9sQ-",
+        "path": "末日小说/末日小说通用库/原有研究保留/场景卡_原始.jsonl",
+        "ref": "末日小说迁移",
+        "blob": "6353d268b1def36aaefd8820730139778081e280",
+        "bytes": 760355,
+        "expected": "da95ba62eca2557bf34b19e27ae3f3fe70a1e89a0dc80193d520bcc235b52943",
+        "actual": "da95ba62eca2557bf34b19e27ae3f3fe70a1e89a0dc80193d520bcc235b52943",
+        "exact": true
+      },
+      {
+        "canonical": "17HeccNevdSQYty8TR075787-5YzGXFjq",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/正文备份.txt",
+        "ref": "c0c886bdec27bb05979ff7150154a1f91bebccb2",
+        "blob": "bfc126e3bf19306daea4461edd9e403ebe2f25af",
+        "bytes": 916887,
+        "expected": "d325432c05be2374117d159e75349bfb59ed45186859994ecba1fc26b9e64f4e",
+        "actual": "d325432c05be2374117d159e75349bfb59ed45186859994ecba1fc26b9e64f4e",
+        "exact": true
+      },
+      {
+        "canonical": "1kE4PhztgHXgWVtZeTKDPETYfl1y8n2iL",
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/正文版本链/候选正文.txt",
+        "ref": "981e5f38318a14a138a1a4919bc8edad25dfd98e",
+        "blob": "73118215f1509c867b2b2bf9bace1493786bf287",
+        "bytes": 979167,
+        "expected": "f3d4e5db3b6566903b18c028b5b5ac72b6adbde7eaf68312c1da8700e5287a1e",
+        "actual": "f3d4e5db3b6566903b18c028b5b5ac72b6adbde7eaf68312c1da8700e5287a1e",
+        "exact": true
       }
     ]
   }
