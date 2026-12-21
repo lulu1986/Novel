@@ -25,11 +25,13 @@
     {
       "id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
       "path": "末日小说/末日小说通用库/通用审核标准/末日小说通用审核标准与评分口径.md",
-      "revision": "AIABs59_UoQjaZ5uwyaQ5keq3juT1pg3RafDqSfEnLHiKxqKG925uent11ttMvWvk7SOfN40rZDiyNF7UmQKVkTGhEC2Sd4kL4_rUPQN_oc",
-      "paragraphs": 111,
-      "characters": 11538,
-      "representation": "现行段落全文；三十模块审查合同已恢复，历史状态由Git保存",
-      "modified_time": "2026-12-21T16:05:28.227Z"
+      "revision": "AIABs5-fEoWbEWsvKbS-WN-pqfoUF3WSuPoqqcnanTsj8AzqkM10R_q4mdgVU1I6ikErzsuicW-Le3cYv2CUurL5pPfww0Sg3fSl3G7tAqE",
+      "paragraphs": 110,
+      "characters": 11537,
+      "representation": "现行段落全文；QA17恢复完整、QA18紧邻，三十模块合同原文不变；Drive/Git回读一致",
+      "modified_time": "2026-12-21T20:56:53.001Z",
+      "git_blob": "7c584fc723d69283329e4c13380dafbdcbbda625",
+      "verified_commit": "3396adf26d1ad0442fcecba4b5420eb10858d63c"
     },
     {
       "id": "1yxyNUvTDm5FEIW48pp6DaGoSbIeRz3qze-_UrqswG_M",
@@ -638,6 +640,16 @@
         }
       ],
       "scope": "仅已有研究资产的迁移；证据等级不变；前百章分书目录与其他归档尚待迁移"
+    },
+    "joint_first_hundred": {
+      "authority_document_id": "1Pqt_nN9WzKzcmBeR0zGl23dTWkmQn2l3XwjqhsZeWec",
+      "receipt_path": "末日小说/末日小说通用库/参考小说前百章知识库/联合检索/同步登记.json",
+      "receipt_url": "https://github.com/lulu1986/Novel/blob/%E6%9C%AB%E6%97%A5%E5%B0%8F%E8%AF%B4%E8%BF%81%E7%A7%BB/%E6%9C%AB%E6%97%A5%E5%B0%8F%E8%AF%B4/%E6%9C%AB%E6%97%A5%E5%B0%8F%E8%AF%B4%E9%80%9A%E7%94%A8%E5%BA%93/%E5%8F%82%E8%80%83%E5%B0%8F%E8%AF%B4%E5%89%8D%E7%99%BE%E7%AB%A0%E7%9F%A5%E8%AF%86%E5%BA%93/%E8%81%94%E5%90%88%E6%A3%80%E7%B4%A2/%E5%90%8C%E6%AD%A5%E7%99%BB%E8%AE%B0.json",
+      "receipt_blob": "73f381d848f795a5f10dff7548fdecb8dac3fa06",
+      "source_database_id": "1lW_7dSP0Wlbua8UN2Ne6ubOqF7TItNq8",
+      "source_index_folder": "1dD_0uJ8qGqc_dq0MMpX7uQhji9VcJToo",
+      "scope": "七书前百章联合研究，与283场景机制库独立；原文摘录、源SQLite及精确恢复副本只在Drive；完整校验、备份ID、派生文件与重建明细只查上述登记，不重复抄录。",
+      "verification": "已读取登记并核25派生文件、2个Drive原件与备份记录；本轮仅修复导航，不重新运行数据库恢复。"
     }
   },
   "history_classification": {
@@ -682,13 +694,19 @@
     "current_version": "V2",
     "verified_commit": "a5835f6693eab12a2f8ca3a3eaadf711f82b0e19",
     "scope": "一文件一个现行版本，一主题一个权威入口；通用研究入口与维护方法分工，两书导航统一引用，三份流程QA引用合并；剩余作者锁、混合规则、历史清单与恢复待核",
-    "status": "RULE_ACTIVE; ENTRY_CLEANUP_VERIFIED; MIXED_RULES_AND_HISTORY_REMAIN",
+    "status": "RULE_ACTIVE; LOSSLESS_AUDIT_IN_PROGRESS; TWO_LINKAGE_DEFECTS_CORRECTED; NO_CREATIVE_RELEASE",
     "current_cleanup": {
       "documents": 8,
       "net_characters_removed": 3685,
       "removed_duplicate_or_obsolete_paragraphs": 59,
       "second_book_pre_edit_verified_commit": "af612e0616ba9434584350845e52dbb22cf35efe",
       "note": "本轮未修改正式正文、大纲、作者锁、数据库及放行状态；未删除归档原件。旧回执通过Git历史查，不在当前文件记录累加。"
+    },
+    "current_audit": {
+      "scope": "无损迁移回归；暂停进一步精简；不改正文、大纲、作者锁、创作数据库，不解除门禁",
+      "qa17": "PASS: 断句修复并回读",
+      "joint_recovery_pointer": "PASS: 同步清单新增权威登记直达入口",
+      "remaining": "历史未决项逐条继承、接管模拟、原生恢复与路径兼容"
     }
   }
 }
