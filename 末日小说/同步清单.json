@@ -117,13 +117,13 @@
     {
       "id": "1XZwuAOc-KZzUIyjKdzh65SYQtYNYwnusoxaGSGDWAdU",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品专用创作流程/章节创作指令.md",
-      "revision": "AIABs58RnvmnoCFe8ZiP-SGNK8SNilNwgdQs1nDPzrr6pZu83lnrsP7RomSvi0-pu2RRN0a2i45bHiTbct--5kQs2jVTBVVO415IM_pyu54",
-      "paragraphs": 152,
-      "characters": 27047,
-      "representation": "12处重复原文归专用统一规程；四关、Q项和场景深度保留",
-      "verified_commit": "61ef523bb717eea9e15712c34b96ee4b5d680739",
-      "current_version": "V2",
-      "git_blob": "108c4f6bf463a44585a628c66d00577e2548298d",
+      "revision": "AIABs5-nOVzX8jV5StQJTst16seJ_D-9L1gkLZR9yG1x1ijkKkskVqSqKpMkibTUBZ3RYVMhaB6KESXk3ac-BoxxQfcYBxzGhH5VPFHR_WU",
+      "paragraphs": 124,
+      "characters": 14010,
+      "representation": "Drive/Git全文精确回读；28重复段去除，保留独有指令、作者锁与有效门禁的权威引用；R7.5历史规划停用。",
+      "verified_commit": "556df843ff410d2a9e41d3fb9902ac4a7e3bd446",
+      "current_version": "V3",
+      "git_blob": "e3446d4dceffadbf109fa6864c05c42c4596aee9",
       "modified_time": "2026-12-22T08:39:03.471Z"
     },
     {
@@ -9466,6 +9466,66 @@
           "paths_outside_末日小说": 0
         },
         "rule": "当前维护与创作只用Drive和明确指定的末日小说迁移分支，main的旧快照不作现行。未执行合并、rebase、force push或覆盖；并行创作版本不可回退。若统一分支需先核各方最新内容及冲突。"
+      },
+      "chapter_command_dedup": {
+        "status": "PASS_EXACT_READBACK_SCOPED",
+        "baseline_blob": "108c4f6bf463a44585a628c66d00577e2548298d",
+        "commit": "556df843ff410d2a9e41d3fb9902ac4a7e3bd446",
+        "old_chars": 27047,
+        "new_chars": 14010,
+        "removed_paragraphs": 28,
+        "unified": {
+          "blob": "d057086bc98dd2fce8acb7e2efe574d3a1760da9",
+          "line_map": {
+            "24": 97,
+            "25": 99,
+            "26": 100,
+            "27": 102,
+            "28": 103,
+            "29": 105,
+            "30": 106,
+            "31": 108,
+            "32": 109,
+            "34": 112,
+            "37": 114,
+            "38": 115,
+            "39": 116
+          }
+        },
+        "template": {
+          "blob": "cb9262c7942b836b714099ee909c2a417ce9764a",
+          "line_map": {
+            "44": 26,
+            "45": 27,
+            "46": 28,
+            "47": 29,
+            "48": 30,
+            "49": 31,
+            "50": 32,
+            "51": 33,
+            "53": 35,
+            "54": 36,
+            "55": 37,
+            "57": 39,
+            "58": 40,
+            "59": 41,
+            "62": 47,
+            "63": 48,
+            "64": 49,
+            "65": 50
+          },
+          "near_map": {
+            "52": 34,
+            "56": 38,
+            "61": 43
+          }
+        },
+        "obsolete": {
+          "source_line": 20,
+          "unified_line": 89,
+          "priority": "R9.108现行口径；原R7.5整段在统一规程且有历史停用标记。"
+        },
+        "scope": "上述段落逐字或明确等价比对，保留全部其他段落及段落样式/列表标识。未改变剧情、作者锁、资源账、评分或放行。"
       }
     }
   }
