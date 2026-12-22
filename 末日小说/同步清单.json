@@ -81,50 +81,50 @@
     {
       "id": "1hCK5WgBlxiEmWy_xE2KazcoZp6bIdXHzu63rBQeZZPA",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品专用创作流程/大纲创作流程.md",
-      "revision": "AIABs5_ifMEa60Q8XxLYSPVQTGq2C2s3ysr8OOUZlFC3c1nKi9y-y8lnLIQ51O3gn-A9wgIuLBbCmnk_oo3iFzcBnbxL7zv6XOE9vL7KmCI",
-      "paragraphs": 235,
-      "characters": 21425,
-      "representation": "作者V12.5原锁及B关归权威入口，A关原文保留",
-      "verified_commit": "09ba25b4afe80d954b449adcda584882ad7e7786",
-      "current_version": "V2",
-      "git_blob": "0c0b5cb60df1a61857ef013c05176ed4f4f77d75",
+      "revision": "AIABs5805O_4-aX7h65tLNnb1EaTkVA0pGmzgGve0DyApyLCR3fMfTtQKMqc_-22RCBRcpljOBEKSlEiqtjM8RnxfH6bPxNB3EL5vcbhyp8",
+      "paragraphs": 191,
+      "characters": 17466,
+      "representation": "Drive/Git逐段全文回读一致，保留其余段落样式类型及列表标识。共用补充46段收归统一规程；以两条引用替换原区段；作者锁旧黄金兑换与一人一件更正。",
+      "verified_commit": "d45302c78eb60080b4f88c8b557d748033ab38b3",
+      "current_version": "V3",
+      "git_blob": "1548cf9bf134db105b8656f71cc80e92e8c250e8",
       "modified_time": "2026-12-22T08:37:02.527Z"
     },
     {
       "id": "1kV53UlByj3n051lunN-fxGV4DPBGTNtXfi5w4f3L67g",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品专用创作流程/正文创作流程.md",
-      "revision": "AIABs59Ml_Dmro9ZKCUysiLJsbFsHaHrXk_FZgVsE3gAFV_pUFushTL2HrIYV4cZQ4jOQPckGtCTIu5oIDh10Cc7DObar4xnMENU9Gf1xCc",
-      "paragraphs": 210,
-      "characters": 17389,
-      "representation": "A关、卡字段及作者批准条款引用原文，B关全文保留",
-      "verified_commit": "1c767343f12d074a9d0179007b491155fbbaaf1d",
-      "current_version": "V2",
-      "git_blob": "62d9a0819c302ec5c8667bbef0b9caf988c2ac82",
+      "revision": "AIABs5_MZ1U5h6AqZuvCIxFcuZJ9kSZ6LhdG5rgeuuWHfa5eHRo-o6SWQ8i27KyMT_6t1YC9OOwU1D5sHFf5aWs9HvyLInW2H9uprc4uPbk",
+      "paragraphs": 166,
+      "characters": 13430,
+      "representation": "Drive/Git逐段全文回读一致，保留其余段落样式类型及列表标识。共用补充46段收归统一规程；以两条引用替换原区段；作者锁旧黄金兑换与一人一件更正。",
+      "verified_commit": "4a0d6a9edfdfffe4c5a55e0759502a3c64b7c1af",
+      "current_version": "V3",
+      "git_blob": "23ee394253bf90508ff86b456088aede05ba0469",
       "modified_time": "2026-12-22T08:37:19.940Z"
     },
     {
       "id": "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品专用创作流程/统一执行规程.md",
-      "revision": "AIABs5_bEyHpzcEKkBmDK-0Nvr7PM66wEazqtoSPakRH40IVctLfv-4qn5btsMmqJHdBXmSF2nWreUXfjjHzgyps9jUmjqFzDA8exd0WLkE",
-      "paragraphs": 228,
-      "characters": 65641,
-      "representation": "八项深度规则引用通用；通用模板中第一本四段原文移入，保留原批准边界",
+      "revision": "AIABs58fPBdjYXlRAv67SaWaRiTLGHa1djD9jYBwnTMnv_qo9ufF0y75kE3yyJ1icU2gPhpyHWyBzZZIdmDZPJ6dv1pZkUtNVNYfHOcLvIw",
+      "paragraphs": 274,
+      "characters": 70840,
+      "representation": "Drive/Git逐段全文回读一致，保留其余段落样式类型及列表标识。承接A/B完全相同46段，27段逐字移入，19段明确现行作者锁与历史候选边界；原228段除现行版本头外不变。",
       "modified_time": "2026-12-22T08:42:02.438Z",
-      "verified_commit": "1f8f28c24cb319994afe7942562b352e86a90fb3",
-      "current_version": "V2",
-      "git_blob": "d057086bc98dd2fce8acb7e2efe574d3a1760da9"
+      "verified_commit": "f27e1217069648860494dd46aa7826b5ffbe0de5",
+      "current_version": "V3",
+      "git_blob": "e786709a86817f25f9333bc6008bcffc1d29927d"
     },
     {
       "id": "1XZwuAOc-KZzUIyjKdzh65SYQtYNYwnusoxaGSGDWAdU",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品专用创作流程/章节创作指令.md",
-      "revision": "AIABs5-nOVzX8jV5StQJTst16seJ_D-9L1gkLZR9yG1x1ijkKkskVqSqKpMkibTUBZ3RYVMhaB6KESXk3ac-BoxxQfcYBxzGhH5VPFHR_WU",
+      "revision": "AIABs58-Cp6Bj8Pn47BXyDl3Kuwx0xOXIY2W4YKZp3uYNw6Ru4JD0PyxRrSiY9vwxFDr30051JHMBRNnC9WBpyDmnp2X8uwX4m3WbFHnyNw",
       "paragraphs": 124,
-      "characters": 14010,
-      "representation": "Drive/Git全文精确回读；28重复段去除，保留独有指令、作者锁与有效门禁的权威引用；R7.5历史规划停用。",
-      "verified_commit": "556df843ff410d2a9e41d3fb9902ac4a7e3bd446",
-      "current_version": "V3",
-      "git_blob": "e3446d4dceffadbf109fa6864c05c42c4596aee9",
-      "modified_time": "2026-12-22T08:39:03.471Z"
+      "characters": 14386,
+      "representation": "Drive/Git逐段全文回读一致，保留其余段落样式类型及列表标识。重复规则集中后再修正旧灾变时点、旧续写入口、旧库存引用及评分权威位置；保留原历史证据。",
+      "verified_commit": "e536338ddef2ba97545433269f2a029ac35a747f",
+      "current_version": "V4",
+      "git_blob": "94ed1b3a7f24976f4b2ae3ed56181ab65da52fff",
+      "modified_time": "2026-12-22T13:14:17.643Z"
     },
     {
       "id": "177VHTO6mQyp_LTlC4dkK2FKcWGwzj8x63LJPHbL8SH8",
@@ -779,7 +779,7 @@
       "scope": "无损迁移回归；暂停进一步精简；不改正文、大纲、作者锁、创作数据库，不解除门禁",
       "qa17": "PASS: 断句修复并回读",
       "joint_recovery_pointer": "PASS: 同步清单新增权威登记直达入口",
-      "remaining": "历史源件恢复登记全部闭合；仍待真实新RUN冻结与原证据核验、完整Google原生权限批注历史及全量视觉、剩余混合规程无损拆分、旧发布脚本实际兼容（不执行发布）。正式A12、D6/W4等质量审核仍未通过。",
+      "remaining": "历史源件恢复登记全部闭合；A/B共用补充与章节指令大块重复已集中，仍待执行与审核清单等剩余混合历史/有效规则逐项归并、真实新RUN冻结与原证据核验、完整Google原生权限批注历史及全量视觉、旧发布脚本实际兼容（不执行发布）。正式A12、D6/W4等质量审核仍未通过。",
       "historical_inheritance": {
         "status": "HISTORICAL_INHERITANCE_TRACE_PASS; QUALITY_CLOSURE_HOLD",
         "principle": "仅完成历史行到当前旧锚的可追溯映射，任何旧问题不得因有新章卡自动关闭；下一轮A12逐条据原诊断、当前实际内容、资源、原著及作者锁复判，给修前后证据或明确延后。旧评分非现行分，不按阅读新号误映射。",
@@ -8539,7 +8539,7 @@
         "formal_chapters": 117,
         "outline_blob": "8fb9b7907929ab389ba2567b69151c6ca970ce85",
         "author_lock_blob": "4434c1c30e34b6d0ad1a07d8e096c9a27b40c3b0",
-        "scope": "原23源上一轮回读22项严格一致；并行第二本最新V13的12段内容一致（Git仅无末尾换行）。本轮主规程V12逐字回读；第一本正式正文、大纲、作者锁未改。第二本独立创作状态以其最新导航为准。 通用流程V3、审核标准V1、模板V2已再次逐字回读；六段定点改动并核第一本专用原条款。"
+        "scope": "原23源上一轮回读22项严格一致；并行第二本最新V13的12段内容一致（Git仅无末尾换行）。本轮主规程V12逐字回读；第一本正式正文、大纲、作者锁未改。第二本独立创作状态以其最新导航为准。 通用流程V3、审核标准V1、模板V2已再次逐字回读；六段定点改动并核第一本专用原条款。 A/B及统一执行规程V3、章节指令V4再次完成全文回读；两处旧设定和灾变时点按现行作者锁纠正。"
       },
       "path_compatibility": {
         "status": "LOCATION_PASS_SCOPED; LEGACY_EXECUTION_NOT_TESTED",
@@ -9525,7 +9525,108 @@
           "unified_line": 89,
           "priority": "R9.108现行口径；原R7.5整段在统一规程且有历史停用标记。"
         },
-        "scope": "上述段落逐字或明确等价比对，保留全部其他段落及段落样式/列表标识。未改变剧情、作者锁、资源账、评分或放行。"
+        "scope": "上述段落逐字或明确等价比对，保留全部其他段落及段落样式/列表标识。未改变剧情、作者锁、资源账、评分或放行。",
+        "followup": {
+          "version": "V4",
+          "commit": "e536338ddef2ba97545433269f2a029ac35a747f",
+          "blob": "94ed1b3a7f24976f4b2ae3ed56181ab65da52fff",
+          "changed_lines": [
+            1,
+            107,
+            111,
+            113,
+            114,
+            116,
+            118,
+            120,
+            121
+          ],
+          "scope": "2027-06-20灾变19时与现行作者锁一致；旧20章续写与旧现金燃油、旧评分和旧工作稿版本标明非当前，保留原门禁。"
+        }
+      },
+      "shared_ab_rule_consolidation": {
+        "status": "PASS_EXACT_READBACK_SCOPED",
+        "original_sources": {
+          "A": {
+            "blob": "0c0b5cb60df1a61857ef013c05176ed4f4f77d75",
+            "ranges": [
+              [
+                48,
+                62
+              ],
+              [
+                205,
+                235
+              ]
+            ]
+          },
+          "B": {
+            "blob": "62d9a0819c302ec5c8667bbef0b9caf988c2ac82",
+            "ranges": [
+              [
+                33,
+                47
+              ],
+              [
+                180,
+                210
+              ]
+            ]
+          }
+        },
+        "destination": {
+          "path": "末日小说/第一本－末世：我的房车无限强化/作品专用创作流程/统一执行规程.md",
+          "commit": "f27e1217069648860494dd46aa7826b5ffbe0de5",
+          "blob": "e786709a86817f25f9333bc6008bcffc1d29927d",
+          "ranges": [
+            [
+              229,
+              243
+            ],
+            [
+              244,
+              274
+            ]
+          ],
+          "exact_paragraphs": 27,
+          "clarified_source_A_lines": [
+            48,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            205,
+            207,
+            215,
+            223,
+            225,
+            227,
+            233,
+            235
+          ]
+        },
+        "verified_sources": {
+          "author_lock": {
+            "blob": "4434c1c30e34b6d0ad1a07d8e096c9a27b40c3b0",
+            "lines": [
+              115,
+              166,
+              218,
+              258
+            ]
+          },
+          "supplemental_lock": {
+            "blob": "71d1357bfce7bc6b5db7f02fe3227efc5a36ccb4",
+            "scope": "三阶自动拾取唯一接收端与五米限制"
+          }
+        },
+        "scope": "先写统一规程再以原区段引用替换A/B。两份各删除44段，原各46段完全重复，原有效规则、证据与审批保留；原作者锁冲突仅依现行已批准内容纠正；旧具体章号、库存、历史授权及候选不作当前事实。未修改作者锁、正文、大纲、数据库。"
       }
     }
   }
