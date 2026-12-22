@@ -3565,8 +3565,15 @@
       "url": "https://docs.google.com/document/d/1iIHmqOyLebD4pFZNdEMeAgN_FWG4pn_j/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-20T06:40:23.341Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究报告已同步Git；证据原等级不变",
+      "backup_status": "GIT_EXACT_READBACK",
+      "backup_reference": {
+        "path": "末日小说/末日小说通用库/参考小说前百章知识库/历史研究报告/累计库及专项/00_参考小说五书累计库_版本导航_V22.md",
+        "ref": "2908d79ad5f79863fbaac9c7118f1a4be66475f9",
+        "git_blob": "263eb5d57a8a287be77591fc452fd2eaa67eb280",
+        "bytes": 1433,
+        "representation": "完整原件文本审阅，UTF8字节数及Git全文回读一致"
+      }
     },
     {
       "group": "累计库及专项",
@@ -3613,8 +3620,15 @@
       "url": "https://docs.google.com/document/d/1uW-Q-Sp-unhodTKT-CJiYolhayHkCzHf/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-20T06:31:44.991Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究报告已同步Git；证据原等级不变",
+      "backup_status": "GIT_EXACT_READBACK",
+      "backup_reference": {
+        "path": "末日小说/末日小说通用库/参考小说前百章知识库/历史研究报告/累计库及专项/00_参考小说五书累计库_版本导航_V21.md",
+        "ref": "2908d79ad5f79863fbaac9c7118f1a4be66475f9",
+        "git_blob": "df4a0739f228b346700a7d127676f43059855a85",
+        "bytes": 1127,
+        "representation": "完整原件文本审阅，UTF8字节数及Git全文回读一致"
+      }
     },
     {
       "group": "累计库及专项",
@@ -3661,8 +3675,15 @@
       "url": "https://docs.google.com/document/d/12-kYudyI-3huqYk6YH9CMtxF8NOA0Aen/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-20T06:19:45.215Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究报告已同步Git；证据原等级不变",
+      "backup_status": "GIT_EXACT_READBACK",
+      "backup_reference": {
+        "path": "末日小说/末日小说通用库/参考小说前百章知识库/历史研究报告/累计库及专项/00_参考小说四书累计库_版本导航_V20.md",
+        "ref": "2908d79ad5f79863fbaac9c7118f1a4be66475f9",
+        "git_blob": "455bab30dd81bfb5c6fb5297ace4df6f72e27f10",
+        "bytes": 937,
+        "representation": "完整原件文本审阅，UTF8字节数及Git全文回读一致"
+      }
     },
     {
       "group": "累计库及专项",
@@ -3709,8 +3730,15 @@
       "url": "https://docs.google.com/document/d/1aPk_ErgCoXl9gX6AkaMBXBfKbXRG77m9/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-19T21:57:51.500Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究报告已同步Git；证据原等级不变",
+      "backup_status": "GIT_EXACT_READBACK",
+      "backup_reference": {
+        "path": "末日小说/末日小说通用库/参考小说前百章知识库/历史研究报告/累计库及专项/00_参考小说四书累计库_版本导航_V19.md",
+        "ref": "2908d79ad5f79863fbaac9c7118f1a4be66475f9",
+        "git_blob": "5ebd18206e26d0f516771ce3f4fc5b28602ada7c",
+        "bytes": 2772,
+        "representation": "完整原件文本审阅，UTF8字节数及Git全文回读一致"
+      }
     },
     {
       "group": "累计库及专项",
@@ -3757,8 +3785,15 @@
       "url": "https://docs.google.com/document/d/1CsQLqGEijKTQkj0f5WQmfi7xTxrw6-a0/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-19T21:11:15.620Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究报告已同步Git；证据原等级不变",
+      "backup_status": "GIT_EXACT_READBACK",
+      "backup_reference": {
+        "path": "末日小说/末日小说通用库/参考小说前百章知识库/历史研究报告/累计库及专项/00_参考小说三书累计库_版本导航_V18.md",
+        "ref": "2908d79ad5f79863fbaac9c7118f1a4be66475f9",
+        "git_blob": "93978d09f32926de85e1844ea222faed60aa005a",
+        "bytes": 1503,
+        "representation": "完整原件文本审阅，UTF8字节数及Git全文回读一致"
+      }
     },
     {
       "group": "累计库及专项",
@@ -3805,8 +3840,15 @@
       "url": "https://docs.google.com/document/d/1SpKL4gWEJ6WVpmzdIGp_GRqBMJKUZvAP/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-19T20:49:22.064Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究报告已同步Git；证据原等级不变",
+      "backup_status": "GIT_EXACT_READBACK",
+      "backup_reference": {
+        "path": "末日小说/末日小说通用库/参考小说前百章知识库/历史研究报告/累计库及专项/00_参考小说三书累计库_版本导航_V17.md",
+        "ref": "2908d79ad5f79863fbaac9c7118f1a4be66475f9",
+        "git_blob": "1c5ab9139185d58f8d5bb43ca9d1eb7fcf27d7d9",
+        "bytes": 2687,
+        "representation": "完整原件文本审阅，UTF8字节数及Git全文回读一致"
+      }
     },
     {
       "group": "累计库及专项",
