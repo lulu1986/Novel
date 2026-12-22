@@ -505,14 +505,24 @@
       "bytes": 30322,
       "url": "https://docs.google.com/spreadsheets/d/1542G2q1XQj5ink_o8MgBp1SBLUSVkfWH/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-11T07:50:14.889Z",
-      "backup_status": "DRIVE_RECOVERY_HASH_VERIFIED",
+      "backup_status": "DRIVE_RECOVERY_VERIFIED",
       "review_route": "历史Excel隔离恢复副本；禁止作为现行账",
       "backup_reference": {
         "drive_id": "1XXtUJwfiY8ipSzNbSG4R1oBdrPQRk_yD",
         "folder_id": "1mpdlcfTVLgzw5Rh3mt-DektJs1UZKSV4",
         "bytes": 30322,
         "sha256": "1eef3cff32c38ae8fb0ad32388e88c1bbc8a17d470ac9303ee9af285c0880dc7",
-        "representation": "Drive原件与独立恢复副本SHA256元数据、大小、MIME、非共享及目的目录一致；本次未逐个打开Excel或重算旧公式。"
+        "representation": "原件Drive SHA256元数据与恢复副本实际下载字节重算相同；实际导入、全部工作表读取、ZIP CRC通过。旧公式未重新计算，原件保留。",
+        "actual_restore": {
+          "sha256": "1eef3cff32c38ae8fb0ad32388e88c1bbc8a17d470ac9303ee9af285c0880dc7",
+          "bytes": 30322,
+          "zip_crc": "PASS",
+          "zip_members": 14,
+          "sheets": 7,
+          "formulas": 2,
+          "actual_import": "PASS",
+          "method": "实际下载隔离副本、本地重算SHA256、ZIP全成员CRC、原生OOXML解析及artifact_tool导入，所有工作表A1:B2实际读取；不重算历史公式，不改文件。"
+        }
       }
     },
     {
@@ -1933,14 +1943,24 @@
       "bytes": 15747,
       "url": "https://docs.google.com/spreadsheets/d/1cRnYyQnLoLOAIiaWQlMVnuQMFYiRQM1D/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T14:09:32.354Z",
-      "backup_status": "DRIVE_RECOVERY_HASH_VERIFIED",
+      "backup_status": "DRIVE_RECOVERY_VERIFIED",
       "review_route": "历史Excel隔离恢复副本；禁止作为现行账",
       "backup_reference": {
         "drive_id": "1IW3jE0m4VD9wNK2PotENed8m3DzOaQG0",
         "folder_id": "1mpdlcfTVLgzw5Rh3mt-DektJs1UZKSV4",
         "bytes": 15747,
         "sha256": "77e630e2c9b9dca9016372a2f9f650d284c02f0764a90c4f321432878c712a68",
-        "representation": "Drive原件与独立恢复副本SHA256元数据、大小、MIME、非共享及目的目录一致；本次未逐个打开Excel或重算旧公式。"
+        "representation": "原件Drive SHA256元数据与恢复副本实际下载字节重算相同；实际导入、全部工作表读取、ZIP CRC通过。旧公式未重新计算，原件保留。",
+        "actual_restore": {
+          "sha256": "77e630e2c9b9dca9016372a2f9f650d284c02f0764a90c4f321432878c712a68",
+          "bytes": 15747,
+          "zip_crc": "PASS",
+          "zip_members": 12,
+          "sheets": 5,
+          "formulas": 0,
+          "actual_import": "PASS",
+          "method": "实际下载隔离副本、本地重算SHA256、ZIP全成员CRC、原生OOXML解析及artifact_tool导入，所有工作表A1:B2实际读取；不重算历史公式，不改文件。"
+        }
       }
     },
     {
@@ -2465,14 +2485,24 @@
       "bytes": 16990,
       "url": "https://docs.google.com/spreadsheets/d/1QQ2LAgbpclKR34djgUmlQLv4_hiwGxs9/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T06:57:23.650Z",
-      "backup_status": "DRIVE_RECOVERY_HASH_VERIFIED",
+      "backup_status": "DRIVE_RECOVERY_VERIFIED",
       "review_route": "历史Excel隔离恢复副本；禁止作为现行账",
       "backup_reference": {
         "drive_id": "1nxuOBR4QRkhhRsyGUMMbIKnnKOMkI5Ws",
         "folder_id": "1mpdlcfTVLgzw5Rh3mt-DektJs1UZKSV4",
         "bytes": 16990,
         "sha256": "a8024ff2b871ae1359b018883e9c7282abaac4a4a45681ec8ff7f5e64b57ee86",
-        "representation": "Drive原件与独立恢复副本SHA256元数据、大小、MIME、非共享及目的目录一致；本次未逐个打开Excel或重算旧公式。"
+        "representation": "原件Drive SHA256元数据与恢复副本实际下载字节重算相同；实际导入、全部工作表读取、ZIP CRC通过。旧公式未重新计算，原件保留。",
+        "actual_restore": {
+          "sha256": "a8024ff2b871ae1359b018883e9c7282abaac4a4a45681ec8ff7f5e64b57ee86",
+          "bytes": 16990,
+          "zip_crc": "PASS",
+          "zip_members": 11,
+          "sheets": 4,
+          "formulas": 36,
+          "actual_import": "PASS",
+          "method": "实际下载隔离副本、本地重算SHA256、ZIP全成员CRC、原生OOXML解析及artifact_tool导入，所有工作表A1:B2实际读取；不重算历史公式，不改文件。"
+        }
       }
     },
     {
@@ -2508,14 +2538,24 @@
       "bytes": 31099,
       "url": "https://docs.google.com/spreadsheets/d/1MJFJar5xpQoYcH6_eSimXVqQvpJTtqqW/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T06:42:36.565Z",
-      "backup_status": "DRIVE_RECOVERY_HASH_VERIFIED",
+      "backup_status": "DRIVE_RECOVERY_VERIFIED",
       "review_route": "历史Excel隔离恢复副本；禁止作为现行账",
       "backup_reference": {
         "drive_id": "1XGIraRC0nWJU5de-7kR8_KPVneR2Dq8k",
         "folder_id": "1mpdlcfTVLgzw5Rh3mt-DektJs1UZKSV4",
         "bytes": 31099,
         "sha256": "e1cb3de6c0ffdd9642583cccfd3b8e8b9f0637169dbba337e812ae8980309a44",
-        "representation": "Drive原件与独立恢复副本SHA256元数据、大小、MIME、非共享及目的目录一致；本次未逐个打开Excel或重算旧公式。"
+        "representation": "原件Drive SHA256元数据与恢复副本实际下载字节重算相同；实际导入、全部工作表读取、ZIP CRC通过。旧公式未重新计算，原件保留。",
+        "actual_restore": {
+          "sha256": "e1cb3de6c0ffdd9642583cccfd3b8e8b9f0637169dbba337e812ae8980309a44",
+          "bytes": 31099,
+          "zip_crc": "PASS",
+          "zip_members": 12,
+          "sheets": 5,
+          "formulas": 38,
+          "actual_import": "PASS",
+          "method": "实际下载隔离副本、本地重算SHA256、ZIP全成员CRC、原生OOXML解析及artifact_tool导入，所有工作表A1:B2实际读取；不重算历史公式，不改文件。"
+        }
       }
     },
     {
@@ -3443,14 +3483,24 @@
       "bytes": 77665,
       "url": "https://docs.google.com/spreadsheets/d/1MBU2E4XZzQOcGUt_u1Vkc8dbq31lfaDg/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T17:57:59.644Z",
-      "backup_status": "DRIVE_RECOVERY_HASH_VERIFIED",
+      "backup_status": "DRIVE_RECOVERY_VERIFIED",
       "review_route": "历史Excel隔离恢复副本；禁止作为现行账",
       "backup_reference": {
         "drive_id": "1ls1IfetVwXfmolUJcDvALAmBjRj2hC-j",
         "folder_id": "1mpdlcfTVLgzw5Rh3mt-DektJs1UZKSV4",
         "bytes": 77665,
         "sha256": "d3bd0a1f61cafe008678f17c8a91d0da7ff907db101c924660ddb422cddb3a4e",
-        "representation": "Drive原件与独立恢复副本SHA256元数据、大小、MIME、非共享及目的目录一致；本次未逐个打开Excel或重算旧公式。"
+        "representation": "原件Drive SHA256元数据与恢复副本实际下载字节重算相同；实际导入、全部工作表读取、ZIP CRC通过。旧公式未重新计算，原件保留。",
+        "actual_restore": {
+          "sha256": "d3bd0a1f61cafe008678f17c8a91d0da7ff907db101c924660ddb422cddb3a4e",
+          "bytes": 77665,
+          "zip_crc": "PASS",
+          "zip_members": 26,
+          "sheets": 19,
+          "formulas": 100,
+          "actual_import": "PASS",
+          "method": "实际下载隔离副本、本地重算SHA256、ZIP全成员CRC、原生OOXML解析及artifact_tool导入，所有工作表A1:B2实际读取；不重算历史公式，不改文件。"
+        }
       }
     },
     {
@@ -3522,14 +3572,24 @@
       "bytes": 70005,
       "url": "https://docs.google.com/spreadsheets/d/1v6yusV6CfJCI4wkj0I3tqKJxm1V16TDY/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T11:12:32.901Z",
-      "backup_status": "DRIVE_RECOVERY_HASH_VERIFIED",
+      "backup_status": "DRIVE_RECOVERY_VERIFIED",
       "review_route": "历史Excel隔离恢复副本；禁止作为现行账",
       "backup_reference": {
         "drive_id": "1bsaqhBOZ0HnGduvixgX5PVigX02gzw0B",
         "folder_id": "1mpdlcfTVLgzw5Rh3mt-DektJs1UZKSV4",
         "bytes": 70005,
         "sha256": "4ba12eb7b21c48f27fe7ef84324f93e335d185a0cc2df2b282044adf90a2b5f5",
-        "representation": "Drive原件与独立恢复副本SHA256元数据、大小、MIME、非共享及目的目录一致；本次未逐个打开Excel或重算旧公式。"
+        "representation": "原件Drive SHA256元数据与恢复副本实际下载字节重算相同；实际导入、全部工作表读取、ZIP CRC通过。旧公式未重新计算，原件保留。",
+        "actual_restore": {
+          "sha256": "4ba12eb7b21c48f27fe7ef84324f93e335d185a0cc2df2b282044adf90a2b5f5",
+          "bytes": 70005,
+          "zip_crc": "PASS",
+          "zip_members": 24,
+          "sheets": 17,
+          "formulas": 102,
+          "actual_import": "PASS",
+          "method": "实际下载隔离副本、本地重算SHA256、ZIP全成员CRC、原生OOXML解析及artifact_tool导入，所有工作表A1:B2实际读取；不重算历史公式，不改文件。"
+        }
       }
     },
     {
@@ -3589,14 +3649,24 @@
       "bytes": 38533,
       "url": "https://docs.google.com/spreadsheets/d/1QvLRFuy9olGjP0hOxIuED3-wQafAPA-L/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T10:48:29.919Z",
-      "backup_status": "DRIVE_RECOVERY_HASH_VERIFIED",
+      "backup_status": "DRIVE_RECOVERY_VERIFIED",
       "review_route": "历史Excel隔离恢复副本；禁止作为现行账",
       "backup_reference": {
         "drive_id": "1Hwqki1RPketjZdLSLP7eIYh-KDUPD07E",
         "folder_id": "1mpdlcfTVLgzw5Rh3mt-DektJs1UZKSV4",
         "bytes": 38533,
         "sha256": "b300aafb4127712d5b33116b1f75e4906ecd53934abf5b3f73a93afb3d37c197",
-        "representation": "Drive原件与独立恢复副本SHA256元数据、大小、MIME、非共享及目的目录一致；本次未逐个打开Excel或重算旧公式。"
+        "representation": "原件Drive SHA256元数据与恢复副本实际下载字节重算相同；实际导入、全部工作表读取、ZIP CRC通过。旧公式未重新计算，原件保留。",
+        "actual_restore": {
+          "sha256": "b300aafb4127712d5b33116b1f75e4906ecd53934abf5b3f73a93afb3d37c197",
+          "bytes": 38533,
+          "zip_crc": "PASS",
+          "zip_members": 14,
+          "sheets": 7,
+          "formulas": 152,
+          "actual_import": "PASS",
+          "method": "实际下载隔离副本、本地重算SHA256、ZIP全成员CRC、原生OOXML解析及artifact_tool导入，所有工作表A1:B2实际读取；不重算历史公式，不改文件。"
+        }
       }
     },
     {
@@ -3632,14 +3702,24 @@
       "bytes": 30979,
       "url": "https://docs.google.com/spreadsheets/d/1uOYPSzirTJwXM5--C3mYfLn_r0qApZPs/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T09:55:03.172Z",
-      "backup_status": "DRIVE_RECOVERY_HASH_VERIFIED",
+      "backup_status": "DRIVE_RECOVERY_VERIFIED",
       "review_route": "历史Excel隔离恢复副本；禁止作为现行账",
       "backup_reference": {
         "drive_id": "1G_KsvSbaMuBCaA1xw4SDUNDqX0b47T5V",
         "folder_id": "1mpdlcfTVLgzw5Rh3mt-DektJs1UZKSV4",
         "bytes": 30979,
         "sha256": "de1e91fec38164b0871dc4dd107abdfa24eae2315932be0a4861004791639889",
-        "representation": "Drive原件与独立恢复副本SHA256元数据、大小、MIME、非共享及目的目录一致；本次未逐个打开Excel或重算旧公式。"
+        "representation": "原件Drive SHA256元数据与恢复副本实际下载字节重算相同；实际导入、全部工作表读取、ZIP CRC通过。旧公式未重新计算，原件保留。",
+        "actual_restore": {
+          "sha256": "de1e91fec38164b0871dc4dd107abdfa24eae2315932be0a4861004791639889",
+          "bytes": 30979,
+          "zip_crc": "PASS",
+          "zip_members": 12,
+          "sheets": 5,
+          "formulas": 46,
+          "actual_import": "PASS",
+          "method": "实际下载隔离副本、本地重算SHA256、ZIP全成员CRC、原生OOXML解析及artifact_tool导入，所有工作表A1:B2实际读取；不重算历史公式，不改文件。"
+        }
       }
     },
     {
@@ -7852,14 +7932,16 @@
   "classification": {
     "basis": "旧ID登记和分类；源件存续全部通过。7份额外main既有文件实际字节重算SHA256并匹配，6个ZIP CRC通过不等于独立备份；仍唯一原件不删。",
     "counts": {
-      "作品历史文本：内容审核后同步，非现行依据": 302,
+      "历史作品原生文档隔离恢复；禁止作为现行依据": 73,
       "历史原件已同步Git；不可作为现行依据": 12,
-      "二进制或表格：先哈希、结构和内容审查": 9,
+      "作品历史文本：内容审核后同步，非现行依据": 229,
+      "历史Excel隔离恢复副本；禁止作为现行账": 8,
       "既有正文版本链": 50,
       "既有Git完整内容的SHA256别名；历史原件保留": 15,
       "历史原件与独立隔离ZIP成员SHA256一致": 27,
       "独立隔离ZIP恢复副本，原件保留": 6,
       "工具代码：先安全与路径审查，禁止执行旧脚本": 19,
+      "二进制或表格：先哈希、结构和内容审查": 1,
       "既有Git登记，待按需复核": 13,
       "隔离原生恢复快照，非独立现行源件": 1
     }
@@ -8251,13 +8333,18 @@
     }
   },
   "xlsx_recovery": {
-    "status": "ALL_HISTORICAL_XLSX_RECOVERY_LOCATED",
+    "status": "ALL_HISTORICAL_XLSX_RECOVERY_LOCATED; 8_NEW_COPIES_ACTUAL_IMPORT_PASS",
     "total": 15,
     "new_copies": 8,
     "existing_other_verified": 7,
     "pending": 0,
     "folder_id": "1mpdlcfTVLgzw5Rh3mt-DektJs1UZKSV4",
-    "limit": "新增副本为Drive原生文件级复制，SHA256元数据及大小一致；未逐一实际下载、打开旧Excel、重算旧公式；原件保留。"
+    "limit": "8份新增历史Excel实际下载、哈希重算、CRC及导入全部通过；7份其他已有恢复来源保留原验收边界。历史公式没有重新计算，非原生微软应用或全面视觉验收。",
+    "actual_download_pass": 8,
+    "actual_import_pass": 8,
+    "worksheets": 69,
+    "formula_xml_cells": 476,
+    "zip_members": 125
   },
   "native_recovery": {
     "status": "ALL_HISTORICAL_NATIVE_DOCS_RECOVERY_LOCATED",
