@@ -177,14 +177,14 @@
     {
       "id": "1WXDCxuY_SEiT7u78hx9Mx1n6qByHsxKzdUKtyJrOylw",
       "path": "末日小说/第二本－待定书名/作品总导航.md",
-      "revision": "AIABs589nVYq8nqa8LTgQm6M0jaUMc5lh5dj4kfOBxedHmUou1TyGw-5ssda_VUpa2R1O1uf111TegjcjvMd04ymbYGg8u_DFjX2msELmzI",
+      "revision": "AIABs5-Hjx6hP0dMIF0pyvwnyz98FKhMyYUlSzp_0ZztjiQVWpDX2-IjVq_l4IqUE7Hfx3GU7e30VlabhIG-JKY5ArUgGOrRAYct0VrnO9Y",
       "paragraphs": 12,
-      "characters": 1350,
-      "representation": "并行创作V13，Drive段落文本与Git一致，仅Git缺最后换行；维护未修改本书内容，实时进展另查导航。",
-      "current_version": "V13",
-      "verified_commit": "c02772ed01482b4069e626fd578b62ce1cf817a2",
-      "git_blob": "69dcb42d866fd57614a91b71c70ca70cd5423da5",
-      "modified_time": "2026-12-22T12:35:10.183Z"
+      "characters": 1494,
+      "representation": "并行创作最新导航：Drive段落文本与固定Git读回一致（仅末尾换行归一）；维护未修改本书内容，实时进展另查导航。",
+      "current_version": "V21",
+      "verified_commit": "64c105419747fb0e135af7e74b47d760e29b0397",
+      "git_blob": "ec91df39f8e53ffdd77f109dfbeab20c2a524939",
+      "modified_time": "2026-12-22T15:28:49.692Z"
     },
     {
       "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
@@ -740,7 +740,7 @@
     "current_version": "V16",
     "verified_commit": "99044a9edad1723ce1e1c98663222705716c470a",
     "scope": "历史恢复登记闭合；核心无损回归专项完成；不降低任何创作门禁，归档原件保留。",
-    "status": "CORE_ORGANIZATION_CLOSED_SCOPED; ALL_803_RECOVERY_REGISTERED; NATIVE_FULL_FIDELITY_HOLD; CREATIVE_RELEASE_HOLD; NO_UNVERIFIED_DELETION",
+    "status": "CORE_ORGANIZATION_CLOSED_SCOPED; ALL_803_RECOVERY_REGISTERED; NATIVE_ORIGINAL_ACCESS_METADATA_PASS; PUBLICATION_READ_ONLY_PREFLIGHT_PASS; NATIVE_FULL_FIDELITY_NOT_TESTED; CREATIVE_RELEASE_HOLD; NO_UNVERIFIED_DELETION",
     "current_cleanup": {
       "scope": "六份流程及模板，固定V9前后对比；保留审批及原门禁",
       "files": 6,
@@ -782,7 +782,7 @@
       "scope": "无损迁移回归；暂停进一步精简；不改正文、大纲、作者锁、创作数据库，不解除门禁",
       "qa17": "PASS: 断句修复并回读",
       "joint_recovery_pointer": "PASS: 同步清单新增权威登记直达入口",
-      "remaining": "核心整理专项结案，不继续无限精简。剩余混合原文保留；原生恢复完整性和旧发布脚本兼容保留限制，真实新RUN及正式A12、D6/W4随实际创作任务另验。第二本并行进度不回退。",
+      "remaining": "核心整理和可执行只读复核结案。24源权限/批注/版本列表已检查，抽读4份旧版；旧发布源只读路径及章序检查通过但不执行发布。完整原生异地/跨账号恢复与全量视觉未验，原件保留。真实新RUN及正式A12、D6/W4等创作质量门禁按作品任务另验。第二本导航并行版本V21已按实际读回登记，不改其内容。",
       "historical_inheritance": {
         "status": "HISTORICAL_INHERITANCE_TRACE_PASS; QUALITY_CLOSURE_HOLD",
         "principle": "仅完成历史行到当前旧锚的可追溯映射，任何旧问题不得因有新章卡自动关闭；下一轮A12逐条据原诊断、当前实际内容、资源、原著及作者锁复判，给修前后证据或明确延后。旧评分非现行分，不按阅读新号误映射。",
@@ -8154,9 +8154,9 @@
         {
           "id": "MIG-REG-05",
           "severity": "MAJOR",
-          "status": "CORE_ORGANIZATION_CLOSED_SCOPED; NATIVE_FULL_FIDELITY_LIVE_RUN_HOLD",
+          "status": "CORE_ORGANIZATION_CLOSED_SCOPED; ORIGINAL_NATIVE_ACCESS_PASS; FULL_RESTORE_AND_LIVE_RUN_NOT_TESTED",
           "source": "接管与恢复",
-          "detail": "核心组织、恢复登记和CLI等专项已验，历史及有效混合原件保留，不再作为复工阻断；完整原生Google恢复、旧发布脚本实际兼容和真实新RUN仍未验，不准删原件或放行正文。"
+          "detail": "核心整理和可执行只读复核结案。24源权限/批注/版本列表已检查，抽读4份旧版；旧发布源只读路径及章序检查通过但不执行发布。完整原生异地/跨账号恢复与全量视觉未验，原件保留。真实新RUN及正式A12、D6/W4等创作质量门禁按作品任务另验。第二本导航并行版本V21已按实际读回登记，不改其内容。"
         },
         {
           "id": "MIG-REG-06",
@@ -10239,7 +10239,235 @@
           "behind": 1,
           "changed_paths_outside_末日小说": 0,
           "merged": false
-        }
+        },
+        "native_source_verification": {
+          "status": "PASS_ORIGINAL_ACCESS_METADATA; HISTORICAL_TEXT_SAMPLES_PASS; FULL_NATIVE_RESTORE_NOT_CLAIMED",
+          "scope": "23原登记核心源及第一本统一创作数据库，共24份；实际逐件调用权限元数据、全部可见批注（含删除）、版本列表；不改变权限、不恢复覆盖原件，不将账号身份或邮件写入Git。",
+          "checked_files": 24,
+          "private_owner_only": 24,
+          "visible_comments": 0,
+          "visible_replies": 0,
+          "revision_entries": 815,
+          "all_listed_without_next_page": true,
+          "columns": [
+            "manifest_file_index_or_workbook",
+            "listed_revision_count",
+            "current_revision_id",
+            "previous_revision_id"
+          ],
+          "rows": [
+            [
+              0,
+              14,
+              "33",
+              "32"
+            ],
+            [
+              1,
+              6,
+              "7",
+              "6"
+            ],
+            [
+              2,
+              6,
+              "7",
+              "6"
+            ],
+            [
+              3,
+              6,
+              "7",
+              "6"
+            ],
+            [
+              4,
+              97,
+              "221",
+              "220"
+            ],
+            [
+              5,
+              78,
+              "151",
+              "150"
+            ],
+            [
+              6,
+              7,
+              "9",
+              "8"
+            ],
+            [
+              7,
+              13,
+              "20",
+              "19"
+            ],
+            [
+              8,
+              14,
+              "21",
+              "20"
+            ],
+            [
+              9,
+              65,
+              "102",
+              "101"
+            ],
+            [
+              10,
+              23,
+              "35",
+              "33"
+            ],
+            [
+              11,
+              3,
+              "5",
+              "3"
+            ],
+            [
+              12,
+              6,
+              "7",
+              "6"
+            ],
+            [
+              13,
+              108,
+              "261",
+              "260"
+            ],
+            [
+              14,
+              7,
+              "25",
+              "20"
+            ],
+            [
+              15,
+              21,
+              "78",
+              "77"
+            ],
+            [
+              16,
+              15,
+              "21",
+              "20"
+            ],
+            [
+              17,
+              30,
+              "52",
+              "51"
+            ],
+            [
+              18,
+              68,
+              "145",
+              "144"
+            ],
+            [
+              19,
+              46,
+              "101",
+              "99"
+            ],
+            [
+              20,
+              9,
+              "16",
+              "15"
+            ],
+            [
+              21,
+              101,
+              "0B587Dy9DoXixYnVEay8yVXFvbHVPYUVlOStsbVlGSmlLaXhRPQ",
+              "0B587Dy9DoXixbFJPV2NnQ3NyaE9pdTVhTHpaZmEyVU5oVmRrPQ"
+            ],
+            [
+              22,
+              5,
+              "5",
+              "4"
+            ],
+            [
+              "workbook",
+              67,
+              "135",
+              "134"
+            ]
+          ],
+          "workbook_id": "1R0dGsBD3-6EVKB2DlQnCuG7mA1P63pxSjI2P2U2D3Q0",
+          "sample_fetches": [
+            {
+              "file_index": 0,
+              "revision": "32",
+              "git_ref": "2ab4aece364573794ebe1ca9f36f9aeb89954eab",
+              "normalized_text_exact": true,
+              "chars": 3881
+            },
+            {
+              "file_index": 4,
+              "revision": "220",
+              "git_ref": "aeeb82ea1bf5a97d6364dc34d30ff649f80910ff",
+              "normalized_text_exact": true,
+              "chars": 2603
+            },
+            {
+              "file_index": 13,
+              "revision": "260",
+              "git_ref": "2cc4c96de2705e5d5f2799c4c23039e88742a48e",
+              "normalized_text_exact": false,
+              "nonwhitespace_exact": true,
+              "export_chars": 196668,
+              "git_chars": 196462,
+              "note": "导出额外空白/换行，不声称格式一致"
+            },
+            {
+              "file_index": 5,
+              "revision": "150",
+              "readable": true,
+              "export_chars": 137115,
+              "note": "实际读取非空历史内容，未逐字对比对应Git版本"
+            }
+          ],
+          "limitations": "历史列表可访问不代表各版本均已逐一读取、在新账号完整重建或具有同一原生权限/批注/历史/全量视觉。原件保留；原生恢复副本和Office内容已有分级验收记录，不将其抬升为完整原生恢复。"
+        },
+        "publication_preflight": {
+          "status": "PASS_READ_ONLY_SOURCE_ROUTING; LEGACY_DIRECT_EXECUTION_NOT_AUTHORIZED_OR_TESTED",
+          "formal": {
+            "id": "1ypf-oSvbI1-yuyUPdcVJcJLa8q5I4jji",
+            "parent": "1YXdHGCLbVcSxKb5Eg_JOC5PilFqiRgOJ",
+            "name": "正式发布正文.txt",
+            "bytes": 979167,
+            "sha256": "f3d4e5db3b6566903b18c028b5b5ac72b6adbde7eaf68312c1da8700e5287a1e",
+            "chapters": 117,
+            "continuous": true
+          },
+          "legacy": {
+            "id": "1tfg1pzxrClEGJvUguqtPMZC9MJCm1z_C",
+            "parent": "1egfSe9X2_yBoLTyD4bOuabegHVccJHly",
+            "name": "正文_2026-11-30.txt",
+            "bytes": 278556,
+            "sha256": "b93ad20a1a5c3f1b95a3f4b2a47b6f4b28bc54b8ad10268768947d97fabfc386",
+            "chapters": 35,
+            "continuous": true
+          },
+          "notebook": {
+            "id": "1NEumQGEMW95NSWNE9tE0tuoeHXM28FIe",
+            "sha256": "28a868afa5fd49766252fbca67ac55c2de06e982fddb5ab6f3e8dc21828e1291"
+          },
+          "legacy_script": {
+            "id": "1GwuC9SFkwoch5kqh03zMTSK4bqXlgSYy",
+            "sha256": "6af699be821ad4ce04427d7840d75b92037deb520a36c12f1ad96daebc863f26"
+          },
+          "method": "真实Drive文件ID/名称/父目录/大小/哈希元数据和两份正文实际全文章序检查。此前发布笔记本七个代码单元AST检查沿已有记录。新旧正文实际文本不同；旧相对路径脚本不得改指现行稿或直接运行。未读取凭证、未启动发布代码、未进行网络发布。"
+        },
+        "final_disposition": "核心整理及可执行的只读复核已结案；未验证的原生全保真恢复和生产发布执行保留为限制，不是正常大纲研究的前置。实际创作RUN及文学终审按各作品任务另行完成。无需为结案造测试作品或反复创建现行文件。"
       }
     }
   }
