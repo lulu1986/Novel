@@ -4557,8 +4557,18 @@
       "bytes": 734,
       "url": "https://drive.google.com/file/d/1o6Pz1PWLaNODRdb1mwKRFPllj5IIc8pd/view?usp=drivesdk",
       "modified": "2026-11-15T21:33:04.870Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "工具代码：先安全与路径审查，禁止执行旧脚本"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "dd180ec6ba3eb9b051add6922770181af74ffb407a08d91a759341ae934edc73",
+      "backup_reference": {
+        "drive_id": "1p2Ol6TZ82934pM3jZ0uRH0PF2NT6a_uB",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "4b9d2fc7ede583551238eef268c1770218c20c3e0eb2817d8ae12e94359a08e3",
+        "member": "retired_tools_this_round/_count_handoff.py",
+        "bytes": 734,
+        "sha256": "dd180ec6ba3eb9b051add6922770181af74ffb407a08d91a759341ae934edc73",
+        "representation": "源件按ID实际原始字节下载，名称、大小、修改时间与登记一致；本地压缩后上传，实际重新下载SHA256一致、CRC与全部成员SHA256验证通过；非异地备份。"
+      }
     },
     {
       "id": "1H5oHOH8TZnk9OvSNBalfNi1LFS10F1VO",
@@ -4569,8 +4579,18 @@
       "bytes": 543,
       "url": "https://drive.google.com/file/d/1H5oHOH8TZnk9OvSNBalfNi1LFS10F1VO/view?usp=drivesdk",
       "modified": "2026-11-15T21:26:02.350Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "24a284dcbd3c1bbc0bdac3233db707238fc9ee91e9a68c91280850ca16b10784",
+      "backup_reference": {
+        "drive_id": "1p2Ol6TZ82934pM3jZ0uRH0PF2NT6a_uB",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "4b9d2fc7ede583551238eef268c1770218c20c3e0eb2817d8ae12e94359a08e3",
+        "member": "retired_tools_this_round/_audit_now.txt",
+        "bytes": 543,
+        "sha256": "24a284dcbd3c1bbc0bdac3233db707238fc9ee91e9a68c91280850ca16b10784",
+        "representation": "源件按ID实际原始字节下载，名称、大小、修改时间与登记一致；本地压缩后上传，实际重新下载SHA256一致、CRC与全部成员SHA256验证通过；非异地备份。"
+      }
     },
     {
       "id": "1mABsbQyaJqFrk290xJGyobBfvlIvnPXV",
@@ -4581,8 +4601,18 @@
       "bytes": 2452,
       "url": "https://drive.google.com/file/d/1mABsbQyaJqFrk290xJGyobBfvlIvnPXV/view?usp=drivesdk",
       "modified": "2026-11-15T21:25:57.489Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "工具代码：先安全与路径审查，禁止执行旧脚本"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "bd1484248352440c8755e3fcc03cdb7d336607a2bf6662830ad241180f97d3d6",
+      "backup_reference": {
+        "drive_id": "1p2Ol6TZ82934pM3jZ0uRH0PF2NT6a_uB",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "4b9d2fc7ede583551238eef268c1770218c20c3e0eb2817d8ae12e94359a08e3",
+        "member": "retired_tools_this_round/_audit_now.py",
+        "bytes": 2452,
+        "sha256": "bd1484248352440c8755e3fcc03cdb7d336607a2bf6662830ad241180f97d3d6",
+        "representation": "源件按ID实际原始字节下载，名称、大小、修改时间与登记一致；本地压缩后上传，实际重新下载SHA256一致、CRC与全部成员SHA256验证通过；非异地备份。"
+      }
     },
     {
       "id": "1jsUS2GUuSh-srtdPW3EyYPl2SHBPqCcJ",
@@ -4593,8 +4623,18 @@
       "bytes": 822,
       "url": "https://drive.google.com/file/d/1jsUS2GUuSh-srtdPW3EyYPl2SHBPqCcJ/view?usp=drivesdk",
       "modified": "2026-11-15T21:24:25.657Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "工具代码：先安全与路径审查，禁止执行旧脚本"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "cc5b743fb2f9d40b6209e234d3636a40faa6f5f9a0ebb06fee5265ca1ee2ae08",
+      "backup_reference": {
+        "drive_id": "1p2Ol6TZ82934pM3jZ0uRH0PF2NT6a_uB",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "4b9d2fc7ede583551238eef268c1770218c20c3e0eb2817d8ae12e94359a08e3",
+        "member": "retired_tools_this_round/_extract_win.py",
+        "bytes": 822,
+        "sha256": "cc5b743fb2f9d40b6209e234d3636a40faa6f5f9a0ebb06fee5265ca1ee2ae08",
+        "representation": "源件按ID实际原始字节下载，名称、大小、修改时间与登记一致；本地压缩后上传，实际重新下载SHA256一致、CRC与全部成员SHA256验证通过；非异地备份。"
+      }
     },
     {
       "id": "1TrW_LSz-VpAm1yKdcGHf9NKflsOyRAvB",
@@ -4605,8 +4645,18 @@
       "bytes": 1459,
       "url": "https://drive.google.com/file/d/1TrW_LSz-VpAm1yKdcGHf9NKflsOyRAvB/view?usp=drivesdk",
       "modified": "2026-11-15T21:24:01.403Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "工具代码：先安全与路径审查，禁止执行旧脚本"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "2df616bdc2b461b4b8aa82ad5bdb2602667f818a49010c53d3af54902e13ff44",
+      "backup_reference": {
+        "drive_id": "1p2Ol6TZ82934pM3jZ0uRH0PF2NT6a_uB",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "4b9d2fc7ede583551238eef268c1770218c20c3e0eb2817d8ae12e94359a08e3",
+        "member": "retired_tools_this_round/_extract_keys.py",
+        "bytes": 1459,
+        "sha256": "2df616bdc2b461b4b8aa82ad5bdb2602667f818a49010c53d3af54902e13ff44",
+        "representation": "源件按ID实际原始字节下载，名称、大小、修改时间与登记一致；本地压缩后上传，实际重新下载SHA256一致、CRC与全部成员SHA256验证通过；非异地备份。"
+      }
     },
     {
       "id": "1MLdo_seZcmxM6uVELlh22sJeyzEOvjkx",
@@ -4617,8 +4667,18 @@
       "bytes": 2397,
       "url": "https://drive.google.com/file/d/1MLdo_seZcmxM6uVELlh22sJeyzEOvjkx/view?usp=drivesdk",
       "modified": "2026-11-15T21:23:29.764Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "工具代码：先安全与路径审查，禁止执行旧脚本"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "fc8716b403fe16a89758b7e63e8b70e3e105e1e19f01520f7c261fb895eaea66",
+      "backup_reference": {
+        "drive_id": "1p2Ol6TZ82934pM3jZ0uRH0PF2NT6a_uB",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "4b9d2fc7ede583551238eef268c1770218c20c3e0eb2817d8ae12e94359a08e3",
+        "member": "retired_tools_this_round/_extract_heads.py",
+        "bytes": 2397,
+        "sha256": "fc8716b403fe16a89758b7e63e8b70e3e105e1e19f01520f7c261fb895eaea66",
+        "representation": "源件按ID实际原始字节下载，名称、大小、修改时间与登记一致；本地压缩后上传，实际重新下载SHA256一致、CRC与全部成员SHA256验证通过；非异地备份。"
+      }
     },
     {
       "id": "1LarqHpYJPJsm1HSCL05LuBmrKa_QCghZ",
@@ -4629,8 +4689,18 @@
       "bytes": 1094,
       "url": "https://drive.google.com/file/d/1LarqHpYJPJsm1HSCL05LuBmrKa_QCghZ/view?usp=drivesdk",
       "modified": "2026-11-15T21:21:01.053Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "工具代码：先安全与路径审查，禁止执行旧脚本"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "2bf067a6b6ce0fae0452740c2248be4a5dd9f2eb20e2ef66f6e9f350995a9bb1",
+      "backup_reference": {
+        "drive_id": "1p2Ol6TZ82934pM3jZ0uRH0PF2NT6a_uB",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "4b9d2fc7ede583551238eef268c1770218c20c3e0eb2817d8ae12e94359a08e3",
+        "member": "retired_tools_this_round/_park_scripts.py",
+        "bytes": 1094,
+        "sha256": "2bf067a6b6ce0fae0452740c2248be4a5dd9f2eb20e2ef66f6e9f350995a9bb1",
+        "representation": "源件按ID实际原始字节下载，名称、大小、修改时间与登记一致；本地压缩后上传，实际重新下载SHA256一致、CRC与全部成员SHA256验证通过；非异地备份。"
+      }
     },
     {
       "id": "1w4kCz7VofmZYoQFqWYNYPGpDlsEZm9F_",
@@ -4641,8 +4711,18 @@
       "bytes": 1221,
       "url": "https://drive.google.com/file/d/1w4kCz7VofmZYoQFqWYNYPGpDlsEZm9F_/view?usp=drivesdk",
       "modified": "2026-11-15T21:20:45.077Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "8d5975723ff08150c31400eda686af61803c0f4ea8517642b1678888bded6467",
+      "backup_reference": {
+        "drive_id": "1p2Ol6TZ82934pM3jZ0uRH0PF2NT6a_uB",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "4b9d2fc7ede583551238eef268c1770218c20c3e0eb2817d8ae12e94359a08e3",
+        "member": "retired_tools_this_round/_verify_out.txt",
+        "bytes": 1221,
+        "sha256": "8d5975723ff08150c31400eda686af61803c0f4ea8517642b1678888bded6467",
+        "representation": "源件按ID实际原始字节下载，名称、大小、修改时间与登记一致；本地压缩后上传，实际重新下载SHA256一致、CRC与全部成员SHA256验证通过；非异地备份。"
+      }
     },
     {
       "id": "1yCxfueiwe0OOPMQXoR_CMrlX3Ru-vKSg",
@@ -4653,8 +4733,18 @@
       "bytes": 2993,
       "url": "https://drive.google.com/file/d/1yCxfueiwe0OOPMQXoR_CMrlX3Ru-vKSg/view?usp=drivesdk",
       "modified": "2026-11-15T21:20:39.370Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "工具代码：先安全与路径审查，禁止执行旧脚本"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "d2a356c309e5060c393540e8355b5cfe99b4e1a5325aaf8c48fc9db23890856c",
+      "backup_reference": {
+        "drive_id": "1p2Ol6TZ82934pM3jZ0uRH0PF2NT6a_uB",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "4b9d2fc7ede583551238eef268c1770218c20c3e0eb2817d8ae12e94359a08e3",
+        "member": "retired_tools_this_round/_verify_round.py",
+        "bytes": 2993,
+        "sha256": "d2a356c309e5060c393540e8355b5cfe99b4e1a5325aaf8c48fc9db23890856c",
+        "representation": "源件按ID实际原始字节下载，名称、大小、修改时间与登记一致；本地压缩后上传，实际重新下载SHA256一致、CRC与全部成员SHA256验证通过；非异地备份。"
+      }
     },
     {
       "id": "1pGdFphiqtzMJ4gl8cCLmgtRoqLzkC-qF",
@@ -4665,8 +4755,18 @@
       "bytes": 809,
       "url": "https://drive.google.com/file/d/1pGdFphiqtzMJ4gl8cCLmgtRoqLzkC-qF/view?usp=drivesdk",
       "modified": "2026-11-15T21:20:11.178Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "工具代码：先安全与路径审查，禁止执行旧脚本"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "05c2ea2b582397492522f9c918c4006fa4d105e9229bc023e0198892647cb585",
+      "backup_reference": {
+        "drive_id": "1p2Ol6TZ82934pM3jZ0uRH0PF2NT6a_uB",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "4b9d2fc7ede583551238eef268c1770218c20c3e0eb2817d8ae12e94359a08e3",
+        "member": "retired_tools_this_round/_build_mainline.py",
+        "bytes": 809,
+        "sha256": "05c2ea2b582397492522f9c918c4006fa4d105e9229bc023e0198892647cb585",
+        "representation": "源件按ID实际原始字节下载，名称、大小、修改时间与登记一致；本地压缩后上传，实际重新下载SHA256一致、CRC与全部成员SHA256验证通过；非异地备份。"
+      }
     },
     {
       "id": "1BtnwicwR9fXGh-QZ5IzMoPO3S8UpBov6",
@@ -4677,8 +4777,18 @@
       "bytes": 6859,
       "url": "https://drive.google.com/file/d/1BtnwicwR9fXGh-QZ5IzMoPO3S8UpBov6/view?usp=drivesdk",
       "modified": "2026-11-15T21:16:35.746Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "工具代码：先安全与路径审查，禁止执行旧脚本"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "37b3d0264e0241ce62bed2c8134e3aba95f0c5f855af045e84696886ac1d88cf",
+      "backup_reference": {
+        "drive_id": "1p2Ol6TZ82934pM3jZ0uRH0PF2NT6a_uB",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "4b9d2fc7ede583551238eef268c1770218c20c3e0eb2817d8ae12e94359a08e3",
+        "member": "retired_tools_this_round/_migrate_round.py",
+        "bytes": 6859,
+        "sha256": "37b3d0264e0241ce62bed2c8134e3aba95f0c5f855af045e84696886ac1d88cf",
+        "representation": "源件按ID实际原始字节下载，名称、大小、修改时间与登记一致；本地压缩后上传，实际重新下载SHA256一致、CRC与全部成员SHA256验证通过；非异地备份。"
+      }
     },
     {
       "id": "1olA5q1mIfTCaKK2MBRI_bhh5BwjeK9DG",
@@ -4689,8 +4799,18 @@
       "bytes": 3858,
       "url": "https://drive.google.com/file/d/1olA5q1mIfTCaKK2MBRI_bhh5BwjeK9DG/view?usp=drivesdk",
       "modified": "2026-11-15T21:15:37.356Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "eee04419f4e3b4d89ab2ad472308c093fb1f7085b6baaf3d1172681c7c0ac150",
+      "backup_reference": {
+        "drive_id": "1p2Ol6TZ82934pM3jZ0uRH0PF2NT6a_uB",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "4b9d2fc7ede583551238eef268c1770218c20c3e0eb2817d8ae12e94359a08e3",
+        "member": "retired_tools_this_round/_hits.txt",
+        "bytes": 3858,
+        "sha256": "eee04419f4e3b4d89ab2ad472308c093fb1f7085b6baaf3d1172681c7c0ac150",
+        "representation": "源件按ID实际原始字节下载，名称、大小、修改时间与登记一致；本地压缩后上传，实际重新下载SHA256一致、CRC与全部成员SHA256验证通过；非异地备份。"
+      }
     },
     {
       "id": "1njoxD76Hy9qIeNTqulD3E-XoayrmnqM3",
@@ -4701,8 +4821,18 @@
       "bytes": 866,
       "url": "https://drive.google.com/file/d/1njoxD76Hy9qIeNTqulD3E-XoayrmnqM3/view?usp=drivesdk",
       "modified": "2026-11-15T21:15:32.561Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "工具代码：先安全与路径审查，禁止执行旧脚本"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "611b13b7b893b0ce94c2813694dd480b7744593fffe41c0654c245faebbf3888",
+      "backup_reference": {
+        "drive_id": "1p2Ol6TZ82934pM3jZ0uRH0PF2NT6a_uB",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "4b9d2fc7ede583551238eef268c1770218c20c3e0eb2817d8ae12e94359a08e3",
+        "member": "retired_tools_this_round/_hits.py",
+        "bytes": 866,
+        "sha256": "611b13b7b893b0ce94c2813694dd480b7744593fffe41c0654c245faebbf3888",
+        "representation": "源件按ID实际原始字节下载，名称、大小、修改时间与登记一致；本地压缩后上传，实际重新下载SHA256一致、CRC与全部成员SHA256验证通过；非异地备份。"
+      }
     },
     {
       "id": "1g9a0EenVQjFBLDQC-Oue3E5y92PDEPfi",
@@ -4713,8 +4843,18 @@
       "bytes": 660,
       "url": "https://drive.google.com/file/d/1g9a0EenVQjFBLDQC-Oue3E5y92PDEPfi/view?usp=drivesdk",
       "modified": "2026-11-15T21:14:28.687Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "c49a76592109df5d4ceb8b43fe95ff60e1b3eb3ecd81e964a57b0ed54e5cc461",
+      "backup_reference": {
+        "drive_id": "1p2Ol6TZ82934pM3jZ0uRH0PF2NT6a_uB",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "4b9d2fc7ede583551238eef268c1770218c20c3e0eb2817d8ae12e94359a08e3",
+        "member": "retired_tools_this_round/_counts.txt",
+        "bytes": 660,
+        "sha256": "c49a76592109df5d4ceb8b43fe95ff60e1b3eb3ecd81e964a57b0ed54e5cc461",
+        "representation": "源件按ID实际原始字节下载，名称、大小、修改时间与登记一致；本地压缩后上传，实际重新下载SHA256一致、CRC与全部成员SHA256验证通过；非异地备份。"
+      }
     },
     {
       "id": "1zJ-SJjpV-TsENGODTWFfME5WG77ITib2",
@@ -4725,8 +4865,18 @@
       "bytes": 1248,
       "url": "https://drive.google.com/file/d/1zJ-SJjpV-TsENGODTWFfME5WG77ITib2/view?usp=drivesdk",
       "modified": "2026-11-15T21:14:08.538Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "工具代码：先安全与路径审查，禁止执行旧脚本"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "b2ca26c0267362ee94d371869b42e4f5ba7462e2e54ca4149c8e61e394e2153e",
+      "backup_reference": {
+        "drive_id": "1p2Ol6TZ82934pM3jZ0uRH0PF2NT6a_uB",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "4b9d2fc7ede583551238eef268c1770218c20c3e0eb2817d8ae12e94359a08e3",
+        "member": "retired_tools_this_round/_counts.py",
+        "bytes": 1248,
+        "sha256": "b2ca26c0267362ee94d371869b42e4f5ba7462e2e54ca4149c8e61e394e2153e",
+        "representation": "源件按ID实际原始字节下载，名称、大小、修改时间与登记一致；本地压缩后上传，实际重新下载SHA256一致、CRC与全部成员SHA256验证通过；非异地备份。"
+      }
     },
     {
       "id": "1oJir4IMKq_mWG-Gc5zOessR96Modf8fS",
@@ -4737,8 +4887,18 @@
       "bytes": 285,
       "url": "https://drive.google.com/file/d/1oJir4IMKq_mWG-Gc5zOessR96Modf8fS/view?usp=drivesdk",
       "modified": "2026-11-15T21:13:44.553Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "f2471b06049fcf9b78a75381236705cc0ce6f69588b128668f8e459ce42542b2",
+      "backup_reference": {
+        "drive_id": "1p2Ol6TZ82934pM3jZ0uRH0PF2NT6a_uB",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "4b9d2fc7ede583551238eef268c1770218c20c3e0eb2817d8ae12e94359a08e3",
+        "member": "retired_tools_this_round/_lib_stats_out.txt",
+        "bytes": 285,
+        "sha256": "f2471b06049fcf9b78a75381236705cc0ce6f69588b128668f8e459ce42542b2",
+        "representation": "源件按ID实际原始字节下载，名称、大小、修改时间与登记一致；本地压缩后上传，实际重新下载SHA256一致、CRC与全部成员SHA256验证通过；非异地备份。"
+      }
     },
     {
       "id": "1y5kU8_Jmya-5NOsATr04eBcZapDU4Lov",
@@ -4749,8 +4909,18 @@
       "bytes": 1668,
       "url": "https://drive.google.com/file/d/1y5kU8_Jmya-5NOsATr04eBcZapDU4Lov/view?usp=drivesdk",
       "modified": "2026-11-15T21:13:35.943Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "工具代码：先安全与路径审查，禁止执行旧脚本"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "1f595f2e075639f3318473e47319e7e57b4dca1f280707665c5470f3f7c51341",
+      "backup_reference": {
+        "drive_id": "1p2Ol6TZ82934pM3jZ0uRH0PF2NT6a_uB",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "4b9d2fc7ede583551238eef268c1770218c20c3e0eb2817d8ae12e94359a08e3",
+        "member": "retired_tools_this_round/_lib_stats.py",
+        "bytes": 1668,
+        "sha256": "1f595f2e075639f3318473e47319e7e57b4dca1f280707665c5470f3f7c51341",
+        "representation": "源件按ID实际原始字节下载，名称、大小、修改时间与登记一致；本地压缩后上传，实际重新下载SHA256一致、CRC与全部成员SHA256验证通过；非异地备份。"
+      }
     },
     {
       "id": "1hDQKNF8PnTO6Lu60EwdI4i3Ti-GSoS_y",
@@ -4761,8 +4931,18 @@
       "bytes": 1844,
       "url": "https://drive.google.com/file/d/1hDQKNF8PnTO6Lu60EwdI4i3Ti-GSoS_y/view?usp=drivesdk",
       "modified": "2026-11-15T21:12:12.680Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "工具代码：先安全与路径审查，禁止执行旧脚本"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "5e771f34e2bcc3fa3aa4e16ef4a334096a87652d7e48f2f46e7de146e6eaa4da",
+      "backup_reference": {
+        "drive_id": "1p2Ol6TZ82934pM3jZ0uRH0PF2NT6a_uB",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "4b9d2fc7ede583551238eef268c1770218c20c3e0eb2817d8ae12e94359a08e3",
+        "member": "retired_tools_this_round/_backup_once.py",
+        "bytes": 1844,
+        "sha256": "5e771f34e2bcc3fa3aa4e16ef4a334096a87652d7e48f2f46e7de146e6eaa4da",
+        "representation": "源件按ID实际原始字节下载，名称、大小、修改时间与登记一致；本地压缩后上传，实际重新下载SHA256一致、CRC与全部成员SHA256验证通过；非异地备份。"
+      }
     },
     {
       "id": "1xS5TQmWsdfcyQRIvN2dwfSkENuy4gREY",
@@ -8953,15 +9133,15 @@
     "counts": {
       "历史作品原生文档隔离恢复；禁止作为现行依据": 73,
       "历史原件已同步Git；不可作为现行依据": 15,
-      "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行": 100,
+      "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行": 118,
       "历史Excel隔离恢复副本；禁止作为现行账": 8,
       "既有正文版本链": 50,
       "既有Git完整内容的SHA256别名；历史原件保留": 15,
       "历史原件与独立隔离ZIP成员SHA256一致": 27,
       "独立隔离ZIP恢复副本，原件保留": 6,
-      "作品历史文本：内容审核后同步，非现行依据": 127,
-      "工具代码：先安全与路径审查，禁止执行旧脚本": 19,
+      "作品历史文本：内容审核后同步，非现行依据": 122,
       "既有Git登记，待按需复核": 13,
+      "工具代码：先安全与路径审查，禁止执行旧脚本": 6,
       "隔离原生恢复快照，非独立现行源件": 1
     }
   },
@@ -9417,6 +9597,16 @@
       "verified_new": 40,
       "source_bytes": 490589,
       "method": "本地实际原件下载并打包，隔离副本重新下载、SHA256与CRC验证，未共享，旧文件不作为现行"
+    },
+    "retired_tools_this_round": {
+      "drive_id": "1p2Ol6TZ82934pM3jZ0uRH0PF2NT6a_uB",
+      "sha256": "4b9d2fc7ede583551238eef268c1770218c20c3e0eb2817d8ae12e94359a08e3",
+      "bytes": 18333,
+      "source_count": 18,
+      "member_count": 18,
+      "verified_new": 18,
+      "source_bytes": 31812,
+      "method": "本地实际原件下载并打包，隔离副本重新下载、SHA256与CRC验证，未共享，旧工具不执行"
     }
   }
 }
