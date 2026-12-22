@@ -4,15 +4,15 @@
     {
       "id": "1SuWVtzsjO9lRRJBcEK9CIKOP4XZgkoTKGvf3TjN_-yk",
       "path": "末日小说/末日小说创作与维护总规程.md",
-      "revision": "AIABs58HzH6wpjbLkVn-mcdw73Zd5m5G77AuPdUShZTsokcy1oRVxZNooqH3GOFKoM96rgRhxJ58DYkPIxMCN_N78JH7zUpCjWmS_B97IsY",
+      "revision": "AIABs5-MNJSL32TjrAAFhkxH2QQ1GiwxOkOpvPMRbOszWCgojBbE9emPSTRunj8MN73xco-Qq9zJuw1MXHHOvKL0-k35HsJwNnI7vwqnZx8",
       "paragraphs": 28,
-      "characters": 3650,
-      "representation": "V11唯一维护断点：全部10份历史ZIP实际恢复验收，585源件待核",
+      "characters": 3742,
+      "representation": "V12唯一维护入口；803源件恢复登记闭合，保留原生与创作门禁",
       "modified_time": "2026-12-22T10:03:48.826Z",
-      "verified_commit": "b668859f025bce7067e9c715dac5751a9b725da6",
+      "verified_commit": "c02772ed01482b4069e626fd578b62ce1cf817a2",
       "prior_full_snapshot": "b0200a08e87ab7a1174a253e294888a48d19e40c",
-      "current_version": "V11",
-      "git_blob": "ee282e787d424d52c3031313aaa4fdb3d984e81b"
+      "current_version": "V12",
+      "git_blob": "05170b64abf358c222abaf60cc4a1d8e64507d52"
     },
     {
       "id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
@@ -172,14 +172,14 @@
     {
       "id": "1WXDCxuY_SEiT7u78hx9Mx1n6qByHsxKzdUKtyJrOylw",
       "path": "末日小说/第二本－待定书名/作品总导航.md",
-      "revision": "AIABs5-oodr71NtX8mOzmythNCONpiTXSjSx4E1k5_pA3ge4rpRU0o4t6tiiAIfDwB5r77za1ygmLdWLVK0gcPl1kZOY-XcL9Sywg1TjT90",
-      "paragraphs": 10,
-      "characters": 762,
-      "representation": "现行Google Docs段落文本，Drive/Git全文回读一致；保留未删除段落样式；第二本导航；精简前未同步段落已先补存并回读",
-      "current_version": "V1",
-      "verified_commit": "8ce1c9621abb436a9e569b9605191a2944d1d45f",
-      "git_blob": "7b099e6b299d54f6ced8daa9765fcacc3b3b5f34",
-      "modified_time": "2026-12-21T15:27:17.697Z"
+      "revision": "AIABs589nVYq8nqa8LTgQm6M0jaUMc5lh5dj4kfOBxedHmUou1TyGw-5ssda_VUpa2R1O1uf111TegjcjvMd04ymbYGg8u_DFjX2msELmzI",
+      "paragraphs": 12,
+      "characters": 1350,
+      "representation": "并行创作V13，Drive段落文本与Git一致，仅Git缺最后换行；维护未修改本书内容，实时进展另查导航。",
+      "current_version": "V13",
+      "verified_commit": "c02772ed01482b4069e626fd578b62ce1cf817a2",
+      "git_blob": "69dcb42d866fd57614a91b71c70ca70cd5423da5",
+      "modified_time": "2026-12-22T12:35:10.183Z"
     },
     {
       "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
@@ -621,20 +621,23 @@
     "reference": {
       "files": 350,
       "verified_existing_drive_recovery": 1,
-      "remaining": 255,
-      "receipt_commit": "8f49e2f723572067b9a23501dfd89edccff5e72c",
+      "remaining": 0,
+      "receipt_commit": "4938bbe60af7fc4bf774eb085c5d226a23c797b7",
       "source_presence": {
         "objects": 367,
         "files": 350,
         "folders": 17,
-        "missing": 0
+        "missing": 0,
+        "title_mime_size_time_mismatch": 0,
+        "parents": 24
       },
       "status_counts": {
         "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED": 71,
-        "GIT_EXACT_READBACK": 5,
+        "GIT_EXACT_READBACK": 25,
         "DRIVE_RECOVERY_HASH_VERIFIED": 13,
-        "NOT_CHECKED": 255,
+        "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED": 220,
         "DRIVE_RECOVERY_ZIP_VERIFIED": 4,
+        "NATIVE_RECOVERY_COPY_VERIFIED": 15,
         "DRIVE_RECOVERY_VERIFIED": 1,
         "DRIVE_RECOVERY_HASH_ALIAS_VERIFIED": 1
       },
@@ -644,6 +647,13 @@
         "verified_members": 158,
         "matched_originals": 71,
         "scope": "4个独立隔离ZIP副本实际下载与原包字节一致、CRC全通过，R01散件19及R04散件52当前SHA256对应成员；恢复来源逐件见专题资产清单。原著摘录不上传Git。"
+      },
+      "registry_path": "末日小说/末日小说通用库/参考小说前百章知识库/历史专题资产清单.json",
+      "registry_blob": "7f8c80a58135d22b3fb5caba39f8a4909355e054",
+      "consolidated_recovery": {
+        "packages": 6,
+        "source_members": 220,
+        "detail": "逐件以历史专题资产清单为准；含原著证据只在Drive；不提升证据等级。"
       }
     },
     "book": {
@@ -651,8 +661,8 @@
       "prior_history_branch": 50,
       "other_existing_registry": 13,
       "new_exact_backups": 12,
-      "remaining": 330,
-      "receipt_commit": "b11f109f2b18e575cd302ac801853c1acd10df57",
+      "remaining": 0,
+      "receipt_commit": "cf692fc48bc4a8145dd91d1f5896c46003086e13",
       "native_recovery_copies": 1,
       "total_including_native_recovery": 454,
       "sha256_size_candidates": 45,
@@ -665,28 +675,40 @@
       "source_presence": {
         "objects": 483,
         "files": 454,
+        "original_files": 453,
         "folders": 29,
-        "missing": 0
+        "missing": 0,
+        "title_mime_size_time_mismatch": 0,
+        "additional_isolated_objects": 15,
+        "parents": 30
       },
       "existing_main_additional_verified": 7,
       "status_counts": {
-        "NOT_CHECKED": 330,
-        "GIT_EXACT_READBACK": 12,
+        "NATIVE_RECOVERY_COPY_VERIFIED": 74,
+        "GIT_EXACT_READBACK": 15,
+        "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED": 246,
+        "DRIVE_RECOVERY_VERIFIED": 8,
         "HISTORY_BRANCH_REGISTERED": 50,
         "GIT_HASH_ALIAS_VERIFIED": 15,
         "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED": 27,
         "DRIVE_RECOVERY_ZIP_VERIFIED": 6,
-        "EXISTING_REGISTRY_MATCH": 13,
-        "NATIVE_RECOVERY_COPY_VERIFIED": 1
+        "EXISTING_REGISTRY_MATCH": 13
       },
       "bundle_recovery": {
         "verified_source_zips": 6,
         "verified_members": 90,
         "matched_originals": 27,
         "scope": "6个独立隔离ZIP副本实际下载与原包字节一致、CRC全通过，27散件当前SHA256对应成员；恢复来源逐件见作品归档清单。"
+      },
+      "registry_path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/归档资产清单.json",
+      "registry_blob": "812f598211ea54ef71450f1bc31e467a7ff22f70",
+      "consolidated_recovery": {
+        "packages": 8,
+        "source_members": 246,
+        "detail": "逐件以归档资产清单为准；同Drive隔离非异地，原生复制不等于权限/批注/历史/完整视觉等价。"
       }
     },
-    "note": "原850登记对象存续已复核；隔离副本非异地备份。历史10份ZIP、248内部文件实际恢复验证通过，98散件按SHA256匹配恢复来源；本轮新增81源件（9包+72散件），余330作品及255参考源件待内容级独立备份/复核。历史14个唯一SQLite恢复读取已通过。未核原件不删。"
+    "note": "803份原始历史资料（作品453、参考350）恢复登记均已闭合，NOT_CHECKED=0；原850对象逐54父目录实际重新列出，ID、名称、MIME、可得大小及修改时间无差异。历史Git正文链50项承接既有登记；各项恢复等级以两份归档清单为准。隔离副本非异地备份；Google原生权限、批注、版本历史和完整视觉等价未全验，原件保留，不把恢复登记视为重新文学核验。"
   },
   "office_recovery": {
     "receipt_commit": "98c0f7c8f6ca5b7e58a0e99ebecb35f38d8443d1",
@@ -705,10 +727,10 @@
   "maintenance_policy": {
     "authority_document_id": "1SuWVtzsjO9lRRJBcEK9CIKOP4XZgkoTKGvf3TjN_-yk",
     "authority_path": "末日小说/末日小说创作与维护总规程.md",
-    "current_version": "V11",
-    "verified_commit": "b668859f025bce7067e9c715dac5751a9b725da6",
-    "scope": "现行核心无损回归专项完成；不降低任何创作门禁，归档原件保留，暂不继续拆分或删除。",
-    "status": "CORE_WORKFLOW_REGRESSION_PASS_SCOPED; SIX_DOCUMENT_ROLE_SEPARATION_VERIFIED; XID_CLI_PASS; HISTORICAL_SQLITE_ACTUAL_RESTORE_PASS; ALL_HISTORICAL_ZIP_ACTUAL_RESTORE_PASS; ARCHIVE_NATIVE_RESTORE_HOLD; NO_UNVERIFIED_DELETION; NO_CREATIVE_RELEASE",
+    "current_version": "V12",
+    "verified_commit": "c02772ed01482b4069e626fd578b62ce1cf817a2",
+    "scope": "历史恢复登记闭合；核心无损回归专项完成；不降低任何创作门禁，归档原件保留。",
+    "status": "CORE_WORKFLOW_REGRESSION_PASS_SCOPED; SIX_DOCUMENT_ROLE_SEPARATION_VERIFIED; XID_CLI_PASS; HISTORICAL_SQLITE_ACTUAL_RESTORE_PASS; ALL_HISTORICAL_ZIP_ACTUAL_RESTORE_PASS; ALL_803_HISTORICAL_SOURCES_RECOVERY_REGISTERED; NATIVE_FULL_FIDELITY_HOLD; NO_UNVERIFIED_DELETION; NO_CREATIVE_RELEASE",
     "current_cleanup": {
       "scope": "六份流程及模板，固定V9前后对比；保留审批及原门禁",
       "files": 6,
@@ -750,7 +772,7 @@
       "scope": "无损迁移回归；暂停进一步精简；不改正文、大纲、作者锁、创作数据库，不解除门禁",
       "qa17": "PASS: 断句修复并回读",
       "joint_recovery_pointer": "PASS: 同步清单新增权威登记直达入口",
-      "remaining": "585历史源件待内容级独立备份/复核；全部历史ZIP恢复验收已完成，下一步按原生文档、表格、独有文本分批备份复核，并检查已有Git内容别名。实际新RUN冻结与原证据核验、完整Google原生权限批注历史及全量视觉、剩余混合规程拆分、旧发布脚本实际兼容（不执行发布）。正式A12、D6/W4等质量审核仍未通过。",
+      "remaining": "历史源件恢复登记全部闭合；仍待真实新RUN冻结与原证据核验、完整Google原生权限批注历史及全量视觉、剩余混合规程无损拆分、旧发布脚本实际兼容（不执行发布）。正式A12、D6/W4等质量审核仍未通过。",
       "historical_inheritance": {
         "status": "HISTORICAL_INHERITANCE_TRACE_PASS; QUALITY_CLOSURE_HOLD",
         "principle": "仅完成历史行到当前旧锚的可追溯映射，任何旧问题不得因有新章卡自动关闭；下一轮A12逐条据原诊断、当前实际内容、资源、原著及作者锁复判，给修前后证据或明确延后。旧评分非现行分，不按阅读新号误映射。",
@@ -8122,9 +8144,9 @@
         {
           "id": "MIG-REG-05",
           "severity": "MAJOR",
-          "status": "CORE_RECOVERY_CLI_AND_ALL_ZIP_PASS_SCOPED; NATIVE_ARCHIVE_LIVE_RUN_HOLD",
+          "status": "CORE_RECOVERY_CLI_AND_HISTORY_REGISTRATION_PASS_SCOPED; FULL_NATIVE_FIDELITY_LIVE_RUN_HOLD",
           "source": "接管与恢复",
-          "detail": "现行六文件分工、XID CLI、Office及18表697公式、23核心源、49旧路径、850原归档对象存续此前已验；14唯一SQLite恢复读取、10历史ZIP及248成员恢复实际通过，98散件有SHA256对应的恢复来源。585历史源件待内容级复核；真实新RUN、完整原生Google恢复、剩余混合规程、旧发布脚本执行和正式创作质量仍待。"
+          "detail": "现行六文件分工、XID CLI、Office及18表697公式、23核心源、49旧路径、850原归档对象存续已验；14唯一SQLite、10原历史ZIP与248成员实际恢复读取已验；803历史源件全部登记恢复来源，待核0。真实新RUN、完整原生Google恢复、剩余混合规程、旧发布脚本执行和正式创作质量仍待。"
         },
         {
           "id": "MIG-REG-06",
@@ -8501,7 +8523,7 @@
         }
       },
       "core_integrity": {
-        "status": "PASS_SCOPED",
+        "status": "PASS_SCOPED_WITH_BOOK2_TERMINAL_NEWLINE",
         "core_sources": 23,
         "docs_exact": 22,
         "formal_txt_exact": true,
@@ -8510,7 +8532,7 @@
         "formal_chapters": 117,
         "outline_blob": "8fb9b7907929ab389ba2567b69151c6ca970ce85",
         "author_lock_blob": "4434c1c30e34b6d0ad1a07d8e096c9a27b40c3b0",
-        "scope": "原23源此前全文回读；六份流程/模板更新后重新全文回读，主规程V10再次全文回读。正式正文、大纲、作者锁未改；不宣称新RUN已通过。"
+        "scope": "原23源上一轮回读22项严格一致；并行第二本最新V13的12段内容一致（Git仅无末尾换行）。本轮主规程V12逐字回读；第一本正式正文、大纲、作者锁未改。第二本独立创作状态以其最新导航为准。"
       },
       "path_compatibility": {
         "status": "LOCATION_PASS_SCOPED; LEGACY_EXECUTION_NOT_TESTED",
@@ -9336,10 +9358,10 @@
         "newly_verified_original_archives": 9,
         "newly_verified_scattered_sources": 72,
         "newly_verified_total": 81,
-        "book_pending": 330,
-        "reference_pending": 255,
+        "book_pending": 0,
+        "reference_pending": 0,
         "unmatched_same_size_candidates": 2,
-        "scope": "实际隔离ZIP下载，与原包字节一致，全成员CRC通过并计算SHA256；散件当前元数据SHA256、大小、修改时间匹配；不同哈希不合并。只验证恢复，不提升历史证据等级，不执行历史脚本，不删除原件。"
+        "scope": "实际隔离ZIP下载，与原包字节一致，全成员CRC通过并计算SHA256；散件当前元数据SHA256、大小、修改时间匹配；不同哈希不合并。只验证恢复，不提升历史证据等级，不执行历史脚本，不删除原件。 此后剩余历史源件已全部登记恢复来源，详见history_classification。"
       }
     }
   }
