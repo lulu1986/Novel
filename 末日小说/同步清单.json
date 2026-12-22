@@ -245,14 +245,14 @@
     {
       "id": "1Pqt_nN9WzKzcmBeR0zGl23dTWkmQn2l3XwjqhsZeWec",
       "path": "末日小说/末日小说通用库/数据库规范与索引/通用库权威数据入口与去重规则.md",
-      "revision": "AIABs58XrX8Vivm2qLWaYtc1AEMYxFlUpp8Pq0faPByMhnkgFWEnXf2OeoJmuQFLMl32Eyty6UN_gpcv0Y68yGutuevjri_x-n3zizlKSdo",
+      "revision": "AIABs581eSoHBNm3hHHCOkFh0r_KSABd31-0sPQs7-uvugxpEAbmWoLNap2gTSO5fe391vrXcwuecNRg7GwpMn4su7RQhNlB5tL3wMA92SI",
       "paragraphs": 27,
-      "characters": 2679,
-      "representation": "现行Google Docs段落文本，Drive/Git全文回读一致；保留未删除段落样式；权威数据入口、去重、验证恢复；旧状态已清除",
-      "current_version": "V1",
-      "verified_commit": "8b8704c0c21110d447967fb11319a66570dc1b66",
-      "git_blob": "114635c7e58f7c1ac441160d15029758214b1b38",
-      "modified_time": "2026-12-21T16:37:54.538Z"
+      "characters": 2748,
+      "representation": "Drive/Git逐段一致；历史350源件恢复登记闭合，不提升原著证据等级。",
+      "current_version": "V2",
+      "verified_commit": "f4fffcc654362cca046d9feb5a19e9b9fd1daa84",
+      "git_blob": "be2ad21fe4a143399d3506fb0a6c63c13f194fca",
+      "modified_time": "2026-12-21T20:34:13.098Z"
     }
   ],
   "workbook": {
@@ -415,11 +415,16 @@
         {
           "drive_id": "1Pqt_nN9WzKzcmBeR0zGl23dTWkmQn2l3XwjqhsZeWec",
           "path": "末日小说/末日小说通用库/数据库规范与索引/通用库权威数据入口与去重规则.md",
-          "characters": 2679,
+          "characters": 2748,
           "bytes": 5305,
-          "git_blob": "114635c7e58f7c1ac441160d15029758214b1b38",
+          "git_blob": "be2ad21fe4a143399d3506fb0a6c63c13f194fca",
           "verification": "现行Drive/Git段落全文一致，权威入口及备份状态已更新",
-          "verified_commit": "8b8704c0c21110d447967fb11319a66570dc1b66"
+          "verified_commit": "f4fffcc654362cca046d9feb5a19e9b9fd1daa84",
+          "revision": "AIABs581eSoHBNm3hHHCOkFh0r_KSABd31-0sPQs7-uvugxpEAbmWoLNap2gTSO5fe391vrXcwuecNRg7GwpMn4su7RQhNlB5tL3wMA92SI",
+          "modified_time": "2026-12-21T20:34:13.098Z",
+          "paragraphs": 27,
+          "current_version": "V2",
+          "representation": "Drive/Git逐段一致；历史350源件恢复登记闭合，不提升原著证据等级。"
         },
         {
           "drive_id": "10ugRSkhP39PJN-oOxuCOflw1zbolx4iUHBXEUocxiTs",
@@ -9417,6 +9422,32 @@
         "old_blob": "eed64302be94662f59fa3c7c03dbe0f609d0ad05",
         "old_chars": 1151,
         "new_chars": 252
+      },
+      "root_navigation": {
+        "id": "1suJHQ7cVEoV3RZJjBjV_DAVOw7lvUdCOnNogyc52i5k",
+        "path": "末日小说/小说工作区总导航.md",
+        "version": "V1",
+        "baseline": "d92f0974096a3c8a7302e1c3e5e08bdb57252d22",
+        "commit": "cd8216b21dce86f6a161aac08741e3933202a716",
+        "blob": "f4e940c6b6aac9f30439b04cef04d5c796f440a0",
+        "revision": "AIABs5_SePtwXlSQqji498M6WEZJnNILVv2PHR52huD63_fA28BQgT_7arocjXbDHl5EZWQ0TtWgd91LLSSzbmF5LHlgn4k3h6iw13Gt2Mc",
+        "paragraphs": 9,
+        "characters": 716,
+        "status": "PASS_EXACT_READBACK",
+        "scope": "上级工作区导航的唯一现行原件不增副本，Git稳定路径仅版本快照；根导航仅指题材、作品与维护入口。"
+      },
+      "entry_link_check": {
+        "status": "PASS_METADATA_SCOPED",
+        "checked": 38,
+        "failed": 0,
+        "source_documents": [
+          "1SuWVtzsjO9lRRJBcEK9CIKOP4XZgkoTKGvf3TjN_-yk",
+          "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
+          "1WXDCxuY_SEiT7u78hx9Mx1n6qByHsxKzdUKtyJrOylw",
+          "1suJHQ7cVEoV3RZJjBjV_DAVOw7lvUdCOnNogyc52i5k",
+          "1Pqt_nN9WzKzcmBeR0zGl23dTWkmQn2l3XwjqhsZeWec"
+        ],
+        "scope": "抽取五份入口显式Drive/Docs/Sheets链接并按ID去重，38项实际元数据均存在、类型匹配；不冒称全项目深层链接或其他账号权限均已验。正式TXT原发布目录、两本各自数据库ID不变。根导航仅改标签与状态文字，链接集合不变。"
       }
     }
   }
