@@ -2929,8 +2929,17 @@
       "url": "https://docs.google.com/document/d/1Sg9bbT1FANSo3eAJGiInALYs_1DWLWd4fG44q7SNT0M/edit?usp=drivesdk",
       "modified": "2026-11-20T19:56:45.814Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "原文证据风险：留Drive，后续核实仅索引或摘录",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原生文档隔离恢复；不进入Git原著证据",
+      "backup_status": "NATIVE_RECOVERY_COPY_VERIFIED",
+      "backup_reference": {
+        "drive_id": "1CIlzxHbHiuVWCM5J95nBjyBXwVpEqExtGK0C5DG9EzU",
+        "folder_id": "1NZwnjgqf-JYfghhcuIfdBZF8rxsMb7RW",
+        "paragraphs": 57,
+        "characters": 7419,
+        "source_revision": "AIABs58r2iS5CKqdKFY9FQc2ChUxD15G0iLv0XWlS_vIuVvnbgA3VPfaFG5GyQhc8mCMTL4fG0wsnvQtMdu_YYY23_uqV-XjwTaKEmJDs2g",
+        "backup_revision": "AIABs59kxnBmqcCVsJfPRVah9wDc42Wrhu0YMwZoCfM3loA_JDA8sAf7OKQEYLQTRC9dX46Bpcm1Rk-7N5dCBJXIhLIil51i-Kw8RUUho3w",
+        "representation": "原生Docs独立复制，逐段文字、段落样式类型及列表标识一致，目的目录和非共享验证通过；权限、批注、复杂元素及完整视觉/历史未等价验证。"
+      }
     },
     {
       "group": "累计库及专项",
@@ -2943,8 +2952,17 @@
       "url": "https://docs.google.com/document/d/1HwgI0bfkPnPxJlzH1H-Ivd_NLwkcxXGzuRGE5_T9IcI/edit?usp=drivesdk",
       "modified": "2026-11-20T19:36:34.157Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原生文档隔离恢复；不进入Git原著证据",
+      "backup_status": "NATIVE_RECOVERY_COPY_VERIFIED",
+      "backup_reference": {
+        "drive_id": "1-MsgG6jZrNrCqQNgO4B4icPG84HqkKrheT1-wPKbEkA",
+        "folder_id": "1NZwnjgqf-JYfghhcuIfdBZF8rxsMb7RW",
+        "paragraphs": 522,
+        "characters": 42802,
+        "source_revision": "AIABs5-ik8LszLMfPg-_E0UzNHn85k5mAMYLPSugsOc5QsFeJMqMcOAbvDVb5t8alJ6Bf9GF-aqQ8lmidU693xUX_I63INHUchBDoxOXEII",
+        "backup_revision": "AIABs5-fXhTmbnieYTFD7yUPGBPqstFi2luNdg-Pybo-jK-RhG3yNOEi6UCIe0Iku2sJ1XCrhWYSanFKWtqn0orX2gDtMkAqNCgbGGimlsg",
+        "representation": "原生Docs独立复制，逐段文字、段落样式类型及列表标识一致，目的目录和非共享验证通过；权限、批注、复杂元素及完整视觉/历史未等价验证。"
+      }
     },
     {
       "group": "累计库及专项",
@@ -2957,8 +2975,17 @@
       "url": "https://docs.google.com/document/d/1iggBOJKFqedhcU7nEd4JYll6CTvBZ-c7jkfSk24XrJ4/edit?usp=drivesdk",
       "modified": "2026-11-20T17:21:54.111Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原生文档隔离恢复；不进入Git原著证据",
+      "backup_status": "NATIVE_RECOVERY_COPY_VERIFIED",
+      "backup_reference": {
+        "drive_id": "1GWHgMwlRFW1bYifICdX3vX43txH3yYeb3xtVUfqeLDQ",
+        "folder_id": "1NZwnjgqf-JYfghhcuIfdBZF8rxsMb7RW",
+        "paragraphs": 13,
+        "characters": 2195,
+        "source_revision": "AIABs5_J6-VRvJ48-Ln3nUkoW90X-euWEPdHvkwz4_VOxbD1n34CjRLV7gycXOlZoqyZsXVRHTzRxRd6UXTF0SI6i619tYelsZ4PwIevGHA",
+        "backup_revision": "AIABs5_YUPEDSfA0yK4JTlEtgsQWcoPg6Ijt7F0srwd7IUSb9Ya40nruPIi6oR0oZdayI9FUj9NxCAr-7_tGwtOAcJwX2DHRqh21JshPXQc",
+        "representation": "原生Docs独立复制，逐段文字、段落样式类型及列表标识一致，目的目录和非共享验证通过；权限、批注、复杂元素及完整视觉/历史未等价验证。"
+      }
     },
     {
       "group": "累计库及专项",
@@ -2971,8 +2998,17 @@
       "url": "https://docs.google.com/document/d/1dzWR1Z02LBW-enOYMLKo8eE5GS7rOYEuZQfBkNZn0Bw/edit?usp=drivesdk",
       "modified": "2026-11-20T17:07:43.462Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原生文档隔离恢复；不进入Git原著证据",
+      "backup_status": "NATIVE_RECOVERY_COPY_VERIFIED",
+      "backup_reference": {
+        "drive_id": "1cZ_lYZK6Q_5kBvYBXXqsQfC-OvCB4_WDrpmu_Y4GFwk",
+        "folder_id": "1NZwnjgqf-JYfghhcuIfdBZF8rxsMb7RW",
+        "paragraphs": 17,
+        "characters": 2454,
+        "source_revision": "AIABs5_w6aV7FaN_eYW9_pqJm7g7gOt9--ytmD_CDONoO_l0rhru2JTx5Szt_NPxfLGhrib9ppyYMx9U0TU6MtLNcxkCc_1gDo7OrLMNFcU",
+        "backup_revision": "AIABs5--qRyjI1sx5tMqXs6smdZRyi2jr7hgHjVtI5jdvd-M9gY7jdpUfp4LCfQkN5--12eGs63d4cuqVG0MWslnrSE7oP6hl7WW8j-gH3M",
+        "representation": "原生Docs独立复制，逐段文字、段落样式类型及列表标识一致，目的目录和非共享验证通过；权限、批注、复杂元素及完整视觉/历史未等价验证。"
+      }
     },
     {
       "group": "累计库及专项",
@@ -2985,8 +3021,17 @@
       "url": "https://docs.google.com/document/d/1Ol4bBaLUXe0CcZcLYUtD_9PNOKNxXKtNsy8E2B_lr8M/edit?usp=drivesdk",
       "modified": "2026-11-20T17:07:39.026Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原生文档隔离恢复；不进入Git原著证据",
+      "backup_status": "NATIVE_RECOVERY_COPY_VERIFIED",
+      "backup_reference": {
+        "drive_id": "15fFTpThzPGTlXBw-CZVbSFGo7k70nD5KO5HSwxk-Mn4",
+        "folder_id": "1NZwnjgqf-JYfghhcuIfdBZF8rxsMb7RW",
+        "paragraphs": 13,
+        "characters": 1956,
+        "source_revision": "AIABs58224rbujxzo4KfMVlw2BFIFhaMMcU6b1WnRx5xviP_74aOJNSnTEnEzwgoLVdVfbm1AjhskfCCtRbJ-m82w911NIjp45TIgyz_i1g",
+        "backup_revision": "AIABs5-tWsfS4XDoO6r5_lqy83xRDEX_AOPYEhdQoZEq-kz8xCEccK2sHwhHv3gKeRCduFKbC_FeeS6lPMVUDEJKHfuiJy6LDBUJ0LbIaOw",
+        "representation": "原生Docs独立复制，逐段文字、段落样式类型及列表标识一致，目的目录和非共享验证通过；权限、批注、复杂元素及完整视觉/历史未等价验证。"
+      }
     },
     {
       "group": "累计库及专项",
