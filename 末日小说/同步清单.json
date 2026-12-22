@@ -4,15 +4,15 @@
     {
       "id": "1SuWVtzsjO9lRRJBcEK9CIKOP4XZgkoTKGvf3TjN_-yk",
       "path": "末日小说/末日小说创作与维护总规程.md",
-      "revision": "AIABs5-MNJSL32TjrAAFhkxH2QQ1GiwxOkOpvPMRbOszWCgojBbE9emPSTRunj8MN73xco-Qq9zJuw1MXHHOvKL0-k35HsJwNnI7vwqnZx8",
+      "revision": "AIABs5-FlQYICpsY43dZc9CFaOZOv0ML7Fh4n0drAw6LvFGdJB6kWnVv4-DulgDnDqr0aOOjtMJrl3NxymmzDE9c9lTKIQWYKeh1_s6FJU",
       "paragraphs": 28,
-      "characters": 3742,
-      "representation": "V12唯一维护入口；803源件恢复登记闭合，保留原生与创作门禁",
-      "modified_time": "2026-12-22T10:03:48.826Z",
-      "verified_commit": "c02772ed01482b4069e626fd578b62ce1cf817a2",
+      "characters": 3847,
+      "representation": "V13唯一维护入口；历史恢复登记闭合，Checklist精确重复内容集中",
+      "modified_time": "2026-12-22T12:46:37.736Z",
+      "verified_commit": "4c963c9ea5f444c37671bb129b01cc0e53752552",
       "prior_full_snapshot": "b0200a08e87ab7a1174a253e294888a48d19e40c",
-      "current_version": "V12",
-      "git_blob": "05170b64abf358c222abaf60cc4a1d8e64507d52"
+      "current_version": "V13",
+      "git_blob": "a1f9fb55b7280e16da29bc58e3a376321d419e60"
     },
     {
       "id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
@@ -149,12 +149,12 @@
     {
       "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
       "path": "末日小说/第一本－末世：我的房车无限强化/审核与当前任务/执行与审核清单.md",
-      "revision": "AIABs5-aQaCyRonrrPTKX8sSZt0YalzZ4aPSOaE5_UQlrO_E-2j8HQgOfeSHI41b4mgjPu4EXhWyA7yPDt6jAoLh4jDvpe-hlljl8sAN3qI",
-      "paragraphs": 1182,
-      "characters": 248484,
-      "representation": "仅替换现行继承门禁段，原1181段保留；018统计纠错、校验脚本待恢复",
-      "modified_time": "2026-12-21T22:28:01.829Z",
-      "verified_commit": "2a3c909877221507529dca035c560f6e3882a537",
+      "revision": "AIABs59TnTBir9PTlt2FMKpEq0c8IWOSDCFZz53cV3e2ydmVgekf7TNQYBFvfaqVpHO9hevBcFwUyoDzqJdqMkHvstm2Fv0-8bpLzrzAU9M",
+      "paragraphs": 1123,
+      "characters": 209432,
+      "representation": "71段重复历史回执及QA/ECO原文归并成12个索引，非归并1111段原文一致；未闭门禁不变",
+      "modified_time": "2026-12-22T15:25:51.568Z",
+      "verified_commit": "b948961f53d53cb3c442f6a7c1fd159941503186",
       "history_recovery": {
         "old_commit": "b10ac62c23ea07e954f291b240f0c0576a8a31a7",
         "old_blob": "187a474667f29cec3bb4846154785484c8a98b27",
@@ -169,7 +169,7 @@
         "native_copy_id": "1nfwXB_-M8egG2JWBCHKdKl84s5xuWU9sTgy0fHpM2BY",
         "native_copy_paragraph_style_match": true
       },
-      "git_blob": "45457f92391efe87d764643116d3ab9c1d4bee62"
+      "git_blob": "28382422c08f6d8336fa5f1b933d35f50924773a"
     },
     {
       "id": "1WXDCxuY_SEiT7u78hx9Mx1n6qByHsxKzdUKtyJrOylw",
@@ -734,10 +734,10 @@
   "maintenance_policy": {
     "authority_document_id": "1SuWVtzsjO9lRRJBcEK9CIKOP4XZgkoTKGvf3TjN_-yk",
     "authority_path": "末日小说/末日小说创作与维护总规程.md",
-    "current_version": "V12",
-    "verified_commit": "c02772ed01482b4069e626fd578b62ce1cf817a2",
+    "current_version": "V13",
+    "verified_commit": "4c963c9ea5f444c37671bb129b01cc0e53752552",
     "scope": "历史恢复登记闭合；核心无损回归专项完成；不降低任何创作门禁，归档原件保留。",
-    "status": "CORE_WORKFLOW_REGRESSION_PASS_SCOPED; SIX_DOCUMENT_ROLE_SEPARATION_VERIFIED; XID_CLI_PASS; HISTORICAL_SQLITE_ACTUAL_RESTORE_PASS; ALL_HISTORICAL_ZIP_ACTUAL_RESTORE_PASS; ALL_803_HISTORICAL_SOURCES_RECOVERY_REGISTERED; NATIVE_FULL_FIDELITY_HOLD; NO_UNVERIFIED_DELETION; NO_CREATIVE_RELEASE",
+    "status": "CORE_WORKFLOW_REGRESSION_PASS_SCOPED; SIX_DOCUMENT_ROLE_SEPARATION_VERIFIED; XID_CLI_PASS; ALL_803_HISTORICAL_SOURCES_RECOVERY_REGISTERED; CHECKLIST_EXACT_DUPLICATES_SCOPED_PASS; NATIVE_FULL_FIDELITY_HOLD; NO_UNVERIFIED_DELETION; NO_CREATIVE_RELEASE",
     "current_cleanup": {
       "scope": "六份流程及模板，固定V9前后对比；保留审批及原门禁",
       "files": 6,
@@ -779,7 +779,7 @@
       "scope": "无损迁移回归；暂停进一步精简；不改正文、大纲、作者锁、创作数据库，不解除门禁",
       "qa17": "PASS: 断句修复并回读",
       "joint_recovery_pointer": "PASS: 同步清单新增权威登记直达入口",
-      "remaining": "历史源件恢复登记全部闭合；A/B共用补充与章节指令大块重复已集中，仍待执行与审核清单等剩余混合历史/有效规则逐项归并、真实新RUN冻结与原证据核验、完整Google原生权限批注历史及全量视觉、旧发布脚本实际兼容（不执行发布）。正式A12、D6/W4等质量审核仍未通过。",
+      "remaining": "历史源件恢复登记全部闭合；本轮Checklist 71段精确重复内容归并、1111段其他原文不变。仍待其余混合历史/有效规则逐项归并、真实新RUN冻结与原证据核验、完整Google原生权限批注历史及全量视觉、旧发布脚本实际兼容（不执行发布）。正式A12、D6/W4等质量审核仍未通过。",
       "historical_inheritance": {
         "status": "HISTORICAL_INHERITANCE_TRACE_PASS; QUALITY_CLOSURE_HOLD",
         "principle": "仅完成历史行到当前旧锚的可追溯映射，任何旧问题不得因有新章卡自动关闭；下一轮A12逐条据原诊断、当前实际内容、资源、原著及作者锁复判，给修前后证据或明确延后。旧评分非现行分，不按阅读新号误映射。",
@@ -9627,6 +9627,231 @@
           }
         },
         "scope": "先写统一规程再以原区段引用替换A/B。两份各删除44段，原各46段完全重复，原有效规则、证据与审批保留；原作者锁冲突仅依现行已批准内容纠正；旧具体章号、库存、历史授权及候选不作当前事实。未修改作者锁、正文、大纲、数据库。"
+      },
+      "checklist_exact_consolidation": {
+        "status": "PASS_EXACT_CONTENT_AND_SCOPED_ROLE_SEPARATION",
+        "source_before": {
+          "commit": "583c82eb7baa8d197bd864235e1b05313acb5462",
+          "blob": "45457f92391efe87d764643116d3ab9c1d4bee62",
+          "paragraphs": 1182,
+          "characters": 248484
+        },
+        "history_stage": {
+          "commit": "37963d43fe5419aa6fa39fc996ce7b622abb25cc",
+          "blob": "b19758bdeb86ae3a75f0160d19439fb1760306f9",
+          "paragraphs": 1148,
+          "characters": 211438,
+          "source_rows": 44,
+          "indices": 10,
+          "authority": {
+            "id": "1uzFsCHne4-rqLEJvrFIYqgze5VyABUbt87HD22p1xrI",
+            "path": "末日小说/第一本－末世：我的房车无限强化/作者设定与专用规则/作者设定锁.md",
+            "commit": "583c82eb7baa8d197bd864235e1b05313acb5462",
+            "blob": "4434c1c30e34b6d0ad1a07d8e096c9a27b40c3b0"
+          },
+          "columns": [
+            "original_checklist_start",
+            "original_checklist_end",
+            "author_lock_start",
+            "author_lock_end"
+          ],
+          "rows": [
+            [
+              64,
+              65,
+              22,
+              23
+            ],
+            [
+              67,
+              68,
+              25,
+              26
+            ],
+            [
+              285,
+              289,
+              53,
+              57
+            ],
+            [
+              294,
+              299,
+              62,
+              67
+            ],
+            [
+              301,
+              303,
+              69,
+              71
+            ],
+            [
+              310,
+              325,
+              77,
+              92
+            ],
+            [
+              330,
+              331,
+              96,
+              97
+            ],
+            [
+              335,
+              338,
+              105,
+              108
+            ],
+            [
+              345,
+              346,
+              119,
+              120
+            ],
+            [
+              348,
+              349,
+              123,
+              124
+            ]
+          ]
+        },
+        "rule_stage": {
+          "commit": "b948961f53d53cb3c442f6a7c1fd159941503186",
+          "blob": "28382422c08f6d8336fa5f1b933d35f50924773a",
+          "source_rows": 27,
+          "indices": 2,
+          "source_baseline": "37963d43fe5419aa6fa39fc996ce7b622abb25cc",
+          "columns": [
+            "stage1_checklist_start",
+            "stage1_checklist_end",
+            "authority_file_index",
+            "authority_start",
+            "authority_end"
+          ],
+          "rows": [
+            [
+              40,
+              47,
+              2,
+              50,
+              57
+            ],
+            [
+              48,
+              48,
+              9,
+              6,
+              6
+            ],
+            [
+              49,
+              52,
+              2,
+              59,
+              62
+            ],
+            [
+              53,
+              53,
+              9,
+              7,
+              7
+            ],
+            [
+              54,
+              55,
+              2,
+              64,
+              65
+            ],
+            [
+              56,
+              56,
+              9,
+              8,
+              8
+            ],
+            [
+              57,
+              57,
+              2,
+              67,
+              67
+            ],
+            [
+              58,
+              58,
+              1,
+              36,
+              36
+            ],
+            [
+              609,
+              610,
+              1,
+              52,
+              53
+            ],
+            [
+              611,
+              614,
+              9,
+              78,
+              81
+            ],
+            [
+              615,
+              615,
+              1,
+              58,
+              58
+            ],
+            [
+              616,
+              616,
+              9,
+              83,
+              83
+            ]
+          ],
+          "authorities": [
+            {
+              "index": 1,
+              "path": "末日小说/末日小说通用库/通用创作流程/末日小说通用创作流程.md",
+              "drive_id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
+              "blob": "d037d104bd113a7ef861952fc7f5f5209e574460",
+              "drive_git_exact": true
+            },
+            {
+              "index": 2,
+              "path": "末日小说/末日小说通用库/通用审核标准/末日小说通用审核标准与评分口径.md",
+              "drive_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+              "blob": "503b58e6c5ac7f7c2c03a1f3f4e7dc43e4f35312",
+              "drive_git_exact": true
+            },
+            {
+              "index": 9,
+              "path": "末日小说/第一本－末世：我的房车无限强化/作品专用创作流程/统一执行规程.md",
+              "drive_id": "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+              "blob": "e786709a86817f25f9333bc6008bcffc1d29927d",
+              "drive_git_exact": true
+            }
+          ]
+        },
+        "after": {
+          "paragraphs": 1123,
+          "characters": 209432,
+          "net_reduction": 39052,
+          "unchanged_original_paragraphs": 1111,
+          "new_index_paragraphs": 12,
+          "all_other_text_exact": true,
+          "retained_named_styles_and_list_flags_match": true,
+          "first_hold_and_last_117_receipt_unchanged": true
+        },
+        "scope": "历史44段和QA/ECO27段原文均可从现行权威与固定Git追溯；未改作者锁、正式正文、大纲、数据库、审核权重或未闭门禁。不是正式创作批次验收；其余混合内容仍须逐项查证。"
       }
     }
   }
