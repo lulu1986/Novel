@@ -4,15 +4,15 @@
     {
       "id": "1SuWVtzsjO9lRRJBcEK9CIKOP4XZgkoTKGvf3TjN_-yk",
       "path": "末日小说/末日小说创作与维护总规程.md",
-      "revision": "AIABs58Mc0pRcpgcTjUQPuCt9SvNGc-rwGaGmmZj3l0IkiMeXgobFGZDpWoJ4uCLsFYpoJ3wPSa7LfeXBGrtZ67B5V8uE84jH1KZ5F_IVPo",
+      "revision": "AIABs58ZGBZac73fUuur-eFk4XcDCyZ_9ZIXuVO81LGTwWSFyITg1NjFGbrKLXkB7SkgJ8clwd5rEDUo09syLxXi-yruB4xQJg33WPwXscU",
       "paragraphs": 28,
-      "characters": 3639,
-      "representation": "现行V6，历史承接追踪完成，旧执行统计纠错，原校验器与恢复回归待核",
-      "modified_time": "2026-12-21T22:28:14.589Z",
-      "verified_commit": "665458d987bde20503f561be3d5c36f451c11f08",
+      "characters": 3625,
+      "representation": "V10唯一维护断点：六文件承接、CLI及旧库恢复专项通过，666源件待核",
+      "modified_time": "2026-12-22T08:06:31.649Z",
+      "verified_commit": "aa8a35b3916c23d30a1d9c24132ee2f4f22c6d0e",
       "prior_full_snapshot": "b0200a08e87ab7a1174a253e294888a48d19e40c",
-      "current_version": "V7",
-      "git_blob": "5968ab9e28288d5d3a97afa044bbfcc2bcd620c3"
+      "current_version": "V10",
+      "git_blob": "176320b648338799688006f20a4b848cdcc6c9ed"
     },
     {
       "id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
@@ -79,116 +79,50 @@
     {
       "id": "1hCK5WgBlxiEmWy_xE2KazcoZp6bIdXHzu63rBQeZZPA",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品专用创作流程/大纲创作流程.md",
-      "revision": "AIABs59XV5XD7uOK1qDY2cJeOQrwmuFqil_H3UBNpJd9DTv2rZzYoLPxeB6ayfwPZI5ROJSkkEuzvl3OWFRvv5aYueNVUeW_WNtiBuEUUgU",
+      "revision": "AIABs5_ifMEa60Q8XxLYSPVQTGq2C2s3ysr8OOUZlFC3c1nKi9y-y8lnLIQ51O3gn-A9wgIuLBbCmnk_oo3iFzcBnbxL7zv6XOE9vL7KmCI",
       "paragraphs": 235,
-      "characters": 22194,
-      "representation": "现行Google Docs段落文本，Drive/Git全文回读一致；保留未删除段落样式；合并QA引用和失效版本状态，保留其余专用规则",
-      "verified_commit": "74649f0dba47b50ec3b3922ab7979e14d0d0f041",
-      "current_version": "V1",
-      "git_blob": "b4915f71234070ddfde755b164cdf9aa492b5ffb",
-      "modified_time": "2026-12-21T18:30:14.960Z"
+      "characters": 21425,
+      "representation": "作者V12.5原锁及B关归权威入口，A关原文保留",
+      "verified_commit": "09ba25b4afe80d954b449adcda584882ad7e7786",
+      "current_version": "V2",
+      "git_blob": "0c0b5cb60df1a61857ef013c05176ed4f4f77d75",
+      "modified_time": "2026-12-22T08:37:02.527Z"
     },
     {
       "id": "1kV53UlByj3n051lunN-fxGV4DPBGTNtXfi5w4f3L67g",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品专用创作流程/正文创作流程.md",
-      "revision": "AIABs59GjpvwjfmBjNmPxLEg5AYOTxV2Bmdw4M6FFZufVchMllCopekkpHWb2dRT-XefQZMDrAr6frrSIczVnpP_4o7Dazi819G5O3kdtLY",
-      "paragraphs": 226,
-      "characters": 21138,
-      "representation": "现行Google Docs段落文本，Drive/Git全文回读一致；保留未删除段落样式；合并QA引用和失效版本状态，保留其余专用规则",
-      "verified_commit": "c3ebf4f5614edbb3b0b71aa0073f858bc8141251",
-      "current_version": "V1",
-      "git_blob": "bd83936f87b1a7ecc8fd118d097b375c433b2f0e",
-      "modified_time": "2026-12-21T18:31:03.406Z"
+      "revision": "AIABs59Ml_Dmro9ZKCUysiLJsbFsHaHrXk_FZgVsE3gAFV_pUFushTL2HrIYV4cZQ4jOQPckGtCTIu5oIDh10Cc7DObar4xnMENU9Gf1xCc",
+      "paragraphs": 210,
+      "characters": 17389,
+      "representation": "A关、卡字段及作者批准条款引用原文，B关全文保留",
+      "verified_commit": "1c767343f12d074a9d0179007b491155fbbaaf1d",
+      "current_version": "V2",
+      "git_blob": "62d9a0819c302ec5c8667bbef0b9caf988c2ac82",
+      "modified_time": "2026-12-22T08:37:19.940Z"
     },
     {
       "id": "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品专用创作流程/统一执行规程.md",
-      "revision": "AIABs5-OEf2RATBedco9suBRTJMFZlV_kmIfe6R2TBDhon6yzLDegY17zOzSBHNJPF0JfTrjVQpEmcuXOtwLwDH0Nx5dG7V21Uo_Q6IFulk",
-      "paragraphs": 223,
-      "characters": 65064,
-      "representation": "现行段落全文；逐字相同通用规则改为权威引用，其他段落逐段一致",
-      "modified_time": "2026-12-21T14:53:04.051Z",
-      "verified_commit": "2999f2a7c40aea0e1caa32957974639550b1a917",
-      "previous_blob": "eb8459a5d200e8e1afabab511c7acedb5c4e8b2a",
-      "dedup_audit": {
-        "old_characters": 66840,
-        "changed_paragraphs": 12,
-        "unchanged_paragraphs": 211,
-        "mapping": [
-          {
-            "original_paragraph": 19,
-            "source_doc_id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
-            "source_paragraph": 42
-          },
-          {
-            "original_paragraph": 20,
-            "source_doc_id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
-            "source_paragraph": 43
-          },
-          {
-            "original_paragraph": 58,
-            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
-            "source_paragraph": 89
-          },
-          {
-            "original_paragraph": 59,
-            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
-            "source_paragraph": 90
-          },
-          {
-            "original_paragraph": 60,
-            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
-            "source_paragraph": 91
-          },
-          {
-            "original_paragraph": 63,
-            "source_doc_id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
-            "source_paragraph": 94
-          },
-          {
-            "original_paragraph": 76,
-            "source_doc_id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
-            "source_paragraph": 52
-          },
-          {
-            "original_paragraph": 77,
-            "source_doc_id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
-            "source_paragraph": 53
-          },
-          {
-            "original_paragraph": 82,
-            "source_doc_id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
-            "source_paragraph": 58
-          },
-          {
-            "original_paragraph": 205,
-            "source_doc_id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
-            "source_paragraph": 38
-          },
-          {
-            "original_paragraph": 207,
-            "source_doc_id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
-            "source_paragraph": 39
-          },
-          {
-            "original_paragraph": 209,
-            "source_doc_id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
-            "source_paragraph": 40
-          }
-        ]
-      }
+      "revision": "AIABs5_bEyHpzcEKkBmDK-0Nvr7PM66wEazqtoSPakRH40IVctLfv-4qn5btsMmqJHdBXmSF2nWreUXfjjHzgyps9jUmjqFzDA8exd0WLkE",
+      "paragraphs": 228,
+      "characters": 65641,
+      "representation": "八项深度规则引用通用；通用模板中第一本四段原文移入，保留原批准边界",
+      "modified_time": "2026-12-22T08:42:02.438Z",
+      "verified_commit": "1f8f28c24cb319994afe7942562b352e86a90fb3",
+      "current_version": "V2",
+      "git_blob": "d057086bc98dd2fce8acb7e2efe574d3a1760da9"
     },
     {
       "id": "1XZwuAOc-KZzUIyjKdzh65SYQtYNYwnusoxaGSGDWAdU",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品专用创作流程/章节创作指令.md",
-      "revision": "AIABs58ZLXoBpxdDZO5DWwQWpScO6OnP9fijI9c731yjxihVZjRWMkhO7tijiH1S2Dtfwym7FSh-6gq7cNcfaBwikUCOM3X5GYXAF70_-es",
-      "paragraphs": 159,
-      "characters": 29061,
-      "representation": "现行Google Docs段落文本，Drive/Git全文回读一致；保留未删除段落样式；合并QA引用，保留专用细则",
-      "verified_commit": "d8e627a7e656fc7b8dc086da60875e5a976fa35e",
-      "current_version": "V1",
-      "git_blob": "4e0e2488cd9383419f10e0e43668b6933b78dd10",
-      "modified_time": "2026-12-21T18:31:33.042Z"
+      "revision": "AIABs58RnvmnoCFe8ZiP-SGNK8SNilNwgdQs1nDPzrr6pZu83lnrsP7RomSvi0-pu2RRN0a2i45bHiTbct--5kQs2jVTBVVO415IM_pyu54",
+      "paragraphs": 152,
+      "characters": 27047,
+      "representation": "12处重复原文归专用统一规程；四关、Q项和场景深度保留",
+      "verified_commit": "61ef523bb717eea9e15712c34b96ee4b5d680739",
+      "current_version": "V2",
+      "git_blob": "108c4f6bf463a44585a628c66d00577e2548298d",
+      "modified_time": "2026-12-22T08:39:03.471Z"
     },
     {
       "id": "177VHTO6mQyp_LTlC4dkK2FKcWGwzj8x63LJPHbL8SH8",
@@ -201,10 +135,14 @@
     {
       "id": "1QKILTM8grJQHVrATqUlPBsQ9TneYbKyev73k3RokvnA",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品专用创作流程/生活趣味索引与模板.md",
-      "revision": "AIABs59Cv2Eyd7vd-7YywZISaNXzyHsmu6FyXr7q5KdrvLZoHiiTVI0xd1TAINbKiA40vouu2y8-asbljDXl81X8Lz-0xEwwVnMeI-ThX98",
-      "paragraphs": 44,
-      "characters": 7177,
-      "representation": "Google Docs段落文本；非原生格式快照"
+      "revision": "AIABs5_y8u3AAH-eTNQOViegmbaHfoM7IsQDOMuajhLOvWXqNJfaoAQ4Jct54UwUvU0fLsgUdnAwNsFHhn_n4swhTBHJcJtAKutDXL2OxTo",
+      "paragraphs": 42,
+      "characters": 5765,
+      "representation": "四段重复规则引用权威全文；FUN专项原文和具体示范保留",
+      "current_version": "V1",
+      "verified_commit": "87b11949532d50cbe7d017ef6ac3e89de0008861",
+      "git_blob": "0ec5153fee50f954c42fb5b35daaf1642a2e9515",
+      "modified_time": "2026-12-22T08:39:43.417Z"
     },
     {
       "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
@@ -286,10 +224,14 @@
     {
       "id": "1n1CjT8PWQzQf7zBSBAlhEpoeMvRtQHjiJGlQoj6ehwg",
       "path": "末日小说/末日小说通用库/创作模板与工具/通用大纲正文与审计执行模板.md",
-      "revision": "AIABs59-yKBvd6RVA0ejscdvc44AFppw4-jRvWPZf2g3bknQqMXoxTfimasJpjX9YxIcnK-T85BbJPt8StfiiHfFtjyreA7xwxiRB-V7QbY",
+      "revision": "AIABs5_ylfVN3s_HAErAfTc1iJkxUyPsBo9zDs9Oh55pPsLMJUjULlLVahRiXVMzIVWmTDoMZ8yuNTlp15ttRph3TcGU9u4G7e3r-Ert-Yk",
       "paragraphs": 100,
-      "characters": 16490,
-      "representation": "Google Docs段落文本；非原生格式快照"
+      "characters": 15809,
+      "representation": "通用模板按各书作者锁与现行30模块，第一本独有原文移回专用规程",
+      "current_version": "V1",
+      "verified_commit": "a1672882c9f174ca0fafc03d424ed7f2e8a7eaa7",
+      "git_blob": "609f3e6addf25ba06157583c741750c45ea79210",
+      "modified_time": "2026-12-22T08:43:22.922Z"
     },
     {
       "id": "1ypf-oSvbI1-yuyUPdcVJcJLa8q5I4jji",
@@ -680,7 +622,7 @@
       "files": 350,
       "verified_existing_drive_recovery": 1,
       "remaining": 330,
-      "receipt_commit": "fe0c1c52edda0a4e0c5f066303da660fc2bd0baf",
+      "receipt_commit": "20bddc31c7d4bbbad9889dfe7cc46dd3a5ad3137",
       "source_presence": {
         "objects": 367,
         "files": 350,
@@ -694,15 +636,15 @@
         "DRIVE_RECOVERY_VERIFIED": 1,
         "DRIVE_RECOVERY_HASH_ALIAS_VERIFIED": 1
       },
-      "sqlite_recovery": "见历史专题资产清单sqlite_recovery；15源件14唯一副本（含V28），旧库哈希元数据比对通过。"
+      "sqlite_recovery": "15源件14唯一副本均实际验证；13旧库只读完整性、外键及1055用户表查询全部通过，V28已重建。详见历史专题资产清单。"
     },
     "book": {
       "files": 453,
       "prior_history_branch": 50,
       "other_existing_registry": 13,
       "new_exact_backups": 12,
-      "remaining": 363,
-      "receipt_commit": "77c6db43911236b8fb940582d164e3b50fbc7f17",
+      "remaining": 336,
+      "receipt_commit": "5b27753252cab1c1411a612a6918dfaa18ec4bb6",
       "native_recovery_copies": 1,
       "total_including_native_recovery": 454,
       "sha256_size_candidates": 45,
@@ -720,15 +662,26 @@
       },
       "existing_main_additional_verified": 7,
       "status_counts": {
-        "NOT_CHECKED": 363,
+        "NOT_CHECKED": 336,
         "GIT_EXACT_READBACK": 12,
         "HISTORY_BRANCH_REGISTERED": 50,
         "GIT_HASH_ALIAS_VERIFIED": 15,
+        "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED": 26,
+        "DRIVE_RECOVERY_ZIP_VERIFIED": 1,
         "EXISTING_REGISTRY_MATCH": 13,
         "NATIVE_RECOVERY_COPY_VERIFIED": 1
+      },
+      "bundle_recovery": {
+        "source_id": "19yfU8lb6VQg8pyQISpNQVpCed0STZnS4",
+        "backup_id": "1lXWtoeJUTg7ewnW5apZoVBRc5SJbtO4P",
+        "members": 23,
+        "matched_originals": 26,
+        "source_zip": 1,
+        "sha256": "27533d9742ecd065c98e30ba5d238dc56f51c15fb89fc9a1f8ac1a134e824f4b",
+        "scope": "实际隔离ZIP下载，与原包逐字节一致、CRC全通过，散件当前SHA256对应成员；恢复副本另登记、不改原850对象统计。"
       }
     },
-    "note": "850原登记对象存续均已复核；10 ZIP共248内部文件CRC通过；新增5作品历史文本、3相同别名、5研究报告和14历史SQLite源件恢复登记，累计693历史源件内容级独立备份/复核仍待；原件保留。隔离恢复副本在同一Drive，不是异地备份。"
+    "note": "850原登记对象存续已复核；隔离副本非异地备份。当前336作品及330参考源件仍待内容级独立备份/复核；V6一份隔离执行包承接26散件，新增27项恢复登记；旧SQLite实际SQL检查全通过；未核原件不删。"
   },
   "office_recovery": {
     "receipt_commit": "98c0f7c8f6ca5b7e58a0e99ebecb35f38d8443d1",
@@ -747,22 +700,52 @@
   "maintenance_policy": {
     "authority_document_id": "1SuWVtzsjO9lRRJBcEK9CIKOP4XZgkoTKGvf3TjN_-yk",
     "authority_path": "末日小说/末日小说创作与维护总规程.md",
-    "current_version": "V9",
-    "verified_commit": "665458d987bde20503f561be3d5c36f451c11f08",
+    "current_version": "V10",
+    "verified_commit": "aa8a35b3916c23d30a1d9c24132ee2f4f22c6d0e",
     "scope": "现行核心无损回归专项完成；不降低任何创作门禁，归档原件保留，暂不继续拆分或删除。",
-    "status": "CORE_WORKFLOW_REGRESSION_PASS_SCOPED; XID_UNIFIED; HISTORICAL_SQLITE_RECOVERY_HASH_PASS; ARCHIVE_NATIVE_RESTORE_HOLD; CLEANUP_PAUSED; NO_CREATIVE_RELEASE",
+    "status": "CORE_WORKFLOW_REGRESSION_PASS_SCOPED; SIX_DOCUMENT_ROLE_SEPARATION_VERIFIED; XID_CLI_PASS; HISTORICAL_SQLITE_ACTUAL_RESTORE_PASS; ARCHIVE_NATIVE_RESTORE_HOLD; NO_UNVERIFIED_DELETION; NO_CREATIVE_RELEASE",
     "current_cleanup": {
-      "documents": 8,
-      "net_characters_removed": 3685,
-      "removed_duplicate_or_obsolete_paragraphs": 59,
-      "second_book_pre_edit_verified_commit": "af612e0616ba9434584350845e52dbb22cf35efe",
-      "note": "本轮未修改正式正文、大纲、作者锁、数据库及放行状态；未删除归档原件。旧回执通过Git历史查，不在当前文件记录累加。"
+      "scope": "六份流程及模板，固定V9前后对比；保留审批及原门禁",
+      "files": 6,
+      "net_characters_removed": 8048,
+      "duplicate_paragraphs_removed": 25,
+      "paragraphs_added": 5,
+      "net_paragraphs_removed": 20,
+      "verified_exact_cross_file": 52,
+      "verified_trailing_space_only": 2,
+      "baseline_commit": "583c82eb7baa8d197bd864235e1b05313acb5462",
+      "current_commits": [
+        [
+          "1hCK5WgBlxiEmWy_xE2KazcoZp6bIdXHzu63rBQeZZPA",
+          "09ba25b4afe80d954b449adcda584882ad7e7786"
+        ],
+        [
+          "1kV53UlByj3n051lunN-fxGV4DPBGTNtXfi5w4f3L67g",
+          "1c767343f12d074a9d0179007b491155fbbaaf1d"
+        ],
+        [
+          "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+          "1f8f28c24cb319994afe7942562b352e86a90fb3"
+        ],
+        [
+          "1XZwuAOc-KZzUIyjKdzh65SYQtYNYwnusoxaGSGDWAdU",
+          "61ef523bb717eea9e15712c34b96ee4b5d680739"
+        ],
+        [
+          "1QKILTM8grJQHVrATqUlPBsQ9TneYbKyev73k3RokvnA",
+          "87b11949532d50cbe7d017ef6ac3e89de0008861"
+        ],
+        [
+          "1n1CjT8PWQzQf7zBSBAlhEpoeMvRtQHjiJGlQoj6ehwg",
+          "a1672882c9f174ca0fafc03d424ed7f2e8a7eaa7"
+        ]
+      ]
     },
     "current_audit": {
       "scope": "无损迁移回归；暂停进一步精简；不改正文、大纲、作者锁、创作数据库，不解除门禁",
       "qa17": "PASS: 断句修复并回读",
       "joint_recovery_pointer": "PASS: 同步清单新增权威登记直达入口",
-      "remaining": "实际新RUN冻结与原证据核验；正式A12、D6/W4等质量审核仍未通过。363作品与330参考历史源件待内容级独立备份/复核；V15—V28历史SQLite全部有隔离恢复来源，旧13库未逐个SQL实测。原生Google权限、批注、版本历史及全部视觉未完整恢复，剩余混合规程未拆分；不运行旧发布程序，不删原件。",
+      "remaining": "666历史源件待内容级独立备份/复核，优先其他已存在ZIP成员按哈希归并；实际新RUN冻结与原证据核验、完整Google原生权限批注历史及全量视觉、剩余混合规程拆分、旧发布脚本实际兼容（不执行发布）。正式A12、D6/W4等质量审核仍未通过。",
       "historical_inheritance": {
         "status": "HISTORICAL_INHERITANCE_TRACE_PASS; QUALITY_CLOSURE_HOLD",
         "principle": "仅完成历史行到当前旧锚的可追溯映射，任何旧问题不得因有新章卡自动关闭；下一轮A12逐条据原诊断、当前实际内容、资源、原著及作者锁复判，给修前后证据或明确延后。旧评分非现行分，不按阅读新号误映射。",
@@ -8134,9 +8117,9 @@
         {
           "id": "MIG-REG-05",
           "severity": "MAJOR",
-          "status": "CORE_RECOVERY_PASS_SCOPED; NATIVE_ARCHIVE_LIVE_RUN_HOLD",
+          "status": "CORE_RECOVERY_AND_CLI_PASS_SCOPED; NATIVE_ARCHIVE_LIVE_RUN_HOLD",
           "source": "接管与恢复",
-          "detail": "唯一辅助校验器V2合并两代功能，34例通过；018历史回执复算仍一致。23核心源、3份Office内容恢复、18表公式重算、49旧路径定位、850归档对象存续专项通过；历史累计SQLite备份哈希专项通过。原脚本未定位；新RUN端到端、CLI独立测试、完整原生Google恢复、693源件内容级复核、旧发布脚本执行和正式创作质量仍未完成。"
+          "detail": "唯一辅助校验器V2真实Node CLI34例及4种调用场景通过；六文件角色分离，历史原文承接54处核验；23核心源、Office恢复、18表公式重算、49旧路径定位、850归档对象存续此前通过。旧SQLite13库实际打开通过，V28已重建；V6包承接26散件。原脚本未定位；真实新RUN、完整原生Google恢复、666历史源件、剩余混合规程、旧发布脚本执行和正式创作质量仍待。"
         },
         {
           "id": "MIG-REG-06",
@@ -8441,14 +8424,17 @@
           "additional_search": "3固定Git快照及10历史ZIP的248内部文件名均已核；仍未定位，不能断定永久丢失。"
         },
         "rebuilt_validator": {
-          "status": "SINGLE_CURRENT_V2_STRUCTURAL_HELPER_TESTED; LIVE_RUN_AND_CLI_PENDING",
+          "status": "SINGLE_CURRENT_V2_NODE_CLI_PASS; LIVE_CREATIVE_RUN_PENDING",
           "path": "末日小说/末日小说通用库/创作模板与工具/xid_check.mjs",
           "commit": "94b118ca83676d53f813448698f3cbb2604b8070",
           "blob": "1ebc22d9fce627675e679aced707a41c0ee07a23",
           "self_tests": {
             "passed": 34,
             "total": 34,
-            "runtime": "JS函数实际运行，Git全文回读一致；未单独启动Node CLI"
+            "runtime": "Node.js v22.16.0实际CLI --self-test，退出码0，Git blob与本地文件精确一致",
+            "source_bytes": 12302,
+            "source_sha256": "2f9c778a791059ab98a077e687de375e298f1dd61b29c7d2e7edeaff9f020f13",
+            "result_sha256": "f0d4ae4389259714531dc9d68fd40cc13270a2e091b408d8117c3971a1141728"
           },
           "historical_recount": {
             "recorded": 12,
@@ -8464,7 +8450,49 @@
             "blob": "f011c820df562dd777e3e9be1eb9ccd759d6daeb",
             "removed_from_current_tree": "2ba71f956aad9684095484ba7f36b5375d091c60"
           },
-          "limitations": "原脚本尚未定位；字段校验不能证明证据、时间及人工授权真实性，不自动放行。"
+          "limitations": "原脚本尚未定位；字段校验不能证明证据、时间及人工授权真实性，不自动放行。",
+          "cli_tests": {
+            "status": "PASS",
+            "result_sha256": "9f3fb3660e4a9efec60987b56a9c7ff0ef0550842e4581debe47a0d1f656377b",
+            "cases": [
+              [
+                "positive_synthetic",
+                0,
+                "READY_FOR_HUMAN_REVIEW",
+                12,
+                12,
+                12,
+                false
+              ],
+              [
+                "real_018_unverified",
+                1,
+                "HOLD",
+                11,
+                5,
+                0,
+                false
+              ],
+              [
+                "invalid_json",
+                2
+              ],
+              [
+                "missing_arg",
+                2
+              ]
+            ],
+            "columns": [
+              "name",
+              "exit_code",
+              "status",
+              "reported_done",
+              "reported_pass",
+              "valid_done",
+              "creative_release"
+            ],
+            "scope": "真实018仅转录回执状态，原逐项凭证未重新核；合成正例非创作实际；不替代正式RUN。"
+          }
         }
       },
       "core_integrity": {
@@ -8477,7 +8505,7 @@
         "formal_chapters": 117,
         "outline_blob": "8fb9b7907929ab389ba2567b69151c6ca970ce85",
         "author_lock_blob": "4434c1c30e34b6d0ad1a07d8e096c9a27b40c3b0",
-        "scope": "全23源重新回读；之后维护总规程、清单、通用流程更新并再次全文验证。正文、大纲、作者锁未改。"
+        "scope": "原23源此前全文回读；六份流程/模板更新后重新全文回读，主规程V10再次全文回读。正式正文、大纲、作者锁未改；不宣称新RUN已通过。"
       },
       "path_compatibility": {
         "status": "LOCATION_PASS_SCOPED; LEGACY_EXECUTION_NOT_TESTED",
@@ -8897,6 +8925,403 @@
           "legacy_archived_id": "1tfg1pzxrClEGJvUguqtPMZC9MJCm1z_C",
           "status": "现行正式发布源位置保留；旧相对路径脚本禁止直接执行；未运行发布或读取凭证。"
         }
+      },
+      "role_separation": {
+        "status": "PASS_SCOPED",
+        "baseline_commit": "583c82eb7baa8d197bd864235e1b05313acb5462",
+        "columns": [
+          "old_file_id",
+          "old_zero_based_paragraph",
+          "authority_file_id",
+          "current_zero_based_paragraph",
+          "comparison"
+        ],
+        "trace": [
+          [
+            "1hCK5WgBlxiEmWy_xE2KazcoZp6bIdXHzu63rBQeZZPA",
+            15,
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            157,
+            "EXACT"
+          ],
+          [
+            "1hCK5WgBlxiEmWy_xE2KazcoZp6bIdXHzu63rBQeZZPA",
+            38,
+            "1kV53UlByj3n051lunN-fxGV4DPBGTNtXfi5w4f3L67g",
+            26,
+            "EXACT"
+          ],
+          [
+            "1kV53UlByj3n051lunN-fxGV4DPBGTNtXfi5w4f3L67g",
+            16,
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            157,
+            "EXACT"
+          ],
+          [
+            "1kV53UlByj3n051lunN-fxGV4DPBGTNtXfi5w4f3L67g",
+            17,
+            "1hCK5WgBlxiEmWy_xE2KazcoZp6bIdXHzu63rBQeZZPA",
+            16,
+            "EXACT"
+          ],
+          [
+            "1kV53UlByj3n051lunN-fxGV4DPBGTNtXfi5w4f3L67g",
+            18,
+            "1hCK5WgBlxiEmWy_xE2KazcoZp6bIdXHzu63rBQeZZPA",
+            17,
+            "EXACT"
+          ],
+          [
+            "1kV53UlByj3n051lunN-fxGV4DPBGTNtXfi5w4f3L67g",
+            24,
+            "1hCK5WgBlxiEmWy_xE2KazcoZp6bIdXHzu63rBQeZZPA",
+            23,
+            "EXACT"
+          ],
+          [
+            "1kV53UlByj3n051lunN-fxGV4DPBGTNtXfi5w4f3L67g",
+            25,
+            "1hCK5WgBlxiEmWy_xE2KazcoZp6bIdXHzu63rBQeZZPA",
+            24,
+            "EXACT"
+          ],
+          [
+            "1kV53UlByj3n051lunN-fxGV4DPBGTNtXfi5w4f3L67g",
+            26,
+            "1hCK5WgBlxiEmWy_xE2KazcoZp6bIdXHzu63rBQeZZPA",
+            25,
+            "EXACT"
+          ],
+          [
+            "1kV53UlByj3n051lunN-fxGV4DPBGTNtXfi5w4f3L67g",
+            27,
+            "1hCK5WgBlxiEmWy_xE2KazcoZp6bIdXHzu63rBQeZZPA",
+            26,
+            "EXACT"
+          ],
+          [
+            "1kV53UlByj3n051lunN-fxGV4DPBGTNtXfi5w4f3L67g",
+            28,
+            "1hCK5WgBlxiEmWy_xE2KazcoZp6bIdXHzu63rBQeZZPA",
+            27,
+            "EXACT"
+          ],
+          [
+            "1kV53UlByj3n051lunN-fxGV4DPBGTNtXfi5w4f3L67g",
+            29,
+            "1hCK5WgBlxiEmWy_xE2KazcoZp6bIdXHzu63rBQeZZPA",
+            28,
+            "EXACT"
+          ],
+          [
+            "1kV53UlByj3n051lunN-fxGV4DPBGTNtXfi5w4f3L67g",
+            30,
+            "1hCK5WgBlxiEmWy_xE2KazcoZp6bIdXHzu63rBQeZZPA",
+            29,
+            "EXACT"
+          ],
+          [
+            "1kV53UlByj3n051lunN-fxGV4DPBGTNtXfi5w4f3L67g",
+            31,
+            "1hCK5WgBlxiEmWy_xE2KazcoZp6bIdXHzu63rBQeZZPA",
+            30,
+            "EXACT"
+          ],
+          [
+            "1kV53UlByj3n051lunN-fxGV4DPBGTNtXfi5w4f3L67g",
+            32,
+            "1hCK5WgBlxiEmWy_xE2KazcoZp6bIdXHzu63rBQeZZPA",
+            31,
+            "EXACT"
+          ],
+          [
+            "1kV53UlByj3n051lunN-fxGV4DPBGTNtXfi5w4f3L67g",
+            33,
+            "1hCK5WgBlxiEmWy_xE2KazcoZp6bIdXHzu63rBQeZZPA",
+            32,
+            "EXACT"
+          ],
+          [
+            "1kV53UlByj3n051lunN-fxGV4DPBGTNtXfi5w4f3L67g",
+            34,
+            "1hCK5WgBlxiEmWy_xE2KazcoZp6bIdXHzu63rBQeZZPA",
+            33,
+            "EXACT"
+          ],
+          [
+            "1kV53UlByj3n051lunN-fxGV4DPBGTNtXfi5w4f3L67g",
+            35,
+            "1hCK5WgBlxiEmWy_xE2KazcoZp6bIdXHzu63rBQeZZPA",
+            34,
+            "EXACT"
+          ],
+          [
+            "1kV53UlByj3n051lunN-fxGV4DPBGTNtXfi5w4f3L67g",
+            36,
+            "1hCK5WgBlxiEmWy_xE2KazcoZp6bIdXHzu63rBQeZZPA",
+            35,
+            "EXACT"
+          ],
+          [
+            "1kV53UlByj3n051lunN-fxGV4DPBGTNtXfi5w4f3L67g",
+            37,
+            "1hCK5WgBlxiEmWy_xE2KazcoZp6bIdXHzu63rBQeZZPA",
+            36,
+            "EXACT"
+          ],
+          [
+            "1kV53UlByj3n051lunN-fxGV4DPBGTNtXfi5w4f3L67g",
+            41,
+            "1hCK5WgBlxiEmWy_xE2KazcoZp6bIdXHzu63rBQeZZPA",
+            40,
+            "EXACT"
+          ],
+          [
+            "1kV53UlByj3n051lunN-fxGV4DPBGTNtXfi5w4f3L67g",
+            42,
+            "1hCK5WgBlxiEmWy_xE2KazcoZp6bIdXHzu63rBQeZZPA",
+            41,
+            "EXACT"
+          ],
+          [
+            "1kV53UlByj3n051lunN-fxGV4DPBGTNtXfi5w4f3L67g",
+            43,
+            "1hCK5WgBlxiEmWy_xE2KazcoZp6bIdXHzu63rBQeZZPA",
+            42,
+            "EXACT"
+          ],
+          [
+            "1kV53UlByj3n051lunN-fxGV4DPBGTNtXfi5w4f3L67g",
+            44,
+            "1hCK5WgBlxiEmWy_xE2KazcoZp6bIdXHzu63rBQeZZPA",
+            43,
+            "EXACT"
+          ],
+          [
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            122,
+            "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
+            44,
+            "TRAILING_SPACE_ONLY"
+          ],
+          [
+            "1XZwuAOc-KZzUIyjKdzh65SYQtYNYwnusoxaGSGDWAdU",
+            12,
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            60,
+            "EXACT"
+          ],
+          [
+            "1XZwuAOc-KZzUIyjKdzh65SYQtYNYwnusoxaGSGDWAdU",
+            13,
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            61,
+            "EXACT"
+          ],
+          [
+            "1XZwuAOc-KZzUIyjKdzh65SYQtYNYwnusoxaGSGDWAdU",
+            15,
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            63,
+            "EXACT"
+          ],
+          [
+            "1XZwuAOc-KZzUIyjKdzh65SYQtYNYwnusoxaGSGDWAdU",
+            17,
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            65,
+            "EXACT"
+          ],
+          [
+            "1XZwuAOc-KZzUIyjKdzh65SYQtYNYwnusoxaGSGDWAdU",
+            18,
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            66,
+            "EXACT"
+          ],
+          [
+            "1XZwuAOc-KZzUIyjKdzh65SYQtYNYwnusoxaGSGDWAdU",
+            19,
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            67,
+            "EXACT"
+          ],
+          [
+            "1XZwuAOc-KZzUIyjKdzh65SYQtYNYwnusoxaGSGDWAdU",
+            20,
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            68,
+            "EXACT"
+          ],
+          [
+            "1XZwuAOc-KZzUIyjKdzh65SYQtYNYwnusoxaGSGDWAdU",
+            21,
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            69,
+            "EXACT"
+          ],
+          [
+            "1XZwuAOc-KZzUIyjKdzh65SYQtYNYwnusoxaGSGDWAdU",
+            22,
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            70,
+            "EXACT"
+          ],
+          [
+            "1XZwuAOc-KZzUIyjKdzh65SYQtYNYwnusoxaGSGDWAdU",
+            26,
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            92,
+            "EXACT"
+          ],
+          [
+            "1XZwuAOc-KZzUIyjKdzh65SYQtYNYwnusoxaGSGDWAdU",
+            27,
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            93,
+            "EXACT"
+          ],
+          [
+            "1XZwuAOc-KZzUIyjKdzh65SYQtYNYwnusoxaGSGDWAdU",
+            28,
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            94,
+            "EXACT"
+          ],
+          [
+            "1QKILTM8grJQHVrATqUlPBsQ9TneYbKyev73k3RokvnA",
+            2,
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            92,
+            "EXACT"
+          ],
+          [
+            "1QKILTM8grJQHVrATqUlPBsQ9TneYbKyev73k3RokvnA",
+            3,
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            93,
+            "EXACT"
+          ],
+          [
+            "1QKILTM8grJQHVrATqUlPBsQ9TneYbKyev73k3RokvnA",
+            4,
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            94,
+            "EXACT"
+          ],
+          [
+            "1QKILTM8grJQHVrATqUlPBsQ9TneYbKyev73k3RokvnA",
+            7,
+            "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
+            44,
+            "TRAILING_SPACE_ONLY"
+          ],
+          [
+            "1n1CjT8PWQzQf7zBSBAlhEpoeMvRtQHjiJGlQoj6ehwg",
+            0,
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            55,
+            "EXACT"
+          ],
+          [
+            "1n1CjT8PWQzQf7zBSBAlhEpoeMvRtQHjiJGlQoj6ehwg",
+            1,
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            56,
+            "EXACT"
+          ],
+          [
+            "1n1CjT8PWQzQf7zBSBAlhEpoeMvRtQHjiJGlQoj6ehwg",
+            2,
+            "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            87,
+            "EXACT"
+          ],
+          [
+            "1n1CjT8PWQzQf7zBSBAlhEpoeMvRtQHjiJGlQoj6ehwg",
+            3,
+            "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            88,
+            "EXACT"
+          ],
+          [
+            "1n1CjT8PWQzQf7zBSBAlhEpoeMvRtQHjiJGlQoj6ehwg",
+            4,
+            "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            89,
+            "EXACT"
+          ],
+          [
+            "1n1CjT8PWQzQf7zBSBAlhEpoeMvRtQHjiJGlQoj6ehwg",
+            5,
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            60,
+            "EXACT"
+          ],
+          [
+            "1n1CjT8PWQzQf7zBSBAlhEpoeMvRtQHjiJGlQoj6ehwg",
+            6,
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            61,
+            "EXACT"
+          ],
+          [
+            "1n1CjT8PWQzQf7zBSBAlhEpoeMvRtQHjiJGlQoj6ehwg",
+            7,
+            "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            92,
+            "EXACT"
+          ],
+          [
+            "1n1CjT8PWQzQf7zBSBAlhEpoeMvRtQHjiJGlQoj6ehwg",
+            8,
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            63,
+            "EXACT"
+          ],
+          [
+            "1n1CjT8PWQzQf7zBSBAlhEpoeMvRtQHjiJGlQoj6ehwg",
+            15,
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            70,
+            "EXACT"
+          ],
+          [
+            "1n1CjT8PWQzQf7zBSBAlhEpoeMvRtQHjiJGlQoj6ehwg",
+            20,
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            224,
+            "EXACT"
+          ],
+          [
+            "1n1CjT8PWQzQf7zBSBAlhEpoeMvRtQHjiJGlQoj6ehwg",
+            21,
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            225,
+            "EXACT"
+          ],
+          [
+            "1n1CjT8PWQzQf7zBSBAlhEpoeMvRtQHjiJGlQoj6ehwg",
+            23,
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            226,
+            "EXACT"
+          ],
+          [
+            "1n1CjT8PWQzQf7zBSBAlhEpoeMvRtQHjiJGlQoj6ehwg",
+            24,
+            "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+            227,
+            "EXACT"
+          ]
+        ],
+        "old_character_count": 161124,
+        "new_character_count": 153076,
+        "deleted_duplicate_paragraphs": 25,
+        "added_paragraphs": 5,
+        "unmatched_non_rule_or_generalized_changes": "11条标题、版本、旧研究进度、入口、格式标记等已逐项查看；FUN首段仅加版本头；模板首段及四段作品专用原文承接并保留通用改写。没有声称整库混合文档已全量拆分。",
+        "scope": "六文件Drive/Git逐段一致；不改变正式正文、大纲、作者锁、资源账或创作放行。新通用模板是否在完整第二本真实RUN可用仍待实际测试。"
       }
     }
   }
