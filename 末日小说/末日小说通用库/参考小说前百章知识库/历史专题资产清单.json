@@ -2921,8 +2921,15 @@
       "url": "https://drive.google.com/file/d/1hEnCTi_8gI9tvYut10wXSNFHMJBCdXhO/view?usp=drivesdk",
       "modified": "2026-11-20T08:41:08.201Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "二进制或表格：先哈希、结构和内容审查",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "含原著证据的历史SQLite隔离恢复副本；禁止Git上传",
+      "backup_status": "DRIVE_RECOVERY_HASH_VERIFIED",
+      "backup_reference": {
+        "drive_id": "1baYL2tcaqyzcVT7_fIlLUO7hl-tmgcdv",
+        "folder_id": "1rmx3vacmwMzD1HnoLQgp8Di5nlI4TlqG",
+        "sha256": "c1a279f5f876256ebc9f71acc13e0bbdf06a1f8a04a080330433e7ba07b18404",
+        "bytes": 12582912,
+        "representation": "独立Drive文件，原件和副本SHA256元数据及大小一致；非新内容审计，未逐库恢复重算"
+      }
     },
     {
       "group": "累计库及专项",
@@ -2949,8 +2956,15 @@
       "url": "https://drive.google.com/file/d/14nHoHndLu0y4sv2hcobrmqGQw58XwWqA/view?usp=drivesdk",
       "modified": "2026-11-20T08:26:51.828Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "二进制或表格：先哈希、结构和内容审查",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "含原著证据的历史SQLite隔离恢复副本；禁止Git上传",
+      "backup_status": "DRIVE_RECOVERY_HASH_VERIFIED",
+      "backup_reference": {
+        "drive_id": "1KurNVaDmo8pHV9ZlbtT4a0BkOBwek16e",
+        "folder_id": "1rmx3vacmwMzD1HnoLQgp8Di5nlI4TlqG",
+        "sha256": "5ea8377133624304765164886d5534519827ad832da16d88ed5f3be3d84468ee",
+        "bytes": 11915264,
+        "representation": "独立Drive文件，原件和副本SHA256元数据及大小一致；非新内容审计，未逐库恢复重算"
+      }
     },
     {
       "group": "累计库及专项",
@@ -2977,8 +2991,15 @@
       "url": "https://drive.google.com/file/d/135eI4aJTpiD2xuVGYbT1LP7Tslhf5KR3/view?usp=drivesdk",
       "modified": "2026-11-20T07:58:37.089Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "二进制或表格：先哈希、结构和内容审查",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "含原著证据的历史SQLite隔离恢复副本；禁止Git上传",
+      "backup_status": "DRIVE_RECOVERY_HASH_VERIFIED",
+      "backup_reference": {
+        "drive_id": "1FLtFnopHn3f6-NIFZnxrMP6snzsBhHQ9",
+        "folder_id": "1rmx3vacmwMzD1HnoLQgp8Di5nlI4TlqG",
+        "sha256": "f896f5144215ceb44f963f3a97cb078ecc1b4ac21c2aa0e16bb4f57ed30c4afd",
+        "bytes": 10903552,
+        "representation": "独立Drive文件，原件和副本SHA256元数据及大小一致；非新内容审计，未逐库恢复重算"
+      }
     },
     {
       "group": "累计库及专项",
