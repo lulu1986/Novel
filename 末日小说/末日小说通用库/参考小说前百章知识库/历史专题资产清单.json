@@ -254,8 +254,15 @@
       "url": "https://docs.google.com/document/d/1fnPuZj8WTNIRv3aTkm9-0-kUTAIzIghs/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-19T18:47:29.484Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究报告已同步Git；证据原等级不变",
+      "backup_status": "GIT_EXACT_READBACK",
+      "backup_reference": {
+        "path": "末日小说/末日小说通用库/参考小说前百章知识库/历史研究报告/R04/R04_V15_结项报告.md",
+        "ref": "5e5dd85bc60eab0ea4a0bd2549cd1d11eae7bd3f",
+        "git_blob": "d35a74f6a40145a0aba3c061add7f9b4e6021c7c",
+        "bytes": 2615,
+        "representation": "完整原件文本审阅，UTF8字节数及Git全文回读一致"
+      }
     },
     {
       "group": "R04",
@@ -562,8 +569,15 @@
       "url": "https://docs.google.com/document/d/1KKHqa15Dcx6YZ_VMsiGtknWlzaICjKPS/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-20T09:13:30.338Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究报告已同步Git；证据原等级不变",
+      "backup_status": "GIT_EXACT_READBACK",
+      "backup_reference": {
+        "path": "末日小说/末日小说通用库/参考小说前百章知识库/历史研究报告/R01/R01_V27_定向返工与阶段性验收报告.md",
+        "ref": "5e5dd85bc60eab0ea4a0bd2549cd1d11eae7bd3f",
+        "git_blob": "cd1dc0a9045c99dd46e4c0ebf9cc488b19108876",
+        "bytes": 3928,
+        "representation": "完整原件文本审阅，UTF8字节数及Git全文回读一致"
+      }
     },
     {
       "group": "R01",
@@ -724,8 +738,15 @@
       "url": "https://docs.google.com/document/d/1ajVukNb_Zqq5EG2C6sWd0P09NwAGEVc0/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-19T18:48:10.230Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究报告已同步Git；证据原等级不变",
+      "backup_status": "GIT_EXACT_READBACK",
+      "backup_reference": {
+        "path": "末日小说/末日小说通用库/参考小说前百章知识库/历史研究报告/R01/R01_前100章_V16_首轮建库与验收报告.md",
+        "ref": "5e5dd85bc60eab0ea4a0bd2549cd1d11eae7bd3f",
+        "git_blob": "a7cce8e796af0f05043a4ab1c1cceba243d176fd",
+        "bytes": 6765,
+        "representation": "完整原件文本审阅，UTF8字节数及Git全文回读一致"
+      }
     },
     {
       "group": "R02",
@@ -822,8 +843,15 @@
       "url": "https://docs.google.com/document/d/143ekRzJpRGjLxFq34V729ZRf1dz0HUOf/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-19T21:10:45.924Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究报告已同步Git；证据原等级不变",
+      "backup_status": "GIT_EXACT_READBACK",
+      "backup_reference": {
+        "path": "末日小说/末日小说通用库/参考小说前百章知识库/历史研究报告/R02/R02_V18_第三本阶段性封库验收报告.md",
+        "ref": "5e5dd85bc60eab0ea4a0bd2549cd1d11eae7bd3f",
+        "git_blob": "98ed202e1cc499feede3a4e74d5c8c7c84c4cb5e",
+        "bytes": 5933,
+        "representation": "完整原件文本审阅，UTF8字节数及Git全文回读一致"
+      }
     },
     {
       "group": "R02",
@@ -836,8 +864,15 @@
       "url": "https://docs.google.com/document/d/1tOYl2NMIVnJOeWz3lajEKuEg5we8gXgk/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-19T20:54:48.260Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究报告已同步Git；证据原等级不变",
+      "backup_status": "GIT_EXACT_READBACK",
+      "backup_reference": {
+        "path": "末日小说/末日小说通用库/参考小说前百章知识库/历史研究报告/R02/R02_V17_独立抽查与定向返工决策报告.md",
+        "ref": "5e5dd85bc60eab0ea4a0bd2549cd1d11eae7bd3f",
+        "git_blob": "3814fbf6a0541efad87bce1d3a4721cf35f715a1",
+        "bytes": 4910,
+        "representation": "完整原件文本审阅，UTF8字节数及Git全文回读一致"
+      }
     },
     {
       "group": "R02",
@@ -5216,7 +5251,8 @@
   "classification": {
     "basis": "原始ID与既有登记交叉匹配；其余按文件名和MIME初筛。分类不等于内容审核、哈希去重或迁移完成。",
     "counts": {
-      "研究派生资料：检查原文摘录及状态边界后决定同步": 246,
+      "研究派生资料：检查原文摘录及状态边界后决定同步": 241,
+      "历史研究报告已同步Git；证据原等级不变": 5,
       "二进制或表格：先哈希、结构和内容审查": 18,
       "工具代码：先安全与路径审查，禁止执行旧脚本": 24,
       "原文证据风险：留Drive，后续核实仅索引或摘录": 61,
