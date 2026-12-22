@@ -1255,8 +1255,15 @@
       "url": "https://docs.google.com/document/d/1EIWgYsN8m7AdJpj7hWkfX5gaasx-S0hv/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-19T20:46:48.528Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究报告已同步Git；证据原等级不变",
+      "backup_status": "GIT_EXACT_READBACK",
+      "backup_reference": {
+        "path": "末日小说/末日小说通用库/参考小说前百章知识库/历史研究报告/R02/R02_前100章_V17_首轮建库与验收报告.md",
+        "ref": "b03cc8a8a6b64918fd384680952dae61329e67bd",
+        "git_blob": "2cbd07fce1caee938814bdf50984261830e54097",
+        "bytes": 3433,
+        "representation": "完整原件文本审阅，UTF8字节数及Git全文回读一致"
+      }
     },
     {
       "group": "R03",
@@ -1381,8 +1388,15 @@
       "url": "https://docs.google.com/document/d/1a9ZHqg7e7n4uJwp5x0dViB6vDDyW8UNT/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-20T06:18:13.503Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究报告已同步Git；证据原等级不变",
+      "backup_status": "GIT_EXACT_READBACK",
+      "backup_reference": {
+        "path": "末日小说/末日小说通用库/参考小说前百章知识库/历史研究报告/R03/R03_V20_定向返工与验收报告.md",
+        "ref": "b03cc8a8a6b64918fd384680952dae61329e67bd",
+        "git_blob": "dedc374227da5d0c1d024df539be38b213e0bdce",
+        "bytes": 1602,
+        "representation": "完整原件文本审阅，UTF8字节数及Git全文回读一致"
+      }
     },
     {
       "group": "R03",
@@ -1549,8 +1563,15 @@
       "url": "https://docs.google.com/document/d/1dsbQbnuWvy5Kq84ynGFaaBFmdZKUvdrQ/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-19T21:55:42.639Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究报告已同步Git；证据原等级不变",
+      "backup_status": "GIT_EXACT_READBACK",
+      "backup_reference": {
+        "path": "末日小说/末日小说通用库/参考小说前百章知识库/历史研究报告/R03/R03_前100章_V19_首轮建库与验收报告.md",
+        "ref": "b03cc8a8a6b64918fd384680952dae61329e67bd",
+        "git_blob": "28ffb62b7ad51afda37a33b2c585e09442e86578",
+        "bytes": 3820,
+        "representation": "完整原件文本审阅，UTF8字节数及Git全文回读一致"
+      }
     },
     {
       "group": "R03",
@@ -1755,8 +1776,15 @@
       "url": "https://docs.google.com/document/d/1BHxVdQ_JAoI0oqbYMXu8TVfylZNwokDx/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-20T06:39:41.315Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究报告已同步Git；证据原等级不变",
+      "backup_status": "GIT_EXACT_READBACK",
+      "backup_reference": {
+        "path": "末日小说/末日小说通用库/参考小说前百章知识库/历史研究报告/R05/R05_V22_定向返工与阶段性验收报告.md",
+        "ref": "b03cc8a8a6b64918fd384680952dae61329e67bd",
+        "git_blob": "4f146e09f7503d691810160b0c188eef8921eac7",
+        "bytes": 2502,
+        "representation": "完整原件文本审阅，UTF8字节数及Git全文回读一致"
+      }
     },
     {
       "group": "R05",
@@ -1895,8 +1923,15 @@
       "url": "https://docs.google.com/document/d/1u-TU2nMlmT_-vAwPfmy3x_PvTYMtNHn7/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-20T06:29:58.745Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究报告已同步Git；证据原等级不变",
+      "backup_status": "GIT_EXACT_READBACK",
+      "backup_reference": {
+        "path": "末日小说/末日小说通用库/参考小说前百章知识库/历史研究报告/R05/R05_V21_首轮建库与验收报告.md",
+        "ref": "b03cc8a8a6b64918fd384680952dae61329e67bd",
+        "git_blob": "25a2ea7c608dc80a284bb779f28e4d590151be60",
+        "bytes": 1540,
+        "representation": "完整原件文本审阅，UTF8字节数及Git全文回读一致"
+      }
     },
     {
       "group": "R05",
@@ -2115,8 +2150,15 @@
       "url": "https://docs.google.com/document/d/1dXvxO9RBo1zi3UqsD3j5PzTPF6cGTGxw/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-20T07:58:40.349Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究报告已同步Git；证据原等级不变",
+      "backup_status": "GIT_EXACT_READBACK",
+      "backup_reference": {
+        "path": "末日小说/末日小说通用库/参考小说前百章知识库/历史研究报告/R07/R07_V24_定向返工与阶段性验收报告.md",
+        "ref": "b03cc8a8a6b64918fd384680952dae61329e67bd",
+        "git_blob": "d27bfac06aba15c1c74cad438c71063aef64b5dc",
+        "bytes": 1965,
+        "representation": "完整原件文本审阅，UTF8字节数及Git全文回读一致"
+      }
     },
     {
       "group": "R07",
@@ -2297,8 +2339,15 @@
       "url": "https://docs.google.com/document/d/1sz55LkXynrOcQeoWDvOjt6DBDlo7784G/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-20T07:03:27.144Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究报告已同步Git；证据原等级不变",
+      "backup_status": "GIT_EXACT_READBACK",
+      "backup_reference": {
+        "path": "末日小说/末日小说通用库/参考小说前百章知识库/历史研究报告/R07/R07_V23_首轮建库与验收报告.md",
+        "ref": "b03cc8a8a6b64918fd384680952dae61329e67bd",
+        "git_blob": "ba24caa061c147878be286b5f9d7e54c463f9a86",
+        "bytes": 2651,
+        "representation": "完整原件文本审阅，UTF8字节数及Git全文回读一致"
+      }
     },
     {
       "group": "R07",
@@ -2559,8 +2608,15 @@
       "url": "https://docs.google.com/document/d/1O8AeNmT90E5WOFXMmqNjJNqMlTnQUdLm/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-20T08:41:11.330Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究报告已同步Git；证据原等级不变",
+      "backup_status": "GIT_EXACT_READBACK",
+      "backup_reference": {
+        "path": "末日小说/末日小说通用库/参考小说前百章知识库/历史研究报告/R06/R06_V26_定向返工与阶段性验收报告.md",
+        "ref": "b03cc8a8a6b64918fd384680952dae61329e67bd",
+        "git_blob": "9b5eaec8179d52d106f5092620c65626a5a05525",
+        "bytes": 4390,
+        "representation": "完整原件文本审阅，UTF8字节数及Git全文回读一致"
+      }
     },
     {
       "group": "R06",
