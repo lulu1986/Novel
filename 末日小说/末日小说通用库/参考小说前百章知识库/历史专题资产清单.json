@@ -180,8 +180,18 @@
       "url": "https://drive.google.com/file/d/18B2IG-M_dfFUSWqkq7Ua05NVvKakKDaT/view?usp=drivesdk",
       "modified": "2026-11-19T18:47:46.936Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原件与独立隔离ZIP成员SHA256一致；不上传原著",
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "sha256": "d69815965dba9927b5b97e2cf0d688c5245e4e81a78b05f7f605a4ef9b54b9cf",
+      "backup_reference": {
+        "drive_id": "1Ktjhy6rO8wfCi0vzx3Lw0bNC0YR3ub9t",
+        "archive_source_id": "1F99GarcH6ls-wguL_9GfvOGLk7YQ_U1K",
+        "archive_sha256": "148d87089b145559e49afb2911c724148a2f90b47ae37505e53a45b9a07e4ed2",
+        "member": "R04_V14_旧128条事件语义核验.csv",
+        "bytes": 190116,
+        "sha256": "d69815965dba9927b5b97e2cf0d688c5245e4e81a78b05f7f605a4ef9b54b9cf",
+        "representation": "源件当前SHA256、大小、修改时间与实际解压成员匹配。"
+      }
     },
     {
       "group": "R04",
@@ -194,8 +204,18 @@
       "url": "https://drive.google.com/file/d/1tk4JpXc6FLCyW7eJj3HHSo5VumCV6rG5/view?usp=drivesdk",
       "modified": "2026-11-19T18:47:43.577Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原件与独立隔离ZIP成员SHA256一致；不上传原著",
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "sha256": "afd39403e75d1a9ca1c2666ac29920c7f58589e1dd558833c4fbe7216717b329",
+      "backup_reference": {
+        "drive_id": "1Ktjhy6rO8wfCi0vzx3Lw0bNC0YR3ub9t",
+        "archive_source_id": "1F99GarcH6ls-wguL_9GfvOGLk7YQ_U1K",
+        "archive_sha256": "148d87089b145559e49afb2911c724148a2f90b47ae37505e53a45b9a07e4ed2",
+        "member": "R04_V14_怪物已复核实证档案.csv",
+        "bytes": 10525,
+        "sha256": "afd39403e75d1a9ca1c2666ac29920c7f58589e1dd558833c4fbe7216717b329",
+        "representation": "源件当前SHA256、大小、修改时间与实际解压成员匹配。"
+      }
     },
     {
       "group": "R04",
@@ -232,8 +252,18 @@
       "url": "https://drive.google.com/file/d/15stx7_QbEfHTs0AhXLqiZhZmmvmYJus_/view?usp=drivesdk",
       "modified": "2026-11-19T18:47:38.007Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原件与独立隔离ZIP成员SHA256一致；不上传原著",
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "sha256": "969483f3184f939d1ab5492312036bb69b6af0f4dead1e1041994e5a5a308661",
+      "backup_reference": {
+        "drive_id": "1Ktjhy6rO8wfCi0vzx3Lw0bNC0YR3ub9t",
+        "archive_source_id": "1F99GarcH6ls-wguL_9GfvOGLk7YQ_U1K",
+        "archive_sha256": "148d87089b145559e49afb2911c724148a2f90b47ae37505e53a45b9a07e4ed2",
+        "member": "R04_V15_61至100章关键事实补漏.csv",
+        "bytes": 12630,
+        "sha256": "969483f3184f939d1ab5492312036bb69b6af0f4dead1e1041994e5a5a308661",
+        "representation": "源件当前SHA256、大小、修改时间与实际解压成员匹配。"
+      }
     },
     {
       "group": "R04",
@@ -246,8 +276,18 @@
       "url": "https://drive.google.com/file/d/1VKLwZz1nQZPnenKLfaq5YmdSAcKoaka2/view?usp=drivesdk",
       "modified": "2026-11-19T18:47:34.917Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原件与独立隔离ZIP成员SHA256一致；不上传原著",
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "sha256": "693baf232ab4642b670b60f20ab02e6d181647008730e6686d2a1b08075403d9",
+      "backup_reference": {
+        "drive_id": "1Ktjhy6rO8wfCi0vzx3Lw0bNC0YR3ub9t",
+        "archive_source_id": "1F99GarcH6ls-wguL_9GfvOGLk7YQ_U1K",
+        "archive_sha256": "148d87089b145559e49afb2911c724148a2f90b47ae37505e53a45b9a07e4ed2",
+        "member": "R04_V15_25条复合事件裁决与多证据.csv",
+        "bytes": 42997,
+        "sha256": "693baf232ab4642b670b60f20ab02e6d181647008730e6686d2a1b08075403d9",
+        "representation": "源件当前SHA256、大小、修改时间与实际解压成员匹配。"
+      }
     },
     {
       "group": "R04",
@@ -4028,8 +4068,18 @@
       "url": "https://drive.google.com/file/d/1HeNs9WYD8M0f2Y5klQc33TJRmmmStkYz/view?usp=drivesdk",
       "modified": "2026-11-19T18:54:19.158Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原件与独立隔离ZIP成员SHA256一致；不上传原著",
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "sha256": "97ad793b403e8275fbb02c0006f9a79e4255a80cd45269fc14d3c7748fd00ff0",
+      "backup_reference": {
+        "drive_id": "1Ktjhy6rO8wfCi0vzx3Lw0bNC0YR3ub9t",
+        "archive_source_id": "1F99GarcH6ls-wguL_9GfvOGLk7YQ_U1K",
+        "archive_sha256": "148d87089b145559e49afb2911c724148a2f90b47ae37505e53a45b9a07e4ed2",
+        "member": "R04_V14_质量问题修复记录.csv",
+        "bytes": 1331,
+        "sha256": "97ad793b403e8275fbb02c0006f9a79e4255a80cd45269fc14d3c7748fd00ff0",
+        "representation": "源件当前SHA256、大小、修改时间与实际解压成员匹配。"
+      }
     },
     {
       "group": "R04",
@@ -4042,8 +4092,18 @@
       "url": "https://docs.google.com/document/d/1FJLurYJf09OHdaDPL8VubY5YNsWejEee/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-19T18:54:16.214Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原件与独立隔离ZIP成员SHA256一致；不上传原著",
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "sha256": "46fc0c9376931353442b9187ccf4cc6a7d7bda413c4fbee098172ae39132936b",
+      "backup_reference": {
+        "drive_id": "1Ktjhy6rO8wfCi0vzx3Lw0bNC0YR3ub9t",
+        "archive_source_id": "1F99GarcH6ls-wguL_9GfvOGLk7YQ_U1K",
+        "archive_sha256": "148d87089b145559e49afb2911c724148a2f90b47ae37505e53a45b9a07e4ed2",
+        "member": "R04_V14_第三轮返工验收报告.md",
+        "bytes": 5040,
+        "sha256": "46fc0c9376931353442b9187ccf4cc6a7d7bda413c4fbee098172ae39132936b",
+        "representation": "源件当前SHA256、大小、修改时间与实际解压成员匹配。"
+      }
     },
     {
       "group": "R04",
@@ -4056,8 +4116,18 @@
       "url": "https://drive.google.com/file/d/1WKO9vgiEiupH_4LO7mZoshKsT50oXR17/view?usp=drivesdk",
       "modified": "2026-11-19T18:54:13.637Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原件与独立隔离ZIP成员SHA256一致；不上传原著",
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "sha256": "0fd28087a3fdfbcbc2e6e2d414536b4aabaa2c500cc5a714fe548595ad197a2c",
+      "backup_reference": {
+        "drive_id": "1Ktjhy6rO8wfCi0vzx3Lw0bNC0YR3ub9t",
+        "archive_source_id": "1F99GarcH6ls-wguL_9GfvOGLk7YQ_U1K",
+        "archive_sha256": "148d87089b145559e49afb2911c724148a2f90b47ae37505e53a45b9a07e4ed2",
+        "member": "R04_V14_第61至100章覆盖复查优先级.csv",
+        "bytes": 9519,
+        "sha256": "0fd28087a3fdfbcbc2e6e2d414536b4aabaa2c500cc5a714fe548595ad197a2c",
+        "representation": "源件当前SHA256、大小、修改时间与实际解压成员匹配。"
+      }
     },
     {
       "group": "R04",
@@ -4070,8 +4140,18 @@
       "url": "https://drive.google.com/file/d/1D5w8aZxYq4iMgQwjWw9KHieVu1skEKST/view?usp=drivesdk",
       "modified": "2026-11-19T18:54:10.718Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原件与独立隔离ZIP成员SHA256一致；不上传原著",
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "sha256": "08f6dc0517c01e8de669b9110c8c48140f53b25eaf3204d082a87d0df84b9e26",
+      "backup_reference": {
+        "drive_id": "1Ktjhy6rO8wfCi0vzx3Lw0bNC0YR3ub9t",
+        "archive_source_id": "1F99GarcH6ls-wguL_9GfvOGLk7YQ_U1K",
+        "archive_sha256": "148d87089b145559e49afb2911c724148a2f90b47ae37505e53a45b9a07e4ed2",
+        "member": "R04_V13_返工剩余问题与验收.csv",
+        "bytes": 1411,
+        "sha256": "08f6dc0517c01e8de669b9110c8c48140f53b25eaf3204d082a87d0df84b9e26",
+        "representation": "源件当前SHA256、大小、修改时间与实际解压成员匹配。"
+      }
     },
     {
       "group": "R04",
@@ -4084,8 +4164,18 @@
       "url": "https://docs.google.com/document/d/1vlSDL_GRmwEPtqQ7FE3vCJvNYlS9lb6u/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-19T18:54:07.446Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原件与独立隔离ZIP成员SHA256一致；不上传原著",
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "sha256": "47badb4d94f7a9244fabe96f094073d68d76dbaba25c86bfb2b536ef5dae6262",
+      "backup_reference": {
+        "drive_id": "1Ktjhy6rO8wfCi0vzx3Lw0bNC0YR3ub9t",
+        "archive_source_id": "1F99GarcH6ls-wguL_9GfvOGLk7YQ_U1K",
+        "archive_sha256": "148d87089b145559e49afb2911c724148a2f90b47ae37505e53a45b9a07e4ed2",
+        "member": "R04_V13_第二轮返工验收说明.md",
+        "bytes": 4339,
+        "sha256": "47badb4d94f7a9244fabe96f094073d68d76dbaba25c86bfb2b536ef5dae6262",
+        "representation": "源件当前SHA256、大小、修改时间与实际解压成员匹配。"
+      }
     },
     {
       "group": "R04",
@@ -4098,8 +4188,18 @@
       "url": "https://drive.google.com/file/d/1WX7mzSm1HkiqX-RHJ7KaSEfrV6ZutOOO/view?usp=drivesdk",
       "modified": "2026-11-19T18:54:04.809Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原件与独立隔离ZIP成员SHA256一致；不上传原著",
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "sha256": "bab5420a3caeb09d2ebaf000c5c6450c4b3378658809160add25ae9e8648def7",
+      "backup_reference": {
+        "drive_id": "1Ktjhy6rO8wfCi0vzx3Lw0bNC0YR3ub9t",
+        "archive_source_id": "1F99GarcH6ls-wguL_9GfvOGLk7YQ_U1K",
+        "archive_sha256": "148d87089b145559e49afb2911c724148a2f90b47ae37505e53a45b9a07e4ed2",
+        "member": "R04_V13_旧128条事件定位待审.csv",
+        "bytes": 97982,
+        "sha256": "bab5420a3caeb09d2ebaf000c5c6450c4b3378658809160add25ae9e8648def7",
+        "representation": "源件当前SHA256、大小、修改时间与实际解压成员匹配。"
+      }
     },
     {
       "group": "R04",
