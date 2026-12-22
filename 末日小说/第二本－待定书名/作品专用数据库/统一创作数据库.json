@@ -1,10 +1,10 @@
 {
   "id": "1UGdlHA9fj28_utRLNbTYyTWYFijPNq6aY2FAQGWEawU",
-  "modified": "2026-12-22T10:48:40.680Z",
+  "modified": "2026-12-22T10:54:57.729Z",
   "sheets": {
     "使用说明": [
       [
-        "第二本 · V4",
+        "第二本 · V5",
         "统一创作数据库",
         "B2-PLAN-001"
       ],
@@ -50,8 +50,8 @@
       ],
       [
         "下一断点",
-        "D2：主参考前100章及收尾已读；逐窗口实际事件/反转/爽点/成长与篇幅统计、辅助逐线同功能完整链及场景证据待补。",
-        "累计主参考109章199908汉字+副参考10章18731汉字=119章218639；统计沿旧口径排章名，少量作者附言仍含。"
+        "D2：R04规定窗与收尾、R06 1—33已读；逐窗口实际事件/反转/爽点/成长与篇幅统计、辅助逐线同功能完整链及场景证据待补。",
+        "累计主参考109章199908汉字+副参考33章62646汉字=142章262554；排章名，少量作者附言仍含。"
       ]
     ],
     "参考定位": [
@@ -579,6 +579,96 @@
         "实际互赠资源、线索由第二人佐证，未来任务仍未证实；109盘点缴获、燃油与新目标。",
         "区分已到手资产、待验证线索、未来任务；职业探索新链待后文，不将其计作已完成。",
         3701
+      ],
+      [
+        "AI",
+        "E",
+        "移动城市，神级资源批发商",
+        "11—12章 L1864–2267",
+        "原TXT连续实读",
+        "产业方实交原料；库存容量限制促成扩容；主角因高级火炮耗材不兼容、每日次数有限而选择数量；测试兼作练兵。原著数量计算口径不能直接迁移。",
+        "房车容积/载重/耗材兼容、暴击机会成本与岗位训练必须验证。禁止照搬炮弹数量及随机事件。",
+        "B2-PLAN-001",
+        "11—12章 L1864–2267",
+        "E｜本轮全文阅读",
+        "产业方实交原料；库存容量限制促成扩容；主角因高级火炮耗材不兼容、每日次数有限而选择数量；测试兼作练兵。原著数量计算口径不能直接迁移。",
+        "房车容积/载重/耗材兼容、暴击机会成本与岗位训练必须验证。禁止照搬炮弹数量及随机事件。",
+        3949
+      ],
+      [
+        "AJ",
+        "E",
+        "移动城市，神级资源批发商",
+        "13—16章 L2268–3089",
+        "原TXT连续实读",
+        "对手因水资源生意与掠夺路线发生分歧；炮手独立天赋兑现，战后获取蓝图；材料仍有缺口，选择有限制造，另觅交易渠道；抵达聚落。",
+        "独立敌方利益、角色实际贡献、制造资源缺口、交易与社会秩序；不复制对手被意外击毁的因果。",
+        "B2-PLAN-001",
+        "13—16章 L2268–3089",
+        "E｜本轮全文阅读",
+        "对手因水资源生意与掠夺路线发生分歧；炮手独立天赋兑现，战后获取蓝图；材料仍有缺口，选择有限制造，另觅交易渠道；抵达聚落。",
+        "独立敌方利益、角色实际贡献、制造资源缺口、交易与社会秩序；不复制对手被意外击毁的因果。",
+        7847
+      ],
+      [
+        "AK",
+        "E",
+        "移动城市，神级资源批发商",
+        "17—20章 L3090–3759",
+        "原TXT连续实读",
+        "人口和储载有约束；按技能吸纳人员，拒绝将剩余人口作为商品；副手意见独立；向导有自身报酬和目标；镇内不同职能形成交易及情报。",
+        "岗位有筛选及供养成本，外部专业人可独立获利；不迁移城市人口规模或奴隶规则。",
+        "B2-PLAN-001",
+        "17—20章 L3090–3759",
+        "E｜本轮全文阅读",
+        "人口和储载有约束；按技能吸纳人员，拒绝将剩余人口作为商品；副手意见独立；向导有自身报酬和目标；镇内不同职能形成交易及情报。",
+        "岗位有筛选及供养成本，外部专业人可独立获利；不迁移城市人口规模或奴隶规则。",
+        7786
+      ],
+      [
+        "AL",
+        "E",
+        "移动城市，神级资源批发商",
+        "21—24章 L3760–4395",
+        "原TXT连续实读",
+        "先议贡献和分配；物资交易到账后制造安装；对比数量/品质机会成本，修理臂升级且翻新车辆实测；副手提维修经营，主角权衡驻留成本；资源用于生活改善。",
+        "收益规则先于争夺；升级实物、安装、首用、成本分开；生活/职业/经济可联动；不复制修理臂或随机倍数。",
+        "B2-PLAN-001",
+        "21—24章 L3760–4395",
+        "E｜本轮全文阅读",
+        "先议贡献和分配；物资交易到账后制造安装；对比数量/品质机会成本，修理臂升级且翻新车辆实测；副手提维修经营，主角权衡驻留成本；资源用于生活改善。",
+        "收益规则先于争夺；升级实物、安装、首用、成本分开；生活/职业/经济可联动；不复制修理臂或随机倍数。",
+        7354
+      ],
+      [
+        "AM",
+        "E",
+        "移动城市，神级资源批发商",
+        "25—32章 L4396–5785",
+        "原TXT连续实读",
+        "陌生车队先覆灭立威；两联盟面对同生态作出不同选择，专业协作与消耗决定结果；炮手决定最后胜负；盟友重创、战后修复；贡献改变分配，选择即时可用雷达而非稀缺材料难以制造的图纸。",
+        "独立怪物行为及资源目标；岗位实绩、敌我代价、收益分配与制造可行性；禁止移植虫族/空间突袭/特定武器协作及战利品组合。第32章矿石补偿获同意但未回收到账。",
+        "B2-PLAN-001",
+        "25—32章 L4396–5785",
+        "E｜本轮全文阅读",
+        "陌生车队先覆灭立威；两联盟面对同生态作出不同选择，专业协作与消耗决定结果；炮手决定最后胜负；盟友重创、战后修复；贡献改变分配，选择即时可用雷达而非稀缺材料难以制造的图纸。",
+        "独立怪物行为及资源目标；岗位实绩、敌我代价、收益分配与制造可行性；禁止移植虫族/空间突袭/特定武器协作及战利品组合。第32章矿石补偿获同意但未回收到账。",
+        15197
+      ],
+      [
+        "AN",
+        "E",
+        "移动城市，神级资源批发商",
+        "33章 L5786–5976",
+        "原TXT连续实读",
+        "雷达和宝箱实际送达，抽得兼容协议；先解除升级耗材障碍再暴击火炮，现场测试；共同旧世界游戏记忆形成关系和轻松段落。矿石回收未在本章明确。",
+        "区分交割、安装、实测与构想；设置原创兼容审查，不直接迁移协议或炮种；生活关系须符合角色经历。",
+        "B2-PLAN-001",
+        "33章 L5786–5976",
+        "E｜本轮全文阅读",
+        "雷达和宝箱实际送达，抽得兼容协议；先解除升级耗材障碍再暴击火炮，现场测试；共同旧世界游戏记忆形成关系和轻松段落。矿石回收未在本章明确。",
+        "区分交割、安装、实测与构想；设置原创兼容审查，不直接迁移协议或炮种；生活关系须符合角色经历。",
+        1782
       ]
     ],
     "暴击试算": [
@@ -768,8 +858,8 @@
         "B2-PLAN-001 / XID03",
         "D2",
         "PARTIAL / HOLD",
-        "R04 1—109 L36–22006 199908汉字（前100章183395）；R06 1—10 L38–1863 18731；累计119章218639；参考定位L—AH；RC-B2-009—017；阶段对标",
-        "主参考规定窗全文已覆盖；需逐窗完整语义统计、逐线辅助原著及场景深度证据；D3不放行"
+        "R04 1—109 L36–22006 199908汉字（前100章183395）；R06 1—33 L38–5976 62646；累计142章262554；参考定位L—AN；RC-B2-001—023；阶段对标；20分线证据索引",
+        "主参考规定窗全文已覆盖；辅助暴击/经济/职业/副本机制已补；逐窗语义计数、辅助逐线和场景深度证据待完成；D3不放行"
       ],
       [
         "B2-PLAN-001 / XID04",
@@ -819,27 +909,6 @@
         "PENDING / UNKNOWN",
         "",
         "待前置门禁及对应实际证据；不因新建表格通过。"
-      ],
-      [
-        "B2-PLAN-001 / XID11",
-        "按通用流程原编号",
-        "PENDING / UNKNOWN",
-        "",
-        "待前置门禁及对应实际证据；不因新建表格通过。"
-      ],
-      [
-        "B2-PLAN-001 / XID12",
-        "按通用流程原编号",
-        "PENDING / UNKNOWN",
-        "",
-        "待前置门禁及对应实际证据；不因新建表格通过。"
-      ],
-      [
-        "B2-PLAN-001 / 继续执行",
-        "作者再次授权严格继承第一本通用规程",
-        "执行载体扩建；不增加XID分母",
-        "总规程V11、通用流程V2、通用审核标准、执行模板；第一本数据库结构对照",
-        "第二本独立设定与资源规则；不复制第一本专用资产。"
       ]
     ],
     "阶段对标": [
@@ -938,6 +1007,30 @@
         "对照暴击资源与专业结果，而非把城市规模照搬到房车。",
         "全量R/P未核；仅证据机制。",
         "PARTIAL；后续B/C回读"
+      ],
+      [
+        "B2-PLAN-001",
+        "移动城市，神级资源批发商",
+        "1—20辅助累计",
+        "L38–3759",
+        38313,
+        "E｜全文连续",
+        "实际容量扩展、数量暴击取舍、炮手战果、蓝图与材料缺口、人才筛选及聚落职能",
+        "本书须核房车容量、职业贡献、交易交割和反派利益；不能搬城市规模",
+        "机制实读；全量语义统计未完成",
+        "PARTIAL；21—33完整副本补读"
+      ],
+      [
+        "B2-PLAN-001",
+        "移动城市，神级资源批发商",
+        "1—33辅助累计",
+        "L38–5976",
+        62646,
+        "E｜全文连续",
+        "23品质升级及测试；24核成本和生活；31通关修复；32分配；33雷达/宝箱实交与兼容升级试射",
+        "先解除耗材瓶颈再升级；职业独立贡献、生态强敌与实收；不移植协议/虫群/城市规模",
+        "矿石补偿未实收；副本与实交分开；机制证据非全量语义统计",
+        "PARTIAL；各分线再补同功能原著与场景证据"
       ]
     ],
     "长期分线": [
@@ -952,8 +1045,7 @@
         "代价/首次应用",
         "下节点/期限",
         "证据ID",
-        "状态",
-        "实际证据ACTUAL"
+        "状态"
       ],
       [
         "B2-L01",
@@ -965,7 +1057,7 @@
         "",
         "",
         "",
-        "",
+        "AJ/AM/AN；个人实绩需补专项",
         "D3待执行；非已批准分线"
       ],
       [
@@ -978,7 +1070,7 @@
         "",
         "",
         "",
-        "",
+        "AI/AL/AN；制造维修成本与首次实测",
         "D3待执行；非已批准分线"
       ],
       [
@@ -991,7 +1083,7 @@
         "",
         "",
         "",
-        "",
+        "AJ/AM/AN；炮手独立贡献，禁照搬能力",
         "D3待执行；非已批准分线"
       ],
       [
@@ -1004,7 +1096,7 @@
         "",
         "",
         "",
-        "",
+        "AK/AM；向导独立收益/生态观察，侦察专项仍需补",
         "D3待执行；非已批准分线"
       ],
       [
@@ -1017,7 +1109,7 @@
         "",
         "",
         "",
-        "",
+        "AJ/AK/AM；经营利益、联盟自主行动",
         "D3待执行；非已批准分线"
       ],
       [
@@ -1030,7 +1122,7 @@
         "",
         "",
         "",
-        "",
+        "AJ/AM；敌方利益分歧与强敌实际结果",
         "D3待执行；非已批准分线"
       ],
       [
@@ -1043,7 +1135,7 @@
         "",
         "",
         "",
-        "",
+        "AI/AK/AL；交易和情报",
         "D3待执行；非已批准分线"
       ],
       [
@@ -1056,7 +1148,7 @@
         "",
         "",
         "",
-        "",
+        "AI/AL；产业供给与经营取舍",
         "D3待执行；非已批准分线"
       ],
       [
@@ -1069,7 +1161,7 @@
         "",
         "",
         "",
-        "",
+        "AL/AN；模组、安装、生活；主参考车阶见阶段对标",
         "D3待执行；非已批准分线"
       ],
       [
@@ -1082,7 +1174,7 @@
         "",
         "",
         "",
-        "",
+        "AI/AM/AN；耗材兼容与实测",
         "D3待执行；非已批准分线"
       ],
       [
@@ -1095,7 +1187,7 @@
         "",
         "",
         "",
-        "",
+        "AL/AN；制造安装首用",
         "D3待执行；非已批准分线"
       ],
       [
@@ -1108,7 +1200,7 @@
         "",
         "",
         "",
-        "",
+        "AI/AL/AM/AN；容量、交割、补偿与兼容",
         "D3待执行；非已批准分线"
       ],
       [
@@ -1121,7 +1213,7 @@
         "",
         "",
         "",
-        "",
+        "AM/AN；副本结案与实收",
         "D3待执行；非已批准分线"
       ],
       [
@@ -1134,7 +1226,7 @@
         "",
         "",
         "",
-        "",
+        "AM；生态及强敌；待生态专项",
         "D3待执行；非已批准分线"
       ],
       [
@@ -1147,7 +1239,7 @@
         "",
         "",
         "",
-        "",
+        "AJ/AK/AM；聚落地理和迁移",
         "D3待执行；非已批准分线"
       ],
       [
@@ -1160,7 +1252,7 @@
         "",
         "",
         "",
-        "",
+        "AK/AL/AN；伙伴意见、独立选择、共同记忆",
         "D3待执行；非已批准分线"
       ],
       [
@@ -1173,7 +1265,7 @@
         "",
         "",
         "",
-        "",
+        "AL/AN；生活改善与回忆",
         "D3待执行；非已批准分线"
       ],
       [
@@ -1186,7 +1278,7 @@
         "",
         "",
         "",
-        "",
+        "AJ/AK/AM；职能聚落、联盟与利益",
         "D3待执行；非已批准分线"
       ],
       [
@@ -1199,7 +1291,7 @@
         "",
         "",
         "",
-        "",
+        "AI/AL/AN；暴击机会成本、对象和验证",
         "D3待执行；非已批准分线"
       ],
       [
@@ -1212,7 +1304,7 @@
         "",
         "",
         "",
-        "",
+        "AL/AM/AN；利益变化与瓶颈兑现；独立伏笔待设计",
         "D3待执行；非已批准分线"
       ]
     ],
@@ -6158,12 +6250,13 @@
         "逐线证据",
         "BLOCKER",
         "D2/全部分线",
-        "辅助参考仅局部；旧库摘要不算本轮实读",
-        "R06 1—10；通用联合检索索引",
-        "各人物/装备/生态/势力等完整事件缺口",
-        "实际回读同功能原著完整链并登记",
+        "辅助原著R06连续1—33已读，已索引20分线；专项原著仍不足",
+        "R06 L38–5976；参考定位AI—AN；RC-B2-018—023；长期分线J列",
+        "角色/生态/个人成长/具体生活与反派等同功能完整链及场景深度证据待补",
+        "回查通用库原始来源，全文实读并登记；不得以索引作通过",
         "D2",
-        "OPEN"
+        "OPEN",
+        "R06主要机制及奖励实交闭合；其他专项待补"
       ],
       [
         "B2-W003",
@@ -6435,6 +6528,84 @@
         "同行各有后续目标",
         "实收与线索严格拆账；不复制特殊道具",
         "109缴获盘点；新任务另链",
+        "E"
+      ],
+      [
+        "RC-B2-018",
+        "AI",
+        "11—12 L1864–2267",
+        "供给、容量、暴击机会成本",
+        "原料交割与空间不足",
+        "扩容→取舍数量/品质→训练",
+        "消耗材料、一次机会；不能递归",
+        "供应方有实交，副手安排练兵",
+        "限容量、供给及岗位验证；原著倍数口径不照搬",
+        "第12章测试；后续冲突另链",
+        "E"
+      ],
+      [
+        "RC-B2-019",
+        "AJ",
+        "13—16 L2268–3089",
+        "敌方独立利益与战果转化",
+        "资源生意与掠夺路线分歧",
+        "冲突及炮手贡献→图纸到手→选择制造→抵达聚落",
+        "材料不足、制造时间；部分功能未成",
+        "对手分歧、炮手实绩",
+        "对手先有目标；战果不等于全面升级；独立情节",
+        "第16章抵达；未完成模组另记",
+        "E"
+      ],
+      [
+        "RC-B2-020",
+        "AK",
+        "17—20 L3090–3759",
+        "人才与社会分工",
+        "人口与供给上限、陌生聚落",
+        "筛选职业→向导服务→聚落关系与情报",
+        "供养、报酬、选择代价",
+        "副手提出异议，向导有自身目标",
+        "职业独立收益，拒绝复制城市规模",
+        "人才接纳与向导服务；商谈未结不算成交",
+        "E"
+      ],
+      [
+        "RC-B2-021",
+        "AL",
+        "21—24 L3760–4395",
+        "交易、安装、品质暴击及经营取舍",
+        "材料缺口、出征准备",
+        "议定分配→物资实际交割→安装及修理臂实测→生活改善",
+        "耗材与机会成本；拒绝固定维修厂",
+        "副手独立提出经营建议并执行交割",
+        "暴击须兼容、实效与成本；用房车自有场景",
+        "24章实测、盘点与生活兑现",
+        "E"
+      ],
+      [
+        "RC-B2-022",
+        "AM",
+        "25—32 L4396–5785",
+        "生态强敌、群体合作与战后分配",
+        "高级材料与副本目标；第三方覆灭立威",
+        "联盟各自决策→专业贡献与耗弹→击杀→修复→贡献重议",
+        "盟友重创、部分弹药耗尽；补偿矿石尚未到账",
+        "各职业/势力有独立选择和结果",
+        "重设计怪物行为、地形、冲突与战果；不搬战术",
+        "31通关；32分配确定，实交见33",
+        "E"
+      ],
+      [
+        "RC-B2-023",
+        "AN",
+        "33 L5786–5976",
+        "奖励交割、技术瓶颈解决、现场测试",
+        "既有兼容障碍与战后奖励",
+        "两件交付→协议载入→炮升级→测试→共同回忆",
+        "消耗暴击机会与试射；新联动仅猜测",
+        "炮手亲测，副手与主角有共同记忆",
+        "仅借鉴兼容/验证/生活反差，不复制协议、设备、游戏梗",
+        "33测试闭合；矿石回收另待证",
         "E"
       ]
     ],
@@ -8606,7 +8777,7 @@
             "values": [
               {
                 "userEnteredValue": {
-                  "stringValue": "第二本 · V4"
+                  "stringValue": "第二本 · V5"
                 },
                 "userEnteredFormat": {
                   "backgroundColor": {
@@ -9433,12 +9604,12 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "D2：主参考前100章及收尾已读；逐窗口实际事件/反转/爽点/成长与篇幅统计、辅助逐线同功能完整链及场景证据待补。"
+                  "stringValue": "D2：R04规定窗与收尾、R06 1—33已读；逐窗口实际事件/反转/爽点/成长与篇幅统计、辅助逐线同功能完整链及场景证据待补。"
                 }
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "累计主参考109章199908汉字+副参考10章18731汉字=119章218639；统计沿旧口径排章名，少量作者附言仍含。"
+                  "stringValue": "累计主参考109章199908汉字+副参考33章62646汉字=142章262554；排章名，少量作者附言仍含。"
                 }
               }
             ]
@@ -14696,6 +14867,420 @@
                 }
               }
             ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "AI"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "E"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "移动城市，神级资源批发商"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "11—12章 L1864–2267"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "原TXT连续实读"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "产业方实交原料；库存容量限制促成扩容；主角因高级火炮耗材不兼容、每日次数有限而选择数量；测试兼作练兵。原著数量计算口径不能直接迁移。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "房车容积/载重/耗材兼容、暴击机会成本与岗位训练必须验证。禁止照搬炮弹数量及随机事件。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "11—12章 L1864–2267"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "E｜本轮全文阅读"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "产业方实交原料；库存容量限制促成扩容；主角因高级火炮耗材不兼容、每日次数有限而选择数量；测试兼作练兵。原著数量计算口径不能直接迁移。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "房车容积/载重/耗材兼容、暴击机会成本与岗位训练必须验证。禁止照搬炮弹数量及随机事件。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 3949
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "AJ"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "E"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "移动城市，神级资源批发商"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "13—16章 L2268–3089"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "原TXT连续实读"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "对手因水资源生意与掠夺路线发生分歧；炮手独立天赋兑现，战后获取蓝图；材料仍有缺口，选择有限制造，另觅交易渠道；抵达聚落。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "独立敌方利益、角色实际贡献、制造资源缺口、交易与社会秩序；不复制对手被意外击毁的因果。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "13—16章 L2268–3089"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "E｜本轮全文阅读"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "对手因水资源生意与掠夺路线发生分歧；炮手独立天赋兑现，战后获取蓝图；材料仍有缺口，选择有限制造，另觅交易渠道；抵达聚落。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "独立敌方利益、角色实际贡献、制造资源缺口、交易与社会秩序；不复制对手被意外击毁的因果。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 7847
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "AK"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "E"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "移动城市，神级资源批发商"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "17—20章 L3090–3759"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "原TXT连续实读"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "人口和储载有约束；按技能吸纳人员，拒绝将剩余人口作为商品；副手意见独立；向导有自身报酬和目标；镇内不同职能形成交易及情报。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "岗位有筛选及供养成本，外部专业人可独立获利；不迁移城市人口规模或奴隶规则。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "17—20章 L3090–3759"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "E｜本轮全文阅读"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "人口和储载有约束；按技能吸纳人员，拒绝将剩余人口作为商品；副手意见独立；向导有自身报酬和目标；镇内不同职能形成交易及情报。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "岗位有筛选及供养成本，外部专业人可独立获利；不迁移城市人口规模或奴隶规则。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 7786
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "AL"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "E"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "移动城市，神级资源批发商"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "21—24章 L3760–4395"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "原TXT连续实读"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "先议贡献和分配；物资交易到账后制造安装；对比数量/品质机会成本，修理臂升级且翻新车辆实测；副手提维修经营，主角权衡驻留成本；资源用于生活改善。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "收益规则先于争夺；升级实物、安装、首用、成本分开；生活/职业/经济可联动；不复制修理臂或随机倍数。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "21—24章 L3760–4395"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "E｜本轮全文阅读"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "先议贡献和分配；物资交易到账后制造安装；对比数量/品质机会成本，修理臂升级且翻新车辆实测；副手提维修经营，主角权衡驻留成本；资源用于生活改善。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "收益规则先于争夺；升级实物、安装、首用、成本分开；生活/职业/经济可联动；不复制修理臂或随机倍数。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 7354
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "AM"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "E"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "移动城市，神级资源批发商"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "25—32章 L4396–5785"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "原TXT连续实读"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "陌生车队先覆灭立威；两联盟面对同生态作出不同选择，专业协作与消耗决定结果；炮手决定最后胜负；盟友重创、战后修复；贡献改变分配，选择即时可用雷达而非稀缺材料难以制造的图纸。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "独立怪物行为及资源目标；岗位实绩、敌我代价、收益分配与制造可行性；禁止移植虫族/空间突袭/特定武器协作及战利品组合。第32章矿石补偿获同意但未回收到账。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "25—32章 L4396–5785"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "E｜本轮全文阅读"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "陌生车队先覆灭立威；两联盟面对同生态作出不同选择，专业协作与消耗决定结果；炮手决定最后胜负；盟友重创、战后修复；贡献改变分配，选择即时可用雷达而非稀缺材料难以制造的图纸。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "独立怪物行为及资源目标；岗位实绩、敌我代价、收益分配与制造可行性；禁止移植虫族/空间突袭/特定武器协作及战利品组合。第32章矿石补偿获同意但未回收到账。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 15197
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "AN"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "E"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "移动城市，神级资源批发商"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "33章 L5786–5976"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "原TXT连续实读"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "雷达和宝箱实际送达，抽得兼容协议；先解除升级耗材障碍再暴击火炮，现场测试；共同旧世界游戏记忆形成关系和轻松段落。矿石回收未在本章明确。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "区分交割、安装、实测与构想；设置原创兼容审查，不直接迁移协议或炮种；生活关系须符合角色经历。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "33章 L5786–5976"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "E｜本轮全文阅读"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "雷达和宝箱实际送达，抽得兼容协议；先解除升级耗材障碍再暴击火炮，现场测试；共同旧世界游戏记忆形成关系和轻松段落。矿石回收未在本章明确。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "区分交割、安装、实测与构想；设置原创兼容审查，不直接迁移协议或炮种；生活关系须符合角色经历。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 1782
+                }
+              }
+            ]
           }
         ],
         "fields": "userEnteredValue,userEnteredFormat"
@@ -19179,7 +19764,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "R04 1—109 L36–22006 199908汉字（前100章183395）；R06 1—10 L38–1863 18731；累计119章218639；参考定位L—AH；RC-B2-009—017；阶段对标"
+                  "stringValue": "R04 1—109 L36–22006 199908汉字（前100章183395）；R06 1—33 L38–5976 62646；累计142章262554；参考定位L—AN；RC-B2-001—023；阶段对标；20分线证据索引"
                 },
                 "userEnteredFormat": {
                   "verticalAlignment": "TOP",
@@ -19188,7 +19773,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "主参考规定窗全文已覆盖；需逐窗完整语义统计、逐线辅助原著及场景深度证据；D3不放行"
+                  "stringValue": "主参考规定窗全文已覆盖；辅助暴击/经济/职业/副本机制已补；逐窗语义计数、辅助逐线和场景深度证据待完成；D3不放行"
                 },
                 "userEnteredFormat": {
                   "verticalAlignment": "TOP",
@@ -19392,85 +19977,6 @@
               {
                 "userEnteredValue": {
                   "stringValue": "待前置门禁及对应实际证据；不因新建表格通过。"
-                }
-              }
-            ]
-          },
-          {
-            "values": [
-              {
-                "userEnteredValue": {
-                  "stringValue": "B2-PLAN-001 / XID11"
-                }
-              },
-              {
-                "userEnteredValue": {
-                  "stringValue": "按通用流程原编号"
-                }
-              },
-              {
-                "userEnteredValue": {
-                  "stringValue": "PENDING / UNKNOWN"
-                }
-              },
-              {},
-              {
-                "userEnteredValue": {
-                  "stringValue": "待前置门禁及对应实际证据；不因新建表格通过。"
-                }
-              }
-            ]
-          },
-          {
-            "values": [
-              {
-                "userEnteredValue": {
-                  "stringValue": "B2-PLAN-001 / XID12"
-                }
-              },
-              {
-                "userEnteredValue": {
-                  "stringValue": "按通用流程原编号"
-                }
-              },
-              {
-                "userEnteredValue": {
-                  "stringValue": "PENDING / UNKNOWN"
-                }
-              },
-              {},
-              {
-                "userEnteredValue": {
-                  "stringValue": "待前置门禁及对应实际证据；不因新建表格通过。"
-                }
-              }
-            ]
-          },
-          {
-            "values": [
-              {
-                "userEnteredValue": {
-                  "stringValue": "B2-PLAN-001 / 继续执行"
-                }
-              },
-              {
-                "userEnteredValue": {
-                  "stringValue": "作者再次授权严格继承第一本通用规程"
-                }
-              },
-              {
-                "userEnteredValue": {
-                  "stringValue": "执行载体扩建；不增加XID分母"
-                }
-              },
-              {
-                "userEnteredValue": {
-                  "stringValue": "总规程V11、通用流程V2、通用审核标准、执行模板；第一本数据库结构对照"
-                }
-              },
-              {
-                "userEnteredValue": {
-                  "stringValue": "第二本独立设定与资源规则；不复制第一本专用资产。"
                 }
               }
             ]
@@ -20331,6 +20837,114 @@
                 }
               }
             ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "移动城市，神级资源批发商"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "1—20辅助累计"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "L38–3759"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 38313
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "E｜全文连续"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "实际容量扩展、数量暴击取舍、炮手战果、蓝图与材料缺口、人才筛选及聚落职能"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "本书须核房车容量、职业贡献、交易交割和反派利益；不能搬城市规模"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "机制实读；全量语义统计未完成"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "PARTIAL；21—33完整副本补读"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "移动城市，神级资源批发商"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "1—33辅助累计"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "L38–5976"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 62646
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "E｜全文连续"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "23品质升级及测试；24核成本和生活；31通关修复；32分配；33雷达/宝箱实交与兼容升级试射"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "先解除耗材瓶颈再升级；职业独立贡献、生态强敌与实收；不移植协议/虫群/城市规模"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "矿石补偿未实收；副本与实交分开；机制证据非全量语义统计"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "PARTIAL；各分线再补同功能原著与场景证据"
+                }
+              }
+            ]
           }
         ],
         "fields": "userEnteredValue,userEnteredFormat"
@@ -20416,61 +21030,265 @@
               {
                 "userEnteredValue": {
                   "stringValue": "LINE_ID"
+                },
+                "userEnteredFormat": {
+                  "backgroundColor": {
+                    "red": 0.8666667,
+                    "green": 0.8980392,
+                    "blue": 0.9372549
+                  },
+                  "verticalAlignment": "MIDDLE",
+                  "wrapStrategy": "WRAP",
+                  "textFormat": {
+                    "bold": true
+                  },
+                  "backgroundColorStyle": {
+                    "rgbColor": {
+                      "red": 0.8666667,
+                      "green": 0.8980392,
+                      "blue": 0.9372549
+                    }
+                  }
                 }
               },
               {
                 "userEnteredValue": {
                   "stringValue": "主体/功能"
+                },
+                "userEnteredFormat": {
+                  "backgroundColor": {
+                    "red": 0.8666667,
+                    "green": 0.8980392,
+                    "blue": 0.9372549
+                  },
+                  "verticalAlignment": "MIDDLE",
+                  "wrapStrategy": "WRAP",
+                  "textFormat": {
+                    "bold": true
+                  },
+                  "backgroundColorStyle": {
+                    "rgbColor": {
+                      "red": 0.8666667,
+                      "green": 0.8980392,
+                      "blue": 0.9372549
+                    }
+                  }
                 }
               },
               {
                 "userEnteredValue": {
                   "stringValue": "范围"
+                },
+                "userEnteredFormat": {
+                  "backgroundColor": {
+                    "red": 0.8666667,
+                    "green": 0.8980392,
+                    "blue": 0.9372549
+                  },
+                  "verticalAlignment": "MIDDLE",
+                  "wrapStrategy": "WRAP",
+                  "textFormat": {
+                    "bold": true
+                  },
+                  "backgroundColorStyle": {
+                    "rgbColor": {
+                      "red": 0.8666667,
+                      "green": 0.8980392,
+                      "blue": 0.9372549
+                    }
+                  }
                 }
               },
               {
                 "userEnteredValue": {
                   "stringValue": "现行起点定位"
+                },
+                "userEnteredFormat": {
+                  "backgroundColor": {
+                    "red": 0.8666667,
+                    "green": 0.8980392,
+                    "blue": 0.9372549
+                  },
+                  "verticalAlignment": "MIDDLE",
+                  "wrapStrategy": "WRAP",
+                  "textFormat": {
+                    "bold": true
+                  },
+                  "backgroundColorStyle": {
+                    "rgbColor": {
+                      "red": 0.8666667,
+                      "green": 0.8980392,
+                      "blue": 0.9372549
+                    }
+                  }
                 }
               },
               {
                 "userEnteredValue": {
                   "stringValue": "独立目标/候选"
+                },
+                "userEnteredFormat": {
+                  "backgroundColor": {
+                    "red": 0.8666667,
+                    "green": 0.8980392,
+                    "blue": 0.9372549
+                  },
+                  "verticalAlignment": "MIDDLE",
+                  "wrapStrategy": "WRAP",
+                  "textFormat": {
+                    "bold": true
+                  },
+                  "backgroundColorStyle": {
+                    "rgbColor": {
+                      "red": 0.8666667,
+                      "green": 0.8980392,
+                      "blue": 0.9372549
+                    }
+                  }
                 }
               },
               {
                 "userEnteredValue": {
                   "stringValue": "阻碍/选择"
+                },
+                "userEnteredFormat": {
+                  "backgroundColor": {
+                    "red": 0.8666667,
+                    "green": 0.8980392,
+                    "blue": 0.9372549
+                  },
+                  "verticalAlignment": "MIDDLE",
+                  "wrapStrategy": "WRAP",
+                  "textFormat": {
+                    "bold": true
+                  },
+                  "backgroundColorStyle": {
+                    "rgbColor": {
+                      "red": 0.8666667,
+                      "green": 0.8980392,
+                      "blue": 0.9372549
+                    }
+                  }
                 }
               },
               {
                 "userEnteredValue": {
                   "stringValue": "阶段实际结果PLAN"
+                },
+                "userEnteredFormat": {
+                  "backgroundColor": {
+                    "red": 0.8666667,
+                    "green": 0.8980392,
+                    "blue": 0.9372549
+                  },
+                  "verticalAlignment": "MIDDLE",
+                  "wrapStrategy": "WRAP",
+                  "textFormat": {
+                    "bold": true
+                  },
+                  "backgroundColorStyle": {
+                    "rgbColor": {
+                      "red": 0.8666667,
+                      "green": 0.8980392,
+                      "blue": 0.9372549
+                    }
+                  }
                 }
               },
               {
                 "userEnteredValue": {
                   "stringValue": "代价/首次应用"
+                },
+                "userEnteredFormat": {
+                  "backgroundColor": {
+                    "red": 0.8666667,
+                    "green": 0.8980392,
+                    "blue": 0.9372549
+                  },
+                  "verticalAlignment": "MIDDLE",
+                  "wrapStrategy": "WRAP",
+                  "textFormat": {
+                    "bold": true
+                  },
+                  "backgroundColorStyle": {
+                    "rgbColor": {
+                      "red": 0.8666667,
+                      "green": 0.8980392,
+                      "blue": 0.9372549
+                    }
+                  }
                 }
               },
               {
                 "userEnteredValue": {
                   "stringValue": "下节点/期限"
+                },
+                "userEnteredFormat": {
+                  "backgroundColor": {
+                    "red": 0.8666667,
+                    "green": 0.8980392,
+                    "blue": 0.9372549
+                  },
+                  "verticalAlignment": "MIDDLE",
+                  "wrapStrategy": "WRAP",
+                  "textFormat": {
+                    "bold": true
+                  },
+                  "backgroundColorStyle": {
+                    "rgbColor": {
+                      "red": 0.8666667,
+                      "green": 0.8980392,
+                      "blue": 0.9372549
+                    }
+                  }
                 }
               },
               {
                 "userEnteredValue": {
                   "stringValue": "证据ID"
+                },
+                "userEnteredFormat": {
+                  "backgroundColor": {
+                    "red": 0.8666667,
+                    "green": 0.8980392,
+                    "blue": 0.9372549
+                  },
+                  "verticalAlignment": "MIDDLE",
+                  "wrapStrategy": "WRAP",
+                  "textFormat": {
+                    "bold": true
+                  },
+                  "backgroundColorStyle": {
+                    "rgbColor": {
+                      "red": 0.8666667,
+                      "green": 0.8980392,
+                      "blue": 0.9372549
+                    }
+                  }
                 }
               },
               {
                 "userEnteredValue": {
                   "stringValue": "状态"
-                }
-              },
-              {
-                "userEnteredValue": {
-                  "stringValue": "实际证据ACTUAL"
+                },
+                "userEnteredFormat": {
+                  "backgroundColor": {
+                    "red": 0.8666667,
+                    "green": 0.8980392,
+                    "blue": 0.9372549
+                  },
+                  "verticalAlignment": "MIDDLE",
+                  "wrapStrategy": "WRAP",
+                  "textFormat": {
+                    "bold": true
+                  },
+                  "backgroundColorStyle": {
+                    "rgbColor": {
+                      "red": 0.8666667,
+                      "green": 0.8980392,
+                      "blue": 0.9372549
+                    }
+                  }
                 }
               }
             ]
@@ -20502,7 +21320,11 @@
               {},
               {},
               {},
-              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "AJ/AM/AN；个人实绩需补专项"
+                }
+              },
               {
                 "userEnteredValue": {
                   "stringValue": "D3待执行；非已批准分线"
@@ -20537,7 +21359,11 @@
               {},
               {},
               {},
-              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "AI/AL/AN；制造维修成本与首次实测"
+                }
+              },
               {
                 "userEnteredValue": {
                   "stringValue": "D3待执行；非已批准分线"
@@ -20572,7 +21398,11 @@
               {},
               {},
               {},
-              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "AJ/AM/AN；炮手独立贡献，禁照搬能力"
+                }
+              },
               {
                 "userEnteredValue": {
                   "stringValue": "D3待执行；非已批准分线"
@@ -20607,7 +21437,11 @@
               {},
               {},
               {},
-              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "AK/AM；向导独立收益/生态观察，侦察专项仍需补"
+                }
+              },
               {
                 "userEnteredValue": {
                   "stringValue": "D3待执行；非已批准分线"
@@ -20642,7 +21476,11 @@
               {},
               {},
               {},
-              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "AJ/AK/AM；经营利益、联盟自主行动"
+                }
+              },
               {
                 "userEnteredValue": {
                   "stringValue": "D3待执行；非已批准分线"
@@ -20677,7 +21515,11 @@
               {},
               {},
               {},
-              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "AJ/AM；敌方利益分歧与强敌实际结果"
+                }
+              },
               {
                 "userEnteredValue": {
                   "stringValue": "D3待执行；非已批准分线"
@@ -20712,7 +21554,11 @@
               {},
               {},
               {},
-              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "AI/AK/AL；交易和情报"
+                }
+              },
               {
                 "userEnteredValue": {
                   "stringValue": "D3待执行；非已批准分线"
@@ -20747,7 +21593,11 @@
               {},
               {},
               {},
-              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "AI/AL；产业供给与经营取舍"
+                }
+              },
               {
                 "userEnteredValue": {
                   "stringValue": "D3待执行；非已批准分线"
@@ -20782,7 +21632,11 @@
               {},
               {},
               {},
-              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "AL/AN；模组、安装、生活；主参考车阶见阶段对标"
+                }
+              },
               {
                 "userEnteredValue": {
                   "stringValue": "D3待执行；非已批准分线"
@@ -20817,7 +21671,11 @@
               {},
               {},
               {},
-              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "AI/AM/AN；耗材兼容与实测"
+                }
+              },
               {
                 "userEnteredValue": {
                   "stringValue": "D3待执行；非已批准分线"
@@ -20852,7 +21710,11 @@
               {},
               {},
               {},
-              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "AL/AN；制造安装首用"
+                }
+              },
               {
                 "userEnteredValue": {
                   "stringValue": "D3待执行；非已批准分线"
@@ -20887,7 +21749,11 @@
               {},
               {},
               {},
-              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "AI/AL/AM/AN；容量、交割、补偿与兼容"
+                }
+              },
               {
                 "userEnteredValue": {
                   "stringValue": "D3待执行；非已批准分线"
@@ -20922,7 +21788,11 @@
               {},
               {},
               {},
-              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "AM/AN；副本结案与实收"
+                }
+              },
               {
                 "userEnteredValue": {
                   "stringValue": "D3待执行；非已批准分线"
@@ -20957,7 +21827,11 @@
               {},
               {},
               {},
-              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "AM；生态及强敌；待生态专项"
+                }
+              },
               {
                 "userEnteredValue": {
                   "stringValue": "D3待执行；非已批准分线"
@@ -20992,7 +21866,11 @@
               {},
               {},
               {},
-              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "AJ/AK/AM；聚落地理和迁移"
+                }
+              },
               {
                 "userEnteredValue": {
                   "stringValue": "D3待执行；非已批准分线"
@@ -21027,7 +21905,11 @@
               {},
               {},
               {},
-              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "AK/AL/AN；伙伴意见、独立选择、共同记忆"
+                }
+              },
               {
                 "userEnteredValue": {
                   "stringValue": "D3待执行；非已批准分线"
@@ -21062,7 +21944,11 @@
               {},
               {},
               {},
-              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "AL/AN；生活改善与回忆"
+                }
+              },
               {
                 "userEnteredValue": {
                   "stringValue": "D3待执行；非已批准分线"
@@ -21097,7 +21983,11 @@
               {},
               {},
               {},
-              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "AJ/AK/AM；职能聚落、联盟与利益"
+                }
+              },
               {
                 "userEnteredValue": {
                   "stringValue": "D3待执行；非已批准分线"
@@ -21132,7 +22022,11 @@
               {},
               {},
               {},
-              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "AI/AL/AN；暴击机会成本、对象和验证"
+                }
+              },
               {
                 "userEnteredValue": {
                   "stringValue": "D3待执行；非已批准分线"
@@ -21167,7 +22061,11 @@
               {},
               {},
               {},
-              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "AL/AM/AN；利益变化与瓶颈兑现；独立伏笔待设计"
+                }
+              },
               {
                 "userEnteredValue": {
                   "stringValue": "D3待执行；非已批准分线"
@@ -21176,7 +22074,7 @@
             ]
           }
         ],
-        "fields": "userEnteredValue"
+        "fields": "userEnteredValue,userEnteredFormat"
       }
     },
     {
@@ -39513,22 +40411,22 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "辅助参考仅局部；旧库摘要不算本轮实读"
+                  "stringValue": "辅助原著R06连续1—33已读，已索引20分线；专项原著仍不足"
                 }
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "R06 1—10；通用联合检索索引"
+                  "stringValue": "R06 L38–5976；参考定位AI—AN；RC-B2-018—023；长期分线J列"
                 }
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "各人物/装备/生态/势力等完整事件缺口"
+                  "stringValue": "角色/生态/个人成长/具体生活与反派等同功能完整链及场景深度证据待补"
                 }
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "实际回读同功能原著完整链并登记"
+                  "stringValue": "回查通用库原始来源，全文实读并登记；不得以索引作通过"
                 }
               },
               {
@@ -39539,6 +40437,11 @@
               {
                 "userEnteredValue": {
                   "stringValue": "OPEN"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "R06主要机制及奖励实交闭合；其他专项待补"
                 }
               }
             ]
@@ -41046,6 +41949,360 @@
               {
                 "userEnteredValue": {
                   "stringValue": "109缴获盘点；新任务另链"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "E"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "RC-B2-018"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "AI"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "11—12 L1864–2267"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "供给、容量、暴击机会成本"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "原料交割与空间不足"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "扩容→取舍数量/品质→训练"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "消耗材料、一次机会；不能递归"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "供应方有实交，副手安排练兵"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "限容量、供给及岗位验证；原著倍数口径不照搬"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "第12章测试；后续冲突另链"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "E"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "RC-B2-019"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "AJ"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "13—16 L2268–3089"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "敌方独立利益与战果转化"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "资源生意与掠夺路线分歧"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "冲突及炮手贡献→图纸到手→选择制造→抵达聚落"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "材料不足、制造时间；部分功能未成"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "对手分歧、炮手实绩"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "对手先有目标；战果不等于全面升级；独立情节"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "第16章抵达；未完成模组另记"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "E"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "RC-B2-020"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "AK"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "17—20 L3090–3759"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "人才与社会分工"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "人口与供给上限、陌生聚落"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "筛选职业→向导服务→聚落关系与情报"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "供养、报酬、选择代价"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "副手提出异议，向导有自身目标"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "职业独立收益，拒绝复制城市规模"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "人才接纳与向导服务；商谈未结不算成交"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "E"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "RC-B2-021"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "AL"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "21—24 L3760–4395"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "交易、安装、品质暴击及经营取舍"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "材料缺口、出征准备"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "议定分配→物资实际交割→安装及修理臂实测→生活改善"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "耗材与机会成本；拒绝固定维修厂"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "副手独立提出经营建议并执行交割"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "暴击须兼容、实效与成本；用房车自有场景"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "24章实测、盘点与生活兑现"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "E"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "RC-B2-022"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "AM"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "25—32 L4396–5785"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "生态强敌、群体合作与战后分配"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "高级材料与副本目标；第三方覆灭立威"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "联盟各自决策→专业贡献与耗弹→击杀→修复→贡献重议"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "盟友重创、部分弹药耗尽；补偿矿石尚未到账"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "各职业/势力有独立选择和结果"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "重设计怪物行为、地形、冲突与战果；不搬战术"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "31通关；32分配确定，实交见33"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "E"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "RC-B2-023"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "AN"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "33 L5786–5976"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "奖励交割、技术瓶颈解决、现场测试"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "既有兼容障碍与战后奖励"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "两件交付→协议载入→炮升级→测试→共同回忆"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "消耗暴击机会与试射；新联动仅猜测"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "炮手亲测，副手与主角有共同记忆"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "仅借鉴兼容/验证/生活反差，不复制协议、设备、游戏梗"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "33测试闭合；矿石回收另待证"
                 }
               },
               {
