@@ -9002,8 +9002,18 @@
       "bytes": 7575,
       "url": "https://docs.google.com/document/d/1l6zF-Gr22UNU1StjxcVlJUq5UGS1pwpk/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-21T17:08:29.521Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "173936bfe20c7ef3cbc3c91af668a80e70ebe3f8e3d6a8b36b2ebeb827d8e578",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/CHATGPT_EDITOR_HANDOFF_V4/01_当前有效设定与版本索引.md",
+        "bytes": 7575,
+        "sha256": "173936bfe20c7ef3cbc3c91af668a80e70ebe3f8e3d6a8b36b2ebeb827d8e578",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "12eVMdQkQX9j-0tvr5xY-EmxSJn86k2r-",
@@ -9014,8 +9024,18 @@
       "bytes": 1897,
       "url": "https://docs.google.com/document/d/12eVMdQkQX9j-0tvr5xY-EmxSJn86k2r-/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-19T06:41:32.694Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "8cf661e05bf4e7168494a9236eab40ca9f859a97536fe018ad933f143d000e97",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/CHATGPT_EDITOR_HANDOFF_V4/08_主编待决策问题.md",
+        "bytes": 1897,
+        "sha256": "8cf661e05bf4e7168494a9236eab40ca9f859a97536fe018ad933f143d000e97",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "18xrBtvbXwCkNoEb2YqST3ybY7b9E4-D6",
@@ -9026,8 +9046,18 @@
       "bytes": 4103,
       "url": "https://docs.google.com/document/d/18xrBtvbXwCkNoEb2YqST3ybY7b9E4-D6/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-19T06:41:21.758Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "6f923e6866aa83528e5fc9641eabeb92e066b00c7bdefcdae4e8e0c5e7fcf251",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/CHATGPT_EDITOR_HANDOFF_V4/07_参考小说升级与爽点节奏.md",
+        "bytes": 4103,
+        "sha256": "6f923e6866aa83528e5fc9641eabeb92e066b00c7bdefcdae4e8e0c5e7fcf251",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1GozsccLXwnG1Mik1foNjZUOsY919kwNP",
@@ -9038,8 +9068,18 @@
       "bytes": 4360,
       "url": "https://docs.google.com/document/d/1GozsccLXwnG1Mik1foNjZUOsY919kwNP/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-19T06:41:01.467Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "82900517152c554a6acee16b5eabbf7fe977133def927080144fcc84510403a4",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/CHATGPT_EDITOR_HANDOFF_V4/06_参考小说人物与反派机制.md",
+        "bytes": 4360,
+        "sha256": "82900517152c554a6acee16b5eabbf7fe977133def927080144fcc84510403a4",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1S19IqJovUG3XMmDshgqUCVPQjNTqFR5b",
@@ -9050,8 +9090,18 @@
       "bytes": 3528,
       "url": "https://docs.google.com/document/d/1S19IqJovUG3XMmDshgqUCVPQjNTqFR5b/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-19T06:40:32.595Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "dbc7b8d3b67cfb8d05ee886e1ea54a4a51db7eea7b76caab86e24d7549fa30a4",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/CHATGPT_EDITOR_HANDOFF_V4/05_资源黄金现金连续账.md",
+        "bytes": 3528,
+        "sha256": "dbc7b8d3b67cfb8d05ee886e1ea54a4a51db7eea7b76caab86e24d7549fa30a4",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1FDAh_kTXNoojDTVT2pmAKYnhtByms9np",
@@ -9062,8 +9112,18 @@
       "bytes": 4828,
       "url": "https://docs.google.com/document/d/1FDAh_kTXNoojDTVT2pmAKYnhtByms9np/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-19T06:40:16.090Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "87eea04a4f94c0463a9e2613ee4686963d07e05d35938e2926974548f9238a4c",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/CHATGPT_EDITOR_HANDOFF_V4/04_强化规则与时间账.md",
+        "bytes": 4828,
+        "sha256": "87eea04a4f94c0463a9e2613ee4686963d07e05d35938e2926974548f9238a4c",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1TOqoQhQu95gpolwe3GUtdctRF9aD2-S3",
@@ -9074,8 +9134,18 @@
       "bytes": 3554,
       "url": "https://docs.google.com/document/d/1TOqoQhQu95gpolwe3GUtdctRF9aD2-S3/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-19T06:39:54.402Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "076e56e474cbc184417b775c68ffa5a0e227adb462fc721e98cad04f1c7b4aea",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/CHATGPT_EDITOR_HANDOFF_V4/03_现有人物与关系资料.md",
+        "bytes": 3554,
+        "sha256": "076e56e474cbc184417b775c68ffa5a0e227adb462fc721e98cad04f1c7b4aea",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "17L2VPuFv3b5dVkZ_6AlHwCEd9t7QXwA5",
@@ -9086,8 +9156,18 @@
       "bytes": 11105,
       "url": "https://docs.google.com/document/d/17L2VPuFv3b5dVkZ_6AlHwCEd9t7QXwA5/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-19T06:39:36.419Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "a99d4321eed6435e0ea46bf94db6a882adb3df2a9f405fc52749e41a8fb247c5",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/CHATGPT_EDITOR_HANDOFF_V4/02_前100章现有完整大纲.md",
+        "bytes": 11105,
+        "sha256": "a99d4321eed6435e0ea46bf94db6a882adb3df2a9f405fc52749e41a8fb247c5",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1fs-8sA531SJLG2fdvUJA4KUTPJ_NFYzv",
@@ -9098,8 +9178,18 @@
       "bytes": 1294,
       "url": "https://docs.google.com/document/d/1fs-8sA531SJLG2fdvUJA4KUTPJ_NFYzv/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-19T06:38:23.703Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "2a0c418b531339323b3fa28c47f8ff16af891a8491d1d0b739d562f614c7fe54",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/CHATGPT_EDITOR_HANDOFF_V4/00_交接总索引.md",
+        "bytes": 1294,
+        "sha256": "2a0c418b531339323b3fa28c47f8ff16af891a8491d1d0b739d562f614c7fe54",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1JF9A2z-DUvtLY10jnZvxxSmmR5kJ58lC",
@@ -9132,8 +9222,18 @@
       "bytes": 2418,
       "url": "https://docs.google.com/document/d/1ngH7HfbcRaObddwhEWPKo-6HEvbs3tiC/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-18T22:15:27.001Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "34aec286c767449f8fc76b420ea5a0462b03dcc97572e54ee234d94c09b0e138",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CH012_sunbiao_contract_withdrawn.md",
+        "bytes": 2418,
+        "sha256": "34aec286c767449f8fc76b420ea5a0462b03dcc97572e54ee234d94c09b0e138",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1xRp5lm-WfYUD8bG5XhKzz99ZdaAO6flE",
@@ -9144,8 +9244,18 @@
       "bytes": 2207,
       "url": "https://docs.google.com/document/d/1xRp5lm-WfYUD8bG5XhKzz99ZdaAO6flE/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-18T22:01:58.746Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "f490144adee84f4fa8492f8b8618799a548d70fbf60e87f4b9ee6438f137cc74",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261118_pre_ch12_fuel.md",
+        "bytes": 2207,
+        "sha256": "f490144adee84f4fa8492f8b8618799a548d70fbf60e87f4b9ee6438f137cc74",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1ZxY6sT_-K4IT0BtlJezCfjvtsF-Hr4fz",
@@ -9156,8 +9266,18 @@
       "bytes": 7208,
       "url": "https://docs.google.com/document/d/1ZxY6sT_-K4IT0BtlJezCfjvtsF-Hr4fz/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-18T17:59:51.294Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "9a1968fab246b9914ef62127102cad792316a76bc5ee3ba76d531c78f72145a4",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261118_pre_ch12_redesign.md",
+        "bytes": 7208,
+        "sha256": "9a1968fab246b9914ef62127102cad792316a76bc5ee3ba76d531c78f72145a4",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "13nua14CfQuXlljr9sxaQAJIBTvz0kEEm",
@@ -9168,8 +9288,18 @@
       "bytes": 3125,
       "url": "https://docs.google.com/document/d/13nua14CfQuXlljr9sxaQAJIBTvz0kEEm/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-18T17:55:14.880Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "d3b728c9cbc4239745fef5e129bc47d2c5d5efe498f768fd1bae57ac1be69220",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261118_pre_ch10_approve.md",
+        "bytes": 3125,
+        "sha256": "d3b728c9cbc4239745fef5e129bc47d2c5d5efe498f768fd1bae57ac1be69220",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1ASTxb_veq2tto9qcOuNAO-2JwTsRFzjU",
@@ -9180,8 +9310,18 @@
       "bytes": 6531,
       "url": "https://docs.google.com/document/d/1ASTxb_veq2tto9qcOuNAO-2JwTsRFzjU/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-18T17:48:30.090Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "15d693a7df50f45ee0dae8d65733c4b5e31d88c2eaad0a19814c04c4b8a53301",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261118_pre_character_map.md",
+        "bytes": 6531,
+        "sha256": "15d693a7df50f45ee0dae8d65733c4b5e31d88c2eaad0a19814c04c4b8a53301",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1yKlfy3NsYmNQHxl_EIVMWyA8LR7j11VK",
@@ -9192,8 +9332,18 @@
       "bytes": 5146,
       "url": "https://docs.google.com/document/d/1yKlfy3NsYmNQHxl_EIVMWyA8LR7j11VK/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-18T14:19:54.076Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "7a1e6d8eaae127d918f38bb5869e621e9e2249bb2c883c5e0895931b7fa1ff9d",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261118_pre_ch10_review.md",
+        "bytes": 5146,
+        "sha256": "7a1e6d8eaae127d918f38bb5869e621e9e2249bb2c883c5e0895931b7fa1ff9d",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1hNuz5gk0m6l8iADJqyefIB7Y5jhi3mC1",
@@ -9204,8 +9354,18 @@
       "bytes": 2128,
       "url": "https://docs.google.com/document/d/1hNuz5gk0m6l8iADJqyefIB7Y5jhi3mC1/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-18T13:57:35.100Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "be6e0c887cd3853812de287b927cd4f7793540c008a2ebb0a18c27eccddf993d",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261118_pre_ch10_candidate.md",
+        "bytes": 2128,
+        "sha256": "be6e0c887cd3853812de287b927cd4f7793540c008a2ebb0a18c27eccddf993d",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1JZfc7zgtJTe8pyYtzzN9rycDktFZ7Vb5",
@@ -9216,14 +9376,23 @@
       "bytes": 12016,
       "url": "https://docs.google.com/document/d/1JZfc7zgtJTe8pyYtzzN9rycDktFZ7Vb5/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-18T13:46:32.872Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据",
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
       "sha256": "264dfaeb76fdcbfdec89b4e4283fe578df03a4f66791daaef4a286e073520e65",
       "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
       "hash_verified_modified": "2026-11-18T13:46:32.872Z",
       "content_identity_group": "264dfaeb76fdcbfdec89b4e4283fe578df03a4f66791daaef4a286e073520e65",
       "content_identity_canonical_id": "1gV0cxIE3Ly6q3qeXsJH1s8iqTysNGNVP",
-      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261118_pre_ch10_gap.md",
+        "bytes": 12016,
+        "sha256": "264dfaeb76fdcbfdec89b4e4283fe578df03a4f66791daaef4a286e073520e65",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1CKYa20In67NhDkosZdrleNBRGvK30fyv",
@@ -9234,8 +9403,18 @@
       "bytes": 10659,
       "url": "https://docs.google.com/document/d/1CKYa20In67NhDkosZdrleNBRGvK30fyv/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-18T13:46:13.206Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "c65f1425c071d8e84bc8e585b8fb22227c306594a06847a6409fd56dc82de52b",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/chatgpt指令7到9章_pre_preserve_v12.md",
+        "bytes": 10659,
+        "sha256": "c65f1425c071d8e84bc8e585b8fb22227c306594a06847a6409fd56dc82de52b",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1uKMpnOvnUUN9yKWgR_IYTa7da4-B4I2Y",
@@ -9246,8 +9425,18 @@
       "bytes": 9384,
       "url": "https://docs.google.com/document/d/1uKMpnOvnUUN9yKWgR_IYTa7da4-B4I2Y/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-18T13:35:36.659Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "31905f3a6f511bc287f9ce1536f44eea7eac0f73c3ac2a28095cf2bc85fd69cb",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/chatgpt指令7到9章_pre_space_v11.md",
+        "bytes": 9384,
+        "sha256": "31905f3a6f511bc287f9ce1536f44eea7eac0f73c3ac2a28095cf2bc85fd69cb",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1hk2OmnvxWgW1zwmXsyl9oHFx0Emk4y1F",
@@ -9258,8 +9447,18 @@
       "bytes": 40196,
       "url": "https://docs.google.com/document/d/1hk2OmnvxWgW1zwmXsyl9oHFx0Emk4y1F/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-18T13:35:36.657Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "08831514cf9e7012d1e4aa3cc8d9312595fb492299a939cf05fb27ae5136f0ae",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261117_V2_1_pre_space_weight.md",
+        "bytes": 40196,
+        "sha256": "08831514cf9e7012d1e4aa3cc8d9312595fb492299a939cf05fb27ae5136f0ae",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1szEdje7PVPBz5fBUuSyQyLmTdZRvyyPC",
@@ -9270,8 +9469,18 @@
       "bytes": 29312,
       "url": "https://docs.google.com/document/d/1szEdje7PVPBz5fBUuSyQyLmTdZRvyyPC/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-18T13:35:36.655Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "7abae4f4ca93d8dfa02cdc85444e7ea9e3afd524a8f7e45ed4c2b3ac605377de",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261117_V2_1_pre_reread.md",
+        "bytes": 29312,
+        "sha256": "7abae4f4ca93d8dfa02cdc85444e7ea9e3afd524a8f7e45ed4c2b3ac605377de",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "13fy4LN9ko3MfrTO6Zye-Tjh8uOePcXx-",
@@ -9282,8 +9491,18 @@
       "bytes": 24537,
       "url": "https://docs.google.com/document/d/13fy4LN9ko3MfrTO6Zye-Tjh8uOePcXx-/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-18T13:35:36.654Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "60358c262b9453217431da0e71cdac221e73dc3a5d4ef5bacfb99d0871a00190",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261117_V2_0_pre_V2_1.md",
+        "bytes": 24537,
+        "sha256": "60358c262b9453217431da0e71cdac221e73dc3a5d4ef5bacfb99d0871a00190",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1OCvp6VX1Oy23tdXuIgaoTRFUWRO2hJ4a",
@@ -9294,8 +9513,18 @@
       "bytes": 10820,
       "url": "https://docs.google.com/document/d/1OCvp6VX1Oy23tdXuIgaoTRFUWRO2hJ4a/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-18T13:35:36.647Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "f8ba586acf322f4aeb3a503cc897bf48960449b7643d1a58d34d208af78591bf",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261117_pre_v33.md",
+        "bytes": 10820,
+        "sha256": "f8ba586acf322f4aeb3a503cc897bf48960449b7643d1a58d34d208af78591bf",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1sOyJ4Hk2mOKXykBeIDYM9jtqrNatOFsz",
@@ -9306,8 +9535,18 @@
       "bytes": 5173,
       "url": "https://docs.google.com/document/d/1sOyJ4Hk2mOKXykBeIDYM9jtqrNatOFsz/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-18T13:35:36.645Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "d511b2fc866120b4a90d2570dd007523982b1268b2328ebde0699295bf093ded",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261117_pre_v32.md",
+        "bytes": 5173,
+        "sha256": "d511b2fc866120b4a90d2570dd007523982b1268b2328ebde0699295bf093ded",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1h6KgFYpz4zKBzWfbnArVjmCd9AEJTNqz",
@@ -9318,8 +9557,18 @@
       "bytes": 5785,
       "url": "https://docs.google.com/document/d/1h6KgFYpz4zKBzWfbnArVjmCd9AEJTNqz/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-18T13:35:36.644Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "371a00d03f8bae8aa4034795d9a450cd599d8338cc7f3928d6e5f703e593b15f",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261117_pre_v31.md",
+        "bytes": 5785,
+        "sha256": "371a00d03f8bae8aa4034795d9a450cd599d8338cc7f3928d6e5f703e593b15f",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "19j0DbFyoPCvuP7FPZg_G-4X6EHfufjzv",
@@ -9330,8 +9579,18 @@
       "bytes": 18148,
       "url": "https://docs.google.com/document/d/19j0DbFyoPCvuP7FPZg_G-4X6EHfufjzv/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-18T13:35:36.643Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "ccaef260dea08cd28ed92fe3cda50645950cd53b2b6f5d83fe918f29f14e7d9c",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261117_pre_slim_v3.md",
+        "bytes": 18148,
+        "sha256": "ccaef260dea08cd28ed92fe3cda50645950cd53b2b6f5d83fe918f29f14e7d9c",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1F9ZZ97EDE5br9nVoW89VqpNy4lANZmPM",
@@ -9342,8 +9601,18 @@
       "bytes": 17494,
       "url": "https://docs.google.com/document/d/1F9ZZ97EDE5br9nVoW89VqpNy4lANZmPM/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-18T13:35:36.641Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "dc962a81481c4b2723bbae59a20e42c32763a04c8e1bc59255c771e3fc771dea",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261117_pre_file_audit.md",
+        "bytes": 17494,
+        "sha256": "dc962a81481c4b2723bbae59a20e42c32763a04c8e1bc59255c771e3fc771dea",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1ygvUdZYJnAwczRSKn5VyKkmhrBLiJyO0",
@@ -9354,8 +9623,18 @@
       "bytes": 865,
       "url": "https://docs.google.com/document/d/1ygvUdZYJnAwczRSKn5VyKkmhrBLiJyO0/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-18T06:48:34.143Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "6048d2f5b93e9d5caa6e21e898b89a5a192b35e0159789b6ddbf6fb43c13b322",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261118_pre_ch7_gap.md",
+        "bytes": 865,
+        "sha256": "6048d2f5b93e9d5caa6e21e898b89a5a192b35e0159789b6ddbf6fb43c13b322",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1SMzlAsMWFSOg1CaDtqsk9bRme4zFhTcC",
@@ -9366,8 +9645,18 @@
       "bytes": 1734,
       "url": "https://docs.google.com/document/d/1SMzlAsMWFSOg1CaDtqsk9bRme4zFhTcC/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-18T06:22:32.924Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "9a4ea6b002bfa1c718e0a195e56d7fe1c7a19df3de11b1f84023089e817b6e45",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261118_pre_v39.md",
+        "bytes": 1734,
+        "sha256": "9a4ea6b002bfa1c718e0a195e56d7fe1c7a19df3de11b1f84023089e817b6e45",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1Hhu5b5j7qhm6xpskj1T35Kfmm0sdrRq1",
@@ -9378,8 +9667,18 @@
       "bytes": 2495,
       "url": "https://docs.google.com/document/d/1Hhu5b5j7qhm6xpskj1T35Kfmm0sdrRq1/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-17T21:36:49.373Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "061ee95fa359770c05ec62767afcc4d3c7d225ce1eca47feec27d33854235229",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261117_pre_v37.md",
+        "bytes": 2495,
+        "sha256": "061ee95fa359770c05ec62767afcc4d3c7d225ce1eca47feec27d33854235229",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1lZPEYCXWcERdJ5bNezl__GHQRrwMEmJE",
@@ -9390,8 +9689,18 @@
       "bytes": 21734,
       "url": "https://docs.google.com/document/d/1lZPEYCXWcERdJ5bNezl__GHQRrwMEmJE/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-17T21:34:47.375Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "91919fbfbd56d4c010205e9bc9b36d51c3f29742ad9dd2c0e14e6f881b19df3e",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261117_pre_ch4_gap.md",
+        "bytes": 21734,
+        "sha256": "91919fbfbd56d4c010205e9bc9b36d51c3f29742ad9dd2c0e14e6f881b19df3e",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1GEnDwy-neEI1s7WC7VZXAKBSXGiyJufU",
@@ -9402,8 +9711,18 @@
       "bytes": 21748,
       "url": "https://docs.google.com/document/d/1GEnDwy-neEI1s7WC7VZXAKBSXGiyJufU/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-17T20:38:39.698Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "88a11f25b8097b1a77ef2201d31d2569ca225d74c47d41d85c30c18d768c6930",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261117_pre_1到3章指令.md",
+        "bytes": 21748,
+        "sha256": "88a11f25b8097b1a77ef2201d31d2569ca225d74c47d41d85c30c18d768c6930",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1uixrMjW_EQLL_RO72IBeGiauKwcGo6Zb",
@@ -9414,8 +9733,18 @@
       "bytes": 5914,
       "url": "https://docs.google.com/document/d/1uixrMjW_EQLL_RO72IBeGiauKwcGo6Zb/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-17T20:01:31.610Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "8c79881a1256a169de6e1e2598826f6a1e429be6e95aa9dd7ba6f44ed92785ce",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261117_pre_v36r.md",
+        "bytes": 5914,
+        "sha256": "8c79881a1256a169de6e1e2598826f6a1e429be6e95aa9dd7ba6f44ed92785ce",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1r8eiOeT7768dQ6OEJSUgLJw4hTh-Lm7c",
@@ -9426,8 +9755,18 @@
       "bytes": 1024,
       "url": "https://docs.google.com/document/d/1r8eiOeT7768dQ6OEJSUgLJw4hTh-Lm7c/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-17T19:43:07.693Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "d81a683426d6e8ab6650cccc8f2a39a3b9842459fe8f743ff4e99f80e6812af5",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261117_pre_v35_cards.md",
+        "bytes": 1024,
+        "sha256": "d81a683426d6e8ab6650cccc8f2a39a3b9842459fe8f743ff4e99f80e6812af5",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "17h4VIUpMiWYBS1ElMW2WWRIcDO_yQN3Q",
@@ -9438,8 +9777,18 @@
       "bytes": 2914,
       "url": "https://docs.google.com/document/d/17h4VIUpMiWYBS1ElMW2WWRIcDO_yQN3Q/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-17T19:38:09.984Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "bdd394d47d99b6c7a834e5e48c0141908bcb4286e6f5e97f3557787ec4117e0e",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261117_pre_batch01_repeat.md",
+        "bytes": 2914,
+        "sha256": "bdd394d47d99b6c7a834e5e48c0141908bcb4286e6f5e97f3557787ec4117e0e",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1xsUnWevyG_PSWB0HKzKBFK8ssPHAXzH1",
@@ -9450,8 +9799,18 @@
       "bytes": 5948,
       "url": "https://docs.google.com/document/d/1xsUnWevyG_PSWB0HKzKBFK8ssPHAXzH1/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-17T19:18:32.589Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "31842964f21d66d89ff6ceae8e0558f4267e63c327ea850dba200a2fbe150e70",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261117_pre_command.md",
+        "bytes": 5948,
+        "sha256": "31842964f21d66d89ff6ceae8e0558f4267e63c327ea850dba200a2fbe150e70",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1R-810o7ztdLc2cjGRMB3nnfksXrz22kH",
@@ -9462,8 +9821,18 @@
       "bytes": 5466,
       "url": "https://docs.google.com/document/d/1R-810o7ztdLc2cjGRMB3nnfksXrz22kH/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-17T10:56:24.510Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "2e465c7f8c02b332151f106a70d2a7763feb1778242be2565b8512fb5257f328",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261117_pre_CH01-20.md",
+        "bytes": 5466,
+        "sha256": "2e465c7f8c02b332151f106a70d2a7763feb1778242be2565b8512fb5257f328",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1-C63qgVS5TEmpdsVoXwr40Yr3GF6TW3d",
@@ -9474,8 +9843,18 @@
       "bytes": 22090,
       "url": "https://docs.google.com/document/d/1-C63qgVS5TEmpdsVoXwr40Yr3GF6TW3d/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-17T07:23:11.992Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "68c93305ef25881c56be798e3297209e92a49a0cabac66c743c01eadbeeddcff",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261117_CH01-10_pre_V2.md",
+        "bytes": 22090,
+        "sha256": "68c93305ef25881c56be798e3297209e92a49a0cabac66c743c01eadbeeddcff",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1WDVGQFDtm99rM8WWUOx5vvknFoCt9Bjc",
@@ -9486,8 +9865,18 @@
       "bytes": 18997,
       "url": "https://docs.google.com/document/d/1WDVGQFDtm99rM8WWUOx5vvknFoCt9Bjc/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-17T07:04:16.112Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "21548da6c9f5d9cae9a5e1ee29e91f047e7b0ff775af3ad23bee0ac5d8722b61",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261117_WARNING-RV-001_pre_CH01-10.md",
+        "bytes": 18997,
+        "sha256": "21548da6c9f5d9cae9a5e1ee29e91f047e7b0ff775af3ad23bee0ac5d8722b61",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1jhA_o94CUy1Y6vL7-Fw0By3S3YdPzYhD",
@@ -9498,8 +9887,18 @@
       "bytes": 159011,
       "url": "https://docs.google.com/document/d/1jhA_o94CUy1Y6vL7-Fw0By3S3YdPzYhD/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-17T06:49:21.464Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "b9cca2d28ef917e1828a85957e2a97cb92b9bbddbfce47155a58e1456e336d72",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261117_reference_cards_pre_WARNING-RV-001.md",
+        "bytes": 159011,
+        "sha256": "b9cca2d28ef917e1828a85957e2a97cb92b9bbddbfce47155a58e1456e336d72",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1gamT9b2gX2LdD5341kgt8wTEkrQV7k_2",
@@ -9510,8 +9909,18 @@
       "bytes": 1755,
       "url": "https://docs.google.com/document/d/1gamT9b2gX2LdD5341kgt8wTEkrQV7k_2/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-17T06:48:29.394Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "ee9464c5d80538f7ecdc4f544b21ecc40dc48df85bec55916d94e3c6441a415a",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CH010_blocked_pre_approve.md",
+        "bytes": 1755,
+        "sha256": "ee9464c5d80538f7ecdc4f544b21ecc40dc48df85bec55916d94e3c6441a415a",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1E15lFIPuZAwL1aIEE-FXOkGqm8oLt3qx",
@@ -9522,8 +9931,18 @@
       "bytes": 36822,
       "url": "https://docs.google.com/document/d/1E15lFIPuZAwL1aIEE-FXOkGqm8oLt3qx/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-16T21:18:59.353Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "22e08738fc9bdb8b5edd87a04af41420d1234bd8f6d3d8e3916fc5565629e9c0",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261117_phase4_pre_reference.md",
+        "bytes": 36822,
+        "sha256": "22e08738fc9bdb8b5edd87a04af41420d1234bd8f6d3d8e3916fc5565629e9c0",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1PGQ_r4y-Y9NLPVnAyq4mcNWa5nlbAnvC",
@@ -9534,8 +9953,18 @@
       "bytes": 38437,
       "url": "https://docs.google.com/document/d/1PGQ_r4y-Y9NLPVnAyq4mcNWa5nlbAnvC/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-15T22:09:20.253Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "735ee14d039511f6914f3d50b3376e6cfeccde59dd3e597ad79864047701cb8e",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261116_phase3_pre_phase4.md",
+        "bytes": 38437,
+        "sha256": "735ee14d039511f6914f3d50b3376e6cfeccde59dd3e597ad79864047701cb8e",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1GFwmofEgF7oVc7VUNnQr_rCNSUuZzb-H",
@@ -9546,14 +9975,23 @@
       "bytes": 58075,
       "url": "https://docs.google.com/document/d/1GFwmofEgF7oVc7VUNnQr_rCNSUuZzb-H/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-15T21:32:58.844Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据",
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
       "sha256": "38fd00918782a13414dea07391b5cc8248233d4a1a0f36b71210e91974b47638",
       "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
       "hash_verified_modified": "2026-11-15T21:32:58.844Z",
       "content_identity_group": "38fd00918782a13414dea07391b5cc8248233d4a1a0f36b71210e91974b47638",
       "content_identity_canonical_id": "1GFwmofEgF7oVc7VUNnQr_rCNSUuZzb-H",
-      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261115_phase2_pre_phase3.md",
+        "bytes": 58075,
+        "sha256": "38fd00918782a13414dea07391b5cc8248233d4a1a0f36b71210e91974b47638",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "12qMbSRUcPi3IHvyjFeExxkS5Vn8WiB67",
@@ -9564,14 +10002,23 @@
       "bytes": 58075,
       "url": "https://docs.google.com/document/d/12qMbSRUcPi3IHvyjFeExxkS5Vn8WiB67/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-15T21:32:58.844Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据",
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
       "sha256": "38fd00918782a13414dea07391b5cc8248233d4a1a0f36b71210e91974b47638",
       "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
       "hash_verified_modified": "2026-11-15T21:32:58.844Z",
       "content_identity_group": "38fd00918782a13414dea07391b5cc8248233d4a1a0f36b71210e91974b47638",
       "content_identity_canonical_id": "1GFwmofEgF7oVc7VUNnQr_rCNSUuZzb-H",
-      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/CHATGPT_HANDOFF_20261115_phase2.md",
+        "bytes": 58075,
+        "sha256": "38fd00918782a13414dea07391b5cc8248233d4a1a0f36b71210e91974b47638",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1f0Fa59LofX0MU7x5XrnFGI4rGQ0rb845",
@@ -9635,8 +10082,18 @@
       "bytes": 5742,
       "url": "https://docs.google.com/document/d/1v-euPGBnXZ2er9lU9b7s_-FzWDML9YtM/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-18T13:35:36.670Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "560d5df0a97f8531173c2c204b7591a233482b7d11b4d04b6b42ba57e4db8a5b",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/V38_pre_20261118/RESOURCE_LEDGER.md",
+        "bytes": 5742,
+        "sha256": "560d5df0a97f8531173c2c204b7591a233482b7d11b4d04b6b42ba57e4db8a5b",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1elyf6xOa8fZJTRMSpSQ7AePM2GvXM-DW",
@@ -9647,8 +10104,18 @@
       "bytes": 3495,
       "url": "https://docs.google.com/document/d/1elyf6xOa8fZJTRMSpSQ7AePM2GvXM-DW/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-18T13:35:36.663Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "a81e6c9319cf09ff3152938b9d16aa27dc5a08c68b4e1d2808f70cff1e782d67",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/V38_pre_20261118/AUTHOR_LOCKS.md",
+        "bytes": 3495,
+        "sha256": "a81e6c9319cf09ff3152938b9d16aa27dc5a08c68b4e1d2808f70cff1e782d67",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1tDz0WXCjrg5_46E1vbeivSb9XbJ2jVep",
@@ -9659,14 +10126,23 @@
       "bytes": 16409,
       "url": "https://docs.google.com/document/d/1tDz0WXCjrg5_46E1vbeivSb9XbJ2jVep/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-17T21:44:58.528Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据",
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
       "sha256": "68ffc83c1154be16e9f612d1f202cb83a6fe5bb5b60beac942035db5571cac83",
       "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
       "hash_verified_modified": "2026-11-17T21:44:58.528Z",
       "content_identity_group": "68ffc83c1154be16e9f612d1f202cb83a6fe5bb5b60beac942035db5571cac83",
       "content_identity_canonical_id": "1tDz0WXCjrg5_46E1vbeivSb9XbJ2jVep",
-      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/V38_pre_20261118/CHATGPT_HANDOFF.md",
+        "bytes": 16409,
+        "sha256": "68ffc83c1154be16e9f612d1f202cb83a6fe5bb5b60beac942035db5571cac83",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1Cxlr1-slIwO5Lw-YuE6HzUFfWFrsNDG9",
@@ -9677,14 +10153,23 @@
       "bytes": 16409,
       "url": "https://docs.google.com/document/d/1Cxlr1-slIwO5Lw-YuE6HzUFfWFrsNDG9/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-17T21:44:58.528Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据",
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
       "sha256": "68ffc83c1154be16e9f612d1f202cb83a6fe5bb5b60beac942035db5571cac83",
       "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
       "hash_verified_modified": "2026-11-17T21:44:58.528Z",
       "content_identity_group": "68ffc83c1154be16e9f612d1f202cb83a6fe5bb5b60beac942035db5571cac83",
       "content_identity_canonical_id": "1tDz0WXCjrg5_46E1vbeivSb9XbJ2jVep",
-      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/V38_pre_20261118/chatgpt指令4到6章.md",
+        "bytes": 16409,
+        "sha256": "68ffc83c1154be16e9f612d1f202cb83a6fe5bb5b60beac942035db5571cac83",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1qvNME9CYtLJ1SKuRsmgC4jJD16RhEkS6",
@@ -9695,8 +10180,18 @@
       "bytes": 2731,
       "url": "https://docs.google.com/document/d/1qvNME9CYtLJ1SKuRsmgC4jJD16RhEkS6/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-17T21:43:28.759Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "4d13362c2515c40804077f4cc795d148eb4fea93119d3776a7d43128364e1fbe",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/V38_pre_20261118/CH006.md",
+        "bytes": 2731,
+        "sha256": "4d13362c2515c40804077f4cc795d148eb4fea93119d3776a7d43128364e1fbe",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1MKjSiL4UqURyTa2scAvtYRXpR1vFZEXn",
@@ -9707,8 +10202,18 @@
       "bytes": 1942,
       "url": "https://docs.google.com/document/d/1MKjSiL4UqURyTa2scAvtYRXpR1vFZEXn/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-17T21:43:17.561Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "1131dc83acdc2e16d750ad21578ff29acb0dbd53992b7e04bc21706e575338b3",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/V38_pre_20261118/CH005.md",
+        "bytes": 1942,
+        "sha256": "1131dc83acdc2e16d750ad21578ff29acb0dbd53992b7e04bc21706e575338b3",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1U0vwura3BbzBisEoXbtdXKFzzMCF_Dlw",
@@ -9719,8 +10224,18 @@
       "bytes": 2204,
       "url": "https://docs.google.com/document/d/1U0vwura3BbzBisEoXbtdXKFzzMCF_Dlw/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-17T21:43:10.386Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "a21846e90edfd646255214cace26fca6c367d2da156ba6962bb732b02ad9a54d",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/V38_pre_20261118/CH004.md",
+        "bytes": 2204,
+        "sha256": "a21846e90edfd646255214cace26fca6c367d2da156ba6962bb732b02ad9a54d",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1cIv-PewSsCSEvSiEnJL0Zf4aXEuSraYj",
@@ -9731,8 +10246,18 @@
       "bytes": 33602,
       "url": "https://drive.google.com/file/d/1cIv-PewSsCSEvSiEnJL0Zf4aXEuSraYj/view?usp=drivesdk",
       "modified": "2026-11-17T21:34:27.044Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "4f1f7f1db29bba115de7ecaf8254f15c04935e2058ad57d27d6dd04b88be11a0",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/V38_pre_20261118/正文.txt",
+        "bytes": 33602,
+        "sha256": "4f1f7f1db29bba115de7ecaf8254f15c04935e2058ad57d27d6dd04b88be11a0",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1tWRjE2wJhmhdTh5vfN-X_AT9mtwZTJCJ",
@@ -9743,8 +10268,18 @@
       "bytes": 2327,
       "url": "https://docs.google.com/document/d/1tWRjE2wJhmhdTh5vfN-X_AT9mtwZTJCJ/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-17T20:00:17.286Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "9386ff1390ed25fec2743d0c96d60b9cf07fb728427ec7d59c1d332438a19d2d",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/V38_pre_20261118/CH002.md",
+        "bytes": 2327,
+        "sha256": "9386ff1390ed25fec2743d0c96d60b9cf07fb728427ec7d59c1d332438a19d2d",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1qDW1LY9J_HorZ08EKVjQFDKW32a_Oenw",
@@ -9755,8 +10290,18 @@
       "bytes": 2402,
       "url": "https://docs.google.com/document/d/1qDW1LY9J_HorZ08EKVjQFDKW32a_Oenw/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-18T13:36:48.450Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "1ae6f4c166900287d8d3ef8177fa9c57c04e1be10edd90576afe9a8798189638",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/V_CH007_009_pre/CHATGPT_HANDOFF.md",
+        "bytes": 2402,
+        "sha256": "1ae6f4c166900287d8d3ef8177fa9c57c04e1be10edd90576afe9a8798189638",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1cvrprIPyap_aIoVej0dM-wSZM4uXBfjJ",
@@ -9767,8 +10312,18 @@
       "bytes": 1954,
       "url": "https://docs.google.com/document/d/1cvrprIPyap_aIoVej0dM-wSZM4uXBfjJ/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-17T06:48:29.393Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "62367f529ac73aba19d3b1ed660c95f619c7a077b71a4b5ccb2d8f68b4950f3b",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/V_CH007_009_pre/CH009.md",
+        "bytes": 1954,
+        "sha256": "62367f529ac73aba19d3b1ed660c95f619c7a077b71a4b5ccb2d8f68b4950f3b",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1ofWXTrWsZZH6Pim03vRI-Z6TpK6RBDx2",
@@ -9779,8 +10334,18 @@
       "bytes": 1641,
       "url": "https://docs.google.com/document/d/1ofWXTrWsZZH6Pim03vRI-Z6TpK6RBDx2/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-17T06:48:29.392Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "c2b8baaeeaee2bf3d9fa1bbca2654bbc0e63a0a4227f27b8db9a9d52c4f86029",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/V_CH007_009_pre/CH007.md",
+        "bytes": 1641,
+        "sha256": "c2b8baaeeaee2bf3d9fa1bbca2654bbc0e63a0a4227f27b8db9a9d52c4f86029",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "13uJEUHc7ndSmxWHYsBJNfga4y_ZoDsvL",
@@ -9791,8 +10356,18 @@
       "bytes": 1608,
       "url": "https://docs.google.com/document/d/13uJEUHc7ndSmxWHYsBJNfga4y_ZoDsvL/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-11-17T06:48:29.392Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_CONSOLIDATED_MEMBER_VERIFIED",
+      "review_route": "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行",
+      "sha256": "22a894a9ee309d794e3dc1552d0ed28be15a03cfde466ca91db8df42e14b4eff",
+      "backup_reference": {
+        "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "archive_sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+        "member": "2026-11-21_历史版本归档_V7.4之前/01_旧正文及审核/history/V_CH007_009_pre/CH008.md",
+        "bytes": 1608,
+        "sha256": "22a894a9ee309d794e3dc1552d0ed28be15a03cfde466ca91db8df42e14b4eff",
+        "representation": "源件实际下载；源件大小、路径及修改时间核对；首19件另核Drive SHA256；隔离包实际重新下载，全部成员SHA256及CRC一致；非异地备份。"
+      }
     },
     {
       "id": "1nfwXB_-M8egG2JWBCHKdKl84s5xuWU9sTgy0fHpM2BY",
@@ -9829,14 +10404,13 @@
     "counts": {
       "历史作品原生文档隔离恢复；禁止作为现行依据": 73,
       "历史原件已同步Git；不可作为现行依据": 15,
-      "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行": 188,
+      "历史作品源件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行": 246,
       "历史Excel隔离恢复副本；禁止作为现行账": 8,
       "既有正文版本链": 50,
       "既有Git完整内容的SHA256别名；历史原件保留": 15,
       "历史原件与独立隔离ZIP成员SHA256一致": 27,
       "独立隔离ZIP恢复副本，原件保留": 6,
       "既有Git登记，待按需复核": 13,
-      "作品历史文本：内容审核后同步，非现行依据": 58,
       "隔离原生恢复快照，非独立现行源件": 1
     }
   },
@@ -10322,6 +10896,16 @@
       "verified_new": 48,
       "source_bytes": 1017648,
       "method": "本地实际原件下载并打包，隔离副本重新下载、SHA256与CRC验证，未共享，旧文件不作为现行"
+    },
+    "V7.4前历史审核与接管记录": {
+      "drive_id": "13z027UBZDJpyL_CmcyGh1sL-pAE6QaaG",
+      "sha256": "8b4c783bd94986504ae538ff6ff6af83542afcca866f949d92d3ddcfdf12141a",
+      "bytes": 326924,
+      "source_count": 58,
+      "member_count": 58,
+      "verified_new": 58,
+      "source_bytes": 810101,
+      "method": "实际原件下载并打包，隔离副本重新下载、SHA256与CRC验证，未共享，旧文件不作为现行"
     }
   }
 }
