@@ -3740,8 +3740,18 @@
       "url": "https://drive.google.com/file/d/1gRiRw64vZlSjGLu0g_LVxHK-dmthpxkZ/view?usp=drivesdk",
       "modified": "2026-11-19T18:55:57.731Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "工具代码：先安全与路径审查，禁止执行旧脚本",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原件与独立隔离ZIP成员SHA256一致；不上传原著",
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "sha256": "9025eaa3e47ac96fd3e3186d38ad16db2588b555867afc893e19a0ac99ce2f70",
+      "backup_reference": {
+        "drive_id": "1Ktjhy6rO8wfCi0vzx3Lw0bNC0YR3ub9t",
+        "archive_source_id": "1F99GarcH6ls-wguL_9GfvOGLk7YQ_U1K",
+        "archive_sha256": "148d87089b145559e49afb2911c724148a2f90b47ae37505e53a45b9a07e4ed2",
+        "member": "closeout_r04_v15.py",
+        "bytes": 21321,
+        "sha256": "9025eaa3e47ac96fd3e3186d38ad16db2588b555867afc893e19a0ac99ce2f70",
+        "representation": "源件当前SHA256、大小、修改时间与实际解压成员匹配。"
+      }
     },
     {
       "group": "R04",
@@ -3754,8 +3764,18 @@
       "url": "https://drive.google.com/file/d/1vg1QKPR6kYM2UplsXspoE1RDMs9542PH/view?usp=drivesdk",
       "modified": "2026-11-19T18:55:54.883Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "工具代码：先安全与路径审查，禁止执行旧脚本",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原件与独立隔离ZIP成员SHA256一致；不上传原著",
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "sha256": "095105b0bc8ded20acb3c27608a4dfbb1bf1203c20643f986b53e2b437514215",
+      "backup_reference": {
+        "drive_id": "1Ktjhy6rO8wfCi0vzx3Lw0bNC0YR3ub9t",
+        "archive_source_id": "1F99GarcH6ls-wguL_9GfvOGLk7YQ_U1K",
+        "archive_sha256": "148d87089b145559e49afb2911c724148a2f90b47ae37505e53a45b9a07e4ed2",
+        "member": "finalize_r04_v14.py",
+        "bytes": 5044,
+        "sha256": "095105b0bc8ded20acb3c27608a4dfbb1bf1203c20643f986b53e2b437514215",
+        "representation": "源件当前SHA256、大小、修改时间与实际解压成员匹配。"
+      }
     },
     {
       "group": "R04",
@@ -3768,8 +3788,18 @@
       "url": "https://drive.google.com/file/d/185hJ34HKQswe3FrVpjHrUxUtev_1CU9F/view?usp=drivesdk",
       "modified": "2026-11-19T18:55:52.315Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "工具代码：先安全与路径审查，禁止执行旧脚本",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原件与独立隔离ZIP成员SHA256一致；不上传原著",
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "sha256": "08ee22be0099aa5788e106fcbd5deca432747438931172cb6a3580bedf95af26",
+      "backup_reference": {
+        "drive_id": "1Ktjhy6rO8wfCi0vzx3Lw0bNC0YR3ub9t",
+        "archive_source_id": "1F99GarcH6ls-wguL_9GfvOGLk7YQ_U1K",
+        "archive_sha256": "148d87089b145559e49afb2911c724148a2f90b47ae37505e53a45b9a07e4ed2",
+        "member": "patch_r04_v14_manual.py",
+        "bytes": 10158,
+        "sha256": "08ee22be0099aa5788e106fcbd5deca432747438931172cb6a3580bedf95af26",
+        "representation": "源件当前SHA256、大小、修改时间与实际解压成员匹配。"
+      }
     },
     {
       "group": "R04",
@@ -3782,8 +3812,18 @@
       "url": "https://drive.google.com/file/d/1xlL_Dsb4FHnwPLktcpPVm_HukzSGZsj8/view?usp=drivesdk",
       "modified": "2026-11-19T18:55:49.175Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "工具代码：先安全与路径审查，禁止执行旧脚本",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原件与独立隔离ZIP成员SHA256一致；不上传原著",
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "sha256": "a9f738d9098e494621fb024e7f446e59978b6c27093f26f555e066dea3ff31aa",
+      "backup_reference": {
+        "drive_id": "1Ktjhy6rO8wfCi0vzx3Lw0bNC0YR3ub9t",
+        "archive_source_id": "1F99GarcH6ls-wguL_9GfvOGLk7YQ_U1K",
+        "archive_sha256": "148d87089b145559e49afb2911c724148a2f90b47ae37505e53a45b9a07e4ed2",
+        "member": "repair_r04_v14.py",
+        "bytes": 14155,
+        "sha256": "a9f738d9098e494621fb024e7f446e59978b6c27093f26f555e066dea3ff31aa",
+        "representation": "源件当前SHA256、大小、修改时间与实际解压成员匹配。"
+      }
     },
     {
       "group": "R04",
@@ -3796,8 +3836,18 @@
       "url": "https://drive.google.com/file/d/1-jJV5WFSjLwLOPNHyMMAYRu0z0DFyB8m/view?usp=drivesdk",
       "modified": "2026-11-19T18:55:46.430Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "工具代码：先安全与路径审查，禁止执行旧脚本",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原件与独立隔离ZIP成员SHA256一致；不上传原著",
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "sha256": "9ed2eef16cec5fc633caf713510d99c779f7306198778a292270f59c06c04155",
+      "backup_reference": {
+        "drive_id": "1Ktjhy6rO8wfCi0vzx3Lw0bNC0YR3ub9t",
+        "archive_source_id": "1F99GarcH6ls-wguL_9GfvOGLk7YQ_U1K",
+        "archive_sha256": "148d87089b145559e49afb2911c724148a2f90b47ae37505e53a45b9a07e4ed2",
+        "member": "repair_r04_v13.py",
+        "bytes": 14731,
+        "sha256": "9ed2eef16cec5fc633caf713510d99c779f7306198778a292270f59c06c04155",
+        "representation": "源件当前SHA256、大小、修改时间与实际解压成员匹配。"
+      }
     },
     {
       "group": "R04",
@@ -3810,8 +3860,18 @@
       "url": "https://drive.google.com/file/d/1BSFNE_bElwpuwDTO9rjBwqxvkFDQ0Z89/view?usp=drivesdk",
       "modified": "2026-11-19T18:55:43.629Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "工具代码：先安全与路径审查，禁止执行旧脚本",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原件与独立隔离ZIP成员SHA256一致；不上传原著",
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "sha256": "595056a0a1119e3e1107e3d523bb5a14beca71b286d3c9f0023cc0de9a93f6cd",
+      "backup_reference": {
+        "drive_id": "1Ktjhy6rO8wfCi0vzx3Lw0bNC0YR3ub9t",
+        "archive_source_id": "1F99GarcH6ls-wguL_9GfvOGLk7YQ_U1K",
+        "archive_sha256": "148d87089b145559e49afb2911c724148a2f90b47ae37505e53a45b9a07e4ed2",
+        "member": "repair_r04_v12.py",
+        "bytes": 23732,
+        "sha256": "595056a0a1119e3e1107e3d523bb5a14beca71b286d3c9f0023cc0de9a93f6cd",
+        "representation": "源件当前SHA256、大小、修改时间与实际解压成员匹配。"
+      }
     },
     {
       "group": "R04",
@@ -3824,8 +3884,18 @@
       "url": "https://drive.google.com/file/d/12De9hFlL-SqZsqHxI3_Tt_ch5kB4PNb3/view?usp=drivesdk",
       "modified": "2026-11-19T18:55:40.607Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "工具代码：先安全与路径审查，禁止执行旧脚本",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原件与独立隔离ZIP成员SHA256一致；不上传原著",
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "sha256": "b3cade940dd049ba15df59d84ad2b650c1ff1d2750d2ab175f72f4441715e1f4",
+      "backup_reference": {
+        "drive_id": "1Ktjhy6rO8wfCi0vzx3Lw0bNC0YR3ub9t",
+        "archive_source_id": "1F99GarcH6ls-wguL_9GfvOGLk7YQ_U1K",
+        "archive_sha256": "148d87089b145559e49afb2911c724148a2f90b47ae37505e53a45b9a07e4ed2",
+        "member": "update_dynamic.py",
+        "bytes": 7101,
+        "sha256": "b3cade940dd049ba15df59d84ad2b650c1ff1d2750d2ab175f72f4441715e1f4",
+        "representation": "源件当前SHA256、大小、修改时间与实际解压成员匹配。"
+      }
     },
     {
       "group": "R04",
@@ -3838,8 +3908,18 @@
       "url": "https://drive.google.com/file/d/1mtt3KP2QRnLBZ4Y0TtKU8kFGcENlAYHt/view?usp=drivesdk",
       "modified": "2026-11-19T18:55:37.705Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "工具代码：先安全与路径审查，禁止执行旧脚本",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原件与独立隔离ZIP成员SHA256一致；不上传原著",
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "sha256": "414d1849f6872c6325abe47baaeeb9fe5678e154691a167d390dae6cff1ebfb8",
+      "backup_reference": {
+        "drive_id": "1Ktjhy6rO8wfCi0vzx3Lw0bNC0YR3ub9t",
+        "archive_source_id": "1F99GarcH6ls-wguL_9GfvOGLk7YQ_U1K",
+        "archive_sha256": "148d87089b145559e49afb2911c724148a2f90b47ae37505e53a45b9a07e4ed2",
+        "member": "complete_r04_61_100.py",
+        "bytes": 26925,
+        "sha256": "414d1849f6872c6325abe47baaeeb9fe5678e154691a167d390dae6cff1ebfb8",
+        "representation": "源件当前SHA256、大小、修改时间与实际解压成员匹配。"
+      }
     },
     {
       "group": "R04",
@@ -3852,8 +3932,18 @@
       "url": "https://drive.google.com/file/d/1wZn8jKcDaPW3Nc0xvLP55vDalQC3vOpA/view?usp=drivesdk",
       "modified": "2026-11-19T18:55:34.438Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "工具代码：先安全与路径审查，禁止执行旧脚本",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原件与独立隔离ZIP成员SHA256一致；不上传原著",
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "sha256": "c6f852614a36bdf3699e22bebb987be74f6e5feef40c313fd871e804df3005df",
+      "backup_reference": {
+        "drive_id": "1Ktjhy6rO8wfCi0vzx3Lw0bNC0YR3ub9t",
+        "archive_source_id": "1F99GarcH6ls-wguL_9GfvOGLk7YQ_U1K",
+        "archive_sha256": "148d87089b145559e49afb2911c724148a2f90b47ae37505e53a45b9a07e4ed2",
+        "member": "complete_r04_51_60.py",
+        "bytes": 14182,
+        "sha256": "c6f852614a36bdf3699e22bebb987be74f6e5feef40c313fd871e804df3005df",
+        "representation": "源件当前SHA256、大小、修改时间与实际解压成员匹配。"
+      }
     },
     {
       "group": "R04",
@@ -3866,8 +3956,18 @@
       "url": "https://drive.google.com/file/d/1qVD33pYyckQq8FFmO_qWRKLCh25RnJCl/view?usp=drivesdk",
       "modified": "2026-11-19T18:55:31.502Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "工具代码：先安全与路径审查，禁止执行旧脚本",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原件与独立隔离ZIP成员SHA256一致；不上传原著",
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "sha256": "06600a2ccd5f915b035ac2995f46e8ae37e46599d361d6e6ce8d3b5faf67f101",
+      "backup_reference": {
+        "drive_id": "1Ktjhy6rO8wfCi0vzx3Lw0bNC0YR3ub9t",
+        "archive_source_id": "1F99GarcH6ls-wguL_9GfvOGLk7YQ_U1K",
+        "archive_sha256": "148d87089b145559e49afb2911c724148a2f90b47ae37505e53a45b9a07e4ed2",
+        "member": "complete_r04_41_50.py",
+        "bytes": 12402,
+        "sha256": "06600a2ccd5f915b035ac2995f46e8ae37e46599d361d6e6ce8d3b5faf67f101",
+        "representation": "源件当前SHA256、大小、修改时间与实际解压成员匹配。"
+      }
     },
     {
       "group": "R04",
@@ -3880,8 +3980,18 @@
       "url": "https://drive.google.com/file/d/1mIrSD7yAWXbwKu7hzRur6HHRLjJR1I3v/view?usp=drivesdk",
       "modified": "2026-11-19T18:55:20.613Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原件与独立隔离ZIP成员SHA256一致；不上传原著",
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "sha256": "003f2abbf122f0a25ecacf79656d6e1ddef7e9a05185a88ab4fafb132496003d",
+      "backup_reference": {
+        "drive_id": "1Ktjhy6rO8wfCi0vzx3Lw0bNC0YR3ub9t",
+        "archive_source_id": "1F99GarcH6ls-wguL_9GfvOGLk7YQ_U1K",
+        "archive_sha256": "148d87089b145559e49afb2911c724148a2f90b47ae37505e53a45b9a07e4ed2",
+        "member": "R04_跨章节创作机制检索_V11.csv",
+        "bytes": 68941,
+        "sha256": "003f2abbf122f0a25ecacf79656d6e1ddef7e9a05185a88ab4fafb132496003d",
+        "representation": "源件当前SHA256、大小、修改时间与实际解压成员匹配。"
+      }
     },
     {
       "group": "R04",
