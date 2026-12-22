@@ -2599,8 +2599,8 @@
       "url": "https://drive.google.com/file/d/1JPexTAw4-7zAelhttV9iXjjplErhcOE7/view?usp=drivesdk",
       "modified": "2026-11-21T06:44:33.873Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "二进制或表格：先哈希、结构和内容审查",
-      "backup_status": "NOT_CHECKED",
+      "review_route": "独立隔离ZIP恢复副本，原件保留；原著证据不上传Git",
+      "backup_status": "DRIVE_RECOVERY_ZIP_VERIFIED",
       "integrity_verification": {
         "method": "实际原件下载、ZIP全部内部文件CRC检查、SHA256",
         "sha256": "bccd0b78acc22dca45d0bb970bcf1eacbeec1e54ad113823562495e161ce007e",
@@ -2608,6 +2608,13 @@
         "crc": "PASS",
         "xid_file_found": false,
         "note": "含参考研究或摘录风险，原件保留Drive；非独立备份、未同步原文"
+      },
+      "backup_reference": {
+        "drive_id": "1qdzGPJXh-vxOaU-vnjGiL_NccNUrkVff",
+        "folder_id": "1rmx3vacmwMzD1HnoLQgp8Di5nlI4TlqG",
+        "sha256": "bccd0b78acc22dca45d0bb970bcf1eacbeec1e54ad113823562495e161ce007e",
+        "bytes": 349177,
+        "representation": "隔离副本实际下载与原ZIP逐字节一致，全成员CRC通过并逐个计算SHA256；同一Drive非异地备份。"
       }
     },
     {
@@ -2621,8 +2628,8 @@
       "url": "https://drive.google.com/file/d/1J41LmpzkvBiA_N43PiJkChJWX0JJV4zR/view?usp=drivesdk",
       "modified": "2026-11-20T22:41:44.514Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "二进制或表格：先哈希、结构和内容审查",
-      "backup_status": "NOT_CHECKED",
+      "review_route": "独立隔离ZIP恢复副本，原件保留；原著证据不上传Git",
+      "backup_status": "DRIVE_RECOVERY_ZIP_VERIFIED",
       "integrity_verification": {
         "method": "实际原件下载、ZIP全部内部文件CRC检查、SHA256",
         "sha256": "30c5c68ee9a2deb82b288f70c9dc1074fb3194f0105a78942399dc4c1c7c5475",
@@ -2630,6 +2637,13 @@
         "crc": "PASS",
         "xid_file_found": false,
         "note": "含参考研究或摘录风险，原件保留Drive；非独立备份、未同步原文"
+      },
+      "backup_reference": {
+        "drive_id": "1M0ZPzacjuegoBzNnP35zndZkfkeynBO9",
+        "folder_id": "1rmx3vacmwMzD1HnoLQgp8Di5nlI4TlqG",
+        "sha256": "30c5c68ee9a2deb82b288f70c9dc1074fb3194f0105a78942399dc4c1c7c5475",
+        "bytes": 334273,
+        "representation": "隔离副本实际下载与原ZIP逐字节一致，全成员CRC通过并逐个计算SHA256；同一Drive非异地备份。"
       }
     },
     {
@@ -3517,8 +3531,8 @@
       "url": "https://drive.google.com/file/d/1F99GarcH6ls-wguL_9GfvOGLk7YQ_U1K/view?usp=drivesdk",
       "modified": "2026-11-19T18:47:08.666Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "二进制或表格：先哈希、结构和内容审查",
-      "backup_status": "NOT_CHECKED",
+      "review_route": "独立隔离ZIP恢复副本，原件保留；原著证据不上传Git",
+      "backup_status": "DRIVE_RECOVERY_ZIP_VERIFIED",
       "integrity_verification": {
         "method": "实际原件下载、ZIP全部内部文件CRC检查、SHA256",
         "sha256": "148d87089b145559e49afb2911c724148a2f90b47ae37505e53a45b9a07e4ed2",
@@ -3526,6 +3540,13 @@
         "crc": "PASS",
         "xid_file_found": false,
         "note": "含参考研究或摘录风险，原件保留Drive；非独立备份、未同步原文"
+      },
+      "backup_reference": {
+        "drive_id": "1Ktjhy6rO8wfCi0vzx3Lw0bNC0YR3ub9t",
+        "folder_id": "1rmx3vacmwMzD1HnoLQgp8Di5nlI4TlqG",
+        "sha256": "148d87089b145559e49afb2911c724148a2f90b47ae37505e53a45b9a07e4ed2",
+        "bytes": 1714630,
+        "representation": "隔离副本实际下载与原ZIP逐字节一致，全成员CRC通过并逐个计算SHA256；同一Drive非异地备份。"
       }
     },
     {
@@ -4113,8 +4134,8 @@
       "url": "https://drive.google.com/file/d/10NHDdqCeeSZgh2cG7_Uv_PA9vETLWfdJ/view?usp=drivesdk",
       "modified": "2026-11-19T18:47:16.239Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "二进制或表格：先哈希、结构和内容审查",
-      "backup_status": "NOT_CHECKED",
+      "review_route": "独立隔离ZIP恢复副本，原件保留；原著证据不上传Git",
+      "backup_status": "DRIVE_RECOVERY_ZIP_VERIFIED",
       "integrity_verification": {
         "method": "实际原件下载、ZIP全部内部文件CRC检查、SHA256",
         "sha256": "74fc8b17820ebacda5eb6176162524b3a414422d5b57b684a1fe32fc660a998b",
@@ -4122,6 +4143,13 @@
         "crc": "PASS",
         "xid_file_found": false,
         "note": "含参考研究或摘录风险，原件保留Drive；非独立备份、未同步原文"
+      },
+      "backup_reference": {
+        "drive_id": "1KARNTKv_-_qLNx2U_UckscZnoBDY20ND",
+        "folder_id": "1rmx3vacmwMzD1HnoLQgp8Di5nlI4TlqG",
+        "sha256": "74fc8b17820ebacda5eb6176162524b3a414422d5b57b684a1fe32fc660a998b",
+        "bytes": 1583231,
+        "representation": "隔离副本实际下载与原ZIP逐字节一致，全成员CRC通过并逐个计算SHA256；同一Drive非异地备份。"
       }
     },
     {
@@ -5568,5 +5596,43 @@
     "all_older_fk_zero": 13,
     "all_older_table_count_queries": 1055,
     "v28": "已通过实际完整性/搜索及同数据重建，见联合检索/同步登记.json"
+  },
+  "bundle_recovery": {
+    "1JPexTAw4-7zAelhttV9iXjjplErhcOE7": {
+      "source_id": "1JPexTAw4-7zAelhttV9iXjjplErhcOE7",
+      "backup_id": "1qdzGPJXh-vxOaU-vnjGiL_NccNUrkVff",
+      "backup_title": "【隔离恢复·非现行】R09_参考数据库与三书索引_V1.1_主编验收.zip",
+      "sha256": "bccd0b78acc22dca45d0bb970bcf1eacbeec1e54ad113823562495e161ce007e",
+      "bytes": 349177,
+      "member_count": 43,
+      "verification": "实际下载、原包字节一致、CRC与全成员SHA256计算通过；成员恢复映射见各源件backup_reference；仅历史。"
+    },
+    "1J41LmpzkvBiA_N43PiJkChJWX0JJV4zR": {
+      "source_id": "1J41LmpzkvBiA_N43PiJkChJWX0JJV4zR",
+      "backup_id": "1M0ZPzacjuegoBzNnP35zndZkfkeynBO9",
+      "backup_title": "【隔离恢复·非现行】R09_参考数据库与三书索引_V1.0.zip",
+      "sha256": "30c5c68ee9a2deb82b288f70c9dc1074fb3194f0105a78942399dc4c1c7c5475",
+      "bytes": 334273,
+      "member_count": 40,
+      "verification": "实际下载、原包字节一致、CRC与全成员SHA256计算通过；成员恢复映射见各源件backup_reference；仅历史。"
+    },
+    "1F99GarcH6ls-wguL_9GfvOGLk7YQ_U1K": {
+      "source_id": "1F99GarcH6ls-wguL_9GfvOGLk7YQ_U1K",
+      "backup_id": "1Ktjhy6rO8wfCi0vzx3Lw0bNC0YR3ub9t",
+      "backup_title": "【隔离恢复·非现行】R04_全民公路求生_前100章_V15_全套成果与核验资料.zip",
+      "sha256": "148d87089b145559e49afb2911c724148a2f90b47ae37505e53a45b9a07e4ed2",
+      "bytes": 1714630,
+      "member_count": 54,
+      "verification": "实际下载、原包字节一致、CRC与全成员SHA256计算通过；成员恢复映射见各源件backup_reference；仅历史。"
+    },
+    "10NHDdqCeeSZgh2cG7_Uv_PA9vETLWfdJ": {
+      "source_id": "10NHDdqCeeSZgh2cG7_Uv_PA9vETLWfdJ",
+      "backup_id": "1KARNTKv_-_qLNx2U_UckscZnoBDY20ND",
+      "backup_title": "【隔离恢复·非现行】R01_全球冰封_前100章_V16_全套成果与核验资料.zip",
+      "sha256": "74fc8b17820ebacda5eb6176162524b3a414422d5b57b684a1fe32fc660a998b",
+      "bytes": 1583231,
+      "member_count": 21,
+      "verification": "实际下载、原包字节一致、CRC与全成员SHA256计算通过；成员恢复映射见各源件backup_reference；仅历史。"
+    }
   }
 }
