@@ -909,6 +909,27 @@
         "PENDING / UNKNOWN",
         "",
         "待前置门禁及对应实际证据；不因新建表格通过。"
+      ],
+      [
+        "B2-PLAN-001 / XID11",
+        "按通用流程原编号",
+        "PENDING / UNKNOWN",
+        "",
+        "待前置门禁及对应实际证据；不因新建表格通过。"
+      ],
+      [
+        "B2-PLAN-001 / XID12",
+        "按通用流程原编号",
+        "PENDING / UNKNOWN",
+        "",
+        "待前置门禁及对应实际证据；不因新建表格通过。"
+      ],
+      [
+        "B2-PLAN-001 / 继续执行",
+        "作者再次授权严格继承第一本通用规程",
+        "执行载体扩建；不增加XID分母",
+        "总规程V11、通用流程V2、通用审核标准、执行模板；第一本数据库结构对照",
+        "第二本独立设定与资源规则；不复制第一本专用资产。"
       ]
     ],
     "阶段对标": [
@@ -19977,6 +19998,85 @@
               {
                 "userEnteredValue": {
                   "stringValue": "待前置门禁及对应实际证据；不因新建表格通过。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001 / XID11"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "按通用流程原编号"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "PENDING / UNKNOWN"
+                }
+              },
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "待前置门禁及对应实际证据；不因新建表格通过。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001 / XID12"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "按通用流程原编号"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "PENDING / UNKNOWN"
+                }
+              },
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "待前置门禁及对应实际证据；不因新建表格通过。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001 / 继续执行"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "作者再次授权严格继承第一本通用规程"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "执行载体扩建；不增加XID分母"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "总规程V11、通用流程V2、通用审核标准、执行模板；第一本数据库结构对照"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "第二本独立设定与资源规则；不复制第一本专用资产。"
                 }
               }
             ]
