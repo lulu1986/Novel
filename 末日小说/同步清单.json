@@ -17,24 +17,26 @@
     {
       "id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
       "path": "末日小说/末日小说通用库/通用创作流程/末日小说通用创作流程.md",
-      "revision": "AIABs5-PeuWbeTsY-b7BAqL5hOOHIol70I1objC_OKtteNJ8GlJ0kEynKwQKccPyuov7ctBD2Rw",
+      "revision": "AIABs58DxQL7jEUyzXugkke-txiRqjDPo-SbreIzdWtBKTNRkcQuZe-k_rJysRny4_Yd8Qg5nZi7e4Q4OwVrWKPI8vLfgwZYarFt0Vis0Kk",
       "paragraphs": 69,
-      "characters": 9814,
-      "representation": "Google Docs段落文本；非原生格式快照",
-      "verified_commit": "e856504ee257fa78508a4c21dd2081f75aa070d9",
-      "git_blob": "f3754f348258b1fa60ca237b7dc6fe5b5503c966",
-      "modified_time": "2026-12-21T22:20:37.628Z"
+      "characters": 9891,
+      "representation": "Drive/Git逐段全文回读一致，段落样式类型及列表标识一致；通用能力与代价审查按作品实际体系适配；第一本R9.56-REPEAT原条款仍全文保留。",
+      "verified_commit": "69b2f5dad3766532a48f4c8a0fb0a5ce608ac12c",
+      "git_blob": "d037d104bd113a7ef861952fc7f5f5209e574460",
+      "modified_time": "2026-12-22T08:06:00.854Z",
+      "current_version": "V3"
     },
     {
       "id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
       "path": "末日小说/末日小说通用库/通用审核标准/末日小说通用审核标准与评分口径.md",
-      "revision": "AIABs5-fEoWbEWsvKbS-WN-pqfoUF3WSuPoqqcnanTsj8AzqkM10R_q4mdgVU1I6ikErzsuicW-Le3cYv2CUurL5pPfww0Sg3fSl3G7tAqE",
+      "revision": "AIABs5-wrms3XNm5A1U1RSk2M3jh2gyzU3Lq_gH7VKRGU-MIh3lzAPx1CZAQybHKG9LYkK0PShQiKeMTZCpeP3Fa-H8ZCxtYeYm9mnpust4",
       "paragraphs": 110,
-      "characters": 11537,
-      "representation": "现行段落全文；QA17恢复完整、QA18紧邻，三十模块合同原文不变；Drive/Git回读一致",
+      "characters": 11489,
+      "representation": "Drive/Git逐段全文回读一致，段落样式类型及列表标识一致；删旧404工作日志，原30模块完整行、证据链接、评分、门禁及其余109段原样。",
       "modified_time": "2026-12-21T20:56:53.001Z",
-      "git_blob": "7c584fc723d69283329e4c13380dafbdcbbda625",
-      "verified_commit": "3396adf26d1ad0442fcecba4b5420eb10858d63c"
+      "git_blob": "503b58e6c5ac7f7c2c03a1f3f4e7dc43e4f35312",
+      "verified_commit": "9f186238a9a8f4d983b114b6f0f4ab9ced88dbc2",
+      "current_version": "V1"
     },
     {
       "id": "1yxyNUvTDm5FEIW48pp6DaGoSbIeRz3qze-_UrqswG_M",
@@ -224,13 +226,13 @@
     {
       "id": "1n1CjT8PWQzQf7zBSBAlhEpoeMvRtQHjiJGlQoj6ehwg",
       "path": "末日小说/末日小说通用库/创作模板与工具/通用大纲正文与审计执行模板.md",
-      "revision": "AIABs5_ylfVN3s_HAErAfTc1iJkxUyPsBo9zDs9Oh55pPsLMJUjULlLVahRiXVMzIVWmTDoMZ8yuNTlp15ttRph3TcGU9u4G7e3r-Ert-Yk",
+      "revision": "AIABs5-TWUNuB9iaF3SvaKYfzx0HcZxrZv_G7Xr0-X6lr-8yYJEgSOtr8s4DJaYau-rh7KdmS_yp_GeWnC7W9Ur4AaVyWophgcQKJIPgDK8",
       "paragraphs": 100,
-      "characters": 15809,
-      "representation": "通用模板按各书作者锁与现行30模块，第一本独有原文移回专用规程",
-      "current_version": "V1",
-      "verified_commit": "a1672882c9f174ca0fafc03d424ed7f2e8a7eaa7",
-      "git_blob": "609f3e6addf25ba06157583c741750c45ea79210",
+      "characters": 15838,
+      "representation": "Drive/Git逐段全文回读一致，段落样式类型及列表标识一致；三轨为第一本原试行，其他作品按证据适配；各书独立资源账，第一本黄金账仍按原专用规程。",
+      "current_version": "V2",
+      "verified_commit": "e32c2a2d47b28505d140f73b59731bff518d7cb3",
+      "git_blob": "cb9262c7942b836b714099ee909c2a417ce9764a",
       "modified_time": "2026-12-22T08:43:22.922Z"
     },
     {
@@ -8532,7 +8534,7 @@
         "formal_chapters": 117,
         "outline_blob": "8fb9b7907929ab389ba2567b69151c6ca970ce85",
         "author_lock_blob": "4434c1c30e34b6d0ad1a07d8e096c9a27b40c3b0",
-        "scope": "原23源上一轮回读22项严格一致；并行第二本最新V13的12段内容一致（Git仅无末尾换行）。本轮主规程V12逐字回读；第一本正式正文、大纲、作者锁未改。第二本独立创作状态以其最新导航为准。"
+        "scope": "原23源上一轮回读22项严格一致；并行第二本最新V13的12段内容一致（Git仅无末尾换行）。本轮主规程V12逐字回读；第一本正式正文、大纲、作者锁未改。第二本独立创作状态以其最新导航为准。 通用流程V3、审核标准V1、模板V2已再次逐字回读；六段定点改动并核第一本专用原条款。"
       },
       "path_compatibility": {
         "status": "LOCATION_PASS_SCOPED; LEGACY_EXECUTION_NOT_TESTED",
@@ -9362,6 +9364,59 @@
         "reference_pending": 0,
         "unmatched_same_size_candidates": 2,
         "scope": "实际隔离ZIP下载，与原包字节一致，全成员CRC通过并计算SHA256；散件当前元数据SHA256、大小、修改时间匹配；不同哈希不合并。只验证恢复，不提升历史证据等级，不执行历史脚本，不删除原件。 此后剩余历史源件已全部登记恢复来源，详见history_classification。"
+      },
+      "common_scope_clarification": {
+        "status": "PASS_EXACT_READBACK_SCOPED",
+        "baseline": "d7dca1a37665d22767c8c8b312f8ad4aad25549c",
+        "changes": [
+          {
+            "id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
+            "version": "V3",
+            "commit": "69b2f5dad3766532a48f4c8a0fb0a5ce608ac12c",
+            "blob": "d037d104bd113a7ef861952fc7f5f5209e574460",
+            "lines": [
+              3,
+              49
+            ],
+            "detail": "通用能力与代价审查按作品实际体系适配；第一本R9.56-REPEAT原条款仍全文保留。"
+          },
+          {
+            "id": "1MxexnO6aK8FoxEFm4Ks4PrIp8VbBE4zIISRo11jpwfg",
+            "version": "V1",
+            "commit": "9f186238a9a8f4d983b114b6f0f4ab9ced88dbc2",
+            "blob": "503b58e6c5ac7f7c2c03a1f3f4e7dc43e4f35312",
+            "lines": [
+              3
+            ],
+            "detail": "删旧404工作日志，原30模块完整行、证据链接、评分、门禁及其余109段原样。"
+          },
+          {
+            "id": "1n1CjT8PWQzQf7zBSBAlhEpoeMvRtQHjiJGlQoj6ehwg",
+            "version": "V2",
+            "commit": "e32c2a2d47b28505d140f73b59731bff518d7cb3",
+            "blob": "cb9262c7942b836b714099ee909c2a417ce9764a",
+            "lines": [
+              1,
+              34,
+              38
+            ],
+            "detail": "三轨为第一本原试行，其他作品按证据适配；各书独立资源账，第一本黄金账仍按原专用规程。"
+          }
+        ],
+        "first_book_original_rule": {
+          "path": "末日小说/第一本－末世：我的房车无限强化/作品专用创作流程/统一执行规程.md",
+          "line": 37,
+          "blob": "d057086bc98dd2fce8acb7e2efe574d3a1760da9"
+        },
+        "scope": "三份共6段定点改动，其余段落逐字不变；不改权重、评分阈值、作者锁、正文、大纲、数据库或放行。"
+      },
+      "temporary_checkpoint_redirect": {
+        "path": "末日小说/迁移验收与待办.md",
+        "commit": "12b790dc8c8f9382ec7734dce91c007e767a060f",
+        "status": "RETIRED_REDIRECT_ONLY",
+        "old_blob": "eed64302be94662f59fa3c7c03dbe0f609d0ad05",
+        "old_chars": 1151,
+        "new_chars": 252
       }
     }
   }
