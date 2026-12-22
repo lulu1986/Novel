@@ -1799,8 +1799,15 @@
       "bytes": 6270,
       "url": "https://docs.google.com/document/d/1E1g8mj1lGNyZ-7y9gmyCRvZI3YpRJPkM/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T17:57:40.435Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "GIT_EXACT_READBACK",
+      "review_route": "历史原件已同步Git；不可作为现行依据",
+      "backup_reference": {
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/历史原件保留/网盘根目录旧版资料/V9.1_16条独立剧情线与100章阶段总纲.md",
+        "ref": "8c54f31931097d5eb9791596989285fc1075f3ed",
+        "git_blob": "89ba6362bb9e1a5d2f4e7ce67bc5a0418ce33e75",
+        "bytes": 6270,
+        "representation": "完整原件文本人工审阅，UTF8字节数及Git全文回读一致"
+      }
     },
     {
       "id": "1cRnYyQnLoLOAIiaWQlMVnuQMFYiRQM1D",
@@ -1943,14 +1950,21 @@
       "bytes": 7727,
       "url": "https://docs.google.com/document/d/1dSzoL8F0X0P3tVyaMwp-8IyUGk-c4kpt/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T08:26:48.225Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据",
+      "backup_status": "GIT_EXACT_READBACK",
+      "review_route": "历史原件已同步Git；不可作为现行依据",
       "sha256": "a47220306393f69020666a95884aaa5cb1c5b00026aaf06ad1c843f6b5d8644a",
       "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
       "hash_verified_modified": "2026-12-01T08:26:48.225Z",
       "content_identity_group": "a47220306393f69020666a95884aaa5cb1c5b00026aaf06ad1c843f6b5d8644a",
       "content_identity_canonical_id": "1dSzoL8F0X0P3tVyaMwp-8IyUGk-c4kpt",
-      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。",
+      "backup_reference": {
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/历史原件保留/网盘根目录旧版资料/属性药剂与个人装备成长规则_V6.md",
+        "ref": "8c54f31931097d5eb9791596989285fc1075f3ed",
+        "git_blob": "c03fc38dfa61de232e7d5d44ac027826a02a3bf9",
+        "bytes": 7727,
+        "representation": "完整原件文本人工审阅，UTF8字节数及Git全文回读一致"
+      }
     },
     {
       "id": "1O7TptTUADk4I0L3tNBjemXSpLRonR9V_",
@@ -2113,14 +2127,21 @@
       "bytes": 7528,
       "url": "https://docs.google.com/document/d/1uLbcjaz2snsD0yRgjBKD4YW03EVp2arQ/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T08:26:19.917Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据",
+      "backup_status": "GIT_EXACT_READBACK",
+      "review_route": "历史原件已同步Git；不可作为现行依据",
       "sha256": "aaacb0159c9478452f6afffec39f34305a2d9fc1f81081c1e38bc66856aa47f9",
       "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
       "hash_verified_modified": "2026-12-01T08:26:19.917Z",
       "content_identity_group": "aaacb0159c9478452f6afffec39f34305a2d9fc1f81081c1e38bc66856aa47f9",
       "content_identity_canonical_id": "1uLbcjaz2snsD0yRgjBKD4YW03EVp2arQ",
-      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。",
+      "backup_reference": {
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/历史原件保留/网盘根目录旧版资料/装备成长与跨书复用规则_V6.md",
+        "ref": "8c54f31931097d5eb9791596989285fc1075f3ed",
+        "git_blob": "7ae11494cf9c6ef8e3e410f5cbfbb4a5a15389b4",
+        "bytes": 7528,
+        "representation": "完整原件文本人工审阅，UTF8字节数及Git全文回读一致"
+      }
     },
     {
       "id": "1H7arCGWQp5u_ig42QvzKcekuqvw0g6Dt",
@@ -2131,14 +2152,21 @@
       "bytes": 7784,
       "url": "https://docs.google.com/document/d/1H7arCGWQp5u_ig42QvzKcekuqvw0g6Dt/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T08:26:17.104Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据",
+      "backup_status": "GIT_EXACT_READBACK",
+      "review_route": "历史原件已同步Git；不可作为现行依据",
       "sha256": "0eda8af6fbe2ecd91f8d67466ddd2fb8131092d735f96b4b76ea6aa58bc087eb",
       "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
       "hash_verified_modified": "2026-12-01T08:26:17.104Z",
       "content_identity_group": "0eda8af6fbe2ecd91f8d67466ddd2fb8131092d735f96b4b76ea6aa58bc087eb",
       "content_identity_canonical_id": "1H7arCGWQp5u_ig42QvzKcekuqvw0g6Dt",
-      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。",
+      "backup_reference": {
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/历史原件保留/网盘根目录旧版资料/前100章总纲_三人成长线_V6.md",
+        "ref": "8c54f31931097d5eb9791596989285fc1075f3ed",
+        "git_blob": "4a73f64ef469236be540d1dc46284dff7812c60d",
+        "bytes": 7784,
+        "representation": "完整原件文本人工审阅，UTF8字节数及Git全文回读一致"
+      }
     },
     {
       "id": "1m627rAO9zvRRa7_oQLjWzY59oqEEbvSc",
@@ -2161,8 +2189,15 @@
       "bytes": 7255,
       "url": "https://docs.google.com/document/d/18J9_AN3fFDC14nwj9xLxYAtOSfGPHwxH/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T08:23:44.832Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "GIT_EXACT_READBACK",
+      "review_route": "历史原件已同步Git；不可作为现行依据",
+      "backup_reference": {
+        "path": "末日小说/第一本－末世：我的房车无限强化/作品历史归档/历史原件保留/网盘根目录旧版资料/独立剧情线_人物势力装备政府_现行V6.md",
+        "ref": "8c54f31931097d5eb9791596989285fc1075f3ed",
+        "git_blob": "659b5c08ab280d5cc7e871b402f793adeef36e23",
+        "bytes": 7255,
+        "representation": "完整原件文本人工审阅，UTF8字节数及Git全文回读一致"
+      }
     },
     {
       "id": "1rN_OSUAzew6A2FLDdY-ANYYkYNAFROfN",
@@ -6780,8 +6815,8 @@
   "classification": {
     "basis": "旧ID登记和分类；源件存续全部通过。7份额外main既有文件实际字节重算SHA256并匹配，6个ZIP CRC通过不等于独立备份；仍唯一原件不删。",
     "counts": {
-      "作品历史文本：内容审核后同步，非现行依据": 330,
-      "历史原件已同步Git；不可作为现行依据": 7,
+      "作品历史文本：内容审核后同步，非现行依据": 325,
+      "历史原件已同步Git；不可作为现行依据": 12,
       "二进制或表格：先哈希、结构和内容审查": 22,
       "既有正文版本链": 50,
       "既有Git完整内容的SHA256别名；历史原件保留": 12,
