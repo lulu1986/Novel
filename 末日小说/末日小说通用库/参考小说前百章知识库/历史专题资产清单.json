@@ -3026,8 +3026,15 @@
       "url": "https://drive.google.com/file/d/1wel14ax6aq1TaQ_lEl54pAjIGvVtXD6t/view?usp=drivesdk",
       "modified": "2026-11-20T07:03:23.792Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "二进制或表格：先哈希、结构和内容审查",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "含原著证据的历史SQLite隔离恢复副本；禁止Git上传",
+      "backup_status": "DRIVE_RECOVERY_HASH_VERIFIED",
+      "backup_reference": {
+        "drive_id": "1C-7RlSCBmumSZe0ZhUxNQGi4hbxgPc3h",
+        "folder_id": "1rmx3vacmwMzD1HnoLQgp8Di5nlI4TlqG",
+        "sha256": "78042116a0c05f36a5e9ecd6d97ec304ec55022d4d77f72d8c37d69731b7bc65",
+        "bytes": 10661888,
+        "representation": "独立Drive文件，原件和副本SHA256元数据及大小一致；非新内容审计，未逐库恢复重算"
+      }
     },
     {
       "group": "累计库及专项",
@@ -3054,8 +3061,15 @@
       "url": "https://drive.google.com/file/d/16j4Jxz5h4xQNgqSCwZyV2L0bt4czF_9c/view?usp=drivesdk",
       "modified": "2026-11-20T06:39:38.217Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "二进制或表格：先哈希、结构和内容审查",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "含原著证据的历史SQLite隔离恢复副本；禁止Git上传",
+      "backup_status": "DRIVE_RECOVERY_HASH_VERIFIED",
+      "backup_reference": {
+        "drive_id": "1Y9pMMrkkZ-fMk_bC5sflPBreybNDy8cv",
+        "folder_id": "1rmx3vacmwMzD1HnoLQgp8Di5nlI4TlqG",
+        "sha256": "c196a634eb18bae0ebc3713b671080b0adf5dd9f9bcd7a657a38f4b1548097be",
+        "bytes": 9629696,
+        "representation": "独立Drive文件，原件和副本SHA256元数据及大小一致；非新内容审计，未逐库恢复重算"
+      }
     },
     {
       "group": "累计库及专项",
@@ -3082,8 +3096,15 @@
       "url": "https://drive.google.com/file/d/1IXsQ5MNf6ly_Eyb_oAQ7GRf9ti6iUqme/view?usp=drivesdk",
       "modified": "2026-11-20T06:29:55.629Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "二进制或表格：先哈希、结构和内容审查",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "含原著证据的历史SQLite隔离恢复副本；禁止Git上传",
+      "backup_status": "DRIVE_RECOVERY_HASH_VERIFIED",
+      "backup_reference": {
+        "drive_id": "1oby4QeKr1jZBMI9syO05wxIc9FYUqNFA",
+        "folder_id": "1rmx3vacmwMzD1HnoLQgp8Di5nlI4TlqG",
+        "sha256": "43b29a1b04c53afc03bf77b378d88c8d1ce6aeab7cf03691b7503668f0b7fff9",
+        "bytes": 9277440,
+        "representation": "独立Drive文件，原件和副本SHA256元数据及大小一致；非新内容审计，未逐库恢复重算"
+      }
     },
     {
       "group": "累计库及专项",
