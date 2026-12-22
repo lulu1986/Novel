@@ -3236,8 +3236,15 @@
       "url": "https://drive.google.com/file/d/1N446o7XCLXMH2tCyJN3uRj7p8XWfZzp2/view?usp=drivesdk",
       "modified": "2026-11-19T20:46:45.673Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "二进制或表格：先哈希、结构和内容审查",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "含原著证据的历史SQLite隔离恢复副本；禁止Git上传",
+      "backup_status": "DRIVE_RECOVERY_HASH_VERIFIED",
+      "backup_reference": {
+        "drive_id": "170489EIyaJjZibyEf6fSPsFgQNVwcxvI",
+        "folder_id": "1rmx3vacmwMzD1HnoLQgp8Di5nlI4TlqG",
+        "sha256": "f803360ed4c4b9514fdef29863070488e8b589c3f66eb99613799ba48ecfb360",
+        "bytes": 6410240,
+        "representation": "独立Drive文件，原件和副本SHA256元数据及大小一致；非新内容审计，未逐库恢复重算"
+      }
     },
     {
       "group": "累计库及专项",
@@ -5345,9 +5352,10 @@
     "counts": {
       "研究派生资料：检查原文摘录及状态边界后决定同步": 241,
       "历史研究报告已同步Git；证据原等级不变": 5,
-      "二进制或表格：先哈希、结构和内容审查": 18,
+      "含原著证据的历史SQLite隔离恢复副本；禁止Git上传": 14,
       "工具代码：先安全与路径审查，禁止执行旧脚本": 24,
       "原文证据风险：留Drive，后续核实仅索引或摘录": 61,
+      "二进制或表格：先哈希、结构和内容审查": 4,
       "原件与独立恢复备份留Drive": 1
     }
   },
@@ -5363,5 +5371,15 @@
     "truncated": 0,
     "method": "逐目录真实重新列出，按清单ID、名称、MIME及返回的大小匹配；不冒称全部内容或权限验证",
     "scope": "全原清单（V28现行独立目录另有验收）"
+  },
+  "sqlite_recovery": {
+    "status": "ALL_15_SOURCE_FILES_COVERED_BY_14_UNIQUE_RECOVERY_COPIES",
+    "originals": 15,
+    "new_unique_copies": 13,
+    "existing_v28_copy": 1,
+    "duplicate_aliases": 1,
+    "folder_id": "1rmx3vacmwMzD1HnoLQgp8Di5nlI4TlqG",
+    "method": "原件及副本Drive SHA256元数据、大小与目的文件夹ID匹配，V28另有实际下载完整性与重建验收",
+    "limit": "仅同一Drive独立文件副本，非独立账号/平台备份；旧13库未逐个下载重算或实测SQL，原件保留。"
   }
 }
