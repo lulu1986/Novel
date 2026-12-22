@@ -3136,8 +3136,17 @@
       "url": "https://docs.google.com/document/d/1d_XorQlsy3n0eSm5m8c21yU5v-izE16W9AwY0hXBPXY/edit?usp=drivesdk",
       "modified": "2026-11-20T16:36:29.396Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原生文档隔离恢复；不进入Git原著证据",
+      "backup_status": "NATIVE_RECOVERY_COPY_VERIFIED",
+      "backup_reference": {
+        "drive_id": "1_DugatJHuQXkPu1rgK8HfCN1vomELKw__vYI-T97lwI",
+        "folder_id": "1NZwnjgqf-JYfghhcuIfdBZF8rxsMb7RW",
+        "paragraphs": 39,
+        "characters": 3551,
+        "source_revision": "AIABs5_qx7ECvFkZBsy95UglB5nfGp87OfwMyFi_Is4x98tx3rqWJJzuwYgrvSRbNBOGJ8FfDHZjQBzO7hzSqXI8aGaQR3q7w1ccr3O079A",
+        "backup_revision": "AIABs5-tcv6V8G2ku8s_ZAW6K6BGiSCjy8gmIbdDr0X2-lhwP88S_H40VZ10RdXmiTSZgWR6y5EkT10oYThHSJ0pWu_i8kLfp9DnAHbyx8E",
+        "representation": "原生Docs独立复制，逐段文字、段落样式类型及列表标识一致，目的目录和非共享验证通过；权限、批注、复杂元素及完整视觉/历史未等价验证。"
+      }
     },
     {
       "group": "累计库及专项",
@@ -3150,8 +3159,17 @@
       "url": "https://docs.google.com/document/d/1YnN56Lf4JSByfWyrKoq0KFb6RuXP8Dltop6oZkFbaA4/edit?usp=drivesdk",
       "modified": "2026-11-20T16:36:20.313Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "研究派生资料：检查原文摘录及状态边界后决定同步",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "历史研究原生文档隔离恢复；不进入Git原著证据",
+      "backup_status": "NATIVE_RECOVERY_COPY_VERIFIED",
+      "backup_reference": {
+        "drive_id": "1xOpcdPkvfSYFYqNy6KdmcgULOhsN8SG1f8cIohN4IQw",
+        "folder_id": "1NZwnjgqf-JYfghhcuIfdBZF8rxsMb7RW",
+        "paragraphs": 37,
+        "characters": 3258,
+        "source_revision": "AIABs5_gUE378ZpFAVfvC5Vpts9AETFxLEaI0xZwymtNX1gYTj4p1WWmsSDmW2sLcr1t1ntnh3nNIOfmKivS5y3IGpNELyJJpGXhPPQsvwo",
+        "backup_revision": "AIABs59bOb4s0r66oEBnzHYPRhBlzhl0-QRivMS5obGLmBfYuqGwQYGl5-C4mYzLNPS_Jp8QrzTFE29Eho2Vm24_-QD85L-90dF6_lHclio",
+        "representation": "原生Docs独立复制，逐段文字、段落样式类型及列表标识一致，目的目录和非共享验证通过；权限、批注、复杂元素及完整视觉/历史未等价验证。"
+      }
     },
     {
       "group": "累计库及专项",
@@ -6461,5 +6479,14 @@
       "member_count": 21,
       "verification": "实际下载、原包字节一致、CRC与全成员SHA256计算通过；成员恢复映射见各源件backup_reference；仅历史。"
     }
+  },
+  "native_recovery": {
+    "status": "ALL_15_NATIVE_DOCS_PARAGRAPH_STYLE_PASS",
+    "folder_id": "1NZwnjgqf-JYfghhcuIfdBZF8rxsMb7RW",
+    "verified": 15,
+    "total": 15,
+    "paragraphs": 1361,
+    "characters": 139530,
+    "method": "同一Drive非共享隔离区原生复制后实际打开逐段校验，不把历史研究状态升级或将原著摘录上传Git。"
   }
 }
