@@ -2965,8 +2965,17 @@
       "bytes": 13510,
       "url": "https://docs.google.com/document/d/1neHlu61ikKDyQPBkaMWS-Lz0Ec5SAdXfVjErsUX54z0/edit?usp=drivesdk",
       "modified": "2026-12-02T21:27:19.076Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "NATIVE_RECOVERY_COPY_VERIFIED",
+      "review_route": "历史作品原生文档隔离恢复；禁止作为现行依据",
+      "backup_reference": {
+        "drive_id": "1vP3Uf4pcN8VmVhYHCu75LVAP9DM6szSZPEfo-SpKOFQ",
+        "folder_id": "1mpdlcfTVLgzw5Rh3mt-DektJs1UZKSV4",
+        "paragraphs": 126,
+        "characters": 11340,
+        "source_revision": "AIABs58DZ5FsehQLOXV3Ykak1-kpzu_ATxOeV4aE2kmehjJq9_oLy_o0H6dTomhTS7tzvUYlinc4QLznVGlic1CE120LUCyI3UMjz_5H0rw",
+        "backup_revision": "AIABs5_539aDdb10H-Lynt3xhiEwKGEB-vxR3k1cETry-DDvUtMffP10HIsrYYhB_XWtpS_uYWX77fpcTNaFP3HTxuOPAqRAVznC8y-DoE8",
+        "representation": "原生Docs独立复制，逐段文字、段落样式类型及列表标识一致，目的目录和非共享验证通过；权限、批注、复杂元素及完整视觉/历史未等价验证。"
+      }
     },
     {
       "id": "1iMIM1uTQIcjbv9pP25465iKg4DLv7LoMrwpKWfXLBcI",
@@ -2977,8 +2986,17 @@
       "bytes": 18240,
       "url": "https://docs.google.com/document/d/1iMIM1uTQIcjbv9pP25465iKg4DLv7LoMrwpKWfXLBcI/edit?usp=drivesdk",
       "modified": "2026-12-02T21:24:25.759Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "NATIVE_RECOVERY_COPY_VERIFIED",
+      "review_route": "历史作品原生文档隔离恢复；禁止作为现行依据",
+      "backup_reference": {
+        "drive_id": "1Z_d0ZFuv_9eXlRfy0AWmP5vH73Z5a5bjaTOmO_EWHD4",
+        "folder_id": "1mpdlcfTVLgzw5Rh3mt-DektJs1UZKSV4",
+        "paragraphs": 115,
+        "characters": 12290,
+        "source_revision": "AIABs5-bHRbukhCQW99a9i-NT5FfKt4-nebcUrTOTF5Z5OgH3S5sbd_eF4Zl5EaRw-wX074acd1mnvc6WuMDqFnML3cpYgT8RGP7rMZggL4",
+        "backup_revision": "AIABs58KZg-ddEuCyxZX9_ZrBk7bMM9DmtdEF0Iz7enAkcd7VBz4LbXp9ga7ouXa3uULMleYL5iAx6nsbvYbNZcnxdoQrqE4sV_1ggeFn0E",
+        "representation": "原生Docs独立复制，逐段文字、段落样式类型及列表标识一致，目的目录和非共享验证通过；权限、批注、复杂元素及完整视觉/历史未等价验证。"
+      }
     },
     {
       "id": "193MLRe1TgGrmmR0Q5lpHLgyHDP9gKCW_9yTZPpBP_uk",
@@ -2989,8 +3007,17 @@
       "bytes": 13510,
       "url": "https://docs.google.com/document/d/193MLRe1TgGrmmR0Q5lpHLgyHDP9gKCW_9yTZPpBP_uk/edit?usp=drivesdk",
       "modified": "2026-12-02T21:05:33.844Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "NATIVE_RECOVERY_COPY_VERIFIED",
+      "review_route": "历史作品原生文档隔离恢复；禁止作为现行依据",
+      "backup_reference": {
+        "drive_id": "11GEjuyXc6kYLUnHA2vSGU0I_qcOD_yZwIfEuKbAl6N0",
+        "folder_id": "1mpdlcfTVLgzw5Rh3mt-DektJs1UZKSV4",
+        "paragraphs": 188,
+        "characters": 10779,
+        "source_revision": "AIABs59q8FI64Jap2QuM3OjHUJpCYebjTIW6AOxQF1s0N_fetMuTrAXZlRC2DaSyO9p6TtSeWupgReOoSIy-YF4aAqSp_Dh6bEQqxS8bhWM",
+        "backup_revision": "AIABs59QcraVCxQdcxqwtqkqtFLLDrkT2kHRsJOJMdnKMzWgMQQ_UwUhnOjOwqnpkRg88pPHL7iaUVmhjAF-xXSqH2W_FHmo0DcU-uDivq4",
+        "representation": "原生Docs独立复制，逐段文字、段落样式类型及列表标识一致，目的目录和非共享验证通过；权限、批注、复杂元素及完整视觉/历史未等价验证。"
+      }
     },
     {
       "id": "1g7AEnI9t4s5f1WXHN7L2mSN1d1T1UlqsjMMpTWc7SOE",
@@ -3001,8 +3028,17 @@
       "bytes": 17801,
       "url": "https://docs.google.com/document/d/1g7AEnI9t4s5f1WXHN7L2mSN1d1T1UlqsjMMpTWc7SOE/edit?usp=drivesdk",
       "modified": "2026-12-02T21:00:03.315Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "NATIVE_RECOVERY_COPY_VERIFIED",
+      "review_route": "历史作品原生文档隔离恢复；禁止作为现行依据",
+      "backup_reference": {
+        "drive_id": "1llqxOhYwlvRydP7O6ka4Sq9dhlnDjPV6FLnERSmUxHg",
+        "folder_id": "1mpdlcfTVLgzw5Rh3mt-DektJs1UZKSV4",
+        "paragraphs": 115,
+        "characters": 12083,
+        "source_revision": "AIABs5_tj3vPgliSN0EsQLopGWQPtgqT1VsVaZanupdTcXmShei1SKr0o4P7ozubhjFTuyEH8fau0aUbWVsb2JHzX91CpZpZi5rFtwCe268",
+        "backup_revision": "AIABs5_03AQ906RzUyHHiiSK3cWhn_Y54RoJu2jkxYyMPha_YERN65Jq2sz3s1moZABLM14PreF8s10vmNYMjlvb3X4yybuavlk0xumUaEM",
+        "representation": "原生Docs独立复制，逐段文字、段落样式类型及列表标识一致，目的目录和非共享验证通过；权限、批注、复杂元素及完整视觉/历史未等价验证。"
+      }
     },
     {
       "id": "1JKb2yOVNpfOrVijPt15dPqncJPZNgug0gY7VwdAv3q0",
@@ -3013,8 +3049,17 @@
       "bytes": 264911,
       "url": "https://docs.google.com/document/d/1JKb2yOVNpfOrVijPt15dPqncJPZNgug0gY7VwdAv3q0/edit?usp=drivesdk",
       "modified": "2026-12-02T17:53:36.123Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "NATIVE_RECOVERY_COPY_VERIFIED",
+      "review_route": "历史作品原生文档隔离恢复；禁止作为现行依据",
+      "backup_reference": {
+        "drive_id": "1ArCF6Y6s7TVA1qS_WK3BJ8tb59T6U-dqM7j-i2ka6VI",
+        "folder_id": "1mpdlcfTVLgzw5Rh3mt-DektJs1UZKSV4",
+        "paragraphs": 6776,
+        "characters": 143919,
+        "source_revision": "AIABs5_P6rEENvIJDBcD2BNBX7pv6sKPmPSU9f_dQWC-Z9shj36_lWGrjSEt92k4m6IulODGDJvNW6nYL_ybDSSobHO5mxXa8fGLekS9Xsg",
+        "backup_revision": "AIABs5-9mHKJfJMNuGZzAvqrYfLEPzG551eyrCUUhZxEuYBlqpODYIqrs6EyFkw33Zvr2-Tdg59TN-jKolPMlTL1kkioqw98iPGheMthvdY",
+        "representation": "原生Docs独立复制，逐段文字、段落样式类型及列表标识一致，目的目录和非共享验证通过；权限、批注、复杂元素及完整视觉/历史未等价验证。"
+      }
     },
     {
       "id": "1tn8RiTA343518aF71vNxnr0mfgXSRvxu8dO2hYp14mY",
