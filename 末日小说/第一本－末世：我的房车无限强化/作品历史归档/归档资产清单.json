@@ -4335,14 +4335,23 @@
       "bytes": 77608,
       "url": "https://docs.google.com/spreadsheets/d/1bHyw9F8r_EI0mZOxCBPdIO-Yy1xbkVBf/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T08:29:06.481Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查",
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "review_route": "历史原件与独立隔离ZIP成员SHA256一致",
       "sha256": "2bbd59c65cd7731f8e4f8c975b98ac149f1f96d4d109718b2ffd2c71b954ff71",
       "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
       "hash_verified_modified": "2026-12-01T08:29:06.481Z",
       "content_identity_group": "2bbd59c65cd7731f8e4f8c975b98ac149f1f96d4d109718b2ffd2c71b954ff71",
       "content_identity_canonical_id": "1LKMfkXOM75piEKjdHdBbTNL6ugmO3ZxE",
-      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。",
+      "backup_reference": {
+        "drive_id": "1lXWtoeJUTg7ewnW5apZoVBRc5SJbtO4P",
+        "archive_source_id": "19yfU8lb6VQg8pyQISpNQVpCed0STZnS4",
+        "archive_sha256": "27533d9742ecd065c98e30ba5d238dc56f51c15fb89fc9a1f8ac1a134e824f4b",
+        "member": "末日房车_元素进度与排章.xlsx",
+        "bytes": 77608,
+        "sha256": "2bbd59c65cd7731f8e4f8c975b98ac149f1f96d4d109718b2ffd2c71b954ff71",
+        "representation": "原件现行元数据SHA256/大小/修改时间与实际解压成员匹配；独立副本下载CRC与SHA256核验通过；历史，不可作现行。"
+      }
     },
     {
       "id": "1tB93i8ZLmWYnH_Pfqqwd6QjBoUaKJg_1",
@@ -4353,14 +4362,23 @@
       "bytes": 77608,
       "url": "https://docs.google.com/spreadsheets/d/1tB93i8ZLmWYnH_Pfqqwd6QjBoUaKJg_1/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T08:29:03.613Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查",
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "review_route": "历史原件与独立隔离ZIP成员SHA256一致",
       "sha256": "2bbd59c65cd7731f8e4f8c975b98ac149f1f96d4d109718b2ffd2c71b954ff71",
       "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
       "hash_verified_modified": "2026-12-01T08:29:03.613Z",
       "content_identity_group": "2bbd59c65cd7731f8e4f8c975b98ac149f1f96d4d109718b2ffd2c71b954ff71",
       "content_identity_canonical_id": "1LKMfkXOM75piEKjdHdBbTNL6ugmO3ZxE",
-      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。",
+      "backup_reference": {
+        "drive_id": "1lXWtoeJUTg7ewnW5apZoVBRc5SJbtO4P",
+        "archive_source_id": "19yfU8lb6VQg8pyQISpNQVpCed0STZnS4",
+        "archive_sha256": "27533d9742ecd065c98e30ba5d238dc56f51c15fb89fc9a1f8ac1a134e824f4b",
+        "member": "末日房车_元素进度与排章.xlsx",
+        "bytes": 77608,
+        "sha256": "2bbd59c65cd7731f8e4f8c975b98ac149f1f96d4d109718b2ffd2c71b954ff71",
+        "representation": "原件现行元数据SHA256/大小/修改时间与实际解压成员匹配；独立副本下载CRC与SHA256核验通过；历史，不可作现行。"
+      }
     },
     {
       "id": "1gwTCO1mkuxSQVWATuBj46WuAxChdgRL9",
@@ -4452,8 +4470,18 @@
       "bytes": 12953,
       "url": "https://docs.google.com/document/d/1eO9TFBkDsDXc-2NdvyBUhAT7aYD8hMrj/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T08:28:52.264Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "review_route": "历史原件与独立隔离ZIP成员SHA256一致",
+      "sha256": "c99f0bc3fcf2d089ce6ffaa7474adf9fda2a81957bb7fc6d87b20e80cf234438",
+      "backup_reference": {
+        "drive_id": "1lXWtoeJUTg7ewnW5apZoVBRc5SJbtO4P",
+        "archive_source_id": "19yfU8lb6VQg8pyQISpNQVpCed0STZnS4",
+        "archive_sha256": "27533d9742ecd065c98e30ba5d238dc56f51c15fb89fc9a1f8ac1a134e824f4b",
+        "member": "作者设定锁_三人成长线.md",
+        "bytes": 12953,
+        "sha256": "c99f0bc3fcf2d089ce6ffaa7474adf9fda2a81957bb7fc6d87b20e80cf234438",
+        "representation": "原件现行元数据SHA256/大小/修改时间与实际解压成员匹配；独立副本下载CRC与SHA256核验通过；历史，不可作现行。"
+      }
     },
     {
       "id": "1wDAMmQnEcxIFCTiUuAhXJQSavZhNsHfR",
@@ -4464,14 +4492,23 @@
       "bytes": 77608,
       "url": "https://docs.google.com/spreadsheets/d/1wDAMmQnEcxIFCTiUuAhXJQSavZhNsHfR/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T08:28:38.269Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查",
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "review_route": "历史原件与独立隔离ZIP成员SHA256一致",
       "sha256": "2bbd59c65cd7731f8e4f8c975b98ac149f1f96d4d109718b2ffd2c71b954ff71",
       "hash_verification": "DRIVE_METADATA_SHA256_SIZE_MATCH",
       "hash_verified_modified": "2026-12-01T08:28:38.269Z",
       "content_identity_group": "2bbd59c65cd7731f8e4f8c975b98ac149f1f96d4d109718b2ffd2c71b954ff71",
       "content_identity_canonical_id": "1LKMfkXOM75piEKjdHdBbTNL6ugmO3ZxE",
-      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。"
+      "content_identity_note": "Drive SHA256与字节数一致；原件保留；未逐字节下载，不等于内容安全审查或独立恢复。",
+      "backup_reference": {
+        "drive_id": "1lXWtoeJUTg7ewnW5apZoVBRc5SJbtO4P",
+        "archive_source_id": "19yfU8lb6VQg8pyQISpNQVpCed0STZnS4",
+        "archive_sha256": "27533d9742ecd065c98e30ba5d238dc56f51c15fb89fc9a1f8ac1a134e824f4b",
+        "member": "末日房车_元素进度与排章.xlsx",
+        "bytes": 77608,
+        "sha256": "2bbd59c65cd7731f8e4f8c975b98ac149f1f96d4d109718b2ffd2c71b954ff71",
+        "representation": "原件现行元数据SHA256/大小/修改时间与实际解压成员匹配；独立副本下载CRC与SHA256核验通过；历史，不可作现行。"
+      }
     },
     {
       "id": "1ePDA6tVz6yEaxZw4Reon7iMvoREsQI14",
@@ -4482,8 +4519,18 @@
       "bytes": 26441,
       "url": "https://docs.google.com/document/d/1ePDA6tVz6yEaxZw4Reon7iMvoREsQI14/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T08:28:34.030Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "review_route": "历史原件与独立隔离ZIP成员SHA256一致",
+      "sha256": "392c307a9018af31717b2f57d744599bad6ff4411d2e6365d3d5cc726d986196",
+      "backup_reference": {
+        "drive_id": "1lXWtoeJUTg7ewnW5apZoVBRc5SJbtO4P",
+        "archive_source_id": "19yfU8lb6VQg8pyQISpNQVpCed0STZnS4",
+        "archive_sha256": "27533d9742ecd065c98e30ba5d238dc56f51c15fb89fc9a1f8ac1a134e824f4b",
+        "member": "末日房车_第01至35章_逐章大纲_V6.md",
+        "bytes": 26441,
+        "sha256": "392c307a9018af31717b2f57d744599bad6ff4411d2e6365d3d5cc726d986196",
+        "representation": "原件现行元数据SHA256/大小/修改时间与实际解压成员匹配；独立副本下载CRC与SHA256核验通过；历史，不可作现行。"
+      }
     },
     {
       "id": "1hf5yz737GeboRj1FmASXpzPD1JfFQ1fi",
@@ -4494,8 +4541,18 @@
       "bytes": 12114,
       "url": "https://docs.google.com/document/d/1hf5yz737GeboRj1FmASXpzPD1JfFQ1fi/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T08:28:31.178Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "review_route": "历史原件与独立隔离ZIP成员SHA256一致",
+      "sha256": "b79ae1fcd8d6a8b5daf1b24ade52c73f374338eee4dfee556c12c6c4af4e06b2",
+      "backup_reference": {
+        "drive_id": "1lXWtoeJUTg7ewnW5apZoVBRc5SJbtO4P",
+        "archive_source_id": "19yfU8lb6VQg8pyQISpNQVpCed0STZnS4",
+        "archive_sha256": "27533d9742ecd065c98e30ba5d238dc56f51c15fb89fc9a1f8ac1a134e824f4b",
+        "member": "论坛情报生命周期与原著参考地图_V6.md",
+        "bytes": 12114,
+        "sha256": "b79ae1fcd8d6a8b5daf1b24ade52c73f374338eee4dfee556c12c6c4af4e06b2",
+        "representation": "原件现行元数据SHA256/大小/修改时间与实际解压成员匹配；独立副本下载CRC与SHA256核验通过；历史，不可作现行。"
+      }
     },
     {
       "id": "1iLUr9J0lbNtxUF9gjN2PJ8l_XwaY14HG",
@@ -4506,8 +4563,18 @@
       "bytes": 12004,
       "url": "https://docs.google.com/document/d/1iLUr9J0lbNtxUF9gjN2PJ8l_XwaY14HG/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T08:28:27.601Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "review_route": "历史原件与独立隔离ZIP成员SHA256一致",
+      "sha256": "e494c28c8b6a4f08e9ae62bb68eef051018c78c29055ff23aba2fd3778ffd084",
+      "backup_reference": {
+        "drive_id": "1lXWtoeJUTg7ewnW5apZoVBRc5SJbtO4P",
+        "archive_source_id": "19yfU8lb6VQg8pyQISpNQVpCed0STZnS4",
+        "archive_sha256": "27533d9742ecd065c98e30ba5d238dc56f51c15fb89fc9a1f8ac1a134e824f4b",
+        "member": "反派与战斗事件库_增量参考地图_V6.md",
+        "bytes": 12004,
+        "sha256": "e494c28c8b6a4f08e9ae62bb68eef051018c78c29055ff23aba2fd3778ffd084",
+        "representation": "原件现行元数据SHA256/大小/修改时间与实际解压成员匹配；独立副本下载CRC与SHA256核验通过；历史，不可作现行。"
+      }
     },
     {
       "id": "1LUlcjbNmyX9-kRAbOEqbKmR54bZ1oZpB",
@@ -4518,8 +4585,18 @@
       "bytes": 24594,
       "url": "https://docs.google.com/document/d/1LUlcjbNmyX9-kRAbOEqbKmR54bZ1oZpB/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T08:28:24.652Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "review_route": "历史原件与独立隔离ZIP成员SHA256一致",
+      "sha256": "d532ce270fc167f4fb705cdbf0e90b74a4c0e97f9d7eebf9ac8d1cc8fbc93b06",
+      "backup_reference": {
+        "drive_id": "1lXWtoeJUTg7ewnW5apZoVBRc5SJbtO4P",
+        "archive_source_id": "19yfU8lb6VQg8pyQISpNQVpCed0STZnS4",
+        "archive_sha256": "27533d9742ecd065c98e30ba5d238dc56f51c15fb89fc9a1f8ac1a134e824f4b",
+        "member": "势力人物生命周期与职业超凡物品库_V6.md",
+        "bytes": 24594,
+        "sha256": "d532ce270fc167f4fb705cdbf0e90b74a4c0e97f9d7eebf9ac8d1cc8fbc93b06",
+        "representation": "原件现行元数据SHA256/大小/修改时间与实际解压成员匹配；独立副本下载CRC与SHA256核验通过；历史，不可作现行。"
+      }
     },
     {
       "id": "1lLbHUag2O1ZC1_R-EsA0pOP6rZkOGHqw",
@@ -4530,8 +4607,18 @@
       "bytes": 17273,
       "url": "https://docs.google.com/document/d/1lLbHUag2O1ZC1_R-EsA0pOP6rZkOGHqw/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T08:28:21.833Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "review_route": "历史原件与独立隔离ZIP成员SHA256一致",
+      "sha256": "ec1c786dba6df05f4c1e078d24d04694d6b817c6638bff3114783545c6bdcbd5",
+      "backup_reference": {
+        "drive_id": "1lXWtoeJUTg7ewnW5apZoVBRc5SJbtO4P",
+        "archive_source_id": "19yfU8lb6VQg8pyQISpNQVpCed0STZnS4",
+        "archive_sha256": "27533d9742ecd065c98e30ba5d238dc56f51c15fb89fc9a1f8ac1a134e824f4b",
+        "member": "兵工厂争夺与政府合作_长期主线及原著参考地图_V6.md",
+        "bytes": 17273,
+        "sha256": "ec1c786dba6df05f4c1e078d24d04694d6b817c6638bff3114783545c6bdcbd5",
+        "representation": "原件现行元数据SHA256/大小/修改时间与实际解压成员匹配；独立副本下载CRC与SHA256核验通过；历史，不可作现行。"
+      }
     },
     {
       "id": "1UYQ9eGY2fplIXa497RRviYNNaDnY8wit",
@@ -4542,8 +4629,18 @@
       "bytes": 54236,
       "url": "https://docs.google.com/document/d/1UYQ9eGY2fplIXa497RRviYNNaDnY8wit/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T08:28:18.409Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "review_route": "历史原件与独立隔离ZIP成员SHA256一致",
+      "sha256": "0251c9121e0114b58414dd9435d6beb3bd336664e5d3a06dc19edf93bdcf8121",
+      "backup_reference": {
+        "drive_id": "1lXWtoeJUTg7ewnW5apZoVBRc5SJbtO4P",
+        "archive_source_id": "19yfU8lb6VQg8pyQISpNQVpCed0STZnS4",
+        "archive_sha256": "27533d9742ecd065c98e30ba5d238dc56f51c15fb89fc9a1f8ac1a134e824f4b",
+        "member": "末日房车_第01至68章_逐章大纲_V6.md",
+        "bytes": 54236,
+        "sha256": "0251c9121e0114b58414dd9435d6beb3bd336664e5d3a06dc19edf93bdcf8121",
+        "representation": "原件现行元数据SHA256/大小/修改时间与实际解压成员匹配；独立副本下载CRC与SHA256核验通过；历史，不可作现行。"
+      }
     },
     {
       "id": "1axIZ3jh9PBhXzEpcpP9ugLF-lwWwox4v",
@@ -6995,12 +7092,12 @@
   "classification": {
     "basis": "旧ID登记和分类；源件存续全部通过。7份额外main既有文件实际字节重算SHA256并匹配，6个ZIP CRC通过不等于独立备份；仍唯一原件不删。",
     "counts": {
-      "作品历史文本：内容审核后同步，非现行依据": 309,
+      "作品历史文本：内容审核后同步，非现行依据": 302,
       "历史原件已同步Git；不可作为现行依据": 12,
-      "二进制或表格：先哈希、结构和内容审查": 18,
+      "二进制或表格：先哈希、结构和内容审查": 15,
       "既有正文版本链": 50,
       "既有Git完整内容的SHA256别名；历史原件保留": 15,
-      "历史原件与独立隔离ZIP成员SHA256一致": 16,
+      "历史原件与独立隔离ZIP成员SHA256一致": 26,
       "工具代码：先安全与路径审查，禁止执行旧脚本": 19,
       "独立隔离ZIP恢复副本，原件保留": 1,
       "既有Git登记，待按需复核": 13,
