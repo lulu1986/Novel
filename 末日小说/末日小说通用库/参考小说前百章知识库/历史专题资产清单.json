@@ -275,8 +275,15 @@
       "url": "https://drive.google.com/file/d/1PPQqfAnY6O5jek3ejYcLtzTI4AwR2Bj8/view?usp=drivesdk",
       "modified": "2026-11-19T18:47:05.198Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "二进制或表格：先哈希、结构和内容审查",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "含原著证据的历史SQLite隔离恢复副本；禁止Git上传",
+      "backup_status": "DRIVE_RECOVERY_HASH_VERIFIED",
+      "backup_reference": {
+        "drive_id": "1iASWJK6mwC2f3HDh5zQuktYhYtFVCaqF",
+        "folder_id": "1rmx3vacmwMzD1HnoLQgp8Di5nlI4TlqG",
+        "sha256": "5e921f8cb74bff50c29ec7d4fe9b48239b95c9255b37901e35d725c322526745",
+        "bytes": 5537792,
+        "representation": "独立Drive文件，原件和副本SHA256元数据及大小一致；非新内容审计，未逐库恢复重算"
+      }
     },
     {
       "group": "R01",
@@ -602,8 +609,15 @@
       "url": "https://drive.google.com/file/d/1XghMcEmhOF8E4o4hk3fP1TCoUeBavGd3/view?usp=drivesdk",
       "modified": "2026-11-19T18:56:48.639Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "二进制或表格：先哈希、结构和内容审查",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "含原著证据的历史SQLite隔离恢复副本；禁止Git上传",
+      "backup_status": "DRIVE_RECOVERY_HASH_VERIFIED",
+      "backup_reference": {
+        "drive_id": "1zUHkhYb7ed3GE_i7i10o9Ndt04o0YyjJ",
+        "folder_id": "1rmx3vacmwMzD1HnoLQgp8Di5nlI4TlqG",
+        "sha256": "d1f02342c74d471ac16bf02605ebf37cbf693c7d3b7239087420175db224b773",
+        "bytes": 5861376,
+        "representation": "独立Drive文件，原件和副本SHA256元数据及大小一致；非新内容审计，未逐库恢复重算"
+      }
     },
     {
       "group": "R01",
@@ -2872,8 +2886,15 @@
       "url": "https://drive.google.com/file/d/1KCXpvMvHQ_NlDrsnBP2b3_4CjLxGEUmn/view?usp=drivesdk",
       "modified": "2026-11-20T09:13:27.779Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "二进制或表格：先哈希、结构和内容审查",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "含原著证据的历史SQLite隔离恢复副本；禁止Git上传",
+      "backup_status": "DRIVE_RECOVERY_HASH_VERIFIED",
+      "backup_reference": {
+        "drive_id": "1zh8detsAgVHQKRZAikMNbq_DA3Mx0WsY",
+        "folder_id": "1rmx3vacmwMzD1HnoLQgp8Di5nlI4TlqG",
+        "sha256": "de89f2c99afc56f03d197d68c18a616b819d0ef32372a9e83fbbfd1c0ab0a71a",
+        "bytes": 13914112,
+        "representation": "独立Drive文件，原件和副本SHA256元数据及大小一致；非新内容审计，未逐库恢复重算"
+      }
     },
     {
       "group": "累计库及专项",
@@ -3208,8 +3229,16 @@
       "url": "https://drive.google.com/file/d/1YkhrhyAl5lnVzOY8t3Uz3l3P9sKuTGoU/view?usp=drivesdk",
       "modified": "2026-11-19T18:47:13.228Z",
       "role": "历史或专项源件（未逐件内容验收）",
-      "review_route": "二进制或表格：先哈希、结构和内容审查",
-      "backup_status": "NOT_CHECKED"
+      "review_route": "含原著证据的历史SQLite隔离恢复副本；禁止Git上传",
+      "backup_status": "DRIVE_RECOVERY_HASH_ALIAS_VERIFIED",
+      "backup_reference": {
+        "drive_id": "1zUHkhYb7ed3GE_i7i10o9Ndt04o0YyjJ",
+        "folder_id": "1rmx3vacmwMzD1HnoLQgp8Di5nlI4TlqG",
+        "sha256": "d1f02342c74d471ac16bf02605ebf37cbf693c7d3b7239087420175db224b773",
+        "bytes": 5861376,
+        "representation": "两份V16源件SHA256元数据一致，隔离副本也一致，不重复复制",
+        "source_id": "1XghMcEmhOF8E4o4hk3fP1TCoUeBavGd3"
+      }
     },
     {
       "group": "累计库及专项",
