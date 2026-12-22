@@ -2240,8 +2240,18 @@
       "bytes": 69829,
       "url": "https://docs.google.com/spreadsheets/d/1m627rAO9zvRRa7_oQLjWzY59oqEEbvSc/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T08:23:47.642Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查"
+      "backup_status": "DRIVE_RECOVERY_ZIP_MEMBER_VERIFIED",
+      "review_route": "历史原件与独立隔离ZIP成员SHA256一致",
+      "sha256": "650ec03d1b74af27e1d18c9046826cd3e7473b170a1b0e36e3f78af8394064ae",
+      "backup_reference": {
+        "drive_id": "1vZxcNJ-Ygp-F3451psbzFvIkjzaiMLhR",
+        "archive_source_id": "1rN_OSUAzew6A2FLDdY-ANYYkYNAFROfN",
+        "archive_sha256": "f349c0f70f134bb33097b9de880f497aade93097ca6c1ceef93d96948e16c319",
+        "member": "末日房车_元素进度与排章.xlsx",
+        "bytes": 69829,
+        "sha256": "650ec03d1b74af27e1d18c9046826cd3e7473b170a1b0e36e3f78af8394064ae",
+        "representation": "当前源件SHA256、大小、修改时间与实际解压成员匹配。"
+      }
     },
     {
       "id": "18J9_AN3fFDC14nwj9xLxYAtOSfGPHwxH",
@@ -2271,8 +2281,8 @@
       "bytes": 564625,
       "url": "https://drive.google.com/file/d/1rN_OSUAzew6A2FLDdY-ANYYkYNAFROfN/view?usp=drivesdk",
       "modified": "2026-12-01T08:22:43.066Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查",
+      "backup_status": "DRIVE_RECOVERY_ZIP_VERIFIED",
+      "review_route": "独立隔离ZIP恢复副本，原件保留",
       "integrity_verification": {
         "method": "实际原件下载、ZIP全部内部文件CRC检查、SHA256",
         "sha256": "f349c0f70f134bb33097b9de880f497aade93097ca6c1ceef93d96948e16c319",
@@ -2280,6 +2290,13 @@
         "crc": "PASS",
         "xid_file_found": false,
         "note": "不等于独立备份或版权/安全审查，原件保留"
+      },
+      "backup_reference": {
+        "drive_id": "1vZxcNJ-Ygp-F3451psbzFvIkjzaiMLhR",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "sha256": "f349c0f70f134bb33097b9de880f497aade93097ca6c1ceef93d96948e16c319",
+        "bytes": 564625,
+        "representation": "隔离副本实际下载与原ZIP逐字节一致，全成员CRC通过并逐个计算SHA256；同一Drive非异地备份。"
       }
     },
     {
@@ -2398,8 +2415,8 @@
       "bytes": 357486,
       "url": "https://drive.google.com/file/d/1oJVxAA7AIdgo7y9Fap40IUp7MFeXHuJy/view?usp=drivesdk",
       "modified": "2026-11-30T22:39:35.725Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查",
+      "backup_status": "DRIVE_RECOVERY_ZIP_VERIFIED",
+      "review_route": "独立隔离ZIP恢复副本，原件保留",
       "integrity_verification": {
         "method": "实际原件下载、ZIP全部内部文件CRC检查、SHA256",
         "sha256": "66b4fb7326da0c7b471f5148d379535ad7f052e428357b0c8f9aebf13b9e68fc",
@@ -2407,6 +2424,13 @@
         "crc": "PASS",
         "xid_file_found": false,
         "note": "不等于独立备份或版权/安全审查，原件保留"
+      },
+      "backup_reference": {
+        "drive_id": "1VPNqzvEqS9sSlLvNky0jMalL4noBfuib",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "sha256": "66b4fb7326da0c7b471f5148d379535ad7f052e428357b0c8f9aebf13b9e68fc",
+        "bytes": 357486,
+        "representation": "隔离副本实际下载与原ZIP逐字节一致，全成员CRC通过并逐个计算SHA256；同一Drive非异地备份。"
       }
     },
     {
@@ -2440,8 +2464,8 @@
       "bytes": 347268,
       "url": "https://drive.google.com/file/d/1tsPztw7bfzfA5sfkN-b_bSVEQ0RP_-p5/view?usp=drivesdk",
       "modified": "2026-11-30T22:07:50.391Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查",
+      "backup_status": "DRIVE_RECOVERY_ZIP_VERIFIED",
+      "review_route": "独立隔离ZIP恢复副本，原件保留",
       "integrity_verification": {
         "method": "实际原件下载、ZIP全部内部文件CRC检查、SHA256",
         "sha256": "1e34265aaac98dd1643c0d33090efb36ad426c55ae68ef1cf24413aa4bc8e718",
@@ -2449,6 +2473,13 @@
         "crc": "PASS",
         "xid_file_found": false,
         "note": "不等于独立备份或版权/安全审查，原件保留"
+      },
+      "backup_reference": {
+        "drive_id": "1DOXlPfQkgOxVEFUFr5qTd-vyj_L3Hfc8",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "sha256": "1e34265aaac98dd1643c0d33090efb36ad426c55ae68ef1cf24413aa4bc8e718",
+        "bytes": 347268,
+        "representation": "隔离副本实际下载与原ZIP逐字节一致，全成员CRC通过并逐个计算SHA256；同一Drive非异地备份。"
       }
     },
     {
@@ -2460,8 +2491,8 @@
       "bytes": 320342,
       "url": "https://drive.google.com/file/d/1BoSEZd_-eEGpV5u1FBH8ysVA6SHg9nfE/view?usp=drivesdk",
       "modified": "2026-11-30T21:53:44.890Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查",
+      "backup_status": "DRIVE_RECOVERY_ZIP_VERIFIED",
+      "review_route": "独立隔离ZIP恢复副本，原件保留",
       "integrity_verification": {
         "method": "实际原件下载、ZIP全部内部文件CRC检查、SHA256",
         "sha256": "5b3da69d5599d582abf3847a7174142ebe4ddabab6e2819f1e92adc2256914f1",
@@ -2469,6 +2500,13 @@
         "crc": "PASS",
         "xid_file_found": false,
         "note": "不等于独立备份或版权/安全审查，原件保留"
+      },
+      "backup_reference": {
+        "drive_id": "1KlMaR3gm7zjSk3fc3_3EVB5krYFNvBvE",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "sha256": "5b3da69d5599d582abf3847a7174142ebe4ddabab6e2819f1e92adc2256914f1",
+        "bytes": 320342,
+        "representation": "隔离副本实际下载与原ZIP逐字节一致，全成员CRC通过并逐个计算SHA256；同一Drive非异地备份。"
       }
     },
     {
@@ -2480,8 +2518,8 @@
       "bytes": 316814,
       "url": "https://drive.google.com/file/d/1UUwk--MCfuuV-EVbFwGuejiqax0596J0/view?usp=drivesdk",
       "modified": "2026-11-30T21:45:09.729Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查",
+      "backup_status": "DRIVE_RECOVERY_ZIP_VERIFIED",
+      "review_route": "独立隔离ZIP恢复副本，原件保留",
       "integrity_verification": {
         "method": "实际原件下载、ZIP全部内部文件CRC检查、SHA256",
         "sha256": "28d1d1d8944e5ea9914500e1d84b2ba56155535e7dcdb26dd098df7a4124e5a3",
@@ -2489,6 +2527,13 @@
         "crc": "PASS",
         "xid_file_found": false,
         "note": "不等于独立备份或版权/安全审查，原件保留"
+      },
+      "backup_reference": {
+        "drive_id": "167C-SxfhhllJabuYJRMVTn6O3C-xOhvZ",
+        "folder_id": "1u_QxCBwu-Fj8b5rGSqTFkoh3jNZ-g5hH",
+        "sha256": "28d1d1d8944e5ea9914500e1d84b2ba56155535e7dcdb26dd098df7a4124e5a3",
+        "bytes": 316814,
+        "representation": "隔离副本实际下载与原ZIP逐字节一致，全成员CRC通过并逐个计算SHA256；同一Drive非异地备份。"
       }
     },
     {
@@ -7094,12 +7139,12 @@
     "counts": {
       "作品历史文本：内容审核后同步，非现行依据": 302,
       "历史原件已同步Git；不可作为现行依据": 12,
-      "二进制或表格：先哈希、结构和内容审查": 15,
+      "二进制或表格：先哈希、结构和内容审查": 9,
       "既有正文版本链": 50,
       "既有Git完整内容的SHA256别名；历史原件保留": 15,
-      "历史原件与独立隔离ZIP成员SHA256一致": 26,
+      "历史原件与独立隔离ZIP成员SHA256一致": 27,
+      "独立隔离ZIP恢复副本，原件保留": 6,
       "工具代码：先安全与路径审查，禁止执行旧脚本": 19,
-      "独立隔离ZIP恢复副本，原件保留": 1,
       "既有Git登记，待按需复核": 13,
       "隔离原生恢复快照，非独立现行源件": 1
     }
@@ -7443,6 +7488,51 @@
         }
       ],
       "verification": "实际解码、CRC及成员SHA256；未将旧内容提升为现行；含混合研究内容，ZIP不上传Git。"
+    },
+    "1rN_OSUAzew6A2FLDdY-ANYYkYNAFROfN": {
+      "source_id": "1rN_OSUAzew6A2FLDdY-ANYYkYNAFROfN",
+      "backup_id": "1vZxcNJ-Ygp-F3451psbzFvIkjzaiMLhR",
+      "backup_title": "【隔离恢复·非现行】末日房车_全线同步V6_完整执行包.zip",
+      "sha256": "f349c0f70f134bb33097b9de880f497aade93097ca6c1ceef93d96948e16c319",
+      "bytes": 564625,
+      "member_count": 22,
+      "verification": "实际下载、原包字节一致、CRC与全成员SHA256计算通过；成员恢复映射见各源件backup_reference；仅历史。"
+    },
+    "1oJVxAA7AIdgo7y9Fap40IUp7MFeXHuJy": {
+      "source_id": "1oJVxAA7AIdgo7y9Fap40IUp7MFeXHuJy",
+      "backup_id": "1VPNqzvEqS9sSlLvNky0jMalL4noBfuib",
+      "backup_title": "【隔离恢复·非现行】末日房车_人物属性与药剂成长_完整更新包.zip",
+      "sha256": "66b4fb7326da0c7b471f5148d379535ad7f052e428357b0c8f9aebf13b9e68fc",
+      "bytes": 357486,
+      "member_count": 13,
+      "verification": "实际下载、原包字节一致、CRC与全成员SHA256计算通过；成员恢复映射见各源件backup_reference；仅历史。"
+    },
+    "1tsPztw7bfzfA5sfkN-b_bSVEQ0RP_-p5": {
+      "source_id": "1tsPztw7bfzfA5sfkN-b_bSVEQ0RP_-p5",
+      "backup_id": "1DOXlPfQkgOxVEFUFr5qTd-vyj_L3Hfc8",
+      "backup_title": "【隔离恢复·非现行】末日房车_装备成长流程整合_完整更新包.zip",
+      "sha256": "1e34265aaac98dd1643c0d33090efb36ad426c55ae68ef1cf24413aa4bc8e718",
+      "bytes": 347268,
+      "member_count": 12,
+      "verification": "实际下载、原包字节一致、CRC与全成员SHA256计算通过；成员恢复映射见各源件backup_reference；仅历史。"
+    },
+    "1BoSEZd_-eEGpV5u1FBH8ysVA6SHg9nfE": {
+      "source_id": "1BoSEZd_-eEGpV5u1FBH8ysVA6SHg9nfE",
+      "backup_id": "1KlMaR3gm7zjSk3fc3_3EVB5krYFNvBvE",
+      "backup_title": "【隔离恢复·非现行】末日房车_临阵强化_完整更新包.zip",
+      "sha256": "5b3da69d5599d582abf3847a7174142ebe4ddabab6e2819f1e92adc2256914f1",
+      "bytes": 320342,
+      "member_count": 10,
+      "verification": "实际下载、原包字节一致、CRC与全成员SHA256计算通过；成员恢复映射见各源件backup_reference；仅历史。"
+    },
+    "1UUwk--MCfuuV-EVbFwGuejiqax0596J0": {
+      "source_id": "1UUwk--MCfuuV-EVbFwGuejiqax0596J0",
+      "backup_id": "167C-SxfhhllJabuYJRMVTn6O3C-xOhvZ",
+      "backup_title": "【隔离恢复·非现行】末日房车_三人成长线_完整更新包.zip",
+      "sha256": "28d1d1d8944e5ea9914500e1d84b2ba56155535e7dcdb26dd098df7a4124e5a3",
+      "bytes": 316814,
+      "member_count": 10,
+      "verification": "实际下载、原包字节一致、CRC与全成员SHA256计算通过；成员恢复映射见各源件backup_reference；仅历史。"
     }
   }
 }
