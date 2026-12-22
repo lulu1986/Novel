@@ -6312,7 +6312,8 @@
         "characters": 1,
         "source_revision": "AIABs58G8w_qnA-zBbefVJ3CEPRdFN10V5WtFVKsLM-AXG4OMt4GpRc87lT0YbKHnZrQPIPAGCIUaXK2nI74vUoiJeuvQ-Ge0tjVx7hhWxQ",
         "backup_revision": "AIABs5_jVGIEiCEUOM1Wngeh98dRVM2Cd83pJnGtrqLp4yOc9E8IWRAgwQwA4zD9hZWySoWXcYgYMziPL7qj07Rt3Ai2Z0NGmykpV4k8Qek",
-        "representation": "原生Docs独立复制，逐段文字、段落样式类型及列表标识一致，目的目录和非共享验证通过；权限、批注、复杂元素及完整视觉/历史未等价验证。"
+        "representation": "原生Docs独立复制，逐段文字、段落样式类型及列表标识一致，目的目录和非共享验证通过；权限、批注、复杂元素及完整视觉/历史未等价验证。",
+        "empty_body_verification": "另用原生get_document读取源与副本，均只有一个sectionBreak与一个含换行符的NORMAL_TEXT空段，无正文表格或内联元素；原件本身为空，非提取丢失。"
       }
     },
     {
@@ -6963,8 +6964,17 @@
       "bytes": 2515,
       "url": "https://docs.google.com/document/d/16BR0u9I5S1PbK0Mo8Lj3HnSQZbT_iFrTHWMKeAmyS5A/edit?usp=drivesdk",
       "modified": "2026-11-19T15:48:58.874Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "NATIVE_RECOVERY_COPY_VERIFIED",
+      "review_route": "历史作品原生文档隔离恢复；禁止作为现行依据",
+      "backup_reference": {
+        "drive_id": "11kC2mptRXUHfanYsV6nIlgviSekXZrsQxoqVofhcPxU",
+        "folder_id": "1mpdlcfTVLgzw5Rh3mt-DektJs1UZKSV4",
+        "paragraphs": 22,
+        "characters": 807,
+        "source_revision": "AIABs5_0OnMM5NgrMQZh7vQgDewr0a1orIhvc4QNgjiRj7rH3utrrwCZSdqEulpwADYwdGB9DHqaFm5GH0ax47U1nQiVsaNhIDuo1n3u1N4",
+        "backup_revision": "AIABs58l9d4QQ1Zg7AGD-xbNORlQjHUR2tgk9fWQGuhqTGopte6zO3GYdWy_oPinqjR1IaYHF_ggMlG2el-ZlTezkK9t3wMhYl5YFjswk_U",
+        "representation": "原生Docs独立复制，逐段文字、段落样式类型及列表标识一致，目的目录和非共享验证通过；权限、批注、复杂元素及完整视觉/历史未等价验证。"
+      }
     },
     {
       "id": "1_b8eCpYBUgNUqJfNkvxe5jP9fmIVzsmlF8Vtk0fesDk",
@@ -6975,8 +6985,17 @@
       "bytes": 3268,
       "url": "https://docs.google.com/document/d/1_b8eCpYBUgNUqJfNkvxe5jP9fmIVzsmlF8Vtk0fesDk/edit?usp=drivesdk",
       "modified": "2026-11-19T15:48:55.438Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "NATIVE_RECOVERY_COPY_VERIFIED",
+      "review_route": "历史作品原生文档隔离恢复；禁止作为现行依据",
+      "backup_reference": {
+        "drive_id": "1JzZZAdEqPwmYLXXicwvMUDopa7c-d8yfFAiN_kUhkMs",
+        "folder_id": "1mpdlcfTVLgzw5Rh3mt-DektJs1UZKSV4",
+        "paragraphs": 9,
+        "characters": 1437,
+        "source_revision": "AIABs58_JOdLEq3k-ysVaOuyv4LNvrMuM97mIKhkPnAyKrDcQ5T31VNypTjs1WqncBxP7XY7p2a6Wfasjw8PRmKzBPpg61cKY-OCWRiJ5Xg",
+        "backup_revision": "AIABs58r6z78XUmW5vp9BwZOY9ihRDaePypR-RbTXTdsN1HylqM8HUp61eG-AEaA0urRtGVLBib-KJSAYUXRo1SSJpSTgWeshqvFFCI5LsI",
+        "representation": "原生Docs独立复制，逐段文字、段落样式类型及列表标识一致，目的目录和非共享验证通过；权限、批注、复杂元素及完整视觉/历史未等价验证。"
+      }
     },
     {
       "id": "1IfQ7Q1MQTOPkN88FKqBEsMxjz4durnXMvJuCHABCzUU",
@@ -6987,8 +7006,17 @@
       "bytes": 3064,
       "url": "https://docs.google.com/document/d/1IfQ7Q1MQTOPkN88FKqBEsMxjz4durnXMvJuCHABCzUU/edit?usp=drivesdk",
       "modified": "2026-11-19T15:47:42.327Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "作品历史文本：内容审核后同步，非现行依据"
+      "backup_status": "NATIVE_RECOVERY_COPY_VERIFIED",
+      "review_route": "历史作品原生文档隔离恢复；禁止作为现行依据",
+      "backup_reference": {
+        "drive_id": "1orZF16sR-8baNcG9rtfGYM_UfOVDf7snP94vQBKuVYU",
+        "folder_id": "1mpdlcfTVLgzw5Rh3mt-DektJs1UZKSV4",
+        "paragraphs": 21,
+        "characters": 1351,
+        "source_revision": "AIABs5_f95ZsKXpr-rLXlfYg3rrv5V7kQ2GVVcHtOB0y3CnMYX8FuGcUXbQOScKye4shxNcKuYq9S1tbNmNGI1Y5WKT7rvtS7idderkUo9k",
+        "backup_revision": "AIABs59_WhEiihACAfAh97h87hIRtQqUIQzIOTWJMsR8PTQMYGiqY48TmesPoTo4maSn-UxOwd5dX88TLjzPqfP1AcbZF3u2fk6K9kLuj9I",
+        "representation": "原生Docs独立复制，逐段文字、段落样式类型及列表标识一致，目的目录和非共享验证通过；权限、批注、复杂元素及完整视觉/历史未等价验证。"
+      }
     },
     {
       "id": "1l6zF-Gr22UNU1StjxcVlJUq5UGS1pwpk",
@@ -8230,5 +8258,17 @@
     "pending": 0,
     "folder_id": "1mpdlcfTVLgzw5Rh3mt-DektJs1UZKSV4",
     "limit": "新增副本为Drive原生文件级复制，SHA256元数据及大小一致；未逐一实际下载、打开旧Excel、重算旧公式；原件保留。"
+  },
+  "native_recovery": {
+    "status": "ALL_HISTORICAL_NATIVE_DOCS_RECOVERY_LOCATED",
+    "total": 75,
+    "new_copies": 73,
+    "existing_other_verified": 2,
+    "pending": 0,
+    "folder_id": "1mpdlcfTVLgzw5Rh3mt-DektJs1UZKSV4",
+    "paragraphs": 59419,
+    "characters": 2271404,
+    "empty_sources": 2,
+    "limit": "同一Drive非共享隔离区原生复制后真实读取段落文字、段落样式类型和列表标记；空件另核原生正文。权限、批注、原历史及完整视觉未等价验证，不是异地备份。"
   }
 }
