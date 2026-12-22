@@ -283,6 +283,19 @@
         "sha256": "5e921f8cb74bff50c29ec7d4fe9b48239b95c9255b37901e35d725c322526745",
         "bytes": 5537792,
         "representation": "独立Drive文件，原件和副本SHA256元数据及大小一致；非新内容审计，未逐库恢复重算"
+      },
+      "integrity_verification": {
+        "method": "实际下载隔离副本，本地SQLite只读immutable模式+query_only，重算SHA256，PRAGMA integrity_check及foreign_key_check，所有用户表SELECT count(*)",
+        "result": "PASS",
+        "sha256": "5e921f8cb74bff50c29ec7d4fe9b48239b95c9255b37901e35d725c322526745",
+        "bytes": 5537792,
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "tables": 51,
+        "views": 10,
+        "table_count_queries": 51,
+        "total_table_rows": 9771,
+        "scope": "备份文件实际可读性；不等于逐条原著证据重审或各历史版本重新构建，不上传原文。V16别名共用一副本"
       }
     },
     {
@@ -617,6 +630,19 @@
         "sha256": "d1f02342c74d471ac16bf02605ebf37cbf693c7d3b7239087420175db224b773",
         "bytes": 5861376,
         "representation": "独立Drive文件，原件和副本SHA256元数据及大小一致；非新内容审计，未逐库恢复重算"
+      },
+      "integrity_verification": {
+        "method": "实际下载隔离副本，本地SQLite只读immutable模式+query_only，重算SHA256，PRAGMA integrity_check及foreign_key_check，所有用户表SELECT count(*)",
+        "result": "PASS",
+        "sha256": "d1f02342c74d471ac16bf02605ebf37cbf693c7d3b7239087420175db224b773",
+        "bytes": 5861376,
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "tables": 54,
+        "views": 10,
+        "table_count_queries": 54,
+        "total_table_rows": 10805,
+        "scope": "备份文件实际可读性；不等于逐条原著证据重审或各历史版本重新构建，不上传原文。V16别名共用一副本"
       }
     },
     {
@@ -2894,6 +2920,19 @@
         "sha256": "de89f2c99afc56f03d197d68c18a616b819d0ef32372a9e83fbbfd1c0ab0a71a",
         "bytes": 13914112,
         "representation": "独立Drive文件，原件和副本SHA256元数据及大小一致；非新内容审计，未逐库恢复重算"
+      },
+      "integrity_verification": {
+        "method": "实际下载隔离副本，本地SQLite只读immutable模式+query_only，重算SHA256，PRAGMA integrity_check及foreign_key_check，所有用户表SELECT count(*)",
+        "result": "PASS",
+        "sha256": "de89f2c99afc56f03d197d68c18a616b819d0ef32372a9e83fbbfd1c0ab0a71a",
+        "bytes": 13914112,
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "tables": 113,
+        "views": 19,
+        "table_count_queries": 113,
+        "total_table_rows": 25730,
+        "scope": "备份文件实际可读性；不等于逐条原著证据重审或各历史版本重新构建，不上传原文。V16别名共用一副本"
       }
     },
     {
@@ -2929,6 +2968,19 @@
         "sha256": "c1a279f5f876256ebc9f71acc13e0bbdf06a1f8a04a080330433e7ba07b18404",
         "bytes": 12582912,
         "representation": "独立Drive文件，原件和副本SHA256元数据及大小一致；非新内容审计，未逐库恢复重算"
+      },
+      "integrity_verification": {
+        "method": "实际下载隔离副本，本地SQLite只读immutable模式+query_only，重算SHA256，PRAGMA integrity_check及foreign_key_check，所有用户表SELECT count(*)",
+        "result": "PASS",
+        "sha256": "c1a279f5f876256ebc9f71acc13e0bbdf06a1f8a04a080330433e7ba07b18404",
+        "bytes": 12582912,
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "tables": 105,
+        "views": 19,
+        "table_count_queries": 105,
+        "total_table_rows": 23403,
+        "scope": "备份文件实际可读性；不等于逐条原著证据重审或各历史版本重新构建，不上传原文。V16别名共用一副本"
       }
     },
     {
@@ -2964,6 +3016,19 @@
         "sha256": "5ea8377133624304765164886d5534519827ad832da16d88ed5f3be3d84468ee",
         "bytes": 11915264,
         "representation": "独立Drive文件，原件和副本SHA256元数据及大小一致；非新内容审计，未逐库恢复重算"
+      },
+      "integrity_verification": {
+        "method": "实际下载隔离副本，本地SQLite只读immutable模式+query_only，重算SHA256，PRAGMA integrity_check及foreign_key_check，所有用户表SELECT count(*)",
+        "result": "PASS",
+        "sha256": "5ea8377133624304765164886d5534519827ad832da16d88ed5f3be3d84468ee",
+        "bytes": 11915264,
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "tables": 99,
+        "views": 19,
+        "table_count_queries": 99,
+        "total_table_rows": 21930,
+        "scope": "备份文件实际可读性；不等于逐条原著证据重审或各历史版本重新构建，不上传原文。V16别名共用一副本"
       }
     },
     {
@@ -2999,6 +3064,19 @@
         "sha256": "f896f5144215ceb44f963f3a97cb078ecc1b4ac21c2aa0e16bb4f57ed30c4afd",
         "bytes": 10903552,
         "representation": "独立Drive文件，原件和副本SHA256元数据及大小一致；非新内容审计，未逐库恢复重算"
+      },
+      "integrity_verification": {
+        "method": "实际下载隔离副本，本地SQLite只读immutable模式+query_only，重算SHA256，PRAGMA integrity_check及foreign_key_check，所有用户表SELECT count(*)",
+        "result": "PASS",
+        "sha256": "f896f5144215ceb44f963f3a97cb078ecc1b4ac21c2aa0e16bb4f57ed30c4afd",
+        "bytes": 10903552,
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "tables": 95,
+        "views": 19,
+        "table_count_queries": 95,
+        "total_table_rows": 19253,
+        "scope": "备份文件实际可读性；不等于逐条原著证据重审或各历史版本重新构建，不上传原文。V16别名共用一副本"
       }
     },
     {
@@ -3034,6 +3112,19 @@
         "sha256": "78042116a0c05f36a5e9ecd6d97ec304ec55022d4d77f72d8c37d69731b7bc65",
         "bytes": 10661888,
         "representation": "独立Drive文件，原件和副本SHA256元数据及大小一致；非新内容审计，未逐库恢复重算"
+      },
+      "integrity_verification": {
+        "method": "实际下载隔离副本，本地SQLite只读immutable模式+query_only，重算SHA256，PRAGMA integrity_check及foreign_key_check，所有用户表SELECT count(*)",
+        "result": "PASS",
+        "sha256": "78042116a0c05f36a5e9ecd6d97ec304ec55022d4d77f72d8c37d69731b7bc65",
+        "bytes": 10661888,
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "tables": 91,
+        "views": 16,
+        "table_count_queries": 91,
+        "total_table_rows": 18864,
+        "scope": "备份文件实际可读性；不等于逐条原著证据重审或各历史版本重新构建，不上传原文。V16别名共用一副本"
       }
     },
     {
@@ -3069,6 +3160,19 @@
         "sha256": "c196a634eb18bae0ebc3713b671080b0adf5dd9f9bcd7a657a38f4b1548097be",
         "bytes": 9629696,
         "representation": "独立Drive文件，原件和副本SHA256元数据及大小一致；非新内容审计，未逐库恢复重算"
+      },
+      "integrity_verification": {
+        "method": "实际下载隔离副本，本地SQLite只读immutable模式+query_only，重算SHA256，PRAGMA integrity_check及foreign_key_check，所有用户表SELECT count(*)",
+        "result": "PASS",
+        "sha256": "c196a634eb18bae0ebc3713b671080b0adf5dd9f9bcd7a657a38f4b1548097be",
+        "bytes": 9629696,
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "tables": 86,
+        "views": 16,
+        "table_count_queries": 86,
+        "total_table_rows": 16399,
+        "scope": "备份文件实际可读性；不等于逐条原著证据重审或各历史版本重新构建，不上传原文。V16别名共用一副本"
       }
     },
     {
@@ -3104,6 +3208,19 @@
         "sha256": "43b29a1b04c53afc03bf77b378d88c8d1ce6aeab7cf03691b7503668f0b7fff9",
         "bytes": 9277440,
         "representation": "独立Drive文件，原件和副本SHA256元数据及大小一致；非新内容审计，未逐库恢复重算"
+      },
+      "integrity_verification": {
+        "method": "实际下载隔离副本，本地SQLite只读immutable模式+query_only，重算SHA256，PRAGMA integrity_check及foreign_key_check，所有用户表SELECT count(*)",
+        "result": "PASS",
+        "sha256": "43b29a1b04c53afc03bf77b378d88c8d1ce6aeab7cf03691b7503668f0b7fff9",
+        "bytes": 9277440,
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "tables": 81,
+        "views": 13,
+        "table_count_queries": 81,
+        "total_table_rows": 15863,
+        "scope": "备份文件实际可读性；不等于逐条原著证据重审或各历史版本重新构建，不上传原文。V16别名共用一副本"
       }
     },
     {
@@ -3139,6 +3256,19 @@
         "sha256": "4cdd9a38955e6208a972cc0ec18f14204abee1abad8164011c00c576db9141ea",
         "bytes": 8388608,
         "representation": "独立Drive文件，原件和副本SHA256元数据及大小一致；非新内容审计，未逐库恢复重算"
+      },
+      "integrity_verification": {
+        "method": "实际下载隔离副本，本地SQLite只读immutable模式+query_only，重算SHA256，PRAGMA integrity_check及foreign_key_check，所有用户表SELECT count(*)",
+        "result": "PASS",
+        "sha256": "4cdd9a38955e6208a972cc0ec18f14204abee1abad8164011c00c576db9141ea",
+        "bytes": 8388608,
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "tables": 78,
+        "views": 13,
+        "table_count_queries": 78,
+        "total_table_rows": 14435,
+        "scope": "备份文件实际可读性；不等于逐条原著证据重审或各历史版本重新构建，不上传原文。V16别名共用一副本"
       }
     },
     {
@@ -3174,6 +3304,19 @@
         "sha256": "092bcccd1aeb0bf53efc22251ad1ea8bb7bb7b2b8357a5551e7b81591491abb5",
         "bytes": 8192000,
         "representation": "独立Drive文件，原件和副本SHA256元数据及大小一致；非新内容审计，未逐库恢复重算"
+      },
+      "integrity_verification": {
+        "method": "实际下载隔离副本，本地SQLite只读immutable模式+query_only，重算SHA256，PRAGMA integrity_check及foreign_key_check，所有用户表SELECT count(*)",
+        "result": "PASS",
+        "sha256": "092bcccd1aeb0bf53efc22251ad1ea8bb7bb7b2b8357a5551e7b81591491abb5",
+        "bytes": 8192000,
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "tables": 75,
+        "views": 10,
+        "table_count_queries": 75,
+        "total_table_rows": 14293,
+        "scope": "备份文件实际可读性；不等于逐条原著证据重审或各历史版本重新构建，不上传原文。V16别名共用一副本"
       }
     },
     {
@@ -3209,6 +3352,19 @@
         "sha256": "275d9f2383d0e80826697680dc9d1ab86c4e34806dab0e878a613e1eb07bda14",
         "bytes": 7028736,
         "representation": "独立Drive文件，原件和副本SHA256元数据及大小一致；非新内容审计，未逐库恢复重算"
+      },
+      "integrity_verification": {
+        "method": "实际下载隔离副本，本地SQLite只读immutable模式+query_only，重算SHA256，PRAGMA integrity_check及foreign_key_check，所有用户表SELECT count(*)",
+        "result": "PASS",
+        "sha256": "275d9f2383d0e80826697680dc9d1ab86c4e34806dab0e878a613e1eb07bda14",
+        "bytes": 7028736,
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "tables": 66,
+        "views": 10,
+        "table_count_queries": 66,
+        "total_table_rows": 12392,
+        "scope": "备份文件实际可读性；不等于逐条原著证据重审或各历史版本重新构建，不上传原文。V16别名共用一副本"
       }
     },
     {
@@ -3244,6 +3400,19 @@
         "sha256": "f803360ed4c4b9514fdef29863070488e8b589c3f66eb99613799ba48ecfb360",
         "bytes": 6410240,
         "representation": "独立Drive文件，原件和副本SHA256元数据及大小一致；非新内容审计，未逐库恢复重算"
+      },
+      "integrity_verification": {
+        "method": "实际下载隔离副本，本地SQLite只读immutable模式+query_only，重算SHA256，PRAGMA integrity_check及foreign_key_check，所有用户表SELECT count(*)",
+        "result": "PASS",
+        "sha256": "f803360ed4c4b9514fdef29863070488e8b589c3f66eb99613799ba48ecfb360",
+        "bytes": 6410240,
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "tables": 61,
+        "views": 10,
+        "table_count_queries": 61,
+        "total_table_rows": 12147,
+        "scope": "备份文件实际可读性；不等于逐条原著证据重审或各历史版本重新构建，不上传原文。V16别名共用一副本"
       }
     },
     {
@@ -3308,6 +3477,19 @@
         "bytes": 5861376,
         "representation": "两份V16源件SHA256元数据一致，隔离副本也一致，不重复复制",
         "source_id": "1XghMcEmhOF8E4o4hk3fP1TCoUeBavGd3"
+      },
+      "integrity_verification": {
+        "method": "实际下载隔离副本，本地SQLite只读immutable模式+query_only，重算SHA256，PRAGMA integrity_check及foreign_key_check，所有用户表SELECT count(*)",
+        "result": "PASS",
+        "sha256": "d1f02342c74d471ac16bf02605ebf37cbf693c7d3b7239087420175db224b773",
+        "bytes": 5861376,
+        "integrity": "ok",
+        "foreign_key_violations": 0,
+        "tables": 54,
+        "views": 10,
+        "table_count_queries": 54,
+        "total_table_rows": 10805,
+        "scope": "备份文件实际可读性；不等于逐条原著证据重审或各历史版本重新构建，不上传原文。V16别名共用一副本"
       }
     },
     {
@@ -5373,13 +5555,18 @@
     "scope": "全原清单（V28现行独立目录另有验收）"
   },
   "sqlite_recovery": {
-    "status": "ALL_15_SOURCE_FILES_COVERED_BY_14_UNIQUE_RECOVERY_COPIES",
+    "status": "ALL_15_SOURCE_FILES_COVERED; ALL_14_UNIQUE_RECOVERY_COPIES_ACTUALLY_VERIFIED",
     "originals": 15,
     "new_unique_copies": 13,
     "existing_v28_copy": 1,
     "duplicate_aliases": 1,
     "folder_id": "1rmx3vacmwMzD1HnoLQgp8Di5nlI4TlqG",
     "method": "原件及副本Drive SHA256元数据、大小与目的文件夹ID匹配，V28另有实际下载完整性与重建验收",
-    "limit": "仅同一Drive独立文件副本，非独立账号/平台备份；旧13库未逐个下载重算或实测SQL，原件保留。"
+    "limit": "实际下载13旧唯一副本并逐个只读SQL完整性检查；V28另已实际重建。旧库未逐项重做原著研究或逐库重跑建库程序。隔离恢复副本同一Drive，非异地备份。原件保留。",
+    "actual_older_copies_readonly": 13,
+    "all_older_integrity_ok": 13,
+    "all_older_fk_zero": 13,
+    "all_older_table_count_queries": 1055,
+    "v28": "已通过实际完整性/搜索及同数据重建，见联合检索/同步登记.json"
   }
 }
