@@ -415,8 +415,15 @@
       "bytes": 30322,
       "url": "https://docs.google.com/spreadsheets/d/1542G2q1XQj5ink_o8MgBp1SBLUSVkfWH/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-11T07:50:14.889Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查"
+      "backup_status": "DRIVE_RECOVERY_HASH_VERIFIED",
+      "review_route": "历史Excel隔离恢复副本；禁止作为现行账",
+      "backup_reference": {
+        "drive_id": "1XXtUJwfiY8ipSzNbSG4R1oBdrPQRk_yD",
+        "folder_id": "1mpdlcfTVLgzw5Rh3mt-DektJs1UZKSV4",
+        "bytes": 30322,
+        "sha256": "1eef3cff32c38ae8fb0ad32388e88c1bbc8a17d470ac9303ee9af285c0880dc7",
+        "representation": "Drive原件与独立恢复副本SHA256元数据、大小、MIME、非共享及目的目录一致；本次未逐个打开Excel或重算旧公式。"
+      }
     },
     {
       "id": "1xvkLw9lSVbjhpx01yp-KdBK98jaYJagngc6Ve_J2S1g",
@@ -1818,8 +1825,15 @@
       "bytes": 15747,
       "url": "https://docs.google.com/spreadsheets/d/1cRnYyQnLoLOAIiaWQlMVnuQMFYiRQM1D/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T14:09:32.354Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查"
+      "backup_status": "DRIVE_RECOVERY_HASH_VERIFIED",
+      "review_route": "历史Excel隔离恢复副本；禁止作为现行账",
+      "backup_reference": {
+        "drive_id": "1IW3jE0m4VD9wNK2PotENed8m3DzOaQG0",
+        "folder_id": "1mpdlcfTVLgzw5Rh3mt-DektJs1UZKSV4",
+        "bytes": 15747,
+        "sha256": "77e630e2c9b9dca9016372a2f9f650d284c02f0764a90c4f321432878c712a68",
+        "representation": "Drive原件与独立恢复副本SHA256元数据、大小、MIME、非共享及目的目录一致；本次未逐个打开Excel或重算旧公式。"
+      }
     },
     {
       "id": "13Eq_sPh4l6FPozfV1zZM4crRJzeC6rEl",
@@ -2343,8 +2357,15 @@
       "bytes": 16990,
       "url": "https://docs.google.com/spreadsheets/d/1QQ2LAgbpclKR34djgUmlQLv4_hiwGxs9/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T06:57:23.650Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查"
+      "backup_status": "DRIVE_RECOVERY_HASH_VERIFIED",
+      "review_route": "历史Excel隔离恢复副本；禁止作为现行账",
+      "backup_reference": {
+        "drive_id": "1nxuOBR4QRkhhRsyGUMMbIKnnKOMkI5Ws",
+        "folder_id": "1mpdlcfTVLgzw5Rh3mt-DektJs1UZKSV4",
+        "bytes": 16990,
+        "sha256": "a8024ff2b871ae1359b018883e9c7282abaac4a4a45681ec8ff7f5e64b57ee86",
+        "representation": "Drive原件与独立恢复副本SHA256元数据、大小、MIME、非共享及目的目录一致；本次未逐个打开Excel或重算旧公式。"
+      }
     },
     {
       "id": "1lUZnS5NZd4FfTKIa1QmJOnC8IrDSdLSm",
@@ -2379,8 +2400,15 @@
       "bytes": 31099,
       "url": "https://docs.google.com/spreadsheets/d/1MJFJar5xpQoYcH6_eSimXVqQvpJTtqqW/edit?usp=drivesdk&ouid=103006950010977833735&rtpof=true&sd=true",
       "modified": "2026-12-01T06:42:36.565Z",
-      "backup_status": "NOT_CHECKED",
-      "review_route": "二进制或表格：先哈希、结构和内容审查"
+      "backup_status": "DRIVE_RECOVERY_HASH_VERIFIED",
+      "review_route": "历史Excel隔离恢复副本；禁止作为现行账",
+      "backup_reference": {
+        "drive_id": "1XGIraRC0nWJU5de-7kR8_KPVneR2Dq8k",
+        "folder_id": "1mpdlcfTVLgzw5Rh3mt-DektJs1UZKSV4",
+        "bytes": 31099,
+        "sha256": "e1cb3de6c0ffdd9642583cccfd3b8e8b9f0637169dbba337e812ae8980309a44",
+        "representation": "Drive原件与独立恢复副本SHA256元数据、大小、MIME、非共享及目的目录一致；本次未逐个打开Excel或重算旧公式。"
+      }
     },
     {
       "id": "1CKbdZHlYliCeyel5rrVnJytcCvvYXNH5",
