@@ -9448,6 +9448,24 @@
           "1Pqt_nN9WzKzcmBeR0zGl23dTWkmQn2l3XwjqhsZeWec"
         ],
         "scope": "抽取五份入口显式Drive/Docs/Sheets链接并按ID去重，38项实际元数据均存在、类型匹配；不冒称全项目深层链接或其他账号权限均已验。正式TXT原发布目录、两本各自数据库ID不变。根导航仅改标签与状态文字，链接集合不变。"
+      },
+      "branch_baseline": {
+        "status": "DIVERGED_MAIN_OLDER_SNAPSHOT",
+        "main_observed": "3ba3649755e37ece79a0a93e4b950405896b2912",
+        "main_message": "Merge pull request #1 from lulu1986/末日小说迁移",
+        "main_master_version": "V5",
+        "main_book2_version": "V1",
+        "main_historical_pending": {
+          "book": 378,
+          "reference": 349
+        },
+        "comparison_before_receipt": {
+          "ahead": 142,
+          "behind": 1,
+          "changed_paths": 55,
+          "paths_outside_末日小说": 0
+        },
+        "rule": "当前维护与创作只用Drive和明确指定的末日小说迁移分支，main的旧快照不作现行。未执行合并、rebase、force push或覆盖；并行创作版本不可回退。若统一分支需先核各方最新内容及冲突。"
       }
     }
   }
