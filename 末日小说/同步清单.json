@@ -4,15 +4,15 @@
     {
       "id": "1SuWVtzsjO9lRRJBcEK9CIKOP4XZgkoTKGvf3TjN_-yk",
       "path": "末日小说/末日小说创作与维护总规程.md",
-      "revision": "AIABs58Cw03z-T7vujfSWLzRqI9FeuORwm_R089ZWBDmZYMuRA6BoE6gmk0f6VtYG0RbnqzSMfDyqlJFtdCLB9jneVZR4WQ5LVkZMIQBtrY",
+      "revision": "AIABs5_Lb6YjUjFG8Dval2jM80HuAVtG6Lzbz3TXWn6Kl_IATYdCw6zstGVOtvzXpZWpjeEcaKOADhBnmIH5Fe-4MkvKnARdzfk04PcdXtc",
       "paragraphs": 28,
-      "characters": 3882,
-      "representation": "V15唯一维护入口；历史恢复登记闭合、Checklist133段归并，未闭门禁不变",
-      "modified_time": "2026-12-22T17:38:53.997Z",
-      "verified_commit": "2ab4aece364573794ebe1ca9f36f9aeb89954eab",
+      "characters": 3691,
+      "representation": "核心整理专项结案，保留恢复边界及创作门禁",
+      "modified_time": "2026-12-22T18:47:55.729Z",
+      "verified_commit": "99044a9edad1723ce1e1c98663222705716c470a",
       "prior_full_snapshot": "b0200a08e87ab7a1174a253e294888a48d19e40c",
-      "current_version": "V15",
-      "git_blob": "689e72a132c39c8223f8707e4282a07009319032"
+      "current_version": "V16",
+      "git_blob": "360eb794f6ee5dd688f82588cb4933e687ddca85"
     },
     {
       "id": "1qfczt3LRxOZjakWUGhsnL0f3M-cp5FcDSgEraPDDJ1M",
@@ -53,14 +53,14 @@
     {
       "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品总导航.md",
-      "revision": "AIABs59oMJHRsTikKQN1qI2RlA2ES8HCHDilyYisI1R2CFq4VFDJbRA6GEhrZr9vyCpDRbROd9FTupwg7M0ROjoiWBmS2R5VheBH7PdKM_U",
+      "revision": "AIABs58aPvC9GV1e7A1MlVdxuyXnBAjQ56kuYt5qK0-Apk2nHIDgDpkWfjqH2SNg6MsPiIg8I0O9Mg5GtuesMS0krbBVtBOybk1IdrAoTZM",
       "paragraphs": 29,
-      "characters": 2604,
-      "representation": "现行Google Docs段落文本，Drive/Git全文回读一致；保留未删除段落样式；第一本唯一接管导航，创作断点及门禁保留",
-      "modified_time": "2026-12-21T16:10:52.457Z",
-      "current_version": "V1",
-      "verified_commit": "aeeb82ea1bf5a97d6364dc34d30ff649f80910ff",
-      "git_blob": "48682220909654c0d1feafc8fb54bddb3562edbc"
+      "characters": 2890,
+      "representation": "第一本现行入口，历史作者锁优先级及冲突处理；不放行正文",
+      "modified_time": "2026-12-22T18:46:31.564Z",
+      "current_version": "V2",
+      "verified_commit": "a0c1dc1ae52541251355993fd00de04aaf79bb6d",
+      "git_blob": "70f4bb6ce66ada0b0831f4d4614af3ff20009dd6"
     },
     {
       "id": "1uzFsCHne4-rqLEJvrFIYqgze5VyABUbt87HD22p1xrI",
@@ -737,10 +737,10 @@
   "maintenance_policy": {
     "authority_document_id": "1SuWVtzsjO9lRRJBcEK9CIKOP4XZgkoTKGvf3TjN_-yk",
     "authority_path": "末日小说/末日小说创作与维护总规程.md",
-    "current_version": "V15",
-    "verified_commit": "2ab4aece364573794ebe1ca9f36f9aeb89954eab",
+    "current_version": "V16",
+    "verified_commit": "99044a9edad1723ce1e1c98663222705716c470a",
     "scope": "历史恢复登记闭合；核心无损回归专项完成；不降低任何创作门禁，归档原件保留。",
-    "status": "CORE_WORKFLOW_REGRESSION_PASS_SCOPED; SIX_DOCUMENT_ROLE_SEPARATION_VERIFIED; XID_CLI_PASS; ALL_803_HISTORICAL_SOURCES_RECOVERY_REGISTERED; CHECKLIST_EXACT_DUPLICATES_SCOPED_PASS; NATIVE_FULL_FIDELITY_HOLD; NO_UNVERIFIED_DELETION; NO_CREATIVE_RELEASE",
+    "status": "CORE_ORGANIZATION_CLOSED_SCOPED; ALL_803_RECOVERY_REGISTERED; NATIVE_FULL_FIDELITY_HOLD; CREATIVE_RELEASE_HOLD; NO_UNVERIFIED_DELETION",
     "current_cleanup": {
       "scope": "六份流程及模板，固定V9前后对比；保留审批及原门禁",
       "files": 6,
@@ -782,7 +782,7 @@
       "scope": "无损迁移回归；暂停进一步精简；不改正文、大纲、作者锁、创作数据库，不解除门禁",
       "qa17": "PASS: 断句修复并回读",
       "joint_recovery_pointer": "PASS: 同步清单新增权威登记直达入口",
-      "remaining": "历史源件恢复登记全部闭合；Checklist三批133段精确重复内容归并为37个索引，净精简59325字符，第三批1071段其他原文不变。其余混合历史/有效规则仅逐项有无损承接时归并；真实新RUN冻结与原证据核验、完整Google原生权限批注历史及全量视觉、旧发布脚本实际兼容（不执行发布）仍待；正式A12、D6/W4等质量审核仍未通过。",
+      "remaining": "核心整理专项结案，不继续无限精简。剩余混合原文保留；原生恢复完整性和旧发布脚本兼容保留限制，真实新RUN及正式A12、D6/W4随实际创作任务另验。第二本并行进度不回退。",
       "historical_inheritance": {
         "status": "HISTORICAL_INHERITANCE_TRACE_PASS; QUALITY_CLOSURE_HOLD",
         "principle": "仅完成历史行到当前旧锚的可追溯映射，任何旧问题不得因有新章卡自动关闭；下一轮A12逐条据原诊断、当前实际内容、资源、原著及作者锁复判，给修前后证据或明确延后。旧评分非现行分，不按阅读新号误映射。",
@@ -8154,9 +8154,9 @@
         {
           "id": "MIG-REG-05",
           "severity": "MAJOR",
-          "status": "CORE_RECOVERY_CLI_AND_HISTORY_REGISTRATION_PASS_SCOPED; FULL_NATIVE_FIDELITY_LIVE_RUN_HOLD",
+          "status": "CORE_ORGANIZATION_CLOSED_SCOPED; NATIVE_FULL_FIDELITY_LIVE_RUN_HOLD",
           "source": "接管与恢复",
-          "detail": "现行六文件分工、XID CLI、Office及18表697公式、23核心源、49旧路径、850原归档对象存续已验；14唯一SQLite、10原历史ZIP与248成员实际恢复读取已验；803历史源件全部登记恢复来源，待核0。真实新RUN、完整原生Google恢复、剩余混合规程、旧发布脚本执行和正式创作质量仍待。"
+          "detail": "核心组织、恢复登记和CLI等专项已验，历史及有效混合原件保留，不再作为复工阻断；完整原生Google恢复、旧发布脚本实际兼容和真实新RUN仍未验，不准删原件或放行正文。"
         },
         {
           "id": "MIG-REG-06",
@@ -10187,6 +10187,59 @@
           "baseline_commit": "583c82eb7baa8d197bd864235e1b05313acb5462"
         },
         "scope": "接续时发现第三批已实际写入；重读固定Git前后原文及四份现行权威原文，19段逐字承接、15个索引、其余1071段顺序内容完全相同，Drive/Git一致。未重复修改Checklist或作者锁。段落样式保留为已有维护记录的验收口径，本轮未重取旧Drive样式。历史状态不替代现行账及审核。"
+      },
+      "organization_closure": {
+        "status": "PASS_SCOPED_ORGANIZATION; CREATIVE_AND_FULL_NATIVE_RESTORE_NOT_RELEASED",
+        "basis": "本轮复核803历史原件及1既有恢复副本均有恢复登记，两个清单NOT_CHECKED=0；原正文979167字节及SHA256 f3d4e5db3b6566903b18c028b5b5ac72b6adbde7eaf68312c1da8700e5287a1e，原大纲1691段347630字符Drive/Git一致，两份作者锁原blob不变；三批133段重复归并可回查，34项CLI测试、697公式沿前实测结果。",
+        "author_lock_routing": {
+          "navigation_id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
+          "commit": "a0c1dc1ae52541251355993fd00de04aaf79bb6d",
+          "unchanged_author_lock_blob": "4434c1c30e34b6d0ad1a07d8e096c9a27b40c3b0",
+          "unchanged_supplement_blob": "71d1357bfce7bc6b5db7f02fe3227efc5a36ccb4",
+          "source_refs": [
+            [
+              5,
+              115,
+              "整公斤兑换"
+            ],
+            [
+              5,
+              166,
+              "多件超凡物品"
+            ],
+            [
+              6,
+              7,
+              "三阶自动拾取"
+            ],
+            [
+              9,
+              75,
+              "无击杀奖励或系统掉落"
+            ],
+            [
+              5,
+              269,
+              "第117章ACTUAL"
+            ]
+          ],
+          "note": "原审批不重写，旧冲突条款不可作现行授权；主锁和补充锁合读，未证明可安全拆分的混合原文保留。"
+        },
+        "stop_rule": "不再为缩短文件循环拆分；日后随实际任务局部维护。恢复正常大纲研究与审核不等于批准正文。",
+        "remaining_limits": [
+          "原生Google权限、批注、完整版本历史、全量视觉等价未全验，原件保留",
+          "同Drive隔离备份不是异地备份",
+          "旧发布脚本实际运行未测试，不执行发布",
+          "真实新RUN端到端凭证与正式A12/D6/W4等质量审核按创作任务另验",
+          "第二本并行创作按其现行导航与同步记录，不用旧主清单快照覆盖"
+        ],
+        "main_branch": {
+          "observed": "3ba3649755e37ece79a0a93e4b950405896b2912",
+          "before_final_master_ahead": 174,
+          "behind": 1,
+          "changed_paths_outside_末日小说": 0,
+          "merged": false
+        }
       }
     }
   }
