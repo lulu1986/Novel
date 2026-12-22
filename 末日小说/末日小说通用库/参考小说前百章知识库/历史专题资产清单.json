@@ -6745,13 +6745,16 @@
   "classification": {
     "basis": "原始ID与既有登记交叉匹配；其余按文件名和MIME初筛。分类不等于内容审核、哈希去重或迁移完成。",
     "counts": {
-      "研究派生资料：检查原文摘录及状态边界后决定同步": 241,
-      "历史研究报告已同步Git；证据原等级不变": 5,
+      "历史研究原件与独立隔离ZIP成员SHA256一致；不上传原著": 71,
+      "历史研究报告已同步Git；证据原等级不变": 25,
       "含原著证据的历史SQLite隔离恢复副本；禁止Git上传": 14,
-      "工具代码：先安全与路径审查，禁止执行旧脚本": 24,
-      "原文证据风险：留Drive，后续核实仅索引或摘录": 61,
-      "二进制或表格：先哈希、结构和内容审查": 4,
-      "原件与独立恢复备份留Drive": 1
+      "历史研究原件实际下载后集中隔离恢复；原文不上传Git，旧工具不执行": 20,
+      "研究派生资料：检查原文摘录及状态边界后决定同步": 142,
+      "原文证据风险：留Drive，后续核实仅索引或摘录": 47,
+      "独立隔离ZIP恢复副本，原件保留；原著证据不上传Git": 4,
+      "历史研究原生文档隔离恢复；不进入Git原著证据": 15,
+      "原件与独立恢复备份留Drive": 1,
+      "工具代码：先安全与路径审查，禁止执行旧脚本": 11
     }
   },
   "source_presence_audit": {
@@ -6838,5 +6841,37 @@
       "manifest_member": "_恢复索引.json",
       "scope": "历史补充恢复包，非现行，不改变证据等级，原件保留"
     }
+  },
+  "report_recheck": {
+    "status": "20_EXISTING_GIT_REPORTS_EXACT_READBACK_PASS",
+    "count": 20,
+    "source_ids": [
+      "1EIWgYsN8m7AdJpj7hWkfX5gaasx-S0hv",
+      "1a9ZHqg7e7n4uJwp5x0dViB6vDDyW8UNT",
+      "1dsbQbnuWvy5Kq84ynGFaaBFmdZKUvdrQ",
+      "1BHxVdQ_JAoI0oqbYMXu8TVfylZNwokDx",
+      "1u-TU2nMlmT_-vAwPfmy3x_PvTYMtNHn7",
+      "1dXvxO9RBo1zi3UqsD3j5PzTPF6cGTGxw",
+      "1sz55LkXynrOcQeoWDvOjt6DBDlo7784G",
+      "1O8AeNmT90E5WOFXMmqNjJNqMlTnQUdLm",
+      "10pz9cYSutHqCLC7SpAKpRcaMKRAk1WgI",
+      "1Lp9qQkfUeS-WQqxP-iyEjGAa70B_BNiN",
+      "13AbL01zoYN7Gz585lOn0JWYqYRRSdOoG",
+      "194IkmA3bgfoC6HYq_-r8M8rw1bfR2vIY",
+      "1V4IWwPzzbg0IU_kIICUj2x9ilknyCGwI",
+      "19Js5AgI67cytBcGg4xwFul1VhNJNTYsI",
+      "1iIHmqOyLebD4pFZNdEMeAgN_FWG4pn_j",
+      "1uW-Q-Sp-unhodTKT-CJiYolhayHkCzHf",
+      "12-kYudyI-3huqYk6YH9CMtxF8NOA0Aen",
+      "1aPk_ErgCoXl9gX6AkaMBXBfKbXRG77m9",
+      "1CsQLqGEijKTQkj0f5WQmfi7xTxrw6-a0",
+      "1SpKL4gWEJ6WVpmzdIGp_GRqBMJKUZvAP"
+    ],
+    "source_commits": [
+      "b03cc8a8a6b64918fd384680952dae61329e67bd",
+      "7857a3b61d05c856ad8ba6a4d17b8400dfb9196e",
+      "2908d79ad5f79863fbaac9c7118f1a4be66475f9"
+    ],
+    "method": "逐份重新读取Drive原件和固定Git提交，全文、源修改时间、Git blob全部一致，非本次重新读参考小说或提升研究证据等级。"
   }
 }
