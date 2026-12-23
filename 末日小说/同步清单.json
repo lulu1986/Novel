@@ -152,12 +152,12 @@
     {
       "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
       "path": "末日小说/第一本－末世：我的房车无限强化/审核与当前任务/执行与审核清单.md",
-      "revision": "AIABs5_WpLQ6hdNMw9rtYv0ZCF5WnEBhyhnDD2tiRSi9Mm1C9t9pEbfg2wGEqZHSmBDI4b7SiAutydE6zwo8p8qSF9FFroo2DTieQMN2cpY",
-      "paragraphs": 1095,
-      "characters": 198113,
-      "representation": "2026-12-23 D6R6 MAP-01并行原件补同步，全文回读一致；候选不放行。",
-      "modified_time": "2026-12-23T21:15:26.552Z",
-      "verified_commit": "3ce592c915f33a5fee02ad78268a1c1f085b1da0",
+      "revision": "AIABs58VMuYa1nmHlHgHRfgLO8q1jhUk5h4FcrjkrClYuu3JowRwY6cb7RtaI6es2s2zpLHQDUTCbYD6PJ5Zod2NUO_yGWwQZxQxefm479E",
+      "paragraphs": 1097,
+      "characters": 199424,
+      "representation": "2026-12-23 D6R6 MAP-02/03并行合流；全文回读一致，20槽25K预审；不放行。",
+      "modified_time": "2026-12-23T21:44:20.818Z",
+      "verified_commit": "1b6fe248df81f60e8b3b7dcbb37bdc3b11a3be63",
       "history_recovery": {
         "old_commit": "b10ac62c23ea07e954f291b240f0c0576a8a31a7",
         "old_blob": "187a474667f29cec3bb4846154785484c8a98b27",
@@ -172,7 +172,7 @@
         "native_copy_id": "1nfwXB_-M8egG2JWBCHKdKl84s5xuWU9sTgy0fHpM2BY",
         "native_copy_paragraph_style_match": true
       },
-      "git_blob": "008814cea4806bb4ca8740d0efcc91fb4ff6a1af"
+      "git_blob": "4ee788492d09ea5e43e085a7b85f796f22f1e2ee"
     },
     {
       "id": "1WXDCxuY_SEiT7u78hx9Mx1n6qByHsxKzdUKtyJrOylw",
@@ -189,13 +189,13 @@
     {
       "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
       "path": "末日小说/第一本－末世：我的房车无限强化/剧情总纲与分卷大纲/第一卷收尾与第二卷北岭篇大纲（待终审）.md",
-      "revision": "AIABs5_MutG17c2MuX5CH7zZZpATqgUtSTmjX3e25ZJb1iHLxrJZRRGMhQ-WUjnPFA2p937VQV_oUNsEIvZV_SLFV0Wpdv1nlpPPc5HCXic",
-      "paragraphs": 2007,
-      "characters": 405790,
-      "representation": "2026-12-23 D6R6 MAP-01并行原件补同步，全文回读一致；候选不放行。",
-      "verified_commit": "5b8495fb12d19f04c7ab635d4ffdad285ed08b59",
-      "git_blob": "485f2e0d64d695a0b50a4b3e62a221f6b99e876d",
-      "modified_time": "2026-12-23T21:14:55.808Z"
+      "revision": "AIABs58ahW3zGyBdcShtm6kZg5SBjNtpvGogG51mGqkCmYVi_M21B-YlBfk5_gL47epQK6sJIs6IaQiqVc0zMALgNiKcaByyPOIlj3tdXzE",
+      "paragraphs": 2010,
+      "characters": 410537,
+      "representation": "2026-12-23 D6R6 MAP-02/03并行合流；全文回读一致，20槽25K预审；不放行。",
+      "verified_commit": "28434bb0d7fb98b70dedbdf19070d2122f6e5bf5",
+      "git_blob": "6c3868e292633ca5b43e4d8e116f4c8f30927a74",
+      "modified_time": "2026-12-23T21:43:40.439Z"
     },
     {
       "id": "1j0p-0eC4wLDxkGtU8o_PCCO_Pn4925AIAtc5PYJ_w_k",
@@ -10478,53 +10478,48 @@
       },
       "creative_resumption_sync": {
         "date": "2026-12-23",
-        "scope": "组织专项已结案；补同步D6R6及并行MAP-01，另本轮实际5章实读及独立结构核验；不重新立权威Map、不修改主纲设计。",
+        "scope": "MAP-02并行J128—130四K及本次MAP-03 J131—137九K合流；保持现行大纲唯一JMAP。",
         "files": [
           {
             "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
-            "commit": "5b8495fb12d19f04c7ab635d4ffdad285ed08b59",
-            "blob": "485f2e0d64d695a0b50a4b3e62a221f6b99e876d"
+            "commit": "28434bb0d7fb98b70dedbdf19070d2122f6e5bf5",
+            "blob": "6c3868e292633ca5b43e4d8e116f4c8f30927a74"
           },
           {
             "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
-            "commit": "3ce592c915f33a5fee02ad78268a1c1f085b1da0",
-            "blob": "008814cea4806bb4ca8740d0efcc91fb4ff6a1af"
-          },
-          {
-            "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
-            "commit": "00deb1df76313cf63b4b61f150ed2f34862b9dda",
-            "blob": "2271ab4ec8bd1d691fe07129f201dd7ada36c93f"
-          },
-          {
-            "id": "1TDe6wjlyv3TdOrjjSBGMPVfNfvRCajD9yrRn4onUU4E",
-            "commit": "9970c010658f50466e0207cbf1a54eb0b4cee588",
-            "blob": "2cd91b13fcd6259c492758a1dc67382ba7e76fe5"
+            "commit": "1b6fe248df81f60e8b3b7dcbb37bdc3b11a3be63",
+            "blob": "4ee788492d09ea5e43e085a7b85f796f22f1e2ee"
           }
         ],
-        "prior_sync_commit": "9057cc4ca36f329dd732d02aed81547cc1ec921a",
+        "parallel_baseline": "7b1bf6bb613d4922d2a8f2a10573bb912c445be3",
         "verified": {
           "old_anchors": 149,
           "frozen_98_117_anchors_identical": true,
-          "all_149_cards_identical_between_two_map_snapshots": true,
           "N": 131,
           "J_future_slots": 116,
-          "J_old_anchors": 129,
-          "J_unique_conditional_P": 101,
-          "parallel_MAP01_K_candidate": 161,
-          "fun": 24,
-          "old_event_start_mismatch": 114,
-          "old_fun_slot_mismatch": 21,
-          "prior_map_structure_snapshot": "1e7035742098ae65dbd7e9cb80fdba2621b454fc",
-          "map_original_972_paragraphs_preserved": true,
-          "additional_actual_reading": [
-            "全民公路求生167—168 L33482—33835",
-            "18楼43 L6372—6528",
-            "暴雪265—266 L33019—33298"
-          ],
-          "references": "参考地图V2 MAP-J-E01—03"
+          "K_candidate": 161,
+          "P_conditional": 101,
+          "FUN": 24,
+          "reviewed_slots": 20,
+          "reviewed_K": 25,
+          "A": 8,
+          "B": 13,
+          "C": 4,
+          "conditional_mechanism_fit": 21,
+          "remaining_slots": 96,
+          "remaining_K": 136,
+          "actual_full_chapters_reread": 26,
+          "changed_JMAP_rows": 7,
+          "changed_old_cards": 5
         },
         "status": "PLAN_REWORK_HOLD",
-        "next": "按最新作品导航从J128继续逐目标审查；首窗条件适配9/12不是实际A/B；并行剩106槽；另补旧156/200/233直接L号缺口及旧书号歧义。所有正式门禁保留。"
+        "navigation_sync": {
+          "status": "PENDING_404",
+          "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
+          "last_read_checkpoint": "并行MAP-02累计16K、下一J131；未覆盖；后续直接按最新主纲及清单MAP-03",
+          "detail": "写回前两次读原件HTTP404；不宣称导航更新或文件被删。恢复访问后先读最新并回写J138。"
+        },
+        "next": "J138旧139+140，续逐目标；N016 C，N126实际独立到达HOLD；156/200/233直接L号缺口与N025/088/100增强待核；正式门禁保留。"
       }
     }
   }
