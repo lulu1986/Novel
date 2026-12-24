@@ -4,7 +4,7 @@
   "sheets": {
     "使用说明": [
       [
-        "第二本 · V43",
+        "第二本 · V44",
         "统一创作数据库",
         "B2-PLAN-001"
       ],
@@ -2490,8 +2490,8 @@
         "B2-PLAN-001 / XID04",
         "D3候选",
         "REWORK / HOLD",
-        "20线41条事件记录、98节点、20项资产能力、4份势力、9项交易含互斥替代。首轮见门禁350—353，复核373—449。17项首用差0—3章。",
-        "先核门禁435—449及暴击试算102—124。不能把试算当成实收。补战损维修、级别与支付来源，同时复核同地试车、副手、护具前提。"
+        "20线41条事件记录、103节点、25项资产能力、4份势力、9项交易含互斥替代。首轮见门禁350—353，复核373—449。17项首用差0—3章。",
+        "先查门禁450—453与A21—25、N099—103。人员、运力、兼容及实际库存未核准；首登、同地和资源复核后再判D3。"
       ],
       [
         "B2-PLAN-001 / XID05",
@@ -8195,7 +8195,7 @@
         40,
         44,
         45,
-        "唐雁尚未正式同行",
+        "四级改造先核A10能否保留，若不能则A20冻结。唐雁尚未正式同行。",
         "RC-B2-012｜功能参照，详见参考事件链",
         "C｜D3拟排，非密度统计"
       ],
@@ -8214,7 +8214,7 @@
         46,
         54,
         56,
-        "牵引车在矿场只回救北辰主力车。若主力被拖走，雪关前须有维修与复测，否则不可自行参战。",
+        "A21由A22拖回后方待修。A22卸车、检验后才去雪关。A23未修，不进入矿区。",
         "RC-B2-022｜功能参照，详见参考事件链",
         "C｜D3拟排，非密度统计"
       ],
@@ -8309,7 +8309,7 @@
         71,
         74,
         75,
-        "未验收不得升级",
+        "未验收不得升级。五级只增加席位与空间，旧装备复验后沿用；没有新武器和弹药的免费入账。",
         "RC-B2-061｜功能参照，详见参考事件链",
         "C｜D3拟排，非密度统计"
       ],
@@ -8319,9 +8319,9 @@
         "毁约",
         "北辰及附属队",
         "势力与社会秩序",
-        "北辰先用重卡逼退讨车队",
+        "北辰调外围A24重卡封路，以A25样车指挥。A21停运迫使贺峥牺牲原运输岗位。",
         "用扣车维持主路优势",
-        "77章唐雁探旧路，贺峥从重拖试转判断去向，79章主路逼退讨车队时另派人先移车。",
+        "77章唐雁探旧路，贺峥从重拖试转判断去向，79章主路逼退讨车队时另派人先移车。81章贺峥在坡顶下车接管A22救援调度，交代原司机将A25开到接应点待命。82章周放放走的是车和司机，贺峥仍留坡顶。",
         "80章许棠见空库，81章双方才从坡顶现车确认目标。83章韩璐履约，附属队为取车离开，88章原岗位空出。",
         "北辰在侧援撤出前仍打掉满仓号一组外甲。失去侧援后仍能换车撤走，不写成全军覆没。",
         "岗位撤出逐车核",
@@ -8380,7 +8380,7 @@
         "保住牵引车",
         "停追回救，放弃抢关先手",
         "主车已不可回收",
-        "89章主力牵引车确认无法回收，90章由留场指挥车接核心人员过关，贺峥失去西线指挥权。",
+        "89章弃A22，90章改乘82章脱离的A25指挥车，保住整机，失去西线指挥权。",
         "丢主车和信用",
         83,
         89,
@@ -9099,7 +9099,7 @@
         54,
         "",
         "主车遇险",
-        "撤回自家牵引，留住主力车",
+        "A22撤回救A21，车被拖出但无法自走，北辰放弃替江驰承运模具",
         "迫使合作者舍矿",
         "RC-B2-022＋长期分线M:P",
         "C｜预审"
@@ -9126,7 +9126,7 @@
         "",
         "试图再救牵引车",
         "停追试救后确认放弃牵引车，90章换乘已逃开的指挥车",
-        "主力车损失",
+        "弃置A22，A21早已停运，不在这里重复计损",
         "RC-B2-058＋长期分线M:P",
         "C｜预审"
       ],
@@ -9792,6 +9792,71 @@
         "98章以江驰确实回到车侧验收，不把等待和护送拆成两次战果。",
         "RC-B2-042/074",
         "C｜拟排，待验"
+      ],
+      [
+        "B2-N099",
+        "B2-E019",
+        "B2-L05",
+        "节点",
+        20,
+        "",
+        "副车侧翻，外援尚未入场",
+        "贺峥把接应重卡留在园界维持运输，放弃把所有车挤进装卸区",
+        "编号A24，留外围有后果，不能回填为现场战力",
+        "RC-B2-058",
+        "C｜未批准"
+      ],
+      [
+        "B2-N100",
+        "B2-E025",
+        "B2-L10",
+        "节点",
+        44,
+        "",
+        "平台升级不发新装备",
+        "周放按旧清单点回A10与A20，许棠验收原设备是否仍可用",
+        "若不兼容则冻结矿场旧枪支援；验收不计新首用",
+        "RC-B2-012",
+        "C｜未批准"
+      ],
+      [
+        "B2-N101",
+        "B2-E031",
+        "B2-L10",
+        "节点",
+        74,
+        "",
+        "新作战席不等于获得新武器",
+        "仅保留验收过的A10与前段余量，重武器及副炮位不加入本卷胜负条件",
+        "若无法保留，雪关及隧道支援全部回退，不自动补弹",
+        "RC-B2-061",
+        "C｜未批准"
+      ],
+      [
+        "B2-N102",
+        "B2-E032",
+        "B2-L05",
+        "节点",
+        76,
+        "",
+        "主力重卡仍在后方",
+        "贺峥取消一路运输，调A24守关，自己用已兑现低温优势的样车指挥",
+        "先核到场和司机，运输交付延期，不能一车兼两岗",
+        "RC-B2-058",
+        "C｜未批准"
+      ],
+      [
+        "B2-N103",
+        "B2-E035",
+        "B2-L05",
+        "节点",
+        90,
+        "",
+        "牵引车无法挽回",
+        "A25原司机依约接回留在坡顶的贺峥，按空座带走核心人员，其他人另按原车核。",
+        "保住整机却丢牵引和西线指挥权，不当作新得车辆",
+        "RC-B2-058",
+        "C｜未批准"
       ]
     ],
     "逐章计划": [
@@ -10600,7 +10665,7 @@
         21,
         "24章｜掩护拖离副车，25章再合杀",
         "首用与后续耗弹分账",
-        "三级同装候选；未取得不执行",
+        "44、74章各验一次旧设备。任一次失败则冻结后段使用。",
         "C｜非实际库存",
         "",
         "RC-B2-004｜待审"
@@ -10760,10 +10825,90 @@
         21,
         "24章｜掩护副车退出",
         "分段需求与失败条件见暴击试算102—124。按同一批试算，未证实收不得转库存。",
-        "不把枪柜容量当实收，不预支后续战利品",
+        "能继续使用才结转。换装不复制库存；另获弹种必须独立建账。",
         "C｜数量未定",
         "",
         "RC-B2-067｜待审"
+      ],
+      [
+        "B2-A21",
+        "正面重卡",
+        "北辰",
+        "B2-E019",
+        "候选",
+        "首次列场19",
+        "只核首次出现，不追认取得或修复",
+        "",
+        "19抗撞，46进矿前复验",
+        "54失去自走能力，被A22拖回",
+        "无返修、复测、运抵三项则留后方，雪关不用",
+        "C｜非实际库存",
+        "",
+        "RC-B2-022/058｜按岗位区分"
+      ],
+      [
+        "B2-A22",
+        "主力牵引车",
+        "北辰",
+        "B2-E018",
+        "候选",
+        "首次列场19",
+        "只核首次出现，不追认取得或修复",
+        "",
+        "24拖副车离场，54回救A21",
+        "89雪关弃置",
+        "需先卸前车并检查；不兼任万通重拖",
+        "C｜非实际库存",
+        "",
+        "RC-B2-022/058｜按岗位区分"
+      ],
+      [
+        "B2-A23",
+        "受损副车",
+        "北辰",
+        "B2-E018",
+        "候选",
+        "首次列场19",
+        "只核首次出现，不追认取得或修复",
+        "",
+        "19随队入厂后被掀翻",
+        "24被A22拖离，停运",
+        "无修复证据，不进矿区、不作雪关接车",
+        "C｜非实际库存",
+        "",
+        "RC-B2-022/058｜按岗位区分"
+      ],
+      [
+        "B2-A24",
+        "外围接应重卡",
+        "北辰",
+        "B2-E019",
+        "候选",
+        "首次列场20",
+        "只核首次出现，不追认取得或修复",
+        "",
+        "20留在园界接应，雪关79封路",
+        "抽调后原运输岗少一车，须放弃相应运力",
+        "占外围45车中的一个名额，不是矿场被拖回的A21",
+        "C｜非实际库存",
+        "",
+        "RC-B2-022/058｜按岗位区分"
+      ],
+      [
+        "B2-A25",
+        "低温发动机样车",
+        "北辰",
+        "B2-E019",
+        "候选",
+        "首次列场26",
+        "只核首次出现，不追认取得或修复",
+        "",
+        "26驶离，34冷启验证",
+        "82离开，90按空座接人",
+        "雪关兼作指挥车，须在76章证明到场，不再另计一车",
+        "C｜非实际库存",
+        "",
+        "RC-B2-022/058｜按岗位区分"
       ]
     ],
     "势力档案": [
@@ -10794,7 +10939,7 @@
         "B2-E006、B2-E019、B2-E032、B2-E035",
         "取得先手后毁约失援",
         "工业园48辆先头车为可达上限，现场角色见门禁403—405。雪关另按当场车号，不沿用48或登记总数。",
-        "副车拖离后待修，样车和原重卡分司机。矿场优先保主力车；雪关再救牵引车失败，丢西线指挥权、保有残部和整机。",
+        "A21矿后停运，A23厂后停运，A22雪关弃置，A24抽调封路，A25兼任指挥车接人。详见资产与能力。",
         "RC-B2-038",
         "C｜未批准"
       ],
@@ -16065,6 +16210,58 @@
         "",
         "600档若再发生一次矿场同额耗用则差75。若客户实供30发训练弹，江驰可余55，客户须另扣30；只提供训练许可则仍由江驰承担。",
         "同一弹种贯穿各车阶仅作试算，未定兼容性时停在换装处。装备价格、载重、支付和弹种未证，三档均不转正式库存。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3跨场复核",
+        "G1",
+        "北辰车辆复用",
+        "已复核",
+        "候选待证",
+        "A21—25，N099、102、103",
+        "",
+        "",
+        "工业园北辰3辆内场原车是A21/22/23，A24已在外围，A25从厂内取得。矿场只复用A21/22。雪关三辆为A24/25/22。",
+        "使用同车编号，不把五条资产记录再加到前述7、7、10辆的各场规模。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3跨场复核",
+        "G1",
+        "被拖回不等于修好",
+        "已复核",
+        "候选待证",
+        "A21/22/23、E026/035",
+        "",
+        "",
+        "工业园副车退出；矿后正面重卡也停运。雪关失去的牵引车正是前两场救过它们的车。贺峥为救它停追，因先前救过两次而有充分动机。",
+        "A22若没有卸车验收则不得到雪关。A24若无法调来，取消封路成果，不临时复活A21。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3跨场复核",
+        "G1",
+        "指挥车的代价",
+        "已复核",
+        "候选待证",
+        "A24/25、N030/047/103",
+        "",
+        "",
+        "82周放放掉的指挥车，90带贺峥离开。放走强敌的代价落实到下卷竞争，保住重拖则让许棠拿回救援车。",
+        "两者不可兼得。若82仍追上指挥车，须改写接人、整机去向及下卷竞争条件。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3跨场复核",
+        "G4",
+        "装备连续两次复验",
+        "已复核",
+        "候选待证",
+        "A10/A20、N100/101，暴击试算109、111、117",
+        "",
+        "",
+        "中档试值40章后余360，44验收失败则冻结360；通过矿战后余260，74验收失败则冻结260。两次都通过才可试算卷末25。",
+        "冻结是无法使用，不能写成打光。旧炮位不产生新武器，弃用装备的去向、重量和是否能转手待核。"
       ]
     ],
     "警告与返工": [
@@ -16102,7 +16299,7 @@
         "20线均具功能基础；L07采用跨原著功能组合，非直接复制同一完整创业事件",
         "长期分线M:P；阶段对标122—127、138—147；参考定位BK—BN；BQ阶段对标196—199，组织预收不能证明个人净利。 阶段对标200—239。 BS及阶段对标321—327。",
         "本书原创人物离职产权/客户/成本/订单及独立成长需D3/D4逐线闭合；所有具体场景深度仍待",
-        "核E001—041、N001—098、T01—09及门禁373—434；首货净额、万通可供库存、清障债权与机床运费不得重用。",
+        "核E001—041、N001—103、T01—09及门禁373—453；首货净额、万通可供库存、清障债权与机床运费不得重用。",
         "D3",
         "OPEN",
         "两组百章窗已补齐。唐念之有转售与议价证据，仍缺同批净利、唐雁退款恢复、罗成海净利和候选逐章真实间隔。退货到账有证，向导退款后复购仍缺同主体证据。"
@@ -21170,7 +21367,7 @@
             "values": [
               {
                 "userEnteredValue": {
-                  "stringValue": "第二本 · V43"
+                  "stringValue": "第二本 · V44"
                 },
                 "userEnteredFormat": {
                   "backgroundColor": {
@@ -39455,7 +39652,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "20线41条事件记录、98节点、20项资产能力、4份势力、9项交易含互斥替代。首轮见门禁350—353，复核373—449。17项首用差0—3章。"
+                  "stringValue": "20线41条事件记录、103节点、25项资产能力、4份势力、9项交易含互斥替代。首轮见门禁350—353，复核373—449。17项首用差0—3章。"
                 },
                 "userEnteredFormat": {
                   "verticalAlignment": "TOP",
@@ -39464,7 +39661,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "先核门禁435—449及暴击试算102—124。不能把试算当成实收。补战损维修、级别与支付来源，同时复核同地试车、副手、护具前提。"
+                  "stringValue": "先查门禁450—453与A21—25、N099—103。人员、运力、兼容及实际库存未核准；首登、同地和资源复核后再判D3。"
                 },
                 "userEnteredFormat": {
                   "verticalAlignment": "TOP",
@@ -65123,7 +65320,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "唐雁尚未正式同行"
+                  "stringValue": "四级改造先核A10能否保留，若不能则A20冻结。唐雁尚未正式同行。"
                 }
               },
               {
@@ -65212,7 +65409,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "牵引车在矿场只回救北辰主力车。若主力被拖走，雪关前须有维修与复测，否则不可自行参战。"
+                  "stringValue": "A21由A22拖回后方待修。A22卸车、检验后才去雪关。A23未修，不进入矿区。"
                 }
               },
               {
@@ -65657,7 +65854,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "未验收不得升级"
+                  "stringValue": "未验收不得升级。五级只增加席位与空间，旧装备复验后沿用；没有新武器和弹药的免费入账。"
                 }
               },
               {
@@ -65701,7 +65898,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "北辰先用重卡逼退讨车队"
+                  "stringValue": "北辰调外围A24重卡封路，以A25样车指挥。A21停运迫使贺峥牺牲原运输岗位。"
                 }
               },
               {
@@ -65711,7 +65908,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "77章唐雁探旧路，贺峥从重拖试转判断去向，79章主路逼退讨车队时另派人先移车。"
+                  "stringValue": "77章唐雁探旧路，贺峥从重拖试转判断去向，79章主路逼退讨车队时另派人先移车。81章贺峥在坡顶下车接管A22救援调度，交代原司机将A25开到接应点待命。82章周放放走的是车和司机，贺峥仍留坡顶。"
                 }
               },
               {
@@ -65988,7 +66185,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "89章主力牵引车确认无法回收，90章由留场指挥车接核心人员过关，贺峥失去西线指挥权。"
+                  "stringValue": "89章弃A22，90章改乘82章脱离的A25指挥车，保住整机，失去西线指挥权。"
                 }
               },
               {
@@ -69160,7 +69357,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "撤回自家牵引，留住主力车"
+                  "stringValue": "A22撤回救A21，车被拖出但无法自走，北辰放弃替江驰承运模具"
                 }
               },
               {
@@ -69275,7 +69472,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "主力车损失"
+                  "stringValue": "弃置A22，A21早已停运，不在这里重复计损"
                 }
               },
               {
@@ -72094,6 +72291,281 @@
                 }
               }
             ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-N099"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-E019"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-L05"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "节点"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 20
+                }
+              },
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "副车侧翻，外援尚未入场"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "贺峥把接应重卡留在园界维持运输，放弃把所有车挤进装卸区"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "编号A24，留外围有后果，不能回填为现场战力"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "RC-B2-058"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "C｜未批准"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-N100"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-E025"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-L10"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "节点"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 44
+                }
+              },
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "平台升级不发新装备"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "周放按旧清单点回A10与A20，许棠验收原设备是否仍可用"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "若不兼容则冻结矿场旧枪支援；验收不计新首用"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "RC-B2-012"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "C｜未批准"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-N101"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-E031"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-L10"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "节点"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 74
+                }
+              },
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "新作战席不等于获得新武器"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "仅保留验收过的A10与前段余量，重武器及副炮位不加入本卷胜负条件"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "若无法保留，雪关及隧道支援全部回退，不自动补弹"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "RC-B2-061"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "C｜未批准"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-N102"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-E032"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-L05"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "节点"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 76
+                }
+              },
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "主力重卡仍在后方"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "贺峥取消一路运输，调A24守关，自己用已兑现低温优势的样车指挥"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "先核到场和司机，运输交付延期，不能一车兼两岗"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "RC-B2-058"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "C｜未批准"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-N103"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-E035"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-L05"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "节点"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 90
+                }
+              },
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "牵引车无法挽回"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "A25原司机依约接回留在坡顶的贺峥，按空座带走核心人员，其他人另按原车核。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "保住整机却丢牵引和西线指挥权，不当作新得车辆"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "RC-B2-058"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "C｜未批准"
+                }
+              }
+            ]
           }
         ],
         "fields": "userEnteredValue"
@@ -74904,7 +75376,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "三级同装候选；未取得不执行"
+                  "stringValue": "44、74章各验一次旧设备。任一次失败则冻结后段使用。"
                 }
               },
               {
@@ -75596,7 +76068,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "不把枪柜容量当实收，不预支后续战利品"
+                  "stringValue": "能继续使用才结转。换装不复制库存；另获弹种必须独立建账。"
                 }
               },
               {
@@ -75608,6 +76080,336 @@
               {
                 "userEnteredValue": {
                   "stringValue": "RC-B2-067｜待审"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-A21"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "正面重卡"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "北辰"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-E019"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "首次列场19"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "只核首次出现，不追认取得或修复"
+                }
+              },
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "19抗撞，46进矿前复验"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "54失去自走能力，被A22拖回"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "无返修、复测、运抵三项则留后方，雪关不用"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "C｜非实际库存"
+                }
+              },
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "RC-B2-022/058｜按岗位区分"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-A22"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "主力牵引车"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "北辰"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-E018"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "首次列场19"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "只核首次出现，不追认取得或修复"
+                }
+              },
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "24拖副车离场，54回救A21"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "89雪关弃置"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "需先卸前车并检查；不兼任万通重拖"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "C｜非实际库存"
+                }
+              },
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "RC-B2-022/058｜按岗位区分"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-A23"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "受损副车"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "北辰"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-E018"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "首次列场19"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "只核首次出现，不追认取得或修复"
+                }
+              },
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "19随队入厂后被掀翻"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "24被A22拖离，停运"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "无修复证据，不进矿区、不作雪关接车"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "C｜非实际库存"
+                }
+              },
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "RC-B2-022/058｜按岗位区分"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-A24"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "外围接应重卡"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "北辰"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-E019"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "首次列场20"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "只核首次出现，不追认取得或修复"
+                }
+              },
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "20留在园界接应，雪关79封路"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "抽调后原运输岗少一车，须放弃相应运力"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "占外围45车中的一个名额，不是矿场被拖回的A21"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "C｜非实际库存"
+                }
+              },
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "RC-B2-022/058｜按岗位区分"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-A25"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "低温发动机样车"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "北辰"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-E019"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "首次列场26"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "只核首次出现，不追认取得或修复"
+                }
+              },
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "26驶离，34冷启验证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "82离开，90按空座接人"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "雪关兼作指挥车，须在76章证明到场，不再另计一车"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "C｜非实际库存"
+                }
+              },
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "RC-B2-022/058｜按岗位区分"
                 }
               }
             ]
@@ -75819,7 +76621,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "副车拖离后待修，样车和原重卡分司机。矿场优先保主力车；雪关再救牵引车失败，丢西线指挥权、保有残部和整机。"
+                  "stringValue": "A21矿后停运，A23厂后停运，A22雪关弃置，A24抽调封路，A25兼任指挥车接人。详见资产与能力。"
                 }
               },
               {
@@ -95345,6 +96147,210 @@
                 }
               }
             ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3跨场复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G1"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "北辰车辆复用"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "已复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "A21—25，N099、102、103"
+                }
+              },
+              {},
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "工业园北辰3辆内场原车是A21/22/23，A24已在外围，A25从厂内取得。矿场只复用A21/22。雪关三辆为A24/25/22。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "使用同车编号，不把五条资产记录再加到前述7、7、10辆的各场规模。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3跨场复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G1"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "被拖回不等于修好"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "已复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "A21/22/23、E026/035"
+                }
+              },
+              {},
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "工业园副车退出；矿后正面重卡也停运。雪关失去的牵引车正是前两场救过它们的车。贺峥为救它停追，因先前救过两次而有充分动机。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "A22若没有卸车验收则不得到雪关。A24若无法调来，取消封路成果，不临时复活A21。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3跨场复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G1"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "指挥车的代价"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "已复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "A24/25、N030/047/103"
+                }
+              },
+              {},
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "82周放放掉的指挥车，90带贺峥离开。放走强敌的代价落实到下卷竞争，保住重拖则让许棠拿回救援车。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "两者不可兼得。若82仍追上指挥车，须改写接人、整机去向及下卷竞争条件。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3跨场复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "装备连续两次复验"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "已复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "A10/A20、N100/101，暴击试算109、111、117"
+                }
+              },
+              {},
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "中档试值40章后余360，44验收失败则冻结360；通过矿战后余260，74验收失败则冻结260。两次都通过才可试算卷末25。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "冻结是无法使用，不能写成打光。旧炮位不产生新武器，弃用装备的去向、重量和是否能转手待核。"
+                }
+              }
+            ]
           }
         ],
         "fields": "userEnteredValue"
@@ -95791,7 +96797,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "核E001—041、N001—098、T01—09及门禁373—434；首货净额、万通可供库存、清障债权与机床运费不得重用。"
+                  "stringValue": "核E001—041、N001—103、T01—09及门禁373—453；首货净额、万通可供库存、清障债权与机床运费不得重用。"
                 }
               },
               {
