@@ -53,14 +53,14 @@
     {
       "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品总导航.md",
-      "revision": "AIABs5-0nNMjL4Z5oYWJc5BGIkQuKUr8quj7XmSEYuVNXsJNLZGoA_DJ1xzOCzCyD8jHR4sitvGdw4ViUvFkzCCkqBj-0_OxamnSNPTejDg",
+      "revision": "AIABs58sBYxdLP0paOCmQMvVv07AYQNcBYLLbwDm3hBEyot0J1Gltt2mq7gcuo_3FGvbdkIBnVWdUSUqGABbX6UPncZSPTR2DPPUw7oAU48",
       "paragraphs": 29,
-      "characters": 3432,
-      "representation": "2026-12-24 GATE-04逐笔资金与局部节奏；全文回读一致，39C，未放行。",
+      "characters": 3507,
+      "representation": "2026-12-24 GATE-05四阶机械依赖分支；全文回读一致，39C，未放行。",
       "modified_time": "2026-12-24T21:54:31.773Z",
       "current_version": "V2",
-      "verified_commit": "9768a73f26fd2309846fadd667082fc9dd7e2f6d",
-      "git_blob": "61ad1fa732bda49fd8ba26ba1a8c63714e567510"
+      "verified_commit": "849e303279a863dd6ca40fce60e6f1bc7caa9b2c",
+      "git_blob": "46aea46abf6d1a5f323c0b48de81027b5a3dff12"
     },
     {
       "id": "1uzFsCHne4-rqLEJvrFIYqgze5VyABUbt87HD22p1xrI",
@@ -152,12 +152,12 @@
     {
       "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
       "path": "末日小说/第一本－末世：我的房车无限强化/审核与当前任务/执行与审核清单.md",
-      "revision": "AIABs59SjO24tfd163mhXCnp3JVtsLfv_eHtQg6xXq2wgOK-E7i3rBxcI2qbY6G2P3bMaY97zuUXTyP7maZjxZSQJwmOJCqU6fYUxZJmQUc",
-      "paragraphs": 1149,
-      "characters": 212437,
-      "representation": "2026-12-24 GATE-04逐笔资金与局部节奏；全文回读一致，39C，未放行。",
-      "modified_time": "2026-12-24T21:44:51.908Z",
-      "verified_commit": "0900aa6b3fe81130c2f0c0cdd24904eda7433461",
+      "revision": "AIABs58vAAhORmqwLQc001u0fQRHD-FlFMXQeonsEAYzvH19fUx7ldzcDMHYM2NDzk94rMK-SulP6AzgY_alvd-W3jVNtf3PqiHny9DZMho",
+      "paragraphs": 1150,
+      "characters": 213811,
+      "representation": "2026-12-24 GATE-05四阶机械依赖分支；全文回读一致，39C，未放行。",
+      "modified_time": "2026-12-24T21:54:01.377Z",
+      "verified_commit": "d5aa3cc2f0b6dd8f0757e97aa53f01b4b0dcf4ed",
       "history_recovery": {
         "old_commit": "b10ac62c23ea07e954f291b240f0c0576a8a31a7",
         "old_blob": "187a474667f29cec3bb4846154785484c8a98b27",
@@ -172,7 +172,7 @@
         "native_copy_id": "1nfwXB_-M8egG2JWBCHKdKl84s5xuWU9sTgy0fHpM2BY",
         "native_copy_paragraph_style_match": true
       },
-      "git_blob": "f547eb0e57831b6ef1f1a377c49dee79d46a2ec5"
+      "git_blob": "e0c25e4eb69ad45da5321cb0df17e95369d0645f"
     },
     {
       "id": "1WXDCxuY_SEiT7u78hx9Mx1n6qByHsxKzdUKtyJrOylw",
@@ -189,13 +189,13 @@
     {
       "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
       "path": "末日小说/第一本－末世：我的房车无限强化/剧情总纲与分卷大纲/第一卷收尾与第二卷北岭篇大纲（待终审）.md",
-      "revision": "AIABs58cNQ3tK4Qq-fgTsqZW08s_GbpbzEDLder3C_yUOzUsy6OZBot52QCXcccYTezEDqLFfLKmZvmaoxcb8YykpS52i7cFM8UBXlCqeZM",
+      "revision": "AIABs5-LcTD-IxqEdNKOLTE9Bbh48jH1m3GYC3wNWSzx5_coH7uM-LgDhOGt6gii6zs_YIeLxOHwLizjA5IaUCpd4xefnzZUO6SxHzeSpgM",
       "paragraphs": 2027,
-      "characters": 461097,
-      "representation": "2026-12-24 GATE-04逐笔资金与局部节奏；全文回读一致，39C，未放行。",
-      "verified_commit": "a9f76ce8ab9caa218c4f74118e1f458cfd823c13",
-      "git_blob": "488487127058e01f50f0f66d9dd1161675a6dacf",
-      "modified_time": "2026-12-24T21:43:18.640Z"
+      "characters": 465277,
+      "representation": "2026-12-24 GATE-05四阶机械依赖分支；全文回读一致，39C，未放行。",
+      "verified_commit": "69c1c626b3b007b2ae1499d73102cf031c9d5761",
+      "git_blob": "950b644aa66da69503579f87f915ae5e5460e699",
+      "modified_time": "2026-12-24T21:52:21.903Z"
     },
     {
       "id": "1j0p-0eC4wLDxkGtU8o_PCCO_Pn4925AIAtc5PYJ_w_k",
@@ -10478,22 +10478,22 @@
       },
       "creative_resumption_sync": {
         "date": "2026-12-24",
-        "scope": "GATE-03及GATE-04；11种资金压力情境、6张旧章卡和6张JMAP修订、175/176局部结构备选。",
+        "scope": "GATE-05 X4双件交割、资格、分份、个人挑战与霆石冲突解耦；14章卡、12 JMAP、1断点。",
         "files": [
           {
             "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
-            "commit": "a9f76ce8ab9caa218c4f74118e1f458cfd823c13",
-            "blob": "488487127058e01f50f0f66d9dd1161675a6dacf"
+            "commit": "69c1c626b3b007b2ae1499d73102cf031c9d5761",
+            "blob": "950b644aa66da69503579f87f915ae5e5460e699"
           },
           {
             "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
-            "commit": "0900aa6b3fe81130c2f0c0cdd24904eda7433461",
-            "blob": "f547eb0e57831b6ef1f1a377c49dee79d46a2ec5"
+            "commit": "d5aa3cc2f0b6dd8f0757e97aa53f01b4b0dcf4ed",
+            "blob": "e0c25e4eb69ad45da5321cb0df17e95369d0645f"
           },
           {
             "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
-            "commit": "9768a73f26fd2309846fadd667082fc9dd7e2f6d",
-            "blob": "61ad1fa732bda49fd8ba26ba1a8c63714e567510"
+            "commit": "849e303279a863dd6ca40fce60e6f1bc7caa9b2c",
+            "blob": "46aea46abf6d1a5f323c0b48de81027b5a3dff12"
           }
         ],
         "parallel_baseline": "d96b305d3ba6384e96c9ddc890a4f7959324b0c9",
@@ -10539,16 +10539,26 @@
           },
           "GATE04_changed_paragraphs": 14,
           "GATE04_changed_old_cards": 6,
-          "GATE04_changed_JMAP_rows": 6
+          "GATE04_changed_JMAP_rows": 6,
+          "GATE05_changed_old_cards": 14,
+          "GATE05_changed_JMAP_rows": 12,
+          "GATE05_full_chapters_reread": 8,
+          "X4_stress_conditional_P": {
+            "both_items_missing": 66,
+            "qualification_not_met": 67,
+            "own_plate_invalid": 69,
+            "trade_share_missing": 71,
+            "coercion_absent": 70
+          }
         },
         "status": "PLAN_REWORK_HOLD",
         "navigation_sync": {
           "status": "PASS_EXACT_READBACK",
           "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
-          "commit": "9768a73f26fd2309846fadd667082fc9dd7e2f6d",
-          "checkpoint": "GATE-04逐笔资金与175/176节奏备选，39C"
+          "commit": "849e303279a863dd6ca40fce60e6f1bc7caa9b2c",
+          "checkpoint": "GATE-05 X4依赖，39C"
         },
-        "next": "J193—224能力资格、独立材料及实战结果；旧168—177弱窗实质修复；39C、作者硬设定集中确认、正式双90%及终审。"
+        "next": "陆/叶/小满资格及独立能力结果，旧弱窗及兽王工程链；39C、作者硬设定集中确认、正式双90%及终审。"
       }
     }
   }
