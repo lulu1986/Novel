@@ -53,14 +53,14 @@
     {
       "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品总导航.md",
-      "revision": "AIABs5_7MhPU70HtJ_8citPizhilySCD6GQzoyE76Ekt3dETraW2bwazvqCRg7iHCOp89KdIJ1TCBM8YLNT7kRssmISWjnkogPOiqM9KQFI",
+      "revision": "AIABs59HrAp_pk-fIfr2UqAIJu5BudYXX1sxonYcKKJZOQNP-X0qyr38u_H_nwfvI_OzX4lFKG6nBRoq2s7P-MhxXYUO2IwK2nN-JGZlLqE",
       "paragraphs": 29,
-      "characters": 3295,
-      "representation": "2026-12-24 D6R6 MAP-06—09合流；全文回读一致，46槽59K预审；不放行。",
-      "modified_time": "2026-12-24T15:42:48.904Z",
+      "characters": 3332,
+      "representation": "2026-12-24 D6R6 MAP-10；全文回读一致，52槽69K预审；不放行。",
+      "modified_time": "2026-12-24T16:55:42.334Z",
       "current_version": "V2",
-      "verified_commit": "6e467d5c4d7842b094d294ba9c753f87bc48549a",
-      "git_blob": "b79b01882b9c42fe8519805e47a7ba85a1f3d0a5"
+      "verified_commit": "2d63fdd64bb0a52955e5731f69f2cc10b9bbeaef",
+      "git_blob": "06a36b9fd50bcc52c867312610bc8eb071f28470"
     },
     {
       "id": "1uzFsCHne4-rqLEJvrFIYqgze5VyABUbt87HD22p1xrI",
@@ -152,12 +152,12 @@
     {
       "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
       "path": "末日小说/第一本－末世：我的房车无限强化/审核与当前任务/执行与审核清单.md",
-      "revision": "AIABs58yiAm4aimuH8P4WzaauqnZ_Li-FKKMmbqUrkEqjnjY_DedS8_DJbrqdYfI9ytkA7E7iS2QuP1qHXu6EBswFDEb0TPj0roFh37Xtak",
-      "paragraphs": 1103,
-      "characters": 203098,
-      "representation": "2026-12-24 D6R6 MAP-06—09合流；全文回读一致，46槽59K预审；不放行。",
-      "modified_time": "2026-12-24T15:42:17.250Z",
-      "verified_commit": "4f83ccf5094b5551bccc94cf12a0d0245d69e564",
+      "revision": "AIABs59TAYTyGLgy_gt_LNB6iFizdSYQOMm6T4B1ltxT9BbcE4KhqmKfQvcp2Da_76ROCrkjB_ICPi1C5YvETVl3RHmO716VY1XKDjhn3w8",
+      "paragraphs": 1104,
+      "characters": 203793,
+      "representation": "2026-12-24 D6R6 MAP-10；全文回读一致，52槽69K预审；不放行。",
+      "modified_time": "2026-12-24T15:53:57.966Z",
+      "verified_commit": "db20c1e07d9181a093d779606dd06500a06d5faf",
       "history_recovery": {
         "old_commit": "b10ac62c23ea07e954f291b240f0c0576a8a31a7",
         "old_blob": "187a474667f29cec3bb4846154785484c8a98b27",
@@ -172,7 +172,7 @@
         "native_copy_id": "1nfwXB_-M8egG2JWBCHKdKl84s5xuWU9sTgy0fHpM2BY",
         "native_copy_paragraph_style_match": true
       },
-      "git_blob": "d8dbc5021d1d66f297ad87a7f4d6a12c35bd96c8"
+      "git_blob": "ca7df2a138c85e04e191685475c996bbb702a43a"
     },
     {
       "id": "1WXDCxuY_SEiT7u78hx9Mx1n6qByHsxKzdUKtyJrOylw",
@@ -189,13 +189,13 @@
     {
       "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
       "path": "末日小说/第一本－末世：我的房车无限强化/剧情总纲与分卷大纲/第一卷收尾与第二卷北岭篇大纲（待终审）.md",
-      "revision": "AIABs59kyE36_BbqBMWcAZSmbr17SSLABLf9o6lxT1l1QCQ1G4bEVZyEcWQII9WOZaKQ6UdvE6h3Zfbzuza2VYmm-uPUgqLHj_D5fZNGMsU",
-      "paragraphs": 2016,
-      "characters": 425840,
-      "representation": "2026-12-24 D6R6 MAP-06—09合流；全文回读一致，46槽59K预审；不放行。",
-      "verified_commit": "c2b835c918d91ff9aa191d1da1f4b7533c1c69d7",
-      "git_blob": "249810e8e5a8a3d5b7019a4464caf9bdcaaa161c",
-      "modified_time": "2026-12-24T15:41:05.520Z"
+      "revision": "AIABs5_N31ifQk7HZ2fiD5Dyv0qUDsTSpWxnn6vG-d7RED36FR9cnH5SSy5ZLGGn5dWVuscPoyeoDbt6d1XPWYdeb8vEzV8Xct5TfeaA_qM",
+      "paragraphs": 2017,
+      "characters": 429655,
+      "representation": "2026-12-24 D6R6 MAP-10；全文回读一致，52槽69K预审；不放行。",
+      "verified_commit": "1ab334cee8d5258ff5387eded187727b5df269ec",
+      "git_blob": "1b253ad5e015634a348e6dbc6da2e34adeb92b96",
+      "modified_time": "2026-12-24T15:52:52.325Z"
     },
     {
       "id": "1j0p-0eC4wLDxkGtU8o_PCCO_Pn4925AIAtc5PYJ_w_k",
@@ -10478,22 +10478,22 @@
       },
       "creative_resumption_sync": {
         "date": "2026-12-24",
-        "scope": "MAP-06/07并行J148—153八K与本次MAP-08/09 J154—163十三K合流；现行主纲唯一JMAP。",
+        "scope": "MAP-10在MAP-09基础新增J164—169十K；现行主纲唯一JMAP。",
         "files": [
           {
             "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
-            "commit": "c2b835c918d91ff9aa191d1da1f4b7533c1c69d7",
-            "blob": "249810e8e5a8a3d5b7019a4464caf9bdcaaa161c"
+            "commit": "1ab334cee8d5258ff5387eded187727b5df269ec",
+            "blob": "1b253ad5e015634a348e6dbc6da2e34adeb92b96"
           },
           {
             "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
-            "commit": "4f83ccf5094b5551bccc94cf12a0d0245d69e564",
-            "blob": "d8dbc5021d1d66f297ad87a7f4d6a12c35bd96c8"
+            "commit": "db20c1e07d9181a093d779606dd06500a06d5faf",
+            "blob": "ca7df2a138c85e04e191685475c996bbb702a43a"
           },
           {
             "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
-            "commit": "6e467d5c4d7842b094d294ba9c753f87bc48549a",
-            "blob": "b79b01882b9c42fe8519805e47a7ba85a1f3d0a5"
+            "commit": "2d63fdd64bb0a52955e5731f69f2cc10b9bbeaef",
+            "blob": "06a36b9fd50bcc52c867312610bc8eb071f28470"
           }
         ],
         "parallel_baseline": "d96b305d3ba6384e96c9ddc890a4f7959324b0c9",
@@ -10505,26 +10505,26 @@
           "K_candidate": 161,
           "P_conditional_original_upper_bound": 101,
           "FUN": 24,
-          "reviewed_slots": 46,
-          "reviewed_K": 59,
+          "reviewed_slots": 52,
+          "reviewed_K": 69,
           "A": 9,
-          "B": 40,
-          "C": 10,
-          "conditional_mechanism_fit": 49,
-          "remaining_slots": 70,
-          "remaining_K": 102,
-          "actual_full_chapters_reread": 26,
-          "changed_JMAP_rows": 10,
-          "changed_old_cards": 7
+          "B": 49,
+          "C": 11,
+          "conditional_mechanism_fit": 58,
+          "remaining_slots": 64,
+          "remaining_K": 92,
+          "actual_full_chapters_reread": 19,
+          "changed_JMAP_rows": 6,
+          "changed_old_cards": 5
         },
         "status": "PLAN_REWORK_HOLD",
         "navigation_sync": {
           "status": "PASS_EXACT_READBACK",
           "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
-          "commit": "6e467d5c4d7842b094d294ba9c753f87bc48549a",
-          "checkpoint": "MAP-09 J164（旧168）"
+          "commit": "2d63fdd64bb0a52955e5731f69f2cc10b9bbeaef",
+          "checkpoint": "MAP-10 J170（旧175）"
         },
-        "next": "J164旧168兽王真实压制与主动避战；N041/N043 C、K-165 C、N026/N127不得当已完成研究对价；N039首次交割归槽待核，旧200/233直接L号、N032 C及N025/088/100增强待核；原101条件上限非已通过，正式门禁保留。"
+        "next": "J170旧175枯骨利益冲突与强敌兑现；N051 C中级药220起点适用上限、真实新批和对价；N041/N043、K-165、N026/N127、N032 C，N039首次交割归槽，旧200/233直接L号及N025/088/100增强待核；原101条件上限非已通过，正式门禁保留。"
       }
     }
   }
