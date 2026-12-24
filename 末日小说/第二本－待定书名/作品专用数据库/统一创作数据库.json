@@ -1,10 +1,10 @@
 {
   "id": "1UGdlHA9fj28_utRLNbTYyTWYFijPNq6aY2FAQGWEawU",
-  "modified": "2026-12-24T21:51:32.896Z",
+  "modified": "2026-12-24T22:00:57.354Z",
   "sheets": {
     "使用说明": [
       [
-        "第二本 · V45",
+        "第二本 · V46",
         "统一创作数据库",
         "B2-PLAN-001"
       ],
@@ -51,7 +51,7 @@
       [
         "下一断点",
         "D2原著研究通过｜D3候选｜主参考前100审计及累计EVT/P/R见阶段对标95行。96—115行按长期分线L01—20逐线对照。主/副/雪分别指全民公路、移动城市、暴雪末日；E指R04-E，RC指RC-B2-。章差按后章减前章；未列章不等于无成长。复核不增加实读或事件。",
-        "阶段对标200—239为八人各五窗。G列为较上窗新增样本及边界，H列为候选，I列为累计。按正文姓名精确命中章去重，仅作定位，含回忆、漏别称；章差只算同线样本，非真实空窗或升级次数。副参考1—100连续实读，240—258场景、259—263经营与战损。264—295为主参考逐战规模、反制、损耗与恢复复核。296—300为累计交织及核心事件闭合跨度。301—310为去金手指测试，逐项见参考事件链I列。311—327为商业主导、实物结算、个人收益与退款边界。328—336为跨窗结果，337—357为20线候选区间，358—364为承诺与分支。365—397为复核、章末推进、八段验收及新增场景。D3读事件生命周期、节点与伏笔、资产与能力、势力档案。E为分线事件，含同场子项，不作核心密度。节点章为拟排，首轮查门禁审查350—353，返工见373—464、暴击试算15—124及交易ECO。D3拟排以事件和节点为准，设定原案及D2旧窗口只作对照；待补证。"
+        "阶段对标200—239为八人各五窗。G列为较上窗新增样本及边界，H列为候选，I列为累计。按正文姓名精确命中章去重，仅作定位，含回忆、漏别称；章差只算同线样本，非真实空窗或升级次数。副参考1—100连续实读，240—258场景、259—263经营与战损。264—295为主参考逐战规模、反制、损耗与恢复复核。296—300为累计交织及核心事件闭合跨度。301—310为去金手指测试，逐项见参考事件链I列。311—327为商业主导、实物结算、个人收益与退款边界。328—336为跨窗结果，337—357为20线候选区间，358—364为承诺与分支。365—397为复核、章末推进、八段验收及新增场景。D3读事件生命周期、节点与伏笔、资产与能力、势力档案。E为分线事件，含同场子项，不作核心密度。节点章为拟排，首轮查门禁审查350—353，返工见373—474、暴击试算15—159及交易ECO。D3拟排以事件和节点为准，设定原案及D2旧窗口只作对照；待补证。"
       ]
     ],
     "参考定位": [
@@ -2397,6 +2397,356 @@
         "=MAX(0,-C117)",
         "=C114",
         "负数只说明预案不能执行"
+      ],
+      [
+        "行车席试排｜含司机",
+        "需求人数",
+        "本车可用席",
+        "同程另车余席",
+        "合计空席差",
+        "缺席数",
+        "限制",
+        "仅负值表示不够，零为满员"
+      ],
+      [
+        "19 A21",
+        2,
+        2,
+        0,
+        "=C126+D126-B126",
+        "=MAX(0,-E126)",
+        "贺峥与替驾",
+        "副车司机仍在A23"
+      ],
+      [
+        "24 A22",
+        2,
+        2,
+        0,
+        "=C127+D127-B127",
+        "=MAX(0,-E127)",
+        "司机与A23司机",
+        "26才换驾，不提前占A21"
+      ],
+      [
+        "46 满仓号",
+        4,
+        4,
+        0,
+        "=C128+D128-B128",
+        "=MAX(0,-E128)",
+        "江、许、周、唐",
+        "先在44验行车席"
+      ],
+      [
+        "46 设备车",
+        2,
+        2,
+        0,
+        "=C129+D129-B129",
+        "=MAX(0,-E129)",
+        "原司机与副手",
+        "副手先跟唐雁核撤离线"
+      ],
+      [
+        "54 A22",
+        2,
+        2,
+        0,
+        "=C130+D130-B130",
+        "=MAX(0,-E130)",
+        "司机与A21司机",
+        "若贺峥非A21司机且也同行须另核"
+      ],
+      [
+        "56 设备车单程全员同出",
+        5,
+        2,
+        0,
+        "=C131+D131-B131",
+        "=MAX(0,-E131)",
+        "原司机、副手及三名失能车司机",
+        "不计井下人员，几次短驳另算"
+      ],
+      [
+        "87 满仓号",
+        4,
+        4,
+        0,
+        "=C132+D132-B132",
+        "=MAX(0,-E132)",
+        "四人回座",
+        "无人随拖才成立"
+      ],
+      [
+        "89 A24",
+        2,
+        2,
+        0,
+        "=C133+D133-B133",
+        "=MAX(0,-E133)",
+        "司机与A22司机",
+        "须先验撤人通路"
+      ],
+      [
+        "90 A25",
+        2,
+        2,
+        0,
+        "=C134+D134-B134",
+        "=MAX(0,-E134)",
+        "司机与贺峥",
+        "没有其他空位"
+      ],
+      [
+        "90 A24无法接人",
+        3,
+        2,
+        0,
+        "=C135+D135-B135",
+        "=MAX(0,-E135)",
+        "A25另接A22司机",
+        "替代134行，不能叠加"
+      ],
+      [
+        "98 满仓号少一席",
+        4,
+        3,
+        0,
+        "=C136+D136-B136",
+        "=MAX(0,-E136)",
+        "少席压力",
+        "不能靠床位补足"
+      ],
+      [
+        "矿区短驳｜到安全点后原车返回",
+        "待送人数",
+        "每趟乘客席",
+        "往返分钟",
+        "须往返次数",
+        "合计分钟",
+        "可用分钟",
+        "剩余分钟"
+      ],
+      [
+        "副手最后随设备车离场",
+        "=F131",
+        1,
+        12,
+        "=ROUNDUP(B138/C138,0)",
+        "=D138*E138",
+        30,
+        "=G138-F138"
+      ],
+      [
+        "副手最后随设备车离场",
+        "=F131",
+        1,
+        12,
+        "=ROUNDUP(B139/C139,0)",
+        "=D139*E139",
+        40,
+        "=G139-F139"
+      ],
+      [
+        "副手最后随设备车离场",
+        "=F131+2",
+        1,
+        12,
+        "=ROUNDUP(B140/C140,0)",
+        "=D140*E140",
+        40,
+        "=G140-F140"
+      ],
+      [
+        "副手最后随设备车离场",
+        "=F131",
+        1,
+        10,
+        "=ROUNDUP(B141/C141,0)",
+        "=D141*E141",
+        30,
+        "=G141-F141"
+      ],
+      [
+        "串行窗口｜自设分钟，非真实工时",
+        "可用",
+        "等候/卸件",
+        "作业",
+        "复测",
+        "移交/离开",
+        "合计",
+        "余量"
+      ],
+      [
+        "21 厂内重装",
+        30,
+        3,
+        17,
+        3,
+        2,
+        "=SUM(C143:F143)",
+        "=B143-G143"
+      ],
+      [
+        "21 交割再迟6分",
+        30,
+        "=C143+6",
+        "=D143",
+        "=E143",
+        "=F143",
+        "=SUM(C144:F144)",
+        "=B144-G144"
+      ],
+      [
+        "28 卸货归还绞盘",
+        60,
+        15,
+        25,
+        10,
+        5,
+        "=SUM(C145:F145)",
+        "=B145-G145"
+      ],
+      [
+        "28 货主迟到10分",
+        60,
+        "=C145+10",
+        "=D145",
+        "=E145",
+        "=F145",
+        "=SUM(C146:F146)",
+        "=B146-G146"
+      ],
+      [
+        "44 换装含首次复验",
+        90,
+        15,
+        45,
+        20,
+        5,
+        "=SUM(C147:F147)",
+        "=B147-G147"
+      ],
+      [
+        "50—55 升降车首趟前",
+        60,
+        10,
+        30,
+        15,
+        5,
+        "=SUM(C148:F148)",
+        "=B148-G148"
+      ],
+      [
+        "55 若须返修再试",
+        60,
+        10,
+        40,
+        30,
+        5,
+        "=SUM(C149:F149)",
+        "=B149-G149"
+      ],
+      [
+        "74 换装含第二次复验",
+        90,
+        20,
+        45,
+        20,
+        5,
+        "=SUM(C150:F150)",
+        "=B150-G150"
+      ],
+      [
+        "93—97 停车保电",
+        30,
+        5,
+        12,
+        8,
+        3,
+        "=SUM(C151:F151)",
+        "=B151-G151"
+      ],
+      [
+        "97 再试一次",
+        30,
+        5,
+        12,
+        16,
+        3,
+        "=SUM(C152:F152)",
+        "=B152-G152"
+      ],
+      [
+        "返程装货｜各维度独立归一为100",
+        "可用上限",
+        "必带",
+        "可舍自货",
+        "拟装货",
+        "不舍余量",
+        "全舍后余量",
+        "最少腾出量"
+      ],
+      [
+        "26 重量",
+        100,
+        65,
+        15,
+        27,
+        "=B154-C154-D154-E154",
+        "=B154-C154-E154",
+        "=MAX(0,-F154)"
+      ],
+      [
+        "26 连续货位",
+        100,
+        64,
+        16,
+        36,
+        "=B155-C155-D155-E155",
+        "=B155-C155-E155",
+        "=MAX(0,-F155)"
+      ],
+      [
+        "26 超限件替代",
+        100,
+        64,
+        16,
+        37,
+        "=B156-C156-D156-E156",
+        "=B156-C156-E156",
+        "=MAX(0,-F156)"
+      ],
+      [
+        "57 重量含矿",
+        100,
+        60,
+        30,
+        35,
+        "=B157-C157-D157-E157",
+        "=B157-C157-E157",
+        "=MAX(0,-F157)"
+      ],
+      [
+        "57 连续货位含矿",
+        100,
+        64,
+        26,
+        36,
+        "=B158-C158-D158-E158",
+        "=B158-C158-E158",
+        "=MAX(0,-F158)"
+      ],
+      [
+        "57 大一档模具",
+        100,
+        64,
+        26,
+        37,
+        "=B159-C159-D159-E159",
+        "=B159-C159-E159",
+        "=MAX(0,-F159)"
       ]
     ],
     "物资流水": [
@@ -2491,7 +2841,7 @@
         "D3候选",
         "REWORK / HOLD",
         "20线41条事件记录、103节点、25项资产能力、4份势力、9项交易含互斥替代。首轮见门禁350—353，复核373—449。17项首用差0—3章。",
-        "先查门禁450—464、A21—25、N099—103。人员已按岗位试排，座位、到场、恢复工时、兼容及实际库存未核准。"
+        "先查门禁465—474、试算125—159。席位、货位、工时已做边界测试，未确认参数。核承运协议、井下安置、物资权属与支付。"
       ],
       [
         "B2-PLAN-001 / XID05",
@@ -8214,7 +8564,7 @@
         46,
         54,
         56,
-        "A21由A22拖回后方待修。A22卸车、检验后才去雪关。A23未修，不进入矿区。",
+        "A21由A22拖回后方待修。A22卸车、检验后才去雪关。A23未修，不进入矿区。 试排贺峥亲驾A21。设备车先短驳后装货，安置和计时见门禁467—468。",
         "RC-B2-022｜功能参照，详见参考事件链",
         "C｜D3拟排，非密度统计"
       ],
@@ -9761,7 +10111,7 @@
         "节点",
         56,
         "",
-        "独自带路无法覆盖两端",
+        "46章副手搭设备车入场，56章需分守两端",
         "把刚核过的可通路段交副手复走，自己守升降口；收到回报才分批带人撤离",
         "先只委派一段，68章再放手返程。无副手在场要删。",
         "RC-B2-052＋L04",
@@ -16287,7 +16637,7 @@
         "",
         "",
         "19章贺峥驾A21，替班司机同乘。A22、A23各有司机。20章副车司机脱险，24章由A22带离，26章替班司机开A21，贺峥开A25。三辆自走各一司机，副车司机另占一席。",
-        "先验A22随车席和副车被拖条件。无席则由A21留下的乘员位接人，若均不可用，延后撤车。不能让受伤司机顶替。"
+        "先验A22随车席和副车被拖条件。无席则依466行等A21换驾，不能让受伤司机顶替。"
       ],
       [
         "B2-PLAN-001",
@@ -16405,6 +16755,136 @@
         "",
         "98章周放辨认江驰，许棠确认照明连续，唐雁报出口，江驰回座后才发车。99章外围后车司机报余群，100章确认两车分别退出，满仓号不折返。",
         "若后车失联，首领倒地只结局部战果。未核四人回位、司机状态和道路畅通，不能直接跨入下一卷。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3运力与时限",
+        "G1",
+        "岗位与席位",
+        "边界复核",
+        "候选待证",
+        "暴击试算125—136。《全民公路求生：我的房车无限进化》75章L15584—15665，复核分岗与信号。",
+        "",
+        "",
+        "参考中驾驶、副驾、作战室、后舱各自回报。满仓号拟在44和74两次停车验四个行车位置，江驰驾驶、唐雁看路、周放观察、许棠随车。维修、睡眠与行车分别验。",
+        "本书四席为最低需求假设，原文只支持分岗。床、餐椅和作业位置不自动算行车席。少席则先改分乘和到场顺序，98章撤回尤其不能借用已撤的车。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3运力与时限",
+        "G1",
+        "工业园换驾时差",
+        "边界复核",
+        "候选待证",
+        "试算126—127，E018—019、455",
+        "",
+        "",
+        "19章A21坐两人。24章A23司机随A22先退，26章才由替驾开A21，贺峥取样车。",
+        "撤销455行无席时直接借A21的默认条件。A22单座则副车司机须在安全点等到贺峥下车后再上A21。等不了先撤人，重排样车取得。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3运力与时限",
+        "G1",
+        "矿区入场与调度",
+        "边界复核",
+        "候选待证",
+        "试算128—131，E026、N096",
+        "",
+        "",
+        "46章唐雁随满仓号，副手经承运方同意随空载设备车进矿。贺峥试排亲驾A21，54章他与A22司机同车撤走，56章副手先复走，回报后守接收端。",
+        "若A21另有司机，A22两席不足。副手无搭乘协议、走不到接收端或无返回路线则重排交班，不给第68章凭空补一次带队经验。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3运力与时限",
+        "G1",
+        "矿场先送人再装设备",
+        "边界复核",
+        "候选待证",
+        "试算137—141，E026—027",
+        "",
+        "",
+        "56章待三名司机从险区撤到上车点后，设备车原司机分趟送到矿内安全点，副手在接收端逐一确认，设备装妥后由原车出矿途经安全点接上副手。每趟含上下车和空返。三趟各12分钟需36分钟，30分钟差6，40分钟余4。",
+        "只检验短驳，未含接人绕行、装设备、出矿和油耗。多两名同路乘客则60分钟。井下人数须另清点，安全点不等于出矿。无可靠安置，延后设备交割和装模具。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3运力与时限",
+        "G1",
+        "雪关北辰接应",
+        "边界复核",
+        "候选待证",
+        "试算133—135，A22、A24、A25",
+        "",
+        "",
+        "两车各两席时，89章A24司机接A22司机，90章A25接贺峥。让A24留在可回接的一侧会使封路提前解除，先验侧援已撤再放行。",
+        "若A24先走，A25只够司机和贺峥。剩余一人不能消失。贺峥要么留下等第二趟，要么弃下司机并承受失信后果，未定前不写全员撤离。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3运力与时限",
+        "G4",
+        "返程两项上限",
+        "边界复核",
+        "候选待证",
+        "试算153—156，T07—08",
+        "",
+        "",
+        "按各维独立上限100试排。重量只需减7，但整段装货位置须腾16。18章签约前先看实物尺寸，26章把那批占16位置的自货整批移出，留绞盘及救援附件。",
+        "不得把重量和货位相加。舍货需登记去向，未成交不算收入。合同件由36增至37时全舍仍差1，18章改约或取消交易，同时回退20章装备来源。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3运力与时限",
+        "G4",
+        "卸矿的必要条件",
+        "边界复核",
+        "候选待证",
+        "试算157—159，E027",
+        "",
+        "",
+        "假设矿箱占重30、占连续位置26。装模具前重量只超25，连续位置差26。弃整箱后余重5、位置0，先验舱口和固定点，最后才搬。",
+        "余重不能补尺寸。模具占位37时仍缺1，先留矿区。不得强拆整模，也不能提前兑现60章制件。所有单位仅为敏感性试值。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3运力与时限",
+        "G4",
+        "归还绞盘晚到",
+        "边界复核",
+        "候选待证",
+        "试算143—146，T04、T07",
+        "",
+        "",
+        "21章保留25分钟施工试值。28章假设60分钟内先卸15、复装25、试车10、移交5，余5。货主晚10分钟时差5。",
+        "先签收卸件。超时则绞盘与车暂不派单，顺延托管生效和许棠离场，不补写已完成救援。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3运力与时限",
+        "G4",
+        "跨阶换装与损伤",
+        "边界复核",
+        "候选待证",
+        "试算147、150，A10、A14、A17、A20",
+        "",
+        "",
+        "44章试排85分钟，74章90分钟，两次窗口各90分钟。先验行车席、货舱固定与旧装备，再验运行。失败先停用，另列返修。",
+        "74章没有余量。延误就顺延75章工位交单与试餐。93章照明间断不等于雪关外甲已修，卷末两项分列。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3运力与时限",
+        "G3",
+        "许棠的两次时间选择",
+        "边界复核",
+        "候选待证",
+        "试算148—149、151—152，N017—018、N081、N023",
+        "",
+        "",
+        "升降车首趟前检修、试载和移交共60分钟，返修再试需85分钟。隧道只核97章停车工作，隔离、复测、交接共28分钟，重试变36分钟。",
+        "60与30分钟均是测试窗。升降超时先救人，推迟设备。97章若再试则超6分钟，须先保撤离并取消第二次离车；96章已经拿到的图不倒扣。"
       ]
     ],
     "警告与返工": [
@@ -16442,7 +16922,7 @@
         "20线均具功能基础；L07采用跨原著功能组合，非直接复制同一完整创业事件",
         "长期分线M:P；阶段对标122—127、138—147；参考定位BK—BN；BQ阶段对标196—199，组织预收不能证明个人净利。 阶段对标200—239。 BS及阶段对标321—327。",
         "本书原创人物离职产权/客户/成本/订单及独立成长需D3/D4逐线闭合；所有具体场景深度仍待",
-        "核E001—041、N001—103、T01—09及门禁373—464；首货净额、万通可供库存、清障债权与机床运费不得重用。",
+        "核E001—041、N001—103、T01—09及门禁373—474；首货净额、万通可供库存、清障债权与机床运费不得重用。",
         "D3",
         "OPEN",
         "两组百章窗已补齐。唐念之有转售与议价证据，仍缺同批净利、唐雁退款恢复、罗成海净利和候选逐章真实间隔。退货到账有证，向导退款后复购仍缺同主体证据。"
@@ -21510,7 +21990,7 @@
             "values": [
               {
                 "userEnteredValue": {
-                  "stringValue": "第二本 · V45"
+                  "stringValue": "第二本 · V46"
                 },
                 "userEnteredFormat": {
                   "backgroundColor": {
@@ -22342,7 +22822,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "阶段对标200—239为八人各五窗。G列为较上窗新增样本及边界，H列为候选，I列为累计。按正文姓名精确命中章去重，仅作定位，含回忆、漏别称；章差只算同线样本，非真实空窗或升级次数。副参考1—100连续实读，240—258场景、259—263经营与战损。264—295为主参考逐战规模、反制、损耗与恢复复核。296—300为累计交织及核心事件闭合跨度。301—310为去金手指测试，逐项见参考事件链I列。311—327为商业主导、实物结算、个人收益与退款边界。328—336为跨窗结果，337—357为20线候选区间，358—364为承诺与分支。365—397为复核、章末推进、八段验收及新增场景。D3读事件生命周期、节点与伏笔、资产与能力、势力档案。E为分线事件，含同场子项，不作核心密度。节点章为拟排，首轮查门禁审查350—353，返工见373—464、暴击试算15—124及交易ECO。D3拟排以事件和节点为准，设定原案及D2旧窗口只作对照；待补证。"
+                  "stringValue": "阶段对标200—239为八人各五窗。G列为较上窗新增样本及边界，H列为候选，I列为累计。按正文姓名精确命中章去重，仅作定位，含回忆、漏别称；章差只算同线样本，非真实空窗或升级次数。副参考1—100连续实读，240—258场景、259—263经营与战损。264—295为主参考逐战规模、反制、损耗与恢复复核。296—300为累计交织及核心事件闭合跨度。301—310为去金手指测试，逐项见参考事件链I列。311—327为商业主导、实物结算、个人收益与退款边界。328—336为跨窗结果，337—357为20线候选区间，358—364为承诺与分支。365—397为复核、章末推进、八段验收及新增场景。D3读事件生命周期、节点与伏笔、资产与能力、势力档案。E为分线事件，含同场子项，不作核心密度。节点章为拟排，首轮查门禁审查350—353，返工见373—474、暴击试算15—159及交易ECO。D3拟排以事件和节点为准，设定原案及D2旧窗口只作对照；待补证。"
                 }
               }
             ]
@@ -37673,6 +38153,1546 @@
                 }
               }
             ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "行车席试排｜含司机"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "需求人数"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "本车可用席"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "同程另车余席"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "合计空席差"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "缺席数"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "限制"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "仅负值表示不够，零为满员"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "19 A21"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 2
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 2
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=C126+D126-B126"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,-E126)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "贺峥与替驾"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "副车司机仍在A23"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "24 A22"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 2
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 2
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=C127+D127-B127"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,-E127)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "司机与A23司机"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "26才换驾，不提前占A21"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "46 满仓号"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 4
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 4
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=C128+D128-B128"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,-E128)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "江、许、周、唐"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "先在44验行车席"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "46 设备车"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 2
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 2
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=C129+D129-B129"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,-E129)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "原司机与副手"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "副手先跟唐雁核撤离线"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "54 A22"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 2
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 2
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=C130+D130-B130"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,-E130)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "司机与A21司机"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "若贺峥非A21司机且也同行须另核"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "56 设备车单程全员同出"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 5
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 2
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=C131+D131-B131"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,-E131)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "原司机、副手及三名失能车司机"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "不计井下人员，几次短驳另算"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "87 满仓号"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 4
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 4
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=C132+D132-B132"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,-E132)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "四人回座"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "无人随拖才成立"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "89 A24"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 2
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 2
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=C133+D133-B133"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,-E133)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "司机与A22司机"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "须先验撤人通路"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "90 A25"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 2
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 2
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=C134+D134-B134"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,-E134)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "司机与贺峥"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "没有其他空位"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "90 A24无法接人"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 3
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 2
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=C135+D135-B135"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,-E135)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "A25另接A22司机"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "替代134行，不能叠加"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "98 满仓号少一席"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 4
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 3
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=C136+D136-B136"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,-E136)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "少席压力"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "不能靠床位补足"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "矿区短驳｜到安全点后原车返回"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "待送人数"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "每趟乘客席"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "往返分钟"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "须往返次数"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "合计分钟"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "可用分钟"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "剩余分钟"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "副手最后随设备车离场"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F131"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 1
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 12
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=ROUNDUP(B138/C138,0)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D138*E138"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 30
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=G138-F138"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "副手最后随设备车离场"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F131"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 1
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 12
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=ROUNDUP(B139/C139,0)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D139*E139"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 40
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=G139-F139"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "副手最后随设备车离场"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F131+2"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 1
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 12
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=ROUNDUP(B140/C140,0)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D140*E140"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 40
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=G140-F140"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "副手最后随设备车离场"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F131"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 1
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 10
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=ROUNDUP(B141/C141,0)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D141*E141"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 30
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=G141-F141"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "串行窗口｜自设分钟，非真实工时"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "可用"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "等候/卸件"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "作业"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复测"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "移交/离开"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "合计"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "余量"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "21 厂内重装"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 30
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 3
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 17
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 3
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 2
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=SUM(C143:F143)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B143-G143"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "21 交割再迟6分"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 30
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=C143+6"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D143"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=E143"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F143"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=SUM(C144:F144)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B144-G144"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "28 卸货归还绞盘"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 60
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 15
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 25
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 10
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 5
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=SUM(C145:F145)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B145-G145"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "28 货主迟到10分"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 60
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=C145+10"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D145"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=E145"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F145"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=SUM(C146:F146)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B146-G146"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "44 换装含首次复验"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 90
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 15
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 45
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 20
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 5
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=SUM(C147:F147)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B147-G147"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "50—55 升降车首趟前"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 60
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 10
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 30
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 15
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 5
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=SUM(C148:F148)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B148-G148"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "55 若须返修再试"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 60
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 10
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 40
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 30
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 5
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=SUM(C149:F149)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B149-G149"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "74 换装含第二次复验"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 90
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 20
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 45
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 20
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 5
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=SUM(C150:F150)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B150-G150"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "93—97 停车保电"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 30
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 5
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 12
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 8
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 3
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=SUM(C151:F151)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B151-G151"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "97 再试一次"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 30
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 5
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 12
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 16
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 3
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=SUM(C152:F152)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B152-G152"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "返程装货｜各维度独立归一为100"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "可用上限"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "必带"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "可舍自货"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "拟装货"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "不舍余量"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "全舍后余量"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "最少腾出量"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "26 重量"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 100
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 65
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 15
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 27
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B154-C154-D154-E154"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B154-C154-E154"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,-F154)"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "26 连续货位"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 100
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 64
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 16
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 36
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B155-C155-D155-E155"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B155-C155-E155"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,-F155)"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "26 超限件替代"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 100
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 64
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 16
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 37
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B156-C156-D156-E156"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B156-C156-E156"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,-F156)"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "57 重量含矿"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 100
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 60
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 30
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 35
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B157-C157-D157-E157"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B157-C157-E157"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,-F157)"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "57 连续货位含矿"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 100
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 64
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 26
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 36
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B158-C158-D158-E158"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B158-C158-E158"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,-F158)"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "57 大一档模具"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 100
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 64
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 26
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 37
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B159-C159-D159-E159"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B159-C159-E159"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,-F159)"
+                }
+              }
+            ]
           }
         ],
         "fields": "userEnteredValue,userEnteredFormat"
@@ -39804,7 +41824,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "先查门禁450—464、A21—25、N099—103。人员已按岗位试排，座位、到场、恢复工时、兼容及实际库存未核准。"
+                  "stringValue": "先查门禁465—474、试算125—159。席位、货位、工时已做边界测试，未确认参数。核承运协议、井下安置、物资权属与支付。"
                 },
                 "userEnteredFormat": {
                   "verticalAlignment": "TOP",
@@ -65552,7 +67572,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "A21由A22拖回后方待修。A22卸车、检验后才去雪关。A23未修，不进入矿区。"
+                  "stringValue": "A21由A22拖回后方待修。A22卸车、检验后才去雪关。A23未修，不进入矿区。 试排贺峥亲驾A21。设备车先短驳后装货，安置和计时见门禁467—468。"
                 }
               },
               {
@@ -72300,7 +74320,7 @@
               {},
               {
                 "userEnteredValue": {
-                  "stringValue": "独自带路无法覆盖两端"
+                  "stringValue": "46章副手搭设备车入场，56章需分守两端"
                 }
               },
               {
@@ -96592,7 +98612,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "先验A22随车席和副车被拖条件。无席则由A21留下的乘员位接人，若均不可用，延后撤车。不能让受伤司机顶替。"
+                  "stringValue": "先验A22随车席和副车被拖条件。无席则依466行等A21换驾，不能让受伤司机顶替。"
                 }
               }
             ]
@@ -97055,6 +99075,516 @@
                 }
               }
             ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3运力与时限"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G1"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "岗位与席位"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "边界复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "暴击试算125—136。《全民公路求生：我的房车无限进化》75章L15584—15665，复核分岗与信号。"
+                }
+              },
+              {},
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "参考中驾驶、副驾、作战室、后舱各自回报。满仓号拟在44和74两次停车验四个行车位置，江驰驾驶、唐雁看路、周放观察、许棠随车。维修、睡眠与行车分别验。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "本书四席为最低需求假设，原文只支持分岗。床、餐椅和作业位置不自动算行车席。少席则先改分乘和到场顺序，98章撤回尤其不能借用已撤的车。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3运力与时限"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G1"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "工业园换驾时差"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "边界复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "试算126—127，E018—019、455"
+                }
+              },
+              {},
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "19章A21坐两人。24章A23司机随A22先退，26章才由替驾开A21，贺峥取样车。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "撤销455行无席时直接借A21的默认条件。A22单座则副车司机须在安全点等到贺峥下车后再上A21。等不了先撤人，重排样车取得。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3运力与时限"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G1"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "矿区入场与调度"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "边界复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "试算128—131，E026、N096"
+                }
+              },
+              {},
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "46章唐雁随满仓号，副手经承运方同意随空载设备车进矿。贺峥试排亲驾A21，54章他与A22司机同车撤走，56章副手先复走，回报后守接收端。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "若A21另有司机，A22两席不足。副手无搭乘协议、走不到接收端或无返回路线则重排交班，不给第68章凭空补一次带队经验。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3运力与时限"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G1"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "矿场先送人再装设备"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "边界复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "试算137—141，E026—027"
+                }
+              },
+              {},
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "56章待三名司机从险区撤到上车点后，设备车原司机分趟送到矿内安全点，副手在接收端逐一确认，设备装妥后由原车出矿途经安全点接上副手。每趟含上下车和空返。三趟各12分钟需36分钟，30分钟差6，40分钟余4。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "只检验短驳，未含接人绕行、装设备、出矿和油耗。多两名同路乘客则60分钟。井下人数须另清点，安全点不等于出矿。无可靠安置，延后设备交割和装模具。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3运力与时限"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G1"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "雪关北辰接应"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "边界复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "试算133—135，A22、A24、A25"
+                }
+              },
+              {},
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "两车各两席时，89章A24司机接A22司机，90章A25接贺峥。让A24留在可回接的一侧会使封路提前解除，先验侧援已撤再放行。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "若A24先走，A25只够司机和贺峥。剩余一人不能消失。贺峥要么留下等第二趟，要么弃下司机并承受失信后果，未定前不写全员撤离。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3运力与时限"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "返程两项上限"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "边界复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "试算153—156，T07—08"
+                }
+              },
+              {},
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "按各维独立上限100试排。重量只需减7，但整段装货位置须腾16。18章签约前先看实物尺寸，26章把那批占16位置的自货整批移出，留绞盘及救援附件。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "不得把重量和货位相加。舍货需登记去向，未成交不算收入。合同件由36增至37时全舍仍差1，18章改约或取消交易，同时回退20章装备来源。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3运力与时限"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "卸矿的必要条件"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "边界复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "试算157—159，E027"
+                }
+              },
+              {},
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "假设矿箱占重30、占连续位置26。装模具前重量只超25，连续位置差26。弃整箱后余重5、位置0，先验舱口和固定点，最后才搬。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "余重不能补尺寸。模具占位37时仍缺1，先留矿区。不得强拆整模，也不能提前兑现60章制件。所有单位仅为敏感性试值。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3运力与时限"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "归还绞盘晚到"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "边界复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "试算143—146，T04、T07"
+                }
+              },
+              {},
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "21章保留25分钟施工试值。28章假设60分钟内先卸15、复装25、试车10、移交5，余5。货主晚10分钟时差5。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "先签收卸件。超时则绞盘与车暂不派单，顺延托管生效和许棠离场，不补写已完成救援。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3运力与时限"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "跨阶换装与损伤"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "边界复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "试算147、150，A10、A14、A17、A20"
+                }
+              },
+              {},
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "44章试排85分钟，74章90分钟，两次窗口各90分钟。先验行车席、货舱固定与旧装备，再验运行。失败先停用，另列返修。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "74章没有余量。延误就顺延75章工位交单与试餐。93章照明间断不等于雪关外甲已修，卷末两项分列。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3运力与时限"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G3"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "许棠的两次时间选择"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "边界复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "试算148—149、151—152，N017—018、N081、N023"
+                }
+              },
+              {},
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "升降车首趟前检修、试载和移交共60分钟，返修再试需85分钟。隧道只核97章停车工作，隔离、复测、交接共28分钟，重试变36分钟。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "60与30分钟均是测试窗。升降超时先救人，推迟设备。97章若再试则超6分钟，须先保撤离并取消第二次离车；96章已经拿到的图不倒扣。"
+                }
+              }
+            ]
           }
         ],
         "fields": "userEnteredValue"
@@ -97501,7 +100031,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "核E001—041、N001—103、T01—09及门禁373—464；首货净额、万通可供库存、清障债权与机床运费不得重用。"
+                  "stringValue": "核E001—041、N001—103、T01—09及门禁373—474；首货净额、万通可供库存、清障债权与机床运费不得重用。"
                 }
               },
               {
