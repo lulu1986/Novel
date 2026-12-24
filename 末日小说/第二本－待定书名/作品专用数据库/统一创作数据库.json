@@ -4,7 +4,7 @@
   "sheets": {
     "使用说明": [
       [
-        "第二本 · V46",
+        "第二本 · V47",
         "统一创作数据库",
         "B2-PLAN-001"
       ],
@@ -51,7 +51,7 @@
       [
         "下一断点",
         "D2原著研究通过｜D3候选｜主参考前100审计及累计EVT/P/R见阶段对标95行。96—115行按长期分线L01—20逐线对照。主/副/雪分别指全民公路、移动城市、暴雪末日；E指R04-E，RC指RC-B2-。章差按后章减前章；未列章不等于无成长。复核不增加实读或事件。",
-        "阶段对标200—239为八人各五窗。G列为较上窗新增样本及边界，H列为候选，I列为累计。按正文姓名精确命中章去重，仅作定位，含回忆、漏别称；章差只算同线样本，非真实空窗或升级次数。副参考1—100连续实读，240—258场景、259—263经营与战损。264—295为主参考逐战规模、反制、损耗与恢复复核。296—300为累计交织及核心事件闭合跨度。301—310为去金手指测试，逐项见参考事件链I列。311—327为商业主导、实物结算、个人收益与退款边界。328—336为跨窗结果，337—357为20线候选区间，358—364为承诺与分支。365—397为复核、章末推进、八段验收及新增场景。D3读事件生命周期、节点与伏笔、资产与能力、势力档案。E为分线事件，含同场子项，不作核心密度。节点章为拟排，首轮查门禁审查350—353，返工见373—474、暴击试算15—159及交易ECO。D3拟排以事件和节点为准，设定原案及D2旧窗口只作对照；待补证。"
+        "阶段对标200—239为八人各五窗。G列为较上窗新增样本及边界，H列为候选，I列为累计。按正文姓名精确命中章去重，仅作定位，含回忆、漏别称；章差只算同线样本，非真实空窗或升级次数。副参考1—100连续实读，240—258场景、259—263经营与战损。264—295为主参考逐战规模、反制、损耗与恢复复核。296—300为累计交织及核心事件闭合跨度。301—310为去金手指测试，逐项见参考事件链I列。311—327为商业主导、实物结算、个人收益与退款边界。328—336为跨窗结果，337—357为20线候选区间，358—364为承诺与分支。365—397为复核、章末推进、八段验收及新增场景。D3读事件生命周期、节点与伏笔、资产与能力、势力档案。E为分线事件，含同场子项，不作核心密度。节点章为拟排，首轮查门禁审查350—353，返工见373—480、暴击试算15—173及交易ECO。D3拟排以事件和节点为准，设定原案及D2旧窗口只作对照；待补证。"
       ]
     ],
     "参考定位": [
@@ -2747,6 +2747,146 @@
         "=B159-C159-D159-E159",
         "=B159-C159-E159",
         "=MAX(0,-F159)"
+      ],
+      [
+        "T03净额｜以首单总对价100为基准",
+        "约定总额",
+        "未收",
+        "已折油",
+        "带路及首运",
+        "已付床垫",
+        "可分配余额",
+        "仅相对价值，不设新货币"
+      ],
+      [
+        "常规",
+        100,
+        0,
+        0,
+        20,
+        10,
+        "=B161-SUM(C161:F161)",
+        "不含未收的未来收入"
+      ],
+      [
+        "低倍先收油",
+        100,
+        0,
+        15,
+        20,
+        10,
+        "=B162-SUM(C162:F162)",
+        "不含未收的未来收入"
+      ],
+      [
+        "低倍部分欠付",
+        100,
+        10,
+        15,
+        20,
+        10,
+        "=B163-SUM(C163:F163)",
+        "不含未收的未来收入"
+      ],
+      [
+        "低倍事前缓购床垫",
+        100,
+        0,
+        15,
+        20,
+        0,
+        "=B164-SUM(C164:F164)",
+        "不含未收的未来收入"
+      ],
+      [
+        "T07联动｜各项同一相对尺度",
+        "可分配",
+        "设备及配套总报价",
+        "承运抵价",
+        "签约须付",
+        "另留返运成本",
+        "预留机床运费",
+        "余款或缺口"
+      ],
+      [
+        "常规不换板",
+        "=G161",
+        75,
+        20,
+        "=MAX(0,C166-D166)",
+        5,
+        0,
+        "=B166-SUM(E166:G166)"
+      ],
+      [
+        "低倍不换板",
+        "=G162",
+        75,
+        20,
+        "=MAX(0,C167-D167)",
+        5,
+        0,
+        "=B167-SUM(E167:G167)"
+      ],
+      [
+        "常规换板",
+        "=G161",
+        75,
+        20,
+        "=MAX(0,C168-D168)",
+        5,
+        10,
+        "=B168-SUM(E168:G168)"
+      ],
+      [
+        "低倍换板",
+        "=G162",
+        75,
+        20,
+        "=MAX(0,C169-D169)",
+        5,
+        10,
+        "=B169-SUM(E169:G169)"
+      ],
+      [
+        "低倍未收齐且换板",
+        "=G163",
+        75,
+        20,
+        "=MAX(0,C170-D170)",
+        5,
+        10,
+        "=B170-SUM(E170:G170)"
+      ],
+      [
+        "缓购后低倍换板",
+        "=G164",
+        75,
+        20,
+        "=MAX(0,C171-D171)",
+        5,
+        10,
+        "=B171-SUM(E171:G171)"
+      ],
+      [
+        "缓购后低倍不换板",
+        "=G164",
+        75,
+        20,
+        "=MAX(0,C172-D172)",
+        5,
+        0,
+        "=B172-SUM(E172:G172)"
+      ],
+      [
+        "承运不获抵价",
+        "=G161",
+        75,
+        0,
+        "=MAX(0,C173-D173)",
+        5,
+        0,
+        "=B173-SUM(E173:G173)"
       ]
     ],
     "物资流水": [
@@ -2841,7 +2981,7 @@
         "D3候选",
         "REWORK / HOLD",
         "20线41条事件记录、103节点、25项资产能力、4份势力、9项交易含互斥替代。首轮见门禁350—353，复核373—449。17项首用差0—3章。",
-        "先查门禁465—474、试算125—159。席位、货位、工时已做边界测试，未确认参数。核承运协议、井下安置、物资权属与支付。"
+        "先查门禁465—480及试算125—173。低倍换板案仍有支付缺口，二级车去程和万通库存待证。"
       ],
       [
         "B2-PLAN-001 / XID05",
@@ -8842,7 +8982,7 @@
         "资源及经济",
         "工程车已获救，万通修售矿卡后还要向买家补送备件，缺可靠回程",
         "用采石路首货净余款与回程货位换得设备，战前验货",
-        "先扣首货费用及实物油款，再以可支配余额和返程货位议价；绞盘留车，不能借拆下绞盘虚增载重。",
+        "18章按20章可能换板先留机床运费，核首货净款、返程成本及抵价。拟将两批封存件随车带入厂，先核二级车载荷。",
         "万通要求江驰签收并负责回程，不用同一笔救援尾款；枪与首批弹药分别点验",
         "18章签单，20章验货，26章在厂装返程件，28章在万通约定交接位由矿卡买家验收，再拆还绞盘。",
         "回程货位必须先验载重和容积；江驰承担运费与放弃的装货收益；枪弹批号与车阶匹配均须核",
@@ -16885,6 +17025,84 @@
         "",
         "升降车首趟前检修、试载和移交共60分钟，返修再试需85分钟。隧道只核97章停车工作，隔离、复测、交接共28分钟，重试变36分钟。",
         "60与30分钟均是测试窗。升降超时先救人，推迟设备。97章若再试则超6分钟，须先保撤离并取消第二次离车；96章已经拿到的图不倒扣。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3交易联审",
+        "G4",
+        "货主为何肯先交",
+        "条件复核",
+        "候选待证",
+        "《移动城市，神级资源批发商》87—89章L15198—15241、15243—15345、15410—15414。RC-B2-067。",
+        "",
+        "",
+        "原文卖方要腾仓减重，买方要扩大货币流通。四类报价77200＋120000＋86000＋126500＝409700，末批到货另有明确描写。迁移双方动机与交割间隔。",
+        "原文发行方的低支付成本不适用于江驰。万通若不认未来承运抵价，须全额支付或拒签，不凭救援人情交货。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3交易联审",
+        "G4",
+        "首货可支配额",
+        "条件复核",
+        "候选待证",
+        "试算160—164，T03",
+        "",
+        "",
+        "全表数字仅为可比比例。首单100扣20费用、10床垫余70；另折油15余55；再欠10余45。低倍先延后床垫可余65。",
+        "保留油实物，不能再算第二次款。费用只扣尚未在首单净款扣过的部分；延期购买必须在第10章决定，不能第18章追溯退款。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3交易联审",
+        "G4",
+        "18章要按最坏分支签",
+        "条件复核",
+        "候选待证",
+        "试算165—173，T05—08",
+        "",
+        "",
+        "20章才知道是否缺板。18章若要覆盖两案，按报价75减承运抵价20，另留回程成本5和可能的机床运费10，至少需70。常规案恰好够；保底未触发才释放10。",
+        "低倍余55差15，推迟床垫余65仍差5。不能假定20章必出足量材料。须在18前谈妥降价或改约，否则停签，退回21章同装与24章掩护。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3交易联审",
+        "G4",
+        "万通先交的代价",
+        "条件复核",
+        "候选待证",
+        "E041、T07、A10、A20",
+        "",
+        "",
+        "候选约定18章万通核矿卡原售单的补件义务、买家同意自提、厂方放货凭据及回程时限。买家提供尺寸与验收清单。江驰用首款结现付部分，万通承担先交后运的信用风险以省去另派车。",
+        "验收单不等于付清。若另派车更便宜或买家拒绝自提，抵价不成立。26章实物超约或车损不能装，先通知两方，未运部分记未履约，补付或重约，不抹掉已用装备。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3交易联审",
+        "G4",
+        "实物从哪里来",
+        "条件复核",
+        "候选待证",
+        "E041、N083、A10、A20",
+        "",
+        "",
+        "18章在万通核两批自有旧库存的取得凭据、实物、数量、权属和可交付状态。候选由江驰同车带入厂区，18章只代运封存，20章验收转权后才可装。沿途重量从18章开始计。",
+        "待核二级车去程空间及损坏外架。若不能同车、无可核来源或卖方不许带货，须另证到厂路径；不得用26章返程计算反推去程足够。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3交易联审",
+        "G4",
+        "结清顺序",
+        "条件复核",
+        "候选待证",
+        "T06—08、E023、E041",
+        "",
+        "",
+        "20章若动用许棠债权就保留运费，不把10算给万通两次。26章先交割许棠个人份额谈机床，28章矿卡买家签收才结承运，30章另验机床运输，实付后注销江驰对许棠的欠项。",
+        "若许棠没有足够实物或运费无法兑现，不得把预留变成已付。撤回33—34章互换成功，保留其技术判断与对江驰的追偿。"
       ]
     ],
     "警告与返工": [
@@ -16922,7 +17140,7 @@
         "20线均具功能基础；L07采用跨原著功能组合，非直接复制同一完整创业事件",
         "长期分线M:P；阶段对标122—127、138—147；参考定位BK—BN；BQ阶段对标196—199，组织预收不能证明个人净利。 阶段对标200—239。 BS及阶段对标321—327。",
         "本书原创人物离职产权/客户/成本/订单及独立成长需D3/D4逐线闭合；所有具体场景深度仍待",
-        "核E001—041、N001—103、T01—09及门禁373—474；首货净额、万通可供库存、清障债权与机床运费不得重用。",
+        "核E001—041、N001—103、T01—09及门禁373—480；首货净额、万通可供库存、清障债权与机床运费不得重用。",
         "D3",
         "OPEN",
         "两组百章窗已补齐。唐念之有转售与议价证据，仍缺同批净利、唐雁退款恢复、罗成海净利和候选逐章真实间隔。退货到账有证，向导退款后复购仍缺同主体证据。"
@@ -19745,7 +19963,7 @@
         "交割凭据留到第18章，未收款不计",
         "",
         "RC-B2-026",
-        "仅核交易前置，报价、净额、履约凭据待核",
+        "试算160—164。10章先选是否缓购，18章不得倒退退款。",
         "C｜非实际流水"
       ],
       [
@@ -19805,7 +20023,7 @@
         "18核独立库存、交期、承载、支付及退约；20验收；26装件；28买家在万通提货签收。",
         "",
         "RC-B2-067",
-        "仅核交易前置，报价、净额、履约凭据待核",
+        "门禁475—480、试算160—173。先按两案核支付，再查万通独立货权、去程封存及返程验收。",
         "C｜非实际流水"
       ],
       [
@@ -21990,7 +22208,7 @@
             "values": [
               {
                 "userEnteredValue": {
-                  "stringValue": "第二本 · V46"
+                  "stringValue": "第二本 · V47"
                 },
                 "userEnteredFormat": {
                   "backgroundColor": {
@@ -22822,7 +23040,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "阶段对标200—239为八人各五窗。G列为较上窗新增样本及边界，H列为候选，I列为累计。按正文姓名精确命中章去重，仅作定位，含回忆、漏别称；章差只算同线样本，非真实空窗或升级次数。副参考1—100连续实读，240—258场景、259—263经营与战损。264—295为主参考逐战规模、反制、损耗与恢复复核。296—300为累计交织及核心事件闭合跨度。301—310为去金手指测试，逐项见参考事件链I列。311—327为商业主导、实物结算、个人收益与退款边界。328—336为跨窗结果，337—357为20线候选区间，358—364为承诺与分支。365—397为复核、章末推进、八段验收及新增场景。D3读事件生命周期、节点与伏笔、资产与能力、势力档案。E为分线事件，含同场子项，不作核心密度。节点章为拟排，首轮查门禁审查350—353，返工见373—474、暴击试算15—159及交易ECO。D3拟排以事件和节点为准，设定原案及D2旧窗口只作对照；待补证。"
+                  "stringValue": "阶段对标200—239为八人各五窗。G列为较上窗新增样本及边界，H列为候选，I列为累计。按正文姓名精确命中章去重，仅作定位，含回忆、漏别称；章差只算同线样本，非真实空窗或升级次数。副参考1—100连续实读，240—258场景、259—263经营与战损。264—295为主参考逐战规模、反制、损耗与恢复复核。296—300为累计交织及核心事件闭合跨度。301—310为去金手指测试，逐项见参考事件链I列。311—327为商业主导、实物结算、个人收益与退款边界。328—336为跨窗结果，337—357为20线候选区间，358—364为承诺与分支。365—397为复核、章末推进、八段验收及新增场景。D3读事件生命周期、节点与伏笔、资产与能力、势力档案。E为分线事件，含同场子项，不作核心密度。节点章为拟排，首轮查门禁审查350—353，返工见373—480、暴击试算15—173及交易ECO。D3拟排以事件和节点为准，设定原案及D2旧窗口只作对照；待补证。"
                 }
               }
             ]
@@ -39693,6 +39911,622 @@
                 }
               }
             ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "T03净额｜以首单总对价100为基准"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "约定总额"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "未收"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "已折油"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "带路及首运"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "已付床垫"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "可分配余额"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "仅相对价值，不设新货币"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "常规"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 100
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 20
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 10
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B161-SUM(C161:F161)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "不含未收的未来收入"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "低倍先收油"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 100
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 15
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 20
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 10
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B162-SUM(C162:F162)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "不含未收的未来收入"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "低倍部分欠付"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 100
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 10
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 15
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 20
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 10
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B163-SUM(C163:F163)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "不含未收的未来收入"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "低倍事前缓购床垫"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 100
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 15
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 20
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B164-SUM(C164:F164)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "不含未收的未来收入"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "T07联动｜各项同一相对尺度"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "可分配"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "设备及配套总报价"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "承运抵价"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "签约须付"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "另留返运成本"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "预留机床运费"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "余款或缺口"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "常规不换板"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=G161"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 75
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 20
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,C166-D166)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 5
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B166-SUM(E166:G166)"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "低倍不换板"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=G162"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 75
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 20
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,C167-D167)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 5
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B167-SUM(E167:G167)"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "常规换板"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=G161"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 75
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 20
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,C168-D168)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 5
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 10
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B168-SUM(E168:G168)"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "低倍换板"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=G162"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 75
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 20
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,C169-D169)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 5
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 10
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B169-SUM(E169:G169)"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "低倍未收齐且换板"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=G163"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 75
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 20
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,C170-D170)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 5
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 10
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B170-SUM(E170:G170)"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "缓购后低倍换板"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=G164"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 75
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 20
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,C171-D171)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 5
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 10
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B171-SUM(E171:G171)"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "缓购后低倍不换板"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=G164"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 75
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 20
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,C172-D172)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 5
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B172-SUM(E172:G172)"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "承运不获抵价"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=G161"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 75
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,C173-D173)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 5
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B173-SUM(E173:G173)"
+                }
+              }
+            ]
           }
         ],
         "fields": "userEnteredValue,userEnteredFormat"
@@ -41824,7 +42658,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "先查门禁465—474、试算125—159。席位、货位、工时已做边界测试，未确认参数。核承运协议、井下安置、物资权属与支付。"
+                  "stringValue": "先查门禁465—480及试算125—173。低倍换板案仍有支付缺口，二级车去程和万通库存待证。"
                 },
                 "userEnteredFormat": {
                   "verticalAlignment": "TOP",
@@ -68872,7 +69706,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "先扣首货费用及实物油款，再以可支配余额和返程货位议价；绞盘留车，不能借拆下绞盘虚增载重。"
+                  "stringValue": "18章按20章可能换板先留机床运费，核首货净款、返程成本及抵价。拟将两批封存件随车带入厂，先核二级车载荷。"
                 }
               },
               {
@@ -99585,6 +100419,312 @@
                 }
               }
             ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3交易联审"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "货主为何肯先交"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "条件复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "《移动城市，神级资源批发商》87—89章L15198—15241、15243—15345、15410—15414。RC-B2-067。"
+                }
+              },
+              {},
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "原文卖方要腾仓减重，买方要扩大货币流通。四类报价77200＋120000＋86000＋126500＝409700，末批到货另有明确描写。迁移双方动机与交割间隔。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "原文发行方的低支付成本不适用于江驰。万通若不认未来承运抵价，须全额支付或拒签，不凭救援人情交货。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3交易联审"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "首货可支配额"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "条件复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "试算160—164，T03"
+                }
+              },
+              {},
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "全表数字仅为可比比例。首单100扣20费用、10床垫余70；另折油15余55；再欠10余45。低倍先延后床垫可余65。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "保留油实物，不能再算第二次款。费用只扣尚未在首单净款扣过的部分；延期购买必须在第10章决定，不能第18章追溯退款。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3交易联审"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "18章要按最坏分支签"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "条件复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "试算165—173，T05—08"
+                }
+              },
+              {},
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "20章才知道是否缺板。18章若要覆盖两案，按报价75减承运抵价20，另留回程成本5和可能的机床运费10，至少需70。常规案恰好够；保底未触发才释放10。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "低倍余55差15，推迟床垫余65仍差5。不能假定20章必出足量材料。须在18前谈妥降价或改约，否则停签，退回21章同装与24章掩护。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3交易联审"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "万通先交的代价"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "条件复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "E041、T07、A10、A20"
+                }
+              },
+              {},
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选约定18章万通核矿卡原售单的补件义务、买家同意自提、厂方放货凭据及回程时限。买家提供尺寸与验收清单。江驰用首款结现付部分，万通承担先交后运的信用风险以省去另派车。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "验收单不等于付清。若另派车更便宜或买家拒绝自提，抵价不成立。26章实物超约或车损不能装，先通知两方，未运部分记未履约，补付或重约，不抹掉已用装备。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3交易联审"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "实物从哪里来"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "条件复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "E041、N083、A10、A20"
+                }
+              },
+              {},
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "18章在万通核两批自有旧库存的取得凭据、实物、数量、权属和可交付状态。候选由江驰同车带入厂区，18章只代运封存，20章验收转权后才可装。沿途重量从18章开始计。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "待核二级车去程空间及损坏外架。若不能同车、无可核来源或卖方不许带货，须另证到厂路径；不得用26章返程计算反推去程足够。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3交易联审"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "结清顺序"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "条件复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "T06—08、E023、E041"
+                }
+              },
+              {},
+              {},
+              {
+                "userEnteredValue": {
+                  "stringValue": "20章若动用许棠债权就保留运费，不把10算给万通两次。26章先交割许棠个人份额谈机床，28章矿卡买家签收才结承运，30章另验机床运输，实付后注销江驰对许棠的欠项。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "若许棠没有足够实物或运费无法兑现，不得把预留变成已付。撤回33—34章互换成功，保留其技术判断与对江驰的追偿。"
+                }
+              }
+            ]
           }
         ],
         "fields": "userEnteredValue"
@@ -100031,7 +101171,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "核E001—041、N001—103、T01—09及门禁373—474；首货净额、万通可供库存、清障债权与机床运费不得重用。"
+                  "stringValue": "核E001—041、N001—103、T01—09及门禁373—480；首货净额、万通可供库存、清障债权与机床运费不得重用。"
                 }
               },
               {
@@ -113747,7 +114887,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "仅核交易前置，报价、净额、履约凭据待核"
+                  "stringValue": "试算160—164。10章先选是否缓购，18章不得倒退退款。"
                 }
               },
               {
@@ -114007,7 +115147,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "仅核交易前置，报价、净额、履约凭据待核"
+                  "stringValue": "门禁475—480、试算160—173。先按两案核支付，再查万通独立货权、去程封存及返程验收。"
                 }
               },
               {
