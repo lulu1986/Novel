@@ -53,14 +53,14 @@
     {
       "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品总导航.md",
-      "revision": "AIABs5-4eJXUGDgR8wcdeKT6OODdZNTmrk7WM_rZzVk0CbRGHVchcKSf_stWU6WJEm3M74v1jDu8LfbubRZ_UEG9NwSQG9vJTLFz7ffhMsw",
+      "revision": "AIABs5_2ULsGM3fPdpLlsyQ0-ceTNCx62RZn36viZZaki57QV5USJYMfgrwvkbcHSQnn_J-bkJXKlhUURoOvM1Q9Ffvp5mY-dc-MXQ7OC74",
       "paragraphs": 29,
-      "characters": 3895,
-      "representation": "2026-12-25 GATE-09 39C逐项处置与作者统一决策包；全文回读一致，39C未闭，未放行。",
-      "modified_time": "2026-12-25T09:16:17.029Z",
+      "characters": 3965,
+      "representation": "2026-12-25 GATE-10实时资源基线、现金预留分离及单槽物料守恒；全文回读一致，39C未闭，未放行。",
+      "modified_time": "2026-12-25T18:46:38.689Z",
       "current_version": "V2",
-      "verified_commit": "497967b1d8de258b58e0c0091d15a53707d28879",
-      "git_blob": "4bd278750457611ba9d2f34b4454e82ad6bda958"
+      "verified_commit": "d92a1c19b569d362d31c7f50d48b3f2bc0ac8e3b",
+      "git_blob": "8923e7635bb6546d29aea4125d82d48fe759018f"
     },
     {
       "id": "1uzFsCHne4-rqLEJvrFIYqgze5VyABUbt87HD22p1xrI",
@@ -152,12 +152,12 @@
     {
       "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
       "path": "末日小说/第一本－末世：我的房车无限强化/审核与当前任务/执行与审核清单.md",
-      "revision": "AIABs5-jBaxt_LFupB5BXLejWX2AGq4WInX05vYtgRNiKdkpt-e2eSYCI4x2GPfUMgjcCJW38hLKDRoPoKqXka-iMpYSEM8tW6pJrowbx9g",
-      "paragraphs": 1161,
-      "characters": 220998,
-      "representation": "2026-12-25 GATE-09 39C逐项处置与作者统一决策包；全文回读一致，39C未闭，未放行。",
-      "modified_time": "2026-12-25T09:03:48.306Z",
-      "verified_commit": "035128b569f023477353728b8efa31c1b32e6a6c",
+      "revision": "AIABs58kiv7scmePDgBpC68nlMy1PgOSzozZRv6lrnKORienxhga4dB7-Sqj0n0Iz39G5npcz9QaZIcH5YwbKuxi3KzBZyhqUSNki4r3_Lo",
+      "paragraphs": 1162,
+      "characters": 222402,
+      "representation": "2026-12-25 GATE-10实时资源基线、现金预留分离及单槽物料守恒；全文回读一致，39C未闭，未放行。",
+      "modified_time": "2026-12-25T09:14:21.455Z",
+      "verified_commit": "f891c274817258e488be414626990595acc5b202",
       "history_recovery": {
         "old_commit": "b10ac62c23ea07e954f291b240f0c0576a8a31a7",
         "old_blob": "187a474667f29cec3bb4846154785484c8a98b27",
@@ -172,7 +172,7 @@
         "native_copy_id": "1nfwXB_-M8egG2JWBCHKdKl84s5xuWU9sTgy0fHpM2BY",
         "native_copy_paragraph_style_match": true
       },
-      "git_blob": "3246715744d16bf22e43bd829197f31215b45f53"
+      "git_blob": "5004223b71d211b7342d28fdfafc84f853a335a8"
     },
     {
       "id": "1WXDCxuY_SEiT7u78hx9Mx1n6qByHsxKzdUKtyJrOylw",
@@ -189,13 +189,13 @@
     {
       "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
       "path": "末日小说/第一本－末世：我的房车无限强化/剧情总纲与分卷大纲/第一卷收尾与第二卷北岭篇大纲（待终审）.md",
-      "revision": "AIABs5_K2lhuff3Zd2r1OBr6jB3ob9FAuBdLanLS-QzaPKj-F4bLDz7AEO8TioVlNz5IfbEmut9tOlnYRiyXoowR918H_migSBhFH6pjKBU",
+      "revision": "AIABs5_PysEF1eEAr3ZmuPRCiAk_5lEAx1xMuS_8QcKXUAYzw4Mle5DBRtDFbE9ifV9SOKMur2Fz3Nc1mohOOr2wZorAZvom2i4T_5ZACAM",
       "paragraphs": 2027,
-      "characters": 478623,
-      "representation": "2026-12-25 GATE-09 39C逐项处置与作者统一决策包；全文回读一致，39C未闭，未放行。",
-      "verified_commit": "958b644c11a71bd8350278cf4df298f4fb72e012",
-      "git_blob": "bd9eb423164512f077f4eb0e93f61553a36f919d",
-      "modified_time": "2026-12-25T09:02:12.921Z"
+      "characters": 481368,
+      "representation": "2026-12-25 GATE-10实时资源基线、现金预留分离及单槽物料守恒；全文回读一致，39C未闭，未放行。",
+      "verified_commit": "d762fd4f572be4b3db5d11382d1ecd0e20d3d820",
+      "git_blob": "8afb3e7160b8dc6fd06d43d7c2c702187c8d76ba",
+      "modified_time": "2026-12-25T09:15:32.246Z"
     },
     {
       "id": "1j0p-0eC4wLDxkGtU8o_PCCO_Pn4925AIAtc5PYJ_w_k",
@@ -10478,22 +10478,22 @@
       },
       "creative_resumption_sync": {
         "date": "2026-12-25",
-        "scope": "GATE-09 39C逐项互斥分流、现行作者锁回读、统一决策包及原三件同步。",
+        "scope": "GATE-10实时00/01/02/09只读复核、14次整兑/16物料链、17现金检查点、10旧章卡及7全局记录。",
         "files": [
           {
             "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
-            "commit": "958b644c11a71bd8350278cf4df298f4fb72e012",
-            "blob": "bd9eb423164512f077f4eb0e93f61553a36f919d"
+            "commit": "d762fd4f572be4b3db5d11382d1ecd0e20d3d820",
+            "blob": "8afb3e7160b8dc6fd06d43d7c2c702187c8d76ba"
           },
           {
             "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
-            "commit": "035128b569f023477353728b8efa31c1b32e6a6c",
-            "blob": "3246715744d16bf22e43bd829197f31215b45f53"
+            "commit": "f891c274817258e488be414626990595acc5b202",
+            "blob": "5004223b71d211b7342d28fdfafc84f853a335a8"
           },
           {
             "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
-            "commit": "497967b1d8de258b58e0c0091d15a53707d28879",
-            "blob": "4bd278750457611ba9d2f34b4454e82ad6bda958"
+            "commit": "d92a1c19b569d362d31c7f50d48b3f2bc0ac8e3b",
+            "blob": "8923e7635bb6546d29aea4125d82d48fe759018f"
           }
         ],
         "parallel_baseline": "d96b305d3ba6384e96c9ddc890a4f7959324b0c9",
@@ -10592,16 +10592,40 @@
             "relationship_story_choice": 1,
             "author_lock_changed": false,
             "new_reference_chapters_claimed": 0
+          },
+          "GATE10": {
+            "actual_cash_kg": 108.1,
+            "actual_points": 456,
+            "actual_ammunition": [
+              13940,
+              43,
+              101958,
+              160,
+              0
+            ],
+            "full_payment_gold_kg": 714,
+            "full_payment_points": 714400,
+            "remaining_points": 56,
+            "conditional_ending_cash_kg": 10.1,
+            "unpaid_earmark_kg": 2,
+            "available_cash_kg": 8.1,
+            "uncommitted_above_reserve_kg": 2.1,
+            "cash_checkpoints": 17,
+            "material_lifecycles": 16,
+            "changed_old_cards": 10,
+            "changed_paragraphs": 17,
+            "spreadsheet_read_only": true,
+            "C_closed": 0
           }
         },
         "status": "PLAN_REWORK_HOLD",
         "navigation_sync": {
           "status": "PASS_EXACT_READBACK",
           "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
-          "commit": "497967b1d8de258b58e0c0091d15a53707d28879",
-          "checkpoint": "GATE-09 39C处置登记完成，未闭合"
+          "commit": "d92a1c19b569d362d31c7f50d48b3f2bc0ac8e3b",
+          "checkpoint": "GATE-10资源口径与守恒，39C未闭"
         },
-        "next": "01/02/09实账及候选关键逐笔物料/时间实算，收敛唯一作者待批包；正式双90%、30模块评分与两轮终审。"
+        "next": "收敛唯一作者待批包，核可证参数与两金/战力闭环；正式双90%、30模块评分与两轮终审。"
       }
     }
   }
