@@ -1,10 +1,10 @@
 {
   "id": "1UGdlHA9fj28_utRLNbTYyTWYFijPNq6aY2FAQGWEawU",
-  "modified": "2026-12-25T18:40:47.723Z",
+  "modified": "2026-12-25T19:37:53.447Z",
   "sheets": {
     "使用说明": [
       [
-        "第二本 · V57",
+        "第二本 · V58",
         "统一创作数据库",
         "B2-PLAN-001"
       ],
@@ -51,7 +51,7 @@
       [
         "下一断点",
         "D2原著研究通过｜D3候选｜主参考前100审计及累计EVT/P/R见阶段对标95行。96—115行按长期分线L01—20逐线对照。主/副/雪分别指全民公路、移动城市、暴雪末日；E指R04-E，RC指RC-B2-。章差按后章减前章；未列章不等于无成长。复核不增加实读或事件。",
-        "阶段对标200—239为八人各五窗。G列为较上窗新增样本及边界，H列为候选，I列为累计。按正文姓名精确命中章去重，仅作定位，含回忆、漏别称；章差只算同线样本，非真实空窗或升级次数。副参考1—100连续实读，240—258场景、259—263经营与战损。264—295为主参考逐战规模、反制、损耗与恢复复核。296—300为累计交织及核心事件闭合跨度。301—310为去金手指测试，逐项见参考事件链I列。311—327为商业主导、实物结算、个人收益与退款边界。328—336为跨窗结果，337—357为20线候选区间，358—364为承诺与分支。365—397为复核、章末推进、八段验收及新增场景。D3读事件生命周期、节点与伏笔、资产与能力、势力档案。E为分线事件，含同场子项，不作核心密度。节点章为拟排，首轮查门禁审查350—353，返工见373—558、暴击试算15—387及交易ECO。D3拟排以事件和节点为准，设定原案及D2旧窗口只作对照；待补证。"
+        "阶段对标200—239为八人各五窗。G列为较上窗新增样本及边界，H列为候选，I列为累计。按正文姓名精确命中章去重，仅作定位，含回忆、漏别称；章差只算同线样本，非真实空窗或升级次数。副参考1—100连续实读，240—258场景、259—263经营与战损。264—295为主参考逐战规模、反制、损耗与恢复复核。296—300为累计交织及核心事件闭合跨度。301—310为去金手指测试，逐项见参考事件链I列。311—327为商业主导、实物结算、个人收益与退款边界。328—336为跨窗结果，337—357为20线候选区间，358—364为承诺与分支。365—397为复核、章末推进、八段验收及新增场景。D3读事件生命周期、节点与伏笔、资产与能力、势力档案。E为分线事件，含同场子项，不作核心密度。节点章为拟排，首轮查门禁审查350—353，返工见373—567、暴击试算15—409及交易ECO。D3拟排以事件和节点为准，设定原案及D2旧窗口只作对照；待补证。"
       ]
     ],
     "参考定位": [
@@ -5027,6 +5027,226 @@
         "=E387+SUM(C351:E351)",
         "=G367",
         "=IF(AND(G387=0,E387<D343,F387<G351,E387-F336-0<=C343),1,0)"
+      ],
+      [
+        "低倍18章｜仅一包",
+        "首提试数",
+        "设备及首提净价",
+        "油前可用",
+        "先付油后",
+        "25章数量差",
+        "补到575再付",
+        "全程差额未计存费"
+      ],
+      [
+        "首段240",
+        "=D181",
+        "=MAX(0,B175+B389*H175-D166)",
+        "=B181-C181-F181-C389",
+        "=D389-D220",
+        "=B389-F105",
+        "=MAX(0,F117-B389)*H175",
+        "=E389-G389"
+      ],
+      [
+        "半批300",
+        "=D180",
+        "=MAX(0,B175+B390*H175-D166)",
+        "=B181-C181-F181-C390",
+        "=D390-D220",
+        "=B390-F105",
+        "=MAX(0,F117-B390)*H175",
+        "=E390-G390"
+      ],
+      [
+        "25最低",
+        "=F105",
+        "=MAX(0,B175+B391*H175-D166)",
+        "=B181-C181-F181-C391",
+        "=D391-D220",
+        "=B391-F105",
+        "=MAX(0,F117-B391)*H175",
+        "=E391-G391"
+      ],
+      [
+        "油款限定上限",
+        "=INT((B181-C181-F181-B175+D166-D220)/H175)",
+        "=MAX(0,B175+B392*H175-D166)",
+        "=B181-C181-F181-C392",
+        "=D392-D220",
+        "=B392-F105",
+        "=MAX(0,F117-B392)*H175",
+        "=E392-G392"
+      ],
+      [
+        "整批",
+        "=D179",
+        "=MAX(0,B175+B393*H175-D166)",
+        "=B181-C181-F181-C393",
+        "=D393-D220",
+        "=B393-F105",
+        "=MAX(0,F117-B393)*H175",
+        "=E393-G393"
+      ],
+      [
+        "分段检查｜240首提",
+        "18章去程余储备升",
+        "20释放预留",
+        "购油时余额",
+        "一包后余款",
+        "补齐后差额",
+        "回程后余储备升",
+        "只验油款及时1/0"
+      ],
+      [
+        "短路换板",
+        "=B216",
+        0,
+        "=D389+C395",
+        "=D395-D220",
+        "=E395-G389",
+        "=H216",
+        "=IF(AND(B395>=0,E395>=0,G395>=0),1,0)"
+      ],
+      [
+        "短路未换",
+        "=B216",
+        "=G175",
+        "=D389+C396",
+        "=D396-D220",
+        "=E396-G389",
+        "=H216",
+        "=IF(AND(B396>=0,E396>=0,G396>=0),1,0)"
+      ],
+      [
+        "中路未换",
+        "=B217",
+        "=G175",
+        "=D389+C397",
+        "=D397-D220",
+        "=E397-G389",
+        "=H217",
+        "=IF(AND(B397>=0,E397>=0,G397>=0),1,0)"
+      ],
+      [
+        "长路未换",
+        "=B218",
+        "=G175",
+        "=D389+C398",
+        "=D398-D220",
+        "=E398-G389",
+        "=H218",
+        "=IF(AND(B398>=0,E398>=0,G398>=0),1,0)"
+      ],
+      [
+        "29章步行后｜压力公里",
+        "出发前升含已开",
+        "另耗升",
+        "总车程公里",
+        "百公里升",
+        "终点箱余升",
+        "扣储备差升",
+        "只验油量1/0"
+      ],
+      [
+        "11倍短途",
+        "=D248",
+        "=F248",
+        5,
+        "=E248",
+        "=B400-C400-D400*E400/100",
+        "=ROUND(F400-$H$16,6)",
+        "=IF(AND(H248>=0,G400>=0),1,0)"
+      ],
+      [
+        "11倍增程",
+        "=D248",
+        "=F248",
+        6,
+        "=E248",
+        "=B401-C401-D401*E401/100",
+        "=ROUND(F401-$H$16,6)",
+        "=IF(AND(H248>=0,G401>=0),1,0)"
+      ],
+      [
+        "11倍去返各3",
+        "=D248",
+        "=F248",
+        "=2*3",
+        "=E248",
+        "=B402-C402-D402*E402/100",
+        "=ROUND(F402-$H$16,6)",
+        "=IF(AND(H248>=0,G402>=0),1,0)"
+      ],
+      [
+        "36倍不开",
+        "=D249",
+        "=F249",
+        6,
+        "=E249",
+        "=B403-C403-D403*E403/100",
+        "=ROUND(F403-$H$16,6)",
+        "=IF(AND(H249>=0,G403>=0),1,0)"
+      ],
+      [
+        "36倍开一",
+        "=D250",
+        "=F250",
+        6,
+        "=E250",
+        "=B404-C404-D404*E404/100",
+        "=ROUND(F404-$H$16,6)",
+        "=IF(AND(H250>=0,G404>=0),1,0)"
+      ],
+      [
+        "36倍开一去返各14",
+        "=D250",
+        "=F250",
+        "=2*14",
+        "=E250",
+        "=B405-C405-D405*E405/100",
+        "=ROUND(F405-$H$16,6)",
+        "=IF(AND(H250>=0,G405>=0),1,0)"
+      ],
+      [
+        "36倍开一去返各15",
+        "=D250",
+        "=F250",
+        "=2*15",
+        "=E250",
+        "=B406-C406-D406*E406/100",
+        "=ROUND(F406-$H$16,6)",
+        "=IF(AND(H250>=0,G406>=0),1,0)"
+      ],
+      [
+        "长线先开一",
+        "=D251",
+        "=F251",
+        15,
+        "=E251",
+        "=B407-C407-D407*E407/100",
+        "=ROUND(F407-$H$16,6)",
+        "=IF(AND(H251>=0,G407>=0),1,0)"
+      ],
+      [
+        "长线多一公里",
+        "=D251",
+        "=F251",
+        16,
+        "=E251",
+        "=B408-C408-D408*E408/100",
+        "=ROUND(F408-$H$16,6)",
+        "=IF(AND(H251>=0,G408>=0),1,0)"
+      ],
+      [
+        "长线未开已破储备",
+        "=D252",
+        "=F252",
+        0,
+        "=E252",
+        "=B409-C409-D409*E409/100",
+        "=ROUND(F409-$H$16,6)",
+        "=IF(AND(H252>=0,G409>=0),1,0)"
       ]
     ],
     "物资流水": [
@@ -11101,12 +11321,12 @@
         "伏击复核",
         "江驰",
         "个人",
-        "26章分货时记住车后痕迹；28章交件后，自有物品仍在车上。29章在万通外围卸货时发现同类绕车痕迹。",
-        "带回自己已分得的物品",
-        "追响声或核对连续痕迹",
-        "杂声造成误判，放弃多处搜索只查一条退路",
-        "凭已练过的连续痕迹排除噪声，独自带货退回",
-        "漏掉另一处货，选择少背一次，退回后不再搜",
+        "26章分货时记住车后痕迹。28章交件后为复装腾位，把一部分自有散件暂放在万通外围停车点。",
+        "取回能安全带走的自有物品",
+        "先沿车辙查响声，发现旧车辙在暂放物下，改查压过自己脚印的新痕。",
+        "新印绕过车尾，原定第二趟要从那里走。",
+        "沿已查过的一侧回到车内，不开车追。",
+        "放弃剩余散件，实际取回、留在车外和已用三项分记。",
         26,
         29,
         29,
@@ -11122,7 +11342,7 @@
         "资源及经济",
         "工程车已获救，万通修售矿卡后还要向买家补送备件，缺可靠回程",
         "用采石路首货净余款与回程货位换得设备，战前验货",
-        "18章先扣摆渡并留换板运费。常规案整单分提，前批封存入厂，后批留万通。低倍只购前批，不能照搬第二提。",
+        "18章按最坏运费预留。常规整单分提，前批封存入厂，后批留万通。低倍须先核出发油、返程油款和后批支付，缺项就不签原单。",
         "万通要求江驰签收并负责回程，不用同一笔救援尾款；枪与首批弹药分别点验",
         "18章核旧货与矿卡补件两单，20章验首批，26装委托件，28买家签收、还盘、验余批，未换板另取压缩机。",
         "回程货位必须先验载重和容积；江驰承担运费与放弃的装货收益；枪弹批号与车阶匹配均须核",
@@ -11208,11 +11428,11 @@
         "节点",
         29,
         "",
-        "伏击复核",
-        "剔除另一组车辙干扰，沿车后连续痕迹发现伏击，带货退回",
-        "放弃追击，不提前授予超凡感官",
-        "RC-B2-052＋人物设计江驰",
-        "C｜预审"
+        "江驰把第一件散货抱起来，才看清车辙从它底下穿了过去。",
+        "他刚才追错了方向。再低头，自己搬货时留下的鞋印上压着一串新爪印，一直绕到车尾。第二件就在那边。他退回刚走过的车侧，抱着第一件上车，关门。",
+        "须见连续新痕才判断风险，不能据此认定同一只兽或已击杀。无腾位需求则重排。",
+        "RC-B2-052、N136、门禁563—566",
+        "C｜D3复审候选"
       ],
       [
         "B2-N006",
@@ -13576,7 +13796,7 @@
         "B2-E001",
         "候选",
         1,
-        "1入36或2，先转油箱",
+        "1入36或2，先转油箱。11倍仅作互斥备选。",
         1,
         "1章｜常规加4份，最低加1份；2章再判交易",
         "常规再付6，低倍不卖",
@@ -20798,6 +21018,123 @@
         "",
         "先查18章付油时间、28章留库与改期，回算29出发。再验甲口进入、凹位与乙口步距、实际供电和停车油耗，最后定卷末分案。",
         "不冻结时限、库存、首领战果或载具能力。D3继续返工。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3油款与行程",
+        "QA11",
+        "18章不能两头答应",
+        "复核",
+        "候选待证",
+        "RC-B2-067，门禁475、485、491，T03、T07，试算389—393。",
+        "",
+        "",
+        "首货折油已扣。缓购床垫后可分65，摆渡5、运费预留15、设备抵运后25，余20。若先再付油15，只够购100份。25章累计要150，缺50。即使仅购150也差2.5。",
+        "单价0.05及油价15都是试值，拆售与供油均未确认。不得挪预留、把已收那包再算一次或压低原战耗。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3油款与行程",
+        "G4",
+        "换提货量能否省钱",
+        "复核",
+        "候选待证",
+        "试算389—393、363—371。",
+        "",
+        "",
+        "只要按同价最终买足575，换板案总缺口仍为23.75。预购600另多付1.25。首提量改变付款时点，不能填平总缺口。",
+        "未含保管、涨价及复装成本。首提低于150在25前失败，不能按时得到余批则查第一处不足。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3油款与行程",
+        "QA16",
+        "改在20章买油的前提",
+        "复核",
+        "候选待证",
+        "试算197—199、215—221、395—398。",
+        "",
+        "",
+        "短线去程扣储备仍有0.6升。首提240未换板才可释放10，余额18，若厂内真有同价一包，付后余3。再补335仍差13.75。换板时买油就差7。",
+        "未证厂内卖方和交割，不能落账。22与25公里去程先破储备0.12与0.66升，20章再买已晚。即使H为1也不能按全程通过。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3油款与行程",
+        "QA01",
+        "第18章的选择",
+        "复核",
+        "候选待证",
+        "E041、T07，门禁559—561。",
+        "",
+        "",
+        "江驰把单子推回去，指着最后一行问，第二趟没车送，谁替你把件带回来？他要留足回程成本。常规案按两次提货谈，低倍缺口未解就不签原单。",
+        "对白只供候选，不强迫万通降价。拒签须连带撤回枪弹、承运抵价与后续依赖，不能沿用24章战果。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3油款与行程",
+        "QA10",
+        "第29章先认错一次",
+        "复核",
+        "候选待证",
+        "E040、N005、N136，RC-B2-052，门禁501。",
+        "",
+        "",
+        "28章为腾连续货位，先把已经分给自己的散件暂放在车边。29章接着收尾。江驰跟错了车辙，发现那道印从自己刚放下的东西底下穿过。压在新脚印上的兽迹才是后来留下的。",
+        "原著仅支持个人实战中误判、纠正及区分外援。痕迹为本书候选，需地表能留印。若无需腾位、没有自有散件或在安全区，删去诱因重排。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3油款与行程",
+        "QA16",
+        "先把货从车里扣掉",
+        "复核",
+        "候选待证",
+        "N005、108、136，试算204—214，门禁508。",
+        "",
+        "",
+        "只暂卸自有散件。卸下时先扣车存，复装前为要带回的部分留位。关门后不再走第二趟。丢在外面的记损失，不能填进下一单。",
+        "28章交接和29章收尾连续计时。已算入装车的动作不重复加，额外绕行、等待与车上整理另核。无原封口粮就取消天赋动作。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3油款与行程",
+        "G4",
+        "步行之后再算车程",
+        "复核",
+        "候选待证",
+        "试算247—252、400—409。",
+        "",
+        "",
+        "留3升，停车等另耗0.5升。11倍短线或36倍不开包，开5公里余储备以上0.20升，6公里差0.02升。若要原路返回，去3回3也差0.02升。",
+        "公里数只测边界，未指定下一站。若已扣停车耗用不重复扣。未落实下一站及回程条件，不写必然抵达。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3油款与行程",
+        "G4",
+        "随车一包的价值",
+        "复核",
+        "候选待证",
+        "A01，门禁502，试算404—409。",
+        "",
+        "",
+        "36倍短线开一包，去14回14余储备以上0.14升，去15回15差0.30升。长线提前开一包，15公里余0.09升，16公里差0.16升。",
+        "长线未开在28章已破储备。必须在破线前有箱容并实际开包。随车封包减一，库中23包不动。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3油款与行程",
+        "G2",
+        "当前可保留的路线",
+        "复核",
+        "候选待证",
+        "门禁493—501、559—566。",
+        "",
+        "",
+        "保留常规分提与步行收尾。11倍必须先核下一站距离，36倍须先有首日承载与代存。低倍原单暂退，向前核实T03实收和T07拆价。",
+        "节点仅候选。下一站、续存费、实际工时、首日载重与库位未核，D3不放行。"
       ]
     ],
     "警告与返工": [
@@ -23715,7 +24052,7 @@
         "20分别验设备和首提弹药。26装委托件，28买家签收、还盘后验留库余批。拆售案无余批。",
         "若回程超载先弃自有散货，机床另运；不可再花清障尾款",
         "查万通自有进货批次及库存，不含客户托管品。只给验过的装备与弹药单独编号。",
-        "18核独立库存、交期、承载、支付及退约。常规分提，20验首提；26装件；28签收后验余批。低倍拆售无免费余批。",
+        "18先扣已折油和摆渡，再留回程与换板运费。按试价，低倍同时买油与保25用量不成立，退回议价。常规20验首提、26装件、28签收后验余批。",
         "",
         "RC-B2-067",
         "门禁475—490、试算160—214，先核权属、预付及留库，后核回程与再装。",
@@ -25948,7 +26285,7 @@
             "values": [
               {
                 "userEnteredValue": {
-                  "stringValue": "第二本 · V57"
+                  "stringValue": "第二本 · V58"
                 },
                 "userEnteredFormat": {
                   "backgroundColor": {
@@ -26780,7 +27117,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "阶段对标200—239为八人各五窗。G列为较上窗新增样本及边界，H列为候选，I列为累计。按正文姓名精确命中章去重，仅作定位，含回忆、漏别称；章差只算同线样本，非真实空窗或升级次数。副参考1—100连续实读，240—258场景、259—263经营与战损。264—295为主参考逐战规模、反制、损耗与恢复复核。296—300为累计交织及核心事件闭合跨度。301—310为去金手指测试，逐项见参考事件链I列。311—327为商业主导、实物结算、个人收益与退款边界。328—336为跨窗结果，337—357为20线候选区间，358—364为承诺与分支。365—397为复核、章末推进、八段验收及新增场景。D3读事件生命周期、节点与伏笔、资产与能力、势力档案。E为分线事件，含同场子项，不作核心密度。节点章为拟排，首轮查门禁审查350—353，返工见373—558、暴击试算15—387及交易ECO。D3拟排以事件和节点为准，设定原案及D2旧窗口只作对照；待补证。"
+                  "stringValue": "阶段对标200—239为八人各五窗。G列为较上窗新增样本及边界，H列为候选，I列为累计。按正文姓名精确命中章去重，仅作定位，含回忆、漏别称；章差只算同线样本，非真实空窗或升级次数。副参考1—100连续实读，240—258场景、259—263经营与战损。264—295为主参考逐战规模、反制、损耗与恢复复核。296—300为累计交织及核心事件闭合跨度。301—310为去金手指测试，逐项见参考事件链I列。311—327为商业主导、实物结算、个人收益与退款边界。328—336为跨窗结果，337—357为20线候选区间，358—364为承诺与分支。365—397为复核、章末推进、八段验收及新增场景。D3读事件生命周期、节点与伏笔、资产与能力、势力档案。E为分线事件，含同场子项，不作核心密度。节点章为拟排，首轮查门禁审查350—353，返工见373—567、暴击试算15—409及交易ECO。D3拟排以事件和节点为准，设定原案及D2旧窗口只作对照；待补证。"
                 }
               }
             ]
@@ -53680,6 +54017,974 @@
               {
                 "userEnteredValue": {
                   "formulaValue": "=IF(AND(G387=0,E387<D343,F387<G351,E387-F336-0<=C343),1,0)"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "低倍18章｜仅一包"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "首提试数"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "设备及首提净价"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "油前可用"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "先付油后"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "25章数量差"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "补到575再付"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "全程差额未计存费"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "首段240"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D181"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,B175+B389*H175-D166)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B181-C181-F181-C389"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D389-D220"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B389-F105"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,F117-B389)*H175"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=E389-G389"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "半批300"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D180"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,B175+B390*H175-D166)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B181-C181-F181-C390"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D390-D220"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B390-F105"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,F117-B390)*H175"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=E390-G390"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "25最低"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F105"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,B175+B391*H175-D166)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B181-C181-F181-C391"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D391-D220"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B391-F105"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,F117-B391)*H175"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=E391-G391"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "油款限定上限"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=INT((B181-C181-F181-B175+D166-D220)/H175)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,B175+B392*H175-D166)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B181-C181-F181-C392"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D392-D220"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B392-F105"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,F117-B392)*H175"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=E392-G392"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "整批"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D179"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,B175+B393*H175-D166)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B181-C181-F181-C393"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D393-D220"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B393-F105"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,F117-B393)*H175"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=E393-G393"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "分段检查｜240首提"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "18章去程余储备升"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "20释放预留"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "购油时余额"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "一包后余款"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "补齐后差额"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "回程后余储备升"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "只验油款及时1/0"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "短路换板"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B216"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D389+C395"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D395-D220"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=E395-G389"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=H216"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=IF(AND(B395>=0,E395>=0,G395>=0),1,0)"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "短路未换"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B216"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=G175"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D389+C396"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D396-D220"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=E396-G389"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=H216"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=IF(AND(B396>=0,E396>=0,G396>=0),1,0)"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "中路未换"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B217"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=G175"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D389+C397"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D397-D220"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=E397-G389"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=H217"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=IF(AND(B397>=0,E397>=0,G397>=0),1,0)"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "长路未换"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B218"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=G175"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D389+C398"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D398-D220"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=E398-G389"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=H218"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=IF(AND(B398>=0,E398>=0,G398>=0),1,0)"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "29章步行后｜压力公里"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "出发前升含已开"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "另耗升"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "总车程公里"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "百公里升"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "终点箱余升"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "扣储备差升"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "只验油量1/0"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "11倍短途"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D248"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F248"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 5
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=E248"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B400-C400-D400*E400/100"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=ROUND(F400-$H$16,6)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=IF(AND(H248>=0,G400>=0),1,0)"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "11倍增程"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D248"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F248"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 6
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=E248"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B401-C401-D401*E401/100"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=ROUND(F401-$H$16,6)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=IF(AND(H248>=0,G401>=0),1,0)"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "11倍去返各3"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D248"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F248"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=2*3"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=E248"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B402-C402-D402*E402/100"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=ROUND(F402-$H$16,6)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=IF(AND(H248>=0,G402>=0),1,0)"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "36倍不开"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D249"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F249"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 6
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=E249"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B403-C403-D403*E403/100"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=ROUND(F403-$H$16,6)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=IF(AND(H249>=0,G403>=0),1,0)"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "36倍开一"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D250"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F250"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 6
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=E250"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B404-C404-D404*E404/100"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=ROUND(F404-$H$16,6)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=IF(AND(H250>=0,G404>=0),1,0)"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "36倍开一去返各14"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D250"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F250"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=2*14"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=E250"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B405-C405-D405*E405/100"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=ROUND(F405-$H$16,6)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=IF(AND(H250>=0,G405>=0),1,0)"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "36倍开一去返各15"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D250"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F250"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=2*15"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=E250"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B406-C406-D406*E406/100"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=ROUND(F406-$H$16,6)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=IF(AND(H250>=0,G406>=0),1,0)"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "长线先开一"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D251"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F251"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 15
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=E251"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B407-C407-D407*E407/100"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=ROUND(F407-$H$16,6)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=IF(AND(H251>=0,G407>=0),1,0)"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "长线多一公里"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D251"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F251"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 16
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=E251"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B408-C408-D408*E408/100"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=ROUND(F408-$H$16,6)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=IF(AND(H251>=0,G408>=0),1,0)"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "长线未开已破储备"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D252"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F252"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=E252"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B409-C409-D409*E409/100"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=ROUND(F409-$H$16,6)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=IF(AND(H252>=0,G409>=0),1,0)"
                 }
               }
             ]
@@ -82763,32 +84068,32 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "26章分货时记住车后痕迹；28章交件后，自有物品仍在车上。29章在万通外围卸货时发现同类绕车痕迹。"
+                  "stringValue": "26章分货时记住车后痕迹。28章交件后为复装腾位，把一部分自有散件暂放在万通外围停车点。"
                 }
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "带回自己已分得的物品"
+                  "stringValue": "取回能安全带走的自有物品"
                 }
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "追响声或核对连续痕迹"
+                  "stringValue": "先沿车辙查响声，发现旧车辙在暂放物下，改查压过自己脚印的新痕。"
                 }
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "杂声造成误判，放弃多处搜索只查一条退路"
+                  "stringValue": "新印绕过车尾，原定第二趟要从那里走。"
                 }
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "凭已练过的连续痕迹排除噪声，独自带货退回"
+                  "stringValue": "沿已查过的一侧回到车内，不开车追。"
                 }
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "漏掉另一处货，选择少背一次，退回后不再搜"
+                  "stringValue": "放弃剩余散件，实际取回、留在车外和已用三项分记。"
                 }
               },
               {
@@ -82862,7 +84167,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "18章先扣摆渡并留换板运费。常规案整单分提，前批封存入厂，后批留万通。低倍只购前批，不能照搬第二提。"
+                  "stringValue": "18章按最坏运费预留。常规整单分提，前批封存入厂，后批留万通。低倍须先核出发油、返程油款和后批支付，缺项就不签原单。"
                 }
               },
               {
@@ -83305,27 +84610,27 @@
               {},
               {
                 "userEnteredValue": {
-                  "stringValue": "伏击复核"
+                  "stringValue": "江驰把第一件散货抱起来，才看清车辙从它底下穿了过去。"
                 }
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "剔除另一组车辙干扰，沿车后连续痕迹发现伏击，带货退回"
+                  "stringValue": "他刚才追错了方向。再低头，自己搬货时留下的鞋印上压着一串新爪印，一直绕到车尾。第二件就在那边。他退回刚走过的车侧，抱着第一件上车，关门。"
                 }
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "放弃追击，不提前授予超凡感官"
+                  "stringValue": "须见连续新痕才判断风险，不能据此认定同一只兽或已击杀。无腾位需求则重排。"
                 }
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "RC-B2-052＋人物设计江驰"
+                  "stringValue": "RC-B2-052、N136、门禁563—566"
                 }
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "C｜预审"
+                  "stringValue": "C｜D3复审候选"
                 }
               }
             ]
@@ -92830,7 +94135,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "1入36或2，先转油箱"
+                  "stringValue": "1入36或2，先转油箱。11倍仅作互斥备选。"
                 }
               },
               {
@@ -120820,6 +122125,537 @@
                 }
               }
             ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3油款与行程"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "QA11"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "18章不能两头答应"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "RC-B2-067，门禁475、485、491，T03、T07，试算389—393。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "首货折油已扣。缓购床垫后可分65，摆渡5、运费预留15、设备抵运后25，余20。若先再付油15，只够购100份。25章累计要150，缺50。即使仅购150也差2.5。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "单价0.05及油价15都是试值，拆售与供油均未确认。不得挪预留、把已收那包再算一次或压低原战耗。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3油款与行程"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "换提货量能否省钱"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "试算389—393、363—371。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "只要按同价最终买足575，换板案总缺口仍为23.75。预购600另多付1.25。首提量改变付款时点，不能填平总缺口。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "未含保管、涨价及复装成本。首提低于150在25前失败，不能按时得到余批则查第一处不足。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3油款与行程"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "QA16"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "改在20章买油的前提"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "试算197—199、215—221、395—398。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "短线去程扣储备仍有0.6升。首提240未换板才可释放10，余额18，若厂内真有同价一包，付后余3。再补335仍差13.75。换板时买油就差7。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "未证厂内卖方和交割，不能落账。22与25公里去程先破储备0.12与0.66升，20章再买已晚。即使H为1也不能按全程通过。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3油款与行程"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "QA01"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "第18章的选择"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "E041、T07，门禁559—561。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "江驰把单子推回去，指着最后一行问，第二趟没车送，谁替你把件带回来？他要留足回程成本。常规案按两次提货谈，低倍缺口未解就不签原单。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "对白只供候选，不强迫万通降价。拒签须连带撤回枪弹、承运抵价与后续依赖，不能沿用24章战果。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3油款与行程"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "QA10"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "第29章先认错一次"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "E040、N005、N136，RC-B2-052，门禁501。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "28章为腾连续货位，先把已经分给自己的散件暂放在车边。29章接着收尾。江驰跟错了车辙，发现那道印从自己刚放下的东西底下穿过。压在新脚印上的兽迹才是后来留下的。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "原著仅支持个人实战中误判、纠正及区分外援。痕迹为本书候选，需地表能留印。若无需腾位、没有自有散件或在安全区，删去诱因重排。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3油款与行程"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "QA16"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "先把货从车里扣掉"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "N005、108、136，试算204—214，门禁508。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "只暂卸自有散件。卸下时先扣车存，复装前为要带回的部分留位。关门后不再走第二趟。丢在外面的记损失，不能填进下一单。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "28章交接和29章收尾连续计时。已算入装车的动作不重复加，额外绕行、等待与车上整理另核。无原封口粮就取消天赋动作。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3油款与行程"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "步行之后再算车程"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "试算247—252、400—409。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "留3升，停车等另耗0.5升。11倍短线或36倍不开包，开5公里余储备以上0.20升，6公里差0.02升。若要原路返回，去3回3也差0.02升。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "公里数只测边界，未指定下一站。若已扣停车耗用不重复扣。未落实下一站及回程条件，不写必然抵达。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3油款与行程"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "随车一包的价值"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "A01，门禁502，试算404—409。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "36倍短线开一包，去14回14余储备以上0.14升，去15回15差0.30升。长线提前开一包，15公里余0.09升，16公里差0.16升。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "长线未开在28章已破储备。必须在破线前有箱容并实际开包。随车封包减一，库中23包不动。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3油款与行程"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G2"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "当前可保留的路线"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "门禁493—501、559—566。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "保留常规分提与步行收尾。11倍必须先核下一站距离，36倍须先有首日承载与代存。低倍原单暂退，向前核实T03实收和T07拆价。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "节点仅候选。下一站、续存费、实际工时、首日载重与库位未核，D3不放行。"
+                }
+              }
+            ]
           }
         ],
         "fields": "userEnteredValue"
@@ -135231,7 +137067,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "18核独立库存、交期、承载、支付及退约。常规分提，20验首提；26装件；28签收后验余批。低倍拆售无免费余批。"
+                  "stringValue": "18先扣已折油和摆渡，再留回程与换板运费。按试价，低倍同时买油与保25用量不成立，退回议价。常规20验首提、26装件、28签收后验余批。"
                 }
               },
               {},
