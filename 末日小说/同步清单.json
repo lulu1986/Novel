@@ -53,14 +53,14 @@
     {
       "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品总导航.md",
-      "revision": "AIABs59ysFYeZMA2ITVLCkJcoQ18AIH0fT4RukPKtwBLYvC02LyCZbQ3HlVZHIN37C6wlI-VZqNwmul2FqZ3KoBu7pRM6pKsFGaW10N5S1s",
+      "revision": "AIABs5-4eJXUGDgR8wcdeKT6OODdZNTmrk7WM_rZzVk0CbRGHVchcKSf_stWU6WJEm3M74v1jDu8LfbubRZ_UEG9NwSQG9vJTLFz7ffhMsw",
       "paragraphs": 29,
-      "characters": 3815,
-      "representation": "2026-12-25 GATE-08弱窗实质剧情与条件结构备选；全文回读一致，39C，未放行。",
-      "modified_time": "2026-12-25T09:04:25.741Z",
+      "characters": 3895,
+      "representation": "2026-12-25 GATE-09 39C逐项处置与作者统一决策包；全文回读一致，39C未闭，未放行。",
+      "modified_time": "2026-12-25T09:16:17.029Z",
       "current_version": "V2",
-      "verified_commit": "df1da7f6f5baa0b318cb4570e0cfb1ef57d4f68a",
-      "git_blob": "1d9097a818fc4f1497d7651ca55d49decc4e24f6"
+      "verified_commit": "497967b1d8de258b58e0c0091d15a53707d28879",
+      "git_blob": "4bd278750457611ba9d2f34b4454e82ad6bda958"
     },
     {
       "id": "1uzFsCHne4-rqLEJvrFIYqgze5VyABUbt87HD22p1xrI",
@@ -152,12 +152,12 @@
     {
       "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
       "path": "末日小说/第一本－末世：我的房车无限强化/审核与当前任务/执行与审核清单.md",
-      "revision": "AIABs58wlg7jgrJRhXfUOZ2tBX-IKwYtFkHjOnZBaNUtvEUFA-FfcwPCeauz4tQDoudFfeMVxQEB_NJr5LJSirKrBdHFlTR-gDMpg16SrRU",
-      "paragraphs": 1153,
-      "characters": 217509,
-      "representation": "2026-12-25 GATE-08弱窗实质剧情与条件结构备选；全文回读一致，39C，未放行。",
-      "modified_time": "2026-12-25T08:54:33.359Z",
-      "verified_commit": "c114b873e99cd6c9e257fef5bd062fa4632ed54e",
+      "revision": "AIABs5-jBaxt_LFupB5BXLejWX2AGq4WInX05vYtgRNiKdkpt-e2eSYCI4x2GPfUMgjcCJW38hLKDRoPoKqXka-iMpYSEM8tW6pJrowbx9g",
+      "paragraphs": 1161,
+      "characters": 220998,
+      "representation": "2026-12-25 GATE-09 39C逐项处置与作者统一决策包；全文回读一致，39C未闭，未放行。",
+      "modified_time": "2026-12-25T09:03:48.306Z",
+      "verified_commit": "035128b569f023477353728b8efa31c1b32e6a6c",
       "history_recovery": {
         "old_commit": "b10ac62c23ea07e954f291b240f0c0576a8a31a7",
         "old_blob": "187a474667f29cec3bb4846154785484c8a98b27",
@@ -172,7 +172,7 @@
         "native_copy_id": "1nfwXB_-M8egG2JWBCHKdKl84s5xuWU9sTgy0fHpM2BY",
         "native_copy_paragraph_style_match": true
       },
-      "git_blob": "d27bae77d8e9b24b94436d43a8f872b53cf34822"
+      "git_blob": "3246715744d16bf22e43bd829197f31215b45f53"
     },
     {
       "id": "1WXDCxuY_SEiT7u78hx9Mx1n6qByHsxKzdUKtyJrOylw",
@@ -189,13 +189,13 @@
     {
       "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
       "path": "末日小说/第一本－末世：我的房车无限强化/剧情总纲与分卷大纲/第一卷收尾与第二卷北岭篇大纲（待终审）.md",
-      "revision": "AIABs59y27i_vUAV3PyB3MWzCttY0W04myQsWd0tEoteV3qW_MukbDzD2Pv8vb1v2Ujs_UFWKVmlv7gMT-QQwTSv3QFOjNshYgnLnIao98M",
+      "revision": "AIABs5_K2lhuff3Zd2r1OBr6jB3ob9FAuBdLanLS-QzaPKj-F4bLDz7AEO8TioVlNz5IfbEmut9tOlnYRiyXoowR918H_migSBhFH6pjKBU",
       "paragraphs": 2027,
-      "characters": 478508,
-      "representation": "2026-12-25 GATE-08弱窗实质剧情与条件结构备选；全文回读一致，39C，未放行。",
-      "verified_commit": "ef2774cf50042e6863f26c7798222200ab16aca0",
-      "git_blob": "230af8c3847c68fb5f9f085741255316ba562777",
-      "modified_time": "2026-12-25T08:53:00.576Z"
+      "characters": 478623,
+      "representation": "2026-12-25 GATE-09 39C逐项处置与作者统一决策包；全文回读一致，39C未闭，未放行。",
+      "verified_commit": "958b644c11a71bd8350278cf4df298f4fb72e012",
+      "git_blob": "bd9eb423164512f077f4eb0e93f61553a36f919d",
+      "modified_time": "2026-12-25T09:02:12.921Z"
     },
     {
       "id": "1j0p-0eC4wLDxkGtU8o_PCCO_Pn4925AIAtc5PYJ_w_k",
@@ -10478,22 +10478,22 @@
       },
       "creative_resumption_sync": {
         "date": "2026-12-25",
-        "scope": "GATE-08旧168—177弱窗实质剧情、真实独立专业对象及条件结构备选；10章卡、9 JMAP、1断点。",
+        "scope": "GATE-09 39C逐项互斥分流、现行作者锁回读、统一决策包及原三件同步。",
         "files": [
           {
             "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
-            "commit": "ef2774cf50042e6863f26c7798222200ab16aca0",
-            "blob": "230af8c3847c68fb5f9f085741255316ba562777"
+            "commit": "958b644c11a71bd8350278cf4df298f4fb72e012",
+            "blob": "bd9eb423164512f077f4eb0e93f61553a36f919d"
           },
           {
             "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
-            "commit": "c114b873e99cd6c9e257fef5bd062fa4632ed54e",
-            "blob": "d27bae77d8e9b24b94436d43a8f872b53cf34822"
+            "commit": "035128b569f023477353728b8efa31c1b32e6a6c",
+            "blob": "3246715744d16bf22e43bd829197f31215b45f53"
           },
           {
             "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
-            "commit": "df1da7f6f5baa0b318cb4570e0cfb1ef57d4f68a",
-            "blob": "1d9097a818fc4f1497d7651ca55d49decc4e24f6"
+            "commit": "497967b1d8de258b58e0c0091d15a53707d28879",
+            "blob": "4bd278750457611ba9d2f34b4454e82ad6bda958"
           }
         ],
         "parallel_baseline": "d96b305d3ba6384e96c9ddc890a4f7959324b0c9",
@@ -10575,16 +10575,33 @@
             "conditional_no_drug": "J115/100",
             "conditional_two_merges": "J114/100",
             "selected": "J116"
+          },
+          "GATE09_C_disposition": {
+            "covered": 39,
+            "closed": 0,
+            "remaining": 39,
+            "groups": [
+              11,
+              3,
+              4,
+              10,
+              8,
+              3
+            ],
+            "new_parameter_packages": 7,
+            "relationship_story_choice": 1,
+            "author_lock_changed": false,
+            "new_reference_chapters_claimed": 0
           }
         },
         "status": "PLAN_REWORK_HOLD",
         "navigation_sync": {
           "status": "PASS_EXACT_READBACK",
           "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
-          "commit": "df1da7f6f5baa0b318cb4570e0cfb1ef57d4f68a",
-          "checkpoint": "GATE-08弱窗，39C"
+          "commit": "497967b1d8de258b58e0c0091d15a53707d28879",
+          "checkpoint": "GATE-09 39C处置登记完成，未闭合"
         },
-        "next": "39C集中逐项处置与作者硬设定统一决策包；正式双90%、30模块评分与两轮终审。"
+        "next": "01/02/09实账及候选关键逐笔物料/时间实算，收敛唯一作者待批包；正式双90%、30模块评分与两轮终审。"
       }
     }
   }
