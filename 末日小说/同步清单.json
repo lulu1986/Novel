@@ -53,14 +53,14 @@
     {
       "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品总导航.md",
-      "revision": "AIABs594yX8yzUABnYYl9scab9G7Qejgqy7BMCGpXXWc-SEObUPXQ4HhMdn8ywEQk1GAeNC1X4Pjx2IQR-5_4Trw3MTw4C4nzMzLJL2VRtw",
+      "revision": "AIABs5_PkGfCYAjxOquKFeIQ3aLgsPpeEJl5M63TTaHArbuRPmnCwZ5uYOjRDen9JrXmmj6P_TMeC80XY3nFZNHdLIlPJo4V8OR3OEn5Y_4",
       "paragraphs": 29,
-      "characters": 4249,
-      "representation": "2026-12-25 GATE-12药剂及精神资格收敛；全文回读一致，39C未闭，未放行。",
+      "characters": 4330,
+      "representation": "2026-12-25 GATE-13统一待批包及泳池候选比选；全文回读一致，39C未闭，未放行。",
       "modified_time": "2026-12-25T20:13:36.087Z",
       "current_version": "V2",
-      "verified_commit": "8c213a5d858bc064832dc52e4a762e85524a53ae",
-      "git_blob": "7a21bb258ad7ae5d74a0b15c5df05592b54e43aa"
+      "verified_commit": "16757dae3f57af28779b22006ea6e70af2bb1307",
+      "git_blob": "ce7c6835b1433e540f05f0885ea9975e202c5e9f"
     },
     {
       "id": "1uzFsCHne4-rqLEJvrFIYqgze5VyABUbt87HD22p1xrI",
@@ -152,12 +152,12 @@
     {
       "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
       "path": "末日小说/第一本－末世：我的房车无限强化/审核与当前任务/执行与审核清单.md",
-      "revision": "AIABs5_FT_TUslR1WhUQ7yJRYBbIFqZi0H8YdCriS8iQA8NfqEZjLxZV8D_r_e7ckCbZYwg6fjJS223dgpJ-ohOPsMjcTgy3dPf-goYFU1s",
-      "paragraphs": 1164,
-      "characters": 225508,
-      "representation": "2026-12-25 GATE-12药剂及精神资格收敛；全文回读一致，39C未闭，未放行。",
-      "modified_time": "2026-12-25T19:48:33.388Z",
-      "verified_commit": "e3c9ac61ada103146d1f94fc20bbea8e45d7c21d",
+      "revision": "AIABs58YyOhYblstJFHsV1jHEnFfNi_wdxb31cnCn0VbwttGJO95Dst5oZIYVllOvl2l3g9mDG92DD_KBkZge3Lggm2xWeYEkzxq3fKdvHE",
+      "paragraphs": 1165,
+      "characters": 228526,
+      "representation": "2026-12-25 GATE-13统一待批包及泳池候选比选；全文回读一致，39C未闭，未放行。",
+      "modified_time": "2026-12-25T20:19:26.938Z",
+      "verified_commit": "b48517bd99cb3a4a379b8416b3392d9999f4d16b",
       "history_recovery": {
         "old_commit": "b10ac62c23ea07e954f291b240f0c0576a8a31a7",
         "old_blob": "187a474667f29cec3bb4846154785484c8a98b27",
@@ -172,7 +172,7 @@
         "native_copy_id": "1nfwXB_-M8egG2JWBCHKdKl84s5xuWU9sTgy0fHpM2BY",
         "native_copy_paragraph_style_match": true
       },
-      "git_blob": "bc716fbf0abf8733af7c359781242461f992ae12"
+      "git_blob": "d1c98ef907679ddc04377d878534b9b2fd148fb9"
     },
     {
       "id": "1WXDCxuY_SEiT7u78hx9Mx1n6qByHsxKzdUKtyJrOylw",
@@ -189,13 +189,13 @@
     {
       "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
       "path": "末日小说/第一本－末世：我的房车无限强化/剧情总纲与分卷大纲/第一卷收尾与第二卷北岭篇大纲（待终审）.md",
-      "revision": "AIABs5894Ry_o37NpQMlsJPAAJB-_8ff7mfrPNkFbSjxX-NBsO_CNi0ONdJbfebXa8SQJA3C0F1SDoy1WGgH7djCZT3vhdqsuECSs6WomD8",
+      "revision": "AIABs58NYU0rZezTMjbYbjDwKswhw6vnAIv4yqGEJLF0vb6b5UoWAwDcUKSmOKbgP0KCoLLwRHqUhP-vhEV5tP1jwZ3_zCrQxJ0XKI_vOPg",
       "paragraphs": 2027,
-      "characters": 484971,
-      "representation": "2026-12-25 GATE-12药剂及精神资格收敛；全文回读一致，39C未闭，未放行。",
-      "verified_commit": "89cb41d19f7fe4fbdfd71733735633dc5fc76dfc",
-      "git_blob": "d7c46cde198652841bb5d817305fb3c8c208ee7a",
-      "modified_time": "2026-12-25T19:47:04.319Z"
+      "characters": 485420,
+      "representation": "2026-12-25 GATE-13统一待批包及泳池候选比选；全文回读一致，39C未闭，未放行。",
+      "verified_commit": "462f588a6039c1c57e8a810c2c63641161b98fa1",
+      "git_blob": "9fdcd3baeb815374725c642dbe6cb7fbfaf1a278",
+      "modified_time": "2026-12-25T20:11:18.160Z"
     },
     {
       "id": "1j0p-0eC4wLDxkGtU8o_PCCO_Pn4925AIAtc5PYJ_w_k",
@@ -10478,22 +10478,22 @@
       },
       "creative_resumption_sync": {
         "date": "2026-12-25",
-        "scope": "GATE-12药剂A1及精神资格A4收敛，8章卡、1断点；实读4参考章及实时02/01。",
+        "scope": "GATE-13 A1—A7统一待批包、A8剧情选择、213池容互斥候选；三原件同步。",
         "files": [
           {
             "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
-            "commit": "89cb41d19f7fe4fbdfd71733735633dc5fc76dfc",
-            "blob": "d7c46cde198652841bb5d817305fb3c8c208ee7a"
+            "commit": "462f588a6039c1c57e8a810c2c63641161b98fa1",
+            "blob": "9fdcd3baeb815374725c642dbe6cb7fbfaf1a278"
           },
           {
             "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
-            "commit": "e3c9ac61ada103146d1f94fc20bbea8e45d7c21d",
-            "blob": "bc716fbf0abf8733af7c359781242461f992ae12"
+            "commit": "b48517bd99cb3a4a379b8416b3392d9999f4d16b",
+            "blob": "d1c98ef907679ddc04377d878534b9b2fd148fb9"
           },
           {
             "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
-            "commit": "8c213a5d858bc064832dc52e4a762e85524a53ae",
-            "blob": "7a21bb258ad7ae5d74a0b15c5df05592b54e43aa"
+            "commit": "16757dae3f57af28779b22006ea6e70af2bb1307",
+            "blob": "ce7c6835b1433e540f05f0885ea9975e202c5e9f"
           }
         ],
         "parallel_baseline": "d96b305d3ba6384e96c9ddc890a4f7959324b0c9",
@@ -10637,16 +10637,30 @@
             "invalid_spirit_path": 1,
             "author_lock_changed": false,
             "C_closed": 0
+          },
+          "GATE13": {
+            "decision_packages_consolidated": 7,
+            "relationship_story_choice": 1,
+            "full_chapters_reread": 4,
+            "new_reference_coverage": 0,
+            "changed_outline_paragraphs": 3,
+            "changed_checklist_existing_paragraphs": 6,
+            "pool_volume_candidates_m3": [
+              12.5,
+              7.2
+            ],
+            "author_lock_changed": false,
+            "C_closed": 0
           }
         },
         "status": "PLAN_REWORK_HOLD",
         "navigation_sync": {
           "status": "PASS_EXACT_READBACK",
           "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
-          "commit": "8c213a5d858bc064832dc52e4a762e85524a53ae",
-          "checkpoint": "GATE-12属性与职业资格，39C未闭"
+          "commit": "16757dae3f57af28779b22006ea6e70af2bb1307",
+          "checkpoint": "GATE-13统一待批包已收敛，39C未闭"
         },
-        "next": "A2/A3/A5—A7具体能力参数、独立物料及战力文学闭环；正式双90%、30模块评分与两轮终审。"
+        "next": "无需新增规则的N001/N123/N062/N095等实质结果、工程/独立对价证据；正式双90%、30模块评分与两轮终审。"
       }
     }
   }
