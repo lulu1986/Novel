@@ -1,10 +1,10 @@
 {
   "id": "1UGdlHA9fj28_utRLNbTYyTWYFijPNq6aY2FAQGWEawU",
-  "modified": "2026-12-25T16:43:11.092Z",
+  "modified": "2026-12-25T16:57:48.864Z",
   "sheets": {
     "使用说明": [
       [
-        "第二本 · V50",
+        "第二本 · V51",
         "统一创作数据库",
         "B2-PLAN-001"
       ],
@@ -51,7 +51,7 @@
       [
         "下一断点",
         "D2原著研究通过｜D3候选｜主参考前100审计及累计EVT/P/R见阶段对标95行。96—115行按长期分线L01—20逐线对照。主/副/雪分别指全民公路、移动城市、暴雪末日；E指R04-E，RC指RC-B2-。章差按后章减前章；未列章不等于无成长。复核不增加实读或事件。",
-        "阶段对标200—239为八人各五窗。G列为较上窗新增样本及边界，H列为候选，I列为累计。按正文姓名精确命中章去重，仅作定位，含回忆、漏别称；章差只算同线样本，非真实空窗或升级次数。副参考1—100连续实读，240—258场景、259—263经营与战损。264—295为主参考逐战规模、反制、损耗与恢复复核。296—300为累计交织及核心事件闭合跨度。301—310为去金手指测试，逐项见参考事件链I列。311—327为商业主导、实物结算、个人收益与退款边界。328—336为跨窗结果，337—357为20线候选区间，358—364为承诺与分支。365—397为复核、章末推进、八段验收及新增场景。D3读事件生命周期、节点与伏笔、资产与能力、势力档案。E为分线事件，含同场子项，不作核心密度。节点章为拟排，首轮查门禁审查350—353，返工见373—506、暴击试算15—267及交易ECO。D3拟排以事件和节点为准，设定原案及D2旧窗口只作对照；待补证。"
+        "阶段对标200—239为八人各五窗。G列为较上窗新增样本及边界，H列为候选，I列为累计。按正文姓名精确命中章去重，仅作定位，含回忆、漏别称；章差只算同线样本，非真实空窗或升级次数。副参考1—100连续实读，240—258场景、259—263经营与战损。264—295为主参考逐战规模、反制、损耗与恢复复核。296—300为累计交织及核心事件闭合跨度。301—310为去金手指测试，逐项见参考事件链I列。311—327为商业主导、实物结算、个人收益与退款边界。328—336为跨窗结果，337—357为20线候选区间，358—364为承诺与分支。365—397为复核、章末推进、八段验收及新增场景。D3读事件生命周期、节点与伏笔、资产与能力、势力档案。E为分线事件，含同场子项，不作核心密度。节点章为拟排，首轮查门禁审查350—353，返工见373—513、暴击试算15—267及交易ECO。D3拟排以事件和节点为准，设定原案及D2旧窗口只作对照；待补证。"
       ]
     ],
     "参考定位": [
@@ -9106,8 +9106,8 @@
         "足额才换电池轮胎，低倍保油延后换货；材料不足则推迟三级",
         "扣原件和当日次数，混装继承来源；延后交易同步撤回依赖冷藏的生活结果",
         "首日重算，工业园核最低倍和无暴击两案，跨区日界不重复",
-        "AI/AL/AN/AO/AT/AV；暴击对象、成本、有限性",
-        "D3候选｜待逐节点复审，未批准",
+        "门禁503—513、N058及N104—115；次数、对象、实测与退路",
+        "D3条件候选｜按日界复核，未放行",
         "",
         "功能基础可用",
         "A/AL/AN/BD/BF；专项见阶段对标180行；BQ见阶段对标198行；BR见阶段对标263行",
@@ -11287,6 +11287,162 @@
         "保住整机却丢牵引和西线指挥权，不当作新得车辆",
         "RC-B2-058",
         "C｜未批准"
+      ],
+      [
+        "B2-N104",
+        "B2-E002",
+        "B2-L19",
+        "节点",
+        2,
+        "",
+        "品质｜六包油换回的电池只能留一块",
+        "江驰关掉发动机再试冰箱，开门取凉饮时灯仍亮。到夜里，汽水罐滚动的声音反倒吵醒他。",
+        "A02原件注销。验电量和接头，暖风仍耗油。核日界，第二场展示不等于同日第二次。",
+        "门禁审查503",
+        "C｜D3条件候选，未批准"
+      ],
+      [
+        "B2-N105",
+        "B2-E005",
+        "B2-L19",
+        "节点",
+        7,
+        "",
+        "数量｜货斗里修水路的材料只够用一次",
+        "先接住还在滴的水。若其中有单独计件的接头，取一件增量，装一件、留一件。江驰放手去拿杯子，水流没断。",
+        "需先证接头、工具与存水；损失的水不补回。多余件占位，不能另算护架收益。",
+        "门禁审查508",
+        "C｜D3条件候选，未批准"
+      ],
+      [
+        "B2-N106",
+        "B2-E012",
+        "B2-L19",
+        "节点",
+        14,
+        "",
+        "品质｜一身装备挤不过商场入口",
+        "江驰卸掉大件，选贴身护具提质。背抵同一道门试转身。15章被扑倒时护具只替他扛住第一下，他自己挣脱。",
+        "要有自有独立护具、提升后仍合身。提质不默认减重。若无原件只留原减装动作。",
+        "门禁审查509",
+        "C｜D3条件候选，未批准"
+      ],
+      [
+        "B2-N107",
+        "B2-E016",
+        "B2-L19",
+        "节点",
+        20,
+        "",
+        "数量｜差十一块，许棠只肯签换整批十块",
+        "开出十六块。江驰先把许棠签的授权退给她，请她自己收好。次日装十二块，剩四块要另找地方。",
+        "A08；不足十二执行条件换板。十六含原板，保住尾款不等于江驰进账。",
+        "门禁审查504",
+        "C｜D3条件候选，未批准"
+      ],
+      [
+        "B2-N108",
+        "B2-E040",
+        "B2-L19",
+        "节点",
+        29,
+        "",
+        "数量｜摆渡消耗备用食品，伏击后还能不能回去拿第二趟",
+        "先靠足迹避开伏击。若第一趟带回一份独立包装的自有口粮，回车再增量。他把一份塞回下次离车的衣袋，另一份撕开吃掉。",
+        "先核26章分货是否包含食品、随身负荷和最坏产量去处。原物须未暴击。不能为了触发天赋临时加掉落。",
+        "门禁审查508",
+        "C｜D3条件候选，未批准"
+      ],
+      [
+        "B2-N109",
+        "B2-E020",
+        "B2-L19",
+        "节点",
+        39,
+        "",
+        "数量｜韩璐只卖整套，江驰想拆开唯一的样件",
+        "付足价后选一件增量。许棠拿到拆检件，他保留另一件冷试。她问同批都坏怎么办，他收起打算挂牌的余件。",
+        "只解除拆与留的冲突，尚未证明有缺陷。逐件确权，来源合格，暂扣所有待验件；不能代替60章生产。",
+        "门禁审查506",
+        "C｜D3条件候选，未批准"
+      ],
+      [
+        "B2-N110",
+        "B2-E025",
+        "B2-L19",
+        "节点",
+        45,
+        "",
+        "品质｜值夜人想白天睡觉",
+        "江驰试躺新铺，刚翻身就硌到拼缝。若有独立原装床垫，提质后铺回同一床位，自己再滚过那道缝。把好床让给刚下夜班的人。",
+        "须独立可拆、未转化、尺寸适配，不能沿用第10章缓购物。若仅固定床面则只兑现分床。",
+        "门禁审查510",
+        "C｜D3条件候选，未批准"
+      ],
+      [
+        "B2-N111",
+        "B2-E026",
+        "B2-L19",
+        "节点",
+        52,
+        "",
+        "品质｜岩缝里的两行擦痕在正面灯光下叠成一片",
+        "江驰放弃多带几盏灯，提质手中那盏。把灯贴近地面侧照，先拿已知爬出点试，再回头辨另一道痕。53章自己先报巢口。",
+        "核自有灯、供电、实测光照差异。无额外增益则删暴击，保留改变角度。灯不定位，唐雁听音另算。",
+        "门禁审查509",
+        "C｜D3条件候选，未批准"
+      ],
+      [
+        "B2-N112",
+        "B2-E027",
+        "B2-L19",
+        "节点",
+        60,
+        "",
+        "数量｜首批原料既要交样又要留给自己试",
+        "江驰只对自有的一份合格原料增量。许棠把最早做出的那件扣在台上做留样。65章客户退件，取出留样在同车复测。",
+        "原料必须来源清晰、单份独立。数量不能代替配方、模具、材料配比和工时。先扣万通份额，不够即减产。",
+        "门禁审查511",
+        "C｜D3条件候选，未批准"
+      ],
+      [
+        "B2-N113",
+        "B2-E030",
+        "B2-L19",
+        "节点",
+        71,
+        "",
+        "数量｜掉了一网鱼，留下的一尾够几个人吃",
+        "验完其余网箱，先结清渔场的份。江驰挑自己分到的一尾已处理食用鱼，先问冰箱放得下多少。若没有余量去处，宁可只吃一尾。",
+        "不暴击活物，不靠切片重置来源。核食品目标、冷藏、满倍率去向；只按捕获计渔获。",
+        "门禁审查508",
+        "C｜D3条件候选，未批准"
+      ],
+      [
+        "B2-N114",
+        "B2-E034",
+        "B2-L19",
+        "节点",
+        84,
+        "",
+        "品质试案｜重拖转弯时，江驰从满仓号看不全拖车尾部",
+        "若本车有独立可调镜，先标出尾端消失处。停车提质，同角度复试。江驰用实际视野选择跟车位置；看不到仍听地面引导。",
+        "只碰江驰自有物，先核视线、车型、安装位置和停车时间。不得把重拖车配件当自有，不能提前确认扣车位置。",
+        "门禁审查509",
+        "C｜弱项，未补证则删"
+      ],
+      [
+        "B2-N115",
+        "B2-E037",
+        "B2-L19",
+        "节点",
+        94,
+        "",
+        "不发动｜两端足迹指向相反",
+        "江驰先在雪地找两端的印痕。即使拿到六级图纸也不能暴击，先带人回来。若52章的灯仍在，只按剩余电量复用。",
+        "不触发、不计次数、不结转、不计爽点。96章实交图纸，97章再离车，仍按五级撤退。",
+        "门禁审查512",
+        "C｜D3条件候选，未批准"
       ]
     ],
     "逐章计划": [
@@ -18381,6 +18537,97 @@
         "",
         "第39章候选。韩璐样件不拆卖。江驰照付整套价，许棠要拆唯一一件看里面，江驰却要留它明早装车冷试。数量最低两件可一拆一留。先标装车那件，再让许棠动手。拆到一半，许棠问，要是这批都有同一个毛病呢？江驰第一次盼着自己没开太多。",
         "原作先按使用频率选数量，后见品质新用途才动摇。本书只取事后重估选择。仅同品质不能推出同缺陷；拆检发现、具体样件、对照验证尚缺证据，故只保留疑问，不定缺陷。原件核销，拆件不能再售整件。不暴击技能，不提前解决矿场配方。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3天赋与升级",
+        "QA03",
+        "暴击提示逐窗抽取",
+        "复核",
+        "候选待证",
+        "《移动城市》1—100 L36—17179。结果行110、406、2079、4138、5862、6906、6956、8391、8992、10380、11876、13017、13148、13184、13693、16112。",
+        "",
+        "",
+        "仅计独立面板“发动成功，倍数”或“暴击倍数”。章位1、3、12、23、33、39×2、48、51、59、67、74、75×2、78、93。十章窗次数2/1/1/3/1/2/1/4/0/1。16条、14章，最长章差15。",
+        "逐行定位，不含卷前说明、升级提示、回顾及叙述性触发。非完整使用总数，亦非爽点数。禁复制凭证、图纸、技能及洗来源；59章原件口径不沿用。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3天赋与升级",
+        "QA03",
+        "数量的首用与库存",
+        "复核",
+        "候选待证",
+        "《移动城市》1 L36—157面包改变后勤官选择；《全民公路求生》2—3 L221—752复核见503。",
+        "",
+        "",
+        "同场看见物资改变行为。N105、108、113只选独立原件，先演示只剩一件的困境，再当场使用。第29章让他关门吃饭，门外另一份货留给伏击者。",
+        "2倍装一留一；50倍用一留一仍有48份。必须在触发前有足够空间或可执行处置，不能让角色先知道随机倍数。未满足则撤销，原事件独立成立。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3天赋与升级",
+        "QA03",
+        "品质的验收",
+        "复核",
+        "候选待证",
+        "《移动城市》22末—24初L4030—4259、33全章L5786—5976。RC-B2-021、023。",
+        "",
+        "",
+        "先比较备量与眼下需求，再验效果和耗费；兼容问题先解除才敢提质。N106在同一入口试转身，N111同一已知擦痕换灯复验。江驰要先用普通灯侧照，再用新灯侧照，避免把角度优势算给品质。",
+        "具体护具、灯、镜均为O待证。没有前后差异就不计成长。84章优先保留唐雁实测掉头和周放掩护；若镜子不改变江驰本人的行动则删除该试案。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3天赋与升级",
+        "QA03",
+        "车内体验与车外限制",
+        "复核",
+        "候选待证",
+        "《全民公路求生》30—31全章L6565—6954。先交代强敌与材料，再展开空间、试用新能力，转入新搜集目标。",
+        "",
+        "",
+        "N110只在分床以后验拼缝。出发前先收侧拓。46章进矿前再复验收拢尺寸，车里睡得舒服与车外过得去由同一选择连接。",
+        "床面是否随侧拓收拢待验，不额外赠送家具或空间。44—45章已有补交、验旧设备和换班，试床只作为一次短动作。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3天赋与升级",
+        "QA03",
+        "样件与留样分开",
+        "复核",
+        "候选待证",
+        "506、RC-B2-021、023；E020、027、028。",
+        "",
+        "",
+        "39章拆检消耗一件，留一件测当期样品。60章另开独立原料批，按图加工。65章返修只比较60章同批件。67章替换件过原故障点才准交货。",
+        "39章样品不自动成为60章原料；倍增件及其加工产物禁再刷。试算产量须先取材料、配套件和工时三者的最小值，再扣分成与留样。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3天赋与升级",
+        "QA08",
+        "升级前移反证",
+        "复核",
+        "候选待证",
+        "《全民公路求生》7、13、31、54、95成功行L1646、2996、6734、11719、19118。本次完整复读30—31，其余为定点。A04、A09、A14、A17、A19。",
+        "",
+        "",
+        "二级7—9缺第9章材料到手后的工时。三级15—18缺19清障原板和20转化。四级32—38早于40尺寸筛选、41重车验证。五级55—65早于71验箱换图。96只取图，回程仍靠五级。",
+        "保留10/21/44/74候选。若试四级提前，先把收拢尺寸与矿道验证前置，另证图纸、工位和材料；41重车过路不能替代46本车试过。五级提前必须先重排委托，不预支。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3天赋与升级",
+        "QA03",
+        "分窗复审与删减",
+        "复核",
+        "候选待证",
+        "L19、N058、N104—115；门禁507—512。",
+        "",
+        "",
+        "已有燃油、电池、合金三次拟用。另试7、14、29、39、45、52、60、71、84共九处（39承接506，其余新试）。全留时十章窗触发候选3/2/1/1/1/2/0/1/1/0。最长相邻章差13，84后仍有16章无新发动。",
+        "全留是上界。94只复用不计。优先核39拆留、52验痕、60留样；若84删去，71后达29章，须另找与雪关主动利益相关的合规实物。不得按目标数凑事件。"
       ]
     ],
     "警告与返工": [
@@ -23486,7 +23733,7 @@
             "values": [
               {
                 "userEnteredValue": {
-                  "stringValue": "第二本 · V50"
+                  "stringValue": "第二本 · V51"
                 },
                 "userEnteredFormat": {
                   "backgroundColor": {
@@ -24318,7 +24565,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "阶段对标200—239为八人各五窗。G列为较上窗新增样本及边界，H列为候选，I列为累计。按正文姓名精确命中章去重，仅作定位，含回忆、漏别称；章差只算同线样本，非真实空窗或升级次数。副参考1—100连续实读，240—258场景、259—263经营与战损。264—295为主参考逐战规模、反制、损耗与恢复复核。296—300为累计交织及核心事件闭合跨度。301—310为去金手指测试，逐项见参考事件链I列。311—327为商业主导、实物结算、个人收益与退款边界。328—336为跨窗结果，337—357为20线候选区间，358—364为承诺与分支。365—397为复核、章末推进、八段验收及新增场景。D3读事件生命周期、节点与伏笔、资产与能力、势力档案。E为分线事件，含同场子项，不作核心密度。节点章为拟排，首轮查门禁审查350—353，返工见373—506、暴击试算15—267及交易ECO。D3拟排以事件和节点为准，设定原案及D2旧窗口只作对照；待补证。"
+                  "stringValue": "阶段对标200—239为八人各五窗。G列为较上窗新增样本及边界，H列为候选，I列为累计。按正文姓名精确命中章去重，仅作定位，含回忆、漏别称；章差只算同线样本，非真实空窗或升级次数。副参考1—100连续实读，240—258场景、259—263经营与战损。264—295为主参考逐战规模、反制、损耗与恢复复核。296—300为累计交织及核心事件闭合跨度。301—310为去金手指测试，逐项见参考事件链I列。311—327为商业主导、实物结算、个人收益与退款边界。328—336为跨窗结果，337—357为20线候选区间，358—364为承诺与分支。365—397为复核、章末推进、八段验收及新增场景。D3读事件生命周期、节点与伏笔、资产与能力、势力档案。E为分线事件，含同场子项，不作核心密度。节点章为拟排，首轮查门禁审查350—353，返工见373—513、暴击试算15—267及交易ECO。D3拟排以事件和节点为准，设定原案及D2旧窗口只作对照；待补证。"
                 }
               }
             ]
@@ -71237,12 +71484,12 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "AI/AL/AN/AO/AT/AV；暴击对象、成本、有限性"
+                  "stringValue": "门禁503—513、N058及N104—115；次数、对象、实测与退路"
                 }
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "D3候选｜待逐节点复审，未批准"
+                  "stringValue": "D3条件候选｜按日界复核，未放行"
                 }
               },
               {},
@@ -80974,6 +81221,714 @@
               {
                 "userEnteredValue": {
                   "stringValue": "C｜未批准"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-N104"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-E002"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-L19"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "节点"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 2
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "品质｜六包油换回的电池只能留一块"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "江驰关掉发动机再试冰箱，开门取凉饮时灯仍亮。到夜里，汽水罐滚动的声音反倒吵醒他。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "A02原件注销。验电量和接头，暖风仍耗油。核日界，第二场展示不等于同日第二次。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "门禁审查503"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "C｜D3条件候选，未批准"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-N105"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-E005"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-L19"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "节点"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 7
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "数量｜货斗里修水路的材料只够用一次"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "先接住还在滴的水。若其中有单独计件的接头，取一件增量，装一件、留一件。江驰放手去拿杯子，水流没断。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "需先证接头、工具与存水；损失的水不补回。多余件占位，不能另算护架收益。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "门禁审查508"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "C｜D3条件候选，未批准"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-N106"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-E012"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-L19"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "节点"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 14
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "品质｜一身装备挤不过商场入口"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "江驰卸掉大件，选贴身护具提质。背抵同一道门试转身。15章被扑倒时护具只替他扛住第一下，他自己挣脱。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "要有自有独立护具、提升后仍合身。提质不默认减重。若无原件只留原减装动作。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "门禁审查509"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "C｜D3条件候选，未批准"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-N107"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-E016"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-L19"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "节点"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 20
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "数量｜差十一块，许棠只肯签换整批十块"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "开出十六块。江驰先把许棠签的授权退给她，请她自己收好。次日装十二块，剩四块要另找地方。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "A08；不足十二执行条件换板。十六含原板，保住尾款不等于江驰进账。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "门禁审查504"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "C｜D3条件候选，未批准"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-N108"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-E040"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-L19"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "节点"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 29
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "数量｜摆渡消耗备用食品，伏击后还能不能回去拿第二趟"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "先靠足迹避开伏击。若第一趟带回一份独立包装的自有口粮，回车再增量。他把一份塞回下次离车的衣袋，另一份撕开吃掉。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "先核26章分货是否包含食品、随身负荷和最坏产量去处。原物须未暴击。不能为了触发天赋临时加掉落。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "门禁审查508"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "C｜D3条件候选，未批准"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-N109"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-E020"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-L19"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "节点"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 39
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "数量｜韩璐只卖整套，江驰想拆开唯一的样件"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "付足价后选一件增量。许棠拿到拆检件，他保留另一件冷试。她问同批都坏怎么办，他收起打算挂牌的余件。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "只解除拆与留的冲突，尚未证明有缺陷。逐件确权，来源合格，暂扣所有待验件；不能代替60章生产。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "门禁审查506"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "C｜D3条件候选，未批准"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-N110"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-E025"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-L19"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "节点"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 45
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "品质｜值夜人想白天睡觉"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "江驰试躺新铺，刚翻身就硌到拼缝。若有独立原装床垫，提质后铺回同一床位，自己再滚过那道缝。把好床让给刚下夜班的人。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "须独立可拆、未转化、尺寸适配，不能沿用第10章缓购物。若仅固定床面则只兑现分床。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "门禁审查510"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "C｜D3条件候选，未批准"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-N111"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-E026"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-L19"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "节点"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 52
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "品质｜岩缝里的两行擦痕在正面灯光下叠成一片"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "江驰放弃多带几盏灯，提质手中那盏。把灯贴近地面侧照，先拿已知爬出点试，再回头辨另一道痕。53章自己先报巢口。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "核自有灯、供电、实测光照差异。无额外增益则删暴击，保留改变角度。灯不定位，唐雁听音另算。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "门禁审查509"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "C｜D3条件候选，未批准"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-N112"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-E027"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-L19"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "节点"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 60
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "数量｜首批原料既要交样又要留给自己试"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "江驰只对自有的一份合格原料增量。许棠把最早做出的那件扣在台上做留样。65章客户退件，取出留样在同车复测。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "原料必须来源清晰、单份独立。数量不能代替配方、模具、材料配比和工时。先扣万通份额，不够即减产。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "门禁审查511"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "C｜D3条件候选，未批准"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-N113"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-E030"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-L19"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "节点"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 71
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "数量｜掉了一网鱼，留下的一尾够几个人吃"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "验完其余网箱，先结清渔场的份。江驰挑自己分到的一尾已处理食用鱼，先问冰箱放得下多少。若没有余量去处，宁可只吃一尾。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "不暴击活物，不靠切片重置来源。核食品目标、冷藏、满倍率去向；只按捕获计渔获。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "门禁审查508"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "C｜D3条件候选，未批准"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-N114"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-E034"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-L19"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "节点"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 84
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "品质试案｜重拖转弯时，江驰从满仓号看不全拖车尾部"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "若本车有独立可调镜，先标出尾端消失处。停车提质，同角度复试。江驰用实际视野选择跟车位置；看不到仍听地面引导。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "只碰江驰自有物，先核视线、车型、安装位置和停车时间。不得把重拖车配件当自有，不能提前确认扣车位置。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "门禁审查509"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "C｜弱项，未补证则删"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-N115"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-E037"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-L19"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "节点"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 94
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "不发动｜两端足迹指向相反"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "江驰先在雪地找两端的印痕。即使拿到六级图纸也不能暴击，先带人回来。若52章的灯仍在，只按剩余电量复用。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "不触发、不计次数、不结转、不计爽点。96章实交图纸，97章再离车，仍按五级撤退。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "门禁审查512"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "C｜D3条件候选，未批准"
                 }
               }
             ]
@@ -107534,6 +108489,419 @@
               {
                 "userEnteredValue": {
                   "stringValue": "原作先按使用频率选数量，后见品质新用途才动摇。本书只取事后重估选择。仅同品质不能推出同缺陷；拆检发现、具体样件、对照验证尚缺证据，故只保留疑问，不定缺陷。原件核销，拆件不能再售整件。不暴击技能，不提前解决矿场配方。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3天赋与升级"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "QA03"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "暴击提示逐窗抽取"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "《移动城市》1—100 L36—17179。结果行110、406、2079、4138、5862、6906、6956、8391、8992、10380、11876、13017、13148、13184、13693、16112。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "仅计独立面板“发动成功，倍数”或“暴击倍数”。章位1、3、12、23、33、39×2、48、51、59、67、74、75×2、78、93。十章窗次数2/1/1/3/1/2/1/4/0/1。16条、14章，最长章差15。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "逐行定位，不含卷前说明、升级提示、回顾及叙述性触发。非完整使用总数，亦非爽点数。禁复制凭证、图纸、技能及洗来源；59章原件口径不沿用。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3天赋与升级"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "QA03"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "数量的首用与库存"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "《移动城市》1 L36—157面包改变后勤官选择；《全民公路求生》2—3 L221—752复核见503。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "同场看见物资改变行为。N105、108、113只选独立原件，先演示只剩一件的困境，再当场使用。第29章让他关门吃饭，门外另一份货留给伏击者。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "2倍装一留一；50倍用一留一仍有48份。必须在触发前有足够空间或可执行处置，不能让角色先知道随机倍数。未满足则撤销，原事件独立成立。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3天赋与升级"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "QA03"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "品质的验收"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "《移动城市》22末—24初L4030—4259、33全章L5786—5976。RC-B2-021、023。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "先比较备量与眼下需求，再验效果和耗费；兼容问题先解除才敢提质。N106在同一入口试转身，N111同一已知擦痕换灯复验。江驰要先用普通灯侧照，再用新灯侧照，避免把角度优势算给品质。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "具体护具、灯、镜均为O待证。没有前后差异就不计成长。84章优先保留唐雁实测掉头和周放掩护；若镜子不改变江驰本人的行动则删除该试案。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3天赋与升级"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "QA03"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "车内体验与车外限制"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "《全民公路求生》30—31全章L6565—6954。先交代强敌与材料，再展开空间、试用新能力，转入新搜集目标。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "N110只在分床以后验拼缝。出发前先收侧拓。46章进矿前再复验收拢尺寸，车里睡得舒服与车外过得去由同一选择连接。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "床面是否随侧拓收拢待验，不额外赠送家具或空间。44—45章已有补交、验旧设备和换班，试床只作为一次短动作。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3天赋与升级"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "QA03"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "样件与留样分开"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "506、RC-B2-021、023；E020、027、028。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "39章拆检消耗一件，留一件测当期样品。60章另开独立原料批，按图加工。65章返修只比较60章同批件。67章替换件过原故障点才准交货。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "39章样品不自动成为60章原料；倍增件及其加工产物禁再刷。试算产量须先取材料、配套件和工时三者的最小值，再扣分成与留样。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3天赋与升级"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "QA08"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "升级前移反证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "《全民公路求生》7、13、31、54、95成功行L1646、2996、6734、11719、19118。本次完整复读30—31，其余为定点。A04、A09、A14、A17、A19。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "二级7—9缺第9章材料到手后的工时。三级15—18缺19清障原板和20转化。四级32—38早于40尺寸筛选、41重车验证。五级55—65早于71验箱换图。96只取图，回程仍靠五级。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "保留10/21/44/74候选。若试四级提前，先把收拢尺寸与矿道验证前置，另证图纸、工位和材料；41重车过路不能替代46本车试过。五级提前必须先重排委托，不预支。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3天赋与升级"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "QA03"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "分窗复审与删减"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "L19、N058、N104—115；门禁507—512。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "已有燃油、电池、合金三次拟用。另试7、14、29、39、45、52、60、71、84共九处（39承接506，其余新试）。全留时十章窗触发候选3/2/1/1/1/2/0/1/1/0。最长相邻章差13，84后仍有16章无新发动。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "全留是上界。94只复用不计。优先核39拆留、52验痕、60留样；若84删去，71后达29章，须另找与雪关主动利益相关的合规实物。不得按目标数凑事件。"
                 }
               }
             ]
