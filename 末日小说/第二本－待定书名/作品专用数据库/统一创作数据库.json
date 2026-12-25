@@ -1,10 +1,10 @@
 {
   "id": "1UGdlHA9fj28_utRLNbTYyTWYFijPNq6aY2FAQGWEawU",
-  "modified": "2026-12-25T08:53:26.499Z",
+  "modified": "2026-12-25T16:43:11.092Z",
   "sheets": {
     "使用说明": [
       [
-        "第二本 · V49",
+        "第二本 · V50",
         "统一创作数据库",
         "B2-PLAN-001"
       ],
@@ -51,7 +51,7 @@
       [
         "下一断点",
         "D2原著研究通过｜D3候选｜主参考前100审计及累计EVT/P/R见阶段对标95行。96—115行按长期分线L01—20逐线对照。主/副/雪分别指全民公路、移动城市、暴雪末日；E指R04-E，RC指RC-B2-。章差按后章减前章；未列章不等于无成长。复核不增加实读或事件。",
-        "阶段对标200—239为八人各五窗。G列为较上窗新增样本及边界，H列为候选，I列为累计。按正文姓名精确命中章去重，仅作定位，含回忆、漏别称；章差只算同线样本，非真实空窗或升级次数。副参考1—100连续实读，240—258场景、259—263经营与战损。264—295为主参考逐战规模、反制、损耗与恢复复核。296—300为累计交织及核心事件闭合跨度。301—310为去金手指测试，逐项见参考事件链I列。311—327为商业主导、实物结算、个人收益与退款边界。328—336为跨窗结果，337—357为20线候选区间，358—364为承诺与分支。365—397为复核、章末推进、八段验收及新增场景。D3读事件生命周期、节点与伏笔、资产与能力、势力档案。E为分线事件，含同场子项，不作核心密度。节点章为拟排，首轮查门禁审查350—353，返工见373—497、暴击试算15—246及交易ECO。D3拟排以事件和节点为准，设定原案及D2旧窗口只作对照；待补证。"
+        "阶段对标200—239为八人各五窗。G列为较上窗新增样本及边界，H列为候选，I列为累计。按正文姓名精确命中章去重，仅作定位，含回忆、漏别称；章差只算同线样本，非真实空窗或升级次数。副参考1—100连续实读，240—258场景、259—263经营与战损。264—295为主参考逐战规模、反制、损耗与恢复复核。296—300为累计交织及核心事件闭合跨度。301—310为去金手指测试，逐项见参考事件链I列。311—327为商业主导、实物结算、个人收益与退款边界。328—336为跨窗结果，337—357为20线候选区间，358—364为承诺与分支。365—397为复核、章末推进、八段验收及新增场景。D3读事件生命周期、节点与伏笔、资产与能力、势力档案。E为分线事件，含同场子项，不作核心密度。节点章为拟排，首轮查门禁审查350—353，返工见373—506、暴击试算15—267及交易ECO。D3拟排以事件和节点为准，设定原案及D2旧窗口只作对照；待补证。"
       ]
     ],
     "参考定位": [
@@ -3617,6 +3617,216 @@
         "=B246-C246*D246-E246",
         "=(B246-E246)/C246",
         "入箱四包计入其他已载，未成交六包仍在车上"
+      ],
+      [
+        "29章机动边界｜试算",
+        "28基线箱升",
+        "随车开包数",
+        "加后箱升",
+        "百公里升",
+        "另耗升",
+        "保储备可行公里",
+        "随车剩包（未取库）"
+      ],
+      [
+        "11倍短线",
+        "=G223",
+        0,
+        "=B248+C248*$B$16",
+        "=D216",
+        0.5,
+        "=(D248-$H$16-F248)*100/E248",
+        "=D227-C248"
+      ],
+      [
+        "36倍短线不开",
+        "=G224",
+        0,
+        "=B249+C249*$B$16",
+        "=D216",
+        0.5,
+        "=(D249-$H$16-F249)*100/E249",
+        "=D230-C249"
+      ],
+      [
+        "36倍短线开一",
+        "=G224",
+        1,
+        "=B250+C250*$B$16",
+        "=D216",
+        0.5,
+        "=(D250-$H$16-F250)*100/E250",
+        "=D230-C250"
+      ],
+      [
+        "36倍长线提前开一",
+        "=G225",
+        1,
+        "=B251+C251*$B$16",
+        "=D218",
+        0.5,
+        "=(D251-$H$16-F251)*100/E251",
+        "=D230-C251"
+      ],
+      [
+        "36倍长线不开｜失败",
+        "=G225",
+        0,
+        "=B252+C252*$B$16",
+        "=D218",
+        0.5,
+        "=(D252-$H$16-F252)*100/E252",
+        "=D230-C252"
+      ],
+      [
+        "换板后提油｜未开包",
+        "原板产出",
+        "整批补板",
+        "安装后余板",
+        "每板重占比",
+        "每板位占比",
+        "全取25包余重",
+        "全取25包余位"
+      ],
+      [
+        "换板｜线性压力",
+        2,
+        "=$E$5",
+        "=B254+C254-$F$5",
+        "=$D$205/$G$4",
+        "=$D$206/$G$4",
+        "=$F$238-D254*E254",
+        "=$G$238-D254*F254"
+      ],
+      [
+        "换板｜线性压力",
+        3,
+        "=$E$5",
+        "=B255+C255-$F$5",
+        "=$D$205/$G$4",
+        "=$D$206/$G$4",
+        "=$F$238-D255*E255",
+        "=$G$238-D255*F255"
+      ],
+      [
+        "换板｜线性压力",
+        4,
+        "=$E$5",
+        "=B256+C256-$F$5",
+        "=$D$205/$G$4",
+        "=$D$206/$G$4",
+        "=$F$238-D256*E256",
+        "=$G$238-D256*F256"
+      ],
+      [
+        "换板｜线性压力",
+        5,
+        "=$E$5",
+        "=B257+C257-$F$5",
+        "=$D$205/$G$4",
+        "=$D$206/$G$4",
+        "=$F$238-D257*E257",
+        "=$G$238-D257*F257"
+      ],
+      [
+        "换板｜线性压力",
+        6,
+        "=$E$5",
+        "=B258+C258-$F$5",
+        "=$D$205/$G$4",
+        "=$D$206/$G$4",
+        "=$F$238-D258*E258",
+        "=$G$238-D258*F258"
+      ],
+      [
+        "换板｜线性压力",
+        7,
+        "=$E$5",
+        "=B259+C259-$F$5",
+        "=$D$205/$G$4",
+        "=$D$206/$G$4",
+        "=$F$238-D259*E259",
+        "=$G$238-D259*F259"
+      ],
+      [
+        "换板｜线性压力",
+        8,
+        "=$E$5",
+        "=B260+C260-$F$5",
+        "=$D$205/$G$4",
+        "=$D$206/$G$4",
+        "=$F$238-D260*E260",
+        "=$G$238-D260*F260"
+      ],
+      [
+        "换板｜线性压力",
+        9,
+        "=$E$5",
+        "=B261+C261-$F$5",
+        "=$D$205/$G$4",
+        "=$D$206/$G$4",
+        "=$F$238-D261*E261",
+        "=$G$238-D261*F261"
+      ],
+      [
+        "换板｜线性压力",
+        10,
+        "=$E$5",
+        "=B262+C262-$F$5",
+        "=$D$205/$G$4",
+        "=$D$206/$G$4",
+        "=$F$238-D262*E262",
+        "=$G$238-D262*F262"
+      ],
+      [
+        "换板｜线性压力",
+        11,
+        "=$E$5",
+        "=B263+C263-$F$5",
+        "=$D$205/$G$4",
+        "=$D$206/$G$4",
+        "=$F$238-D263*E263",
+        "=$G$238-D263*F263"
+      ],
+      [
+        "万通整期｜仅代存油",
+        "实收单包试价",
+        "包数",
+        "固定成本试值",
+        "单包变动成本",
+        "保管方净额",
+        "买方余款",
+        "专用库容下限（升，未含包装）"
+      ],
+      [
+        "不含另两单",
+        "=D240",
+        "=C240",
+        1,
+        0.05,
+        "=B265*C265-D265-E265*C265",
+        "=H240",
+        "=C265*$B$16"
+      ],
+      [
+        "不含另两单",
+        "=D240",
+        "=C240",
+        1,
+        0.06,
+        "=B266*C266-D266-E266*C266",
+        "=H240",
+        "=C266*$B$16"
+      ],
+      [
+        "不含另两单",
+        "=D241",
+        "=C241",
+        1,
+        0.06,
+        "=B267*C267-D267-E267*C267",
+        "=H241",
+        "=C267*$B$16"
       ]
     ],
     "物资流水": [
@@ -18054,6 +18264,123 @@
         "",
         "保留36倍原案。并列11倍备选，保留第2章交易、第9章换胶与两次分提，无需25包代存。相同短程下均可支持原序，11倍在28章只剩箱油4.8升。",
         "11倍降低开局收益且远路无备用，需先定29章前补给。36倍须先补首日承载与代存去向。两案互斥，不合并高倍收益和低倍空位。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3跨章复核",
+        "G4",
+        "首日装载顺序",
+        "复核",
+        "候选待证",
+        "试算2、9—10、53、244—246；E001—002",
+        "",
+        "",
+        "第1章先开四包入箱，余32包。450公斤净载、单包毛重5公斤时，其他载荷含人员与箱油最多290公斤。第2章验收电池和轮胎后另称，26包之外限320公斤。",
+        "试算2与10行的26包是成交后余额。首日仍需32包固定位置、箱容至少26.04升及逐件重量。缺项不放行。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3跨章复核",
+        "G4",
+        "第18章万通接单",
+        "复核",
+        "候选待证",
+        "试算230、240—242、264—267",
+        "",
+        "",
+        "23包共115升，须有23包独立存位。整期每包0.1、固定成本1、变动成本每包0.05，万通净0.15，江驰余0.7。成本升至0.06则亏0.08。",
+        "签前验实际成本、库位、期限及取货工时。按0.1收时单包变动成本上限1.3/23。0.15报价买方差0.45。未签不能起运。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3跨章复核",
+        "G4",
+        "换板后能取几包",
+        "复核",
+        "候选待证",
+        "试算238、253—263；A08",
+        "",
+        "",
+        "原板出2—11时整批换十，装12余0—9。按每四板重8、位9线性试压，整取25包仅容两块余板。出5剩3，货位差0.75，至少再留一包。出11剩9，位差14.25，至少留15包。",
+        "按25包未开，先验余板从工厂运回，再验28章卸货后复装。整块固定与舱口需实测。少取须续存或另行交割，不能默认免费。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3跨章复核",
+        "G4",
+        "29章伏击不用车追",
+        "复核",
+        "候选待证",
+        "E040、N005、试算223—225、247—252",
+        "",
+        "",
+        "沿用28章停车点，江驰步行卸货，绕回车侧核连续痕迹，放弃第二趟。不开车追、不借未来油、不提前获得超凡感官。停车耗油另计。",
+        "短线箱余4.8升，留3升另耗0.5升，按22升/百公里仅可再走5.91公里约数。11倍无随车包。下一程超界须先补油。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3跨章复核",
+        "G4",
+        "36倍动用自有封包",
+        "复核",
+        "候选待证",
+        "试算250—252；E001、E041",
+        "",
+        "",
+        "随车两包中开一包，短线箱余9.8升，按同口径下段约28.64公里。长线须在跌破储备前开，回程后7.34升，按25升/百公里下段约15.36公里。",
+        "仅当油箱有5升余容。封包减一，空包装仍占位，转入箱油不减整车重量。暂不提库中23包。里程是理论上限，实排向下取整。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3跨章复核",
+        "QA03",
+        "首单的两次回报",
+        "复核",
+        "候选待证",
+        "E复读《全民公路求生》2—3章L221—752；E001—004",
+        "",
+        "",
+        "原作先用动力优势抢箱，再把拥挤库存变成交易和热饭。江驰先把六包放到舱口，买家催签，他先让对方把电池和轮胎一同摆上交易栏。成交后提质电池，熄火，冰箱仍响，风机仍转。",
+        "近景跟江驰，议价只承担验货功能。暖风扣油。第3章让汽水罐滚响打断睡意，切买家送油的包角，身份留79章。两章间须核日界，按实际触发日扣次，不把章号当日数。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3跨章复核",
+        "QA03",
+        "图纸到承撞",
+        "复核",
+        "候选待证",
+        "E复读《全民公路求生》7章L1516—1768；E016、E017",
+        "",
+        "",
+        "原作同章拆材、改车、受击。此处19章江驰舍整机找原板，20章先让读者知道差十一块、换十块要赔进压缩机和清障尾款，再开倍数。16块意味着保住两样东西。21章关车门验收，22章同侧遭撞。",
+        "撞后查驾驶室能否开门，外架仍坏。第20章省下的抵押物不再算一次收入。提前到17章缺原板、工位和交易前提。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3跨章复核",
+        "QA03",
+        "升级间隔与独立成果",
+        "复核",
+        "候选待证",
+        "节点与伏笔、E016、E023、E026—031；I阶段对标",
+        "",
+        "",
+        "二至五级候选章差11、23、30，对照主参考6、18、23。21—44之间有29猎人、34半轴互换、41重车过路；44—74之间有54拦截、60成品、67返修、68过谷、71验箱。",
+        "这些成果属于不同人物，不能折算为江驰暴击或整车升级。需优先补20章后江驰主动使用天赋的可见结果。六级只得图，不计升级。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3跨章复核",
+        "QA03",
+        "样件暴击候选分歧",
+        "复核",
+        "待补证",
+        "O待补原文；E020、E023、E027、E028",
+        "",
+        "",
+        "待研方案。韩璐只肯捆售，江驰问清其中哪件没装过。先核独立权属与等级。数量可保留同规格样件做对照，品质只得一件且可能失配。让他为可复验性放弃更高品级。",
+        "仅作研究问题，未入节点。样件用途、对照试验和同类原著未核；不替代许棠的加工、配方、返修，不许二次暴击。"
       ]
     ],
     "警告与返工": [
@@ -23159,7 +23486,7 @@
             "values": [
               {
                 "userEnteredValue": {
-                  "stringValue": "第二本 · V49"
+                  "stringValue": "第二本 · V50"
                 },
                 "userEnteredFormat": {
                   "backgroundColor": {
@@ -23991,7 +24318,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "阶段对标200—239为八人各五窗。G列为较上窗新增样本及边界，H列为候选，I列为累计。按正文姓名精确命中章去重，仅作定位，含回忆、漏别称；章差只算同线样本，非真实空窗或升级次数。副参考1—100连续实读，240—258场景、259—263经营与战损。264—295为主参考逐战规模、反制、损耗与恢复复核。296—300为累计交织及核心事件闭合跨度。301—310为去金手指测试，逐项见参考事件链I列。311—327为商业主导、实物结算、个人收益与退款边界。328—336为跨窗结果，337—357为20线候选区间，358—364为承诺与分支。365—397为复核、章末推进、八段验收及新增场景。D3读事件生命周期、节点与伏笔、资产与能力、势力档案。E为分线事件，含同场子项，不作核心密度。节点章为拟排，首轮查门禁审查350—353，返工见373—497、暴击试算15—246及交易ECO。D3拟排以事件和节点为准，设定原案及D2旧窗口只作对照；待补证。"
+                  "stringValue": "阶段对标200—239为八人各五窗。G列为较上窗新增样本及边界，H列为候选，I列为累计。按正文姓名精确命中章去重，仅作定位，含回忆、漏别称；章差只算同线样本，非真实空窗或升级次数。副参考1—100连续实读，240—258场景、259—263经营与战损。264—295为主参考逐战规模、反制、损耗与恢复复核。296—300为累计交织及核心事件闭合跨度。301—310为去金手指测试，逐项见参考事件链I列。311—327为商业主导、实物结算、个人收益与退款边界。328—336为跨窗结果，337—357为20线候选区间，358—364为承诺与分支。365—397为复核、章末推进、八段验收及新增场景。D3读事件生命周期、节点与伏笔、资产与能力、势力档案。E为分线事件，含同场子项，不作核心密度。节点章为拟排，首轮查门禁审查350—353，返工见373—506、暴击试算15—267及交易ECO。D3拟排以事件和节点为准，设定原案及D2旧窗口只作对照；待补证。"
                 }
               }
             ]
@@ -44687,6 +45014,930 @@
               {
                 "userEnteredValue": {
                   "stringValue": "入箱四包计入其他已载，未成交六包仍在车上"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "29章机动边界｜试算"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "28基线箱升"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "随车开包数"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "加后箱升"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "百公里升"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "另耗升"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "保储备可行公里"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "随车剩包（未取库）"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "11倍短线"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=G223"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B248+C248*$B$16"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D216"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0.5
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=(D248-$H$16-F248)*100/E248"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D227-C248"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "36倍短线不开"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=G224"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B249+C249*$B$16"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D216"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0.5
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=(D249-$H$16-F249)*100/E249"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D230-C249"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "36倍短线开一"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=G224"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 1
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B250+C250*$B$16"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D216"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0.5
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=(D250-$H$16-F250)*100/E250"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D230-C250"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "36倍长线提前开一"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=G225"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 1
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B251+C251*$B$16"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D218"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0.5
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=(D251-$H$16-F251)*100/E251"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D230-C251"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "36倍长线不开｜失败"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=G225"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B252+C252*$B$16"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D218"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0.5
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=(D252-$H$16-F252)*100/E252"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D230-C252"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "换板后提油｜未开包"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "原板产出"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "整批补板"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "安装后余板"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "每板重占比"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "每板位占比"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "全取25包余重"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "全取25包余位"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "换板｜线性压力"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 2
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$E$5"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B254+C254-$F$5"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$D$205/$G$4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$D$206/$G$4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$F$238-D254*E254"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$G$238-D254*F254"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "换板｜线性压力"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 3
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$E$5"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B255+C255-$F$5"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$D$205/$G$4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$D$206/$G$4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$F$238-D255*E255"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$G$238-D255*F255"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "换板｜线性压力"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 4
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$E$5"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B256+C256-$F$5"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$D$205/$G$4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$D$206/$G$4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$F$238-D256*E256"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$G$238-D256*F256"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "换板｜线性压力"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 5
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$E$5"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B257+C257-$F$5"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$D$205/$G$4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$D$206/$G$4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$F$238-D257*E257"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$G$238-D257*F257"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "换板｜线性压力"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 6
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$E$5"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B258+C258-$F$5"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$D$205/$G$4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$D$206/$G$4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$F$238-D258*E258"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$G$238-D258*F258"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "换板｜线性压力"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 7
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$E$5"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B259+C259-$F$5"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$D$205/$G$4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$D$206/$G$4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$F$238-D259*E259"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$G$238-D259*F259"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "换板｜线性压力"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 8
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$E$5"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B260+C260-$F$5"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$D$205/$G$4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$D$206/$G$4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$F$238-D260*E260"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$G$238-D260*F260"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "换板｜线性压力"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 9
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$E$5"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B261+C261-$F$5"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$D$205/$G$4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$D$206/$G$4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$F$238-D261*E261"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$G$238-D261*F261"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "换板｜线性压力"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 10
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$E$5"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B262+C262-$F$5"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$D$205/$G$4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$D$206/$G$4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$F$238-D262*E262"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$G$238-D262*F262"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "换板｜线性压力"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 11
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$E$5"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B263+C263-$F$5"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$D$205/$G$4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$D$206/$G$4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$F$238-D263*E263"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=$G$238-D263*F263"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "万通整期｜仅代存油"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "实收单包试价"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "包数"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "固定成本试值"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "单包变动成本"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "保管方净额"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "买方余款"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "专用库容下限（升，未含包装）"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "不含另两单"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D240"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=C240"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 1
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0.05
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B265*C265-D265-E265*C265"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=H240"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=C265*$B$16"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "不含另两单"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D240"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=C240"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 1
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0.06
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B266*C266-D266-E266*C266"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=H240"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=C266*$B$16"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "不含另两单"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D241"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=C241"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 1
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0.06
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B267*C267-D267-E267*C267"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=H241"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=C267*$B$16"
                 }
               }
             ]
@@ -105752,6 +107003,537 @@
               {
                 "userEnteredValue": {
                   "stringValue": "11倍降低开局收益且远路无备用，需先定29章前补给。36倍须先补首日承载与代存去向。两案互斥，不合并高倍收益和低倍空位。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3跨章复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "首日装载顺序"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "试算2、9—10、53、244—246；E001—002"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "第1章先开四包入箱，余32包。450公斤净载、单包毛重5公斤时，其他载荷含人员与箱油最多290公斤。第2章验收电池和轮胎后另称，26包之外限320公斤。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "试算2与10行的26包是成交后余额。首日仍需32包固定位置、箱容至少26.04升及逐件重量。缺项不放行。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3跨章复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "第18章万通接单"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "试算230、240—242、264—267"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "23包共115升，须有23包独立存位。整期每包0.1、固定成本1、变动成本每包0.05，万通净0.15，江驰余0.7。成本升至0.06则亏0.08。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "签前验实际成本、库位、期限及取货工时。按0.1收时单包变动成本上限1.3/23。0.15报价买方差0.45。未签不能起运。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3跨章复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "换板后能取几包"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "试算238、253—263；A08"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "原板出2—11时整批换十，装12余0—9。按每四板重8、位9线性试压，整取25包仅容两块余板。出5剩3，货位差0.75，至少再留一包。出11剩9，位差14.25，至少留15包。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "按25包未开，先验余板从工厂运回，再验28章卸货后复装。整块固定与舱口需实测。少取须续存或另行交割，不能默认免费。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3跨章复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "29章伏击不用车追"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "E040、N005、试算223—225、247—252"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "沿用28章停车点，江驰步行卸货，绕回车侧核连续痕迹，放弃第二趟。不开车追、不借未来油、不提前获得超凡感官。停车耗油另计。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "短线箱余4.8升，留3升另耗0.5升，按22升/百公里仅可再走5.91公里约数。11倍无随车包。下一程超界须先补油。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3跨章复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "36倍动用自有封包"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "试算250—252；E001、E041"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "随车两包中开一包，短线箱余9.8升，按同口径下段约28.64公里。长线须在跌破储备前开，回程后7.34升，按25升/百公里下段约15.36公里。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "仅当油箱有5升余容。封包减一，空包装仍占位，转入箱油不减整车重量。暂不提库中23包。里程是理论上限，实排向下取整。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3跨章复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "QA03"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "首单的两次回报"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "E复读《全民公路求生》2—3章L221—752；E001—004"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "原作先用动力优势抢箱，再把拥挤库存变成交易和热饭。江驰先把六包放到舱口，买家催签，他先让对方把电池和轮胎一同摆上交易栏。成交后提质电池，熄火，冰箱仍响，风机仍转。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "近景跟江驰，议价只承担验货功能。暖风扣油。第3章让汽水罐滚响打断睡意，切买家送油的包角，身份留79章。两章间须核日界，按实际触发日扣次，不把章号当日数。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3跨章复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "QA03"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "图纸到承撞"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "E复读《全民公路求生》7章L1516—1768；E016、E017"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "原作同章拆材、改车、受击。此处19章江驰舍整机找原板，20章先让读者知道差十一块、换十块要赔进压缩机和清障尾款，再开倍数。16块意味着保住两样东西。21章关车门验收，22章同侧遭撞。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "撞后查驾驶室能否开门，外架仍坏。第20章省下的抵押物不再算一次收入。提前到17章缺原板、工位和交易前提。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3跨章复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "QA03"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "升级间隔与独立成果"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "节点与伏笔、E016、E023、E026—031；I阶段对标"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "二至五级候选章差11、23、30，对照主参考6、18、23。21—44之间有29猎人、34半轴互换、41重车过路；44—74之间有54拦截、60成品、67返修、68过谷、71验箱。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "这些成果属于不同人物，不能折算为江驰暴击或整车升级。需优先补20章后江驰主动使用天赋的可见结果。六级只得图，不计升级。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3跨章复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "QA03"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "样件暴击候选分歧"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "待补证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "O待补原文；E020、E023、E027、E028"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "待研方案。韩璐只肯捆售，江驰问清其中哪件没装过。先核独立权属与等级。数量可保留同规格样件做对照，品质只得一件且可能失配。让他为可复验性放弃更高品级。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "仅作研究问题，未入节点。样件用途、对照试验和同类原著未核；不替代许棠的加工、配方、返修，不许二次暴击。"
                 }
               }
             ]
