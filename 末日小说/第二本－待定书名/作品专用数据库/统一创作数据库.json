@@ -4,7 +4,7 @@
   "sheets": {
     "使用说明": [
       [
-        "第二本 · V52",
+        "第二本 · V53",
         "统一创作数据库",
         "B2-PLAN-001"
       ],
@@ -51,7 +51,7 @@
       [
         "下一断点",
         "D2原著研究通过｜D3候选｜主参考前100审计及累计EVT/P/R见阶段对标95行。96—115行按长期分线L01—20逐线对照。主/副/雪分别指全民公路、移动城市、暴雪末日；E指R04-E，RC指RC-B2-。章差按后章减前章；未列章不等于无成长。复核不增加实读或事件。",
-        "阶段对标200—239为八人各五窗。G列为较上窗新增样本及边界，H列为候选，I列为累计。按正文姓名精确命中章去重，仅作定位，含回忆、漏别称；章差只算同线样本，非真实空窗或升级次数。副参考1—100连续实读，240—258场景、259—263经营与战损。264—295为主参考逐战规模、反制、损耗与恢复复核。296—300为累计交织及核心事件闭合跨度。301—310为去金手指测试，逐项见参考事件链I列。311—327为商业主导、实物结算、个人收益与退款边界。328—336为跨窗结果，337—357为20线候选区间，358—364为承诺与分支。365—397为复核、章末推进、八段验收及新增场景。D3读事件生命周期、节点与伏笔、资产与能力、势力档案。E为分线事件，含同场子项，不作核心密度。节点章为拟排，首轮查门禁审查350—353，返工见373—520、暴击试算15—279及交易ECO。D3拟排以事件和节点为准，设定原案及D2旧窗口只作对照；待补证。"
+        "阶段对标200—239为八人各五窗。G列为较上窗新增样本及边界，H列为候选，I列为累计。按正文姓名精确命中章去重，仅作定位，含回忆、漏别称；章差只算同线样本，非真实空窗或升级次数。副参考1—100连续实读，240—258场景、259—263经营与战损。264—295为主参考逐战规模、反制、损耗与恢复复核。296—300为累计交织及核心事件闭合跨度。301—310为去金手指测试，逐项见参考事件链I列。311—327为商业主导、实物结算、个人收益与退款边界。328—336为跨窗结果，337—357为20线候选区间，358—364为承诺与分支。365—397为复核、章末推进、八段验收及新增场景。D3读事件生命周期、节点与伏笔、资产与能力、势力档案。E为分线事件，含同场子项，不作核心密度。节点章为拟排，首轮查门禁审查350—353，返工见373—523、暴击试算15—293及交易ECO。D3拟排以事件和节点为准，设定原案及D2旧窗口只作对照；待补证。"
       ]
     ],
     "参考定位": [
@@ -3947,6 +3947,146 @@
         "=B279-C279-D279-E279",
         "=MAX(0,2-B279)",
         "=B279-SUM(C279:F279)"
+      ],
+      [
+        "67复验条件｜试值",
+        "60余坯",
+        "可复用同批原料1/0",
+        "可动用配套份",
+        "新增工时可制",
+        "投入替换上限1",
+        "复验后合格1/0",
+        "可交替换件"
+      ],
+      [
+        "最低两件交一留一",
+        "=H269",
+        1,
+        "=MAX(0,C269-E269)",
+        1,
+        "=MIN(B281*C281,D281,E281,D275,1)",
+        1,
+        "=F281*G281"
+      ],
+      [
+        "32倍｜工序纠正",
+        "=H270",
+        1,
+        "=MAX(0,C270-E270)",
+        1,
+        "=MIN(B282*C282,D282,E282,D276,1)",
+        1,
+        "=F282*G282"
+      ],
+      [
+        "32倍｜原料存疑",
+        "=H270",
+        0,
+        "=MAX(0,C270-E270)",
+        1,
+        "=MIN(B283*C283,D283,E283,D276,1)",
+        1,
+        "=F283*G283"
+      ],
+      [
+        "50倍｜余四套另被锁定",
+        "=H271",
+        1,
+        0,
+        1,
+        "=MIN(B284*C284,D284,E284,D277,1)",
+        1,
+        "=F284*G284"
+      ],
+      [
+        "32倍｜工位被占",
+        "=H270",
+        1,
+        "=MAX(0,C270-E270)",
+        0,
+        "=MIN(B285*C285,D285,E285,D276,1)",
+        1,
+        "=F285*G285"
+      ],
+      [
+        "32倍｜复验失败",
+        "=H270",
+        1,
+        "=MAX(0,C270-E270)",
+        1,
+        "=MIN(B286*C286,D286,E286,D276,1)",
+        0,
+        "=F286*G286"
+      ],
+      [
+        "67复验后｜同情景",
+        "原坯余额",
+        "其中禁用",
+        "可动用配套余额",
+        "已投未过",
+        "仍欠试车件",
+        "首批停用含退件",
+        "首批含拆检不回售"
+      ],
+      [
+        "承接281",
+        "=B281-F281",
+        "=B288*(1-C281)",
+        "=D281-F281",
+        "=F281-H281",
+        "=D275-H281",
+        "=G269",
+        "仅模拟已交一件后报障，不新增收入"
+      ],
+      [
+        "承接282",
+        "=B282-F282",
+        "=B289*(1-C282)",
+        "=D282-F282",
+        "=F282-H282",
+        "=D276-H282",
+        "=G270",
+        "仅模拟已交一件后报障，不新增收入"
+      ],
+      [
+        "承接283",
+        "=B283-F283",
+        "=B290*(1-C283)",
+        "=D283-F283",
+        "=F283-H283",
+        "=D276-H283",
+        "=G270",
+        "仅模拟已交一件后报障，不新增收入"
+      ],
+      [
+        "承接284",
+        "=B284-F284",
+        "=B291*(1-C284)",
+        "=D284-F284",
+        "=F284-H284",
+        "=D277-H284",
+        "=G271",
+        "仅模拟已交一件后报障，不新增收入"
+      ],
+      [
+        "承接285",
+        "=B285-F285",
+        "=B292*(1-C285)",
+        "=D285-F285",
+        "=F285-H285",
+        "=D276-H285",
+        "=G270",
+        "仅模拟已交一件后报障，不新增收入"
+      ],
+      [
+        "承接286",
+        "=B286-F286",
+        "=B293*(1-C286)",
+        "=D286-F286",
+        "=F286-H286",
+        "=D276-H286",
+        "=G270",
+        "仅模拟已交一件后报障，不新增收入"
       ]
     ],
     "物资流水": [
@@ -9797,7 +9937,7 @@
         "找出寿命短板",
         "暂停出货，拆坏车件和同批对照",
         "冷启能过但反复使用失效",
-        "替换件复验后交付原客户",
+        "仅在排除原料问题、另有合格配套和工时、替换件通过原失效点后交车，否则顺延",
         "耗样件、占工位，延迟结算",
         60,
         65,
@@ -11300,9 +11440,9 @@
         "",
         "首轮试车成功仍不能交货",
         "许棠用同一辆故障车重复验收，替换件跨过先前失效点才由客户接车",
-        "失败则扣试件、延迟收款，后续可售数量同步减。",
-        "RC-B2-065",
-        "C｜拟排，待验"
+        "先验故障与余料，缺一项则不交。失败扣试件。",
+        "RC-B2-065；门禁521—522",
+        "C｜复验条件未锁"
       ],
       [
         "B2-N096",
@@ -11541,15 +11681,15 @@
       [
         "B2-N114",
         "B2-E034",
-        "B2-L19",
+        "B2-L01",
         "节点",
         84,
         "",
-        "品质试案｜重拖转弯时，江驰从满仓号看不全拖车尾部",
-        "若本车有独立可调镜，先标出尾端消失处。停车提质，同角度复试。江驰用实际视野选择跟车位置；看不到仍听地面引导。",
-        "只碰江驰自有物，先核视线、车型、安装位置和停车时间。不得把重拖车配件当自有，不能提前确认扣车位置。",
-        "门禁审查509",
-        "C｜弱项，未补证则删"
+        "掉头位只能留给重拖",
+        "江驰在唐雁示意后把满仓号留在弯外，不占重拖摆正的空间，接车后再按确认顺序跟出。",
+        "需现场可停车且不挡后车，否则删除此动作。判断归唐雁，不给江驰记天赋或额外成长。",
+        "门禁523",
+        "C｜D3条件候选"
       ],
       [
         "B2-N115",
@@ -18856,8 +18996,8 @@
         "L19、N058、N104—115；门禁507—512。",
         "",
         "",
-        "已有燃油、电池、合金三次拟用。另试7、14、29、39、45、52、60、71、84共九处（39承接506，其余新试）。全留时十章窗触发候选3/2/1/1/1/2/0/1/1/0。最长相邻章差13，84后仍有16章无新发动。",
-        "全留是上界。94只复用不计。优先核39拆留、52验痕、60留样；若84删去，71后达29章，须另找与雪关主动利益相关的合规实物。不得按目标数凑事件。"
+        "已有1、2、20三处拟用。另试7、14、29、39、45、52、60、71。十章窗上界3/2/1/1/1/2/0/1/0/0。相邻触发最大章差11。",
+        "71后29章尚无新触发。94复用不计。84让出掉头位仅属动作，雪关另找能改变利益的自有物。"
       ],
       [
         "B2-PLAN-001",
@@ -18949,6 +19089,45 @@
         "",
         "把寻宝动机放进46，避免打完巨蜥才出现想要的东西。48—54战斗只借51既有录像一眼。55先救人，56清点，57卸矿，59谈工位，60见实物。",
         "仍欠地面站点与通行证据、矿场材料权属、工位成本、两档冷启效果。若白环设定不采纳，撤A26—28及T10试案，E027退回整模具取舍；无其他合法原料则不得开批。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3条件复核",
+        "G4",
+        "原料还是工序",
+        "复核",
+        "候选待证",
+        "N109、N112、E028。试算280—293。",
+        "",
+        "",
+        "65章许棠让江驰把余坯也一起封起来。他看着还没动过的二十四枚，才想起她在39章问过的话。两件都坏只能证实故障重现，不能证明是工序问题。",
+        "需独立检验依据排除原料问题，才可试用同批余坯。若原料可疑，所有余坯隔离。若39未拆则撤回回忆。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3条件复核",
+        "G4",
+        "67交车分支",
+        "复核",
+        "候选待证",
+        "A26—28、T10、E028。",
+        "",
+        "",
+        "仅当工序可改且原料获准使用，32倍试案用一枚作替换，余23枚和三份配套。若复验失败，消耗照扣，客户仍等车。2倍无余坯，50倍若另四份配套被锁定也不能交。",
+        "缺料、无工时、未查明原因、无复验条件均顺延。外购得另证来源和支付，不得从样品、退件或许棠私人备件补账。替换一件不等于首批其余七件复售。"
+      ],
+      [
+        "B2-PLAN-001",
+        "D3条件复核",
+        "G4",
+        "雪关弱项复审",
+        "复核",
+        "候选待证",
+        "N080、N114、N061、E034。",
+        "",
+        "",
+        "84章限制是挂车后整车长度，镜面视野无法缩短车身。删除后视镜提质试案，唐雁先实勘，江驰按旧弯道不能容纳挂接车的结论，放弃把自己的房车也挤上掉头位。",
+        "不计发动。按513重算，余11处含既有三处，71后仍有29章待补。79凭签单认人，不把旧燃油再暴击；96图纸也不合法。"
       ]
     ],
     "警告与返工": [
@@ -24069,7 +24248,7 @@
             "values": [
               {
                 "userEnteredValue": {
-                  "stringValue": "第二本 · V52"
+                  "stringValue": "第二本 · V53"
                 },
                 "userEnteredFormat": {
                   "backgroundColor": {
@@ -24901,7 +25080,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "阶段对标200—239为八人各五窗。G列为较上窗新增样本及边界，H列为候选，I列为累计。按正文姓名精确命中章去重，仅作定位，含回忆、漏别称；章差只算同线样本，非真实空窗或升级次数。副参考1—100连续实读，240—258场景、259—263经营与战损。264—295为主参考逐战规模、反制、损耗与恢复复核。296—300为累计交织及核心事件闭合跨度。301—310为去金手指测试，逐项见参考事件链I列。311—327为商业主导、实物结算、个人收益与退款边界。328—336为跨窗结果，337—357为20线候选区间，358—364为承诺与分支。365—397为复核、章末推进、八段验收及新增场景。D3读事件生命周期、节点与伏笔、资产与能力、势力档案。E为分线事件，含同场子项，不作核心密度。节点章为拟排，首轮查门禁审查350—353，返工见373—520、暴击试算15—279及交易ECO。D3拟排以事件和节点为准，设定原案及D2旧窗口只作对照；待补证。"
+                  "stringValue": "阶段对标200—239为八人各五窗。G列为较上窗新增样本及边界，H列为候选，I列为累计。按正文姓名精确命中章去重，仅作定位，含回忆、漏别称；章差只算同线样本，非真实空窗或升级次数。副参考1—100连续实读，240—258场景、259—263经营与战损。264—295为主参考逐战规模、反制、损耗与恢复复核。296—300为累计交织及核心事件闭合跨度。301—310为去金手指测试，逐项见参考事件链I列。311—327为商业主导、实物结算、个人收益与退款边界。328—336为跨窗结果，337—357为20线候选区间，358—364为承诺与分支。365—397为复核、章末推进、八段验收及新增场景。D3读事件生命周期、节点与伏笔、资产与能力、势力档案。E为分线事件，含同场子项，不作核心密度。节点章为拟排，首轮查门禁审查350—353，返工见373—523、暴击试算15—293及交易ECO。D3拟排以事件和节点为准，设定原案及D2旧窗口只作对照；待补证。"
                 }
               }
             ]
@@ -47049,6 +47228,622 @@
               {
                 "userEnteredValue": {
                   "formulaValue": "=B279-SUM(C279:F279)"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "67复验条件｜试值"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "60余坯"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "可复用同批原料1/0"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "可动用配套份"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "新增工时可制"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "投入替换上限1"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复验后合格1/0"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "可交替换件"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "最低两件交一留一"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=H269"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 1
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,C269-E269)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 1
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MIN(B281*C281,D281,E281,D275,1)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 1
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F281*G281"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "32倍｜工序纠正"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=H270"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 1
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,C270-E270)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 1
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MIN(B282*C282,D282,E282,D276,1)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 1
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F282*G282"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "32倍｜原料存疑"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=H270"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,C270-E270)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 1
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MIN(B283*C283,D283,E283,D276,1)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 1
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F283*G283"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "50倍｜余四套另被锁定"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=H271"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 1
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 1
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MIN(B284*C284,D284,E284,D277,1)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 1
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F284*G284"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "32倍｜工位被占"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=H270"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 1
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,C270-E270)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MIN(B285*C285,D285,E285,D276,1)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 1
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F285*G285"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "32倍｜复验失败"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=H270"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 1
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MAX(0,C270-E270)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 1
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=MIN(B286*C286,D286,E286,D276,1)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "numberValue": 0
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F286*G286"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "67复验后｜同情景"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "原坯余额"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "其中禁用"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "可动用配套余额"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "已投未过"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "仍欠试车件"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "首批停用含退件"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "首批含拆检不回售"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "承接281"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B281-F281"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B288*(1-C281)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D281-F281"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F281-H281"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D275-H281"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=G269"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "仅模拟已交一件后报障，不新增收入"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "承接282"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B282-F282"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B289*(1-C282)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D282-F282"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F282-H282"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D276-H282"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=G270"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "仅模拟已交一件后报障，不新增收入"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "承接283"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B283-F283"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B290*(1-C283)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D283-F283"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F283-H283"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D276-H283"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=G270"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "仅模拟已交一件后报障，不新增收入"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "承接284"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B284-F284"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B291*(1-C284)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D284-F284"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F284-H284"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D277-H284"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=G271"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "仅模拟已交一件后报障，不新增收入"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "承接285"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B285-F285"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B292*(1-C285)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D285-F285"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F285-H285"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D276-H285"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=G270"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "仅模拟已交一件后报障，不新增收入"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "承接286"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B286-F286"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=B293*(1-C286)"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D286-F286"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=F286-H286"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=D276-H286"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "formulaValue": "=G270"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "仅模拟已交一件后报障，不新增收入"
                 }
               }
             ]
@@ -75084,7 +75879,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "替换件复验后交付原客户"
+                  "stringValue": "仅在排除原料问题、另有合格配套和工时、替换件通过原失效点后交车，否则顺延"
                 }
               },
               {
@@ -81634,17 +82429,17 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "失败则扣试件、延迟收款，后续可售数量同步减。"
+                  "stringValue": "先验故障与余料，缺一项则不交。失败扣试件。"
                 }
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "RC-B2-065"
+                  "stringValue": "RC-B2-065；门禁521—522"
                 }
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "C｜拟排，待验"
+                  "stringValue": "C｜复验条件未锁"
                 }
               }
             ]
@@ -82693,7 +83488,7 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "B2-L19"
+                  "stringValue": "B2-L01"
                 }
               },
               {
@@ -82713,27 +83508,27 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "品质试案｜重拖转弯时，江驰从满仓号看不全拖车尾部"
+                  "stringValue": "掉头位只能留给重拖"
                 }
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "若本车有独立可调镜，先标出尾端消失处。停车提质，同角度复试。江驰用实际视野选择跟车位置；看不到仍听地面引导。"
+                  "stringValue": "江驰在唐雁示意后把满仓号留在弯外，不占重拖摆正的空间，接车后再按确认顺序跟出。"
                 }
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "只碰江驰自有物，先核视线、车型、安装位置和停车时间。不得把重拖车配件当自有，不能提前确认扣车位置。"
+                  "stringValue": "需现场可停车且不挡后车，否则删除此动作。判断归唐雁，不给江驰记天赋或额外成长。"
                 }
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "门禁审查509"
+                  "stringValue": "门禁523"
                 }
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "C｜弱项，未补证则删"
+                  "stringValue": "C｜D3条件候选"
                 }
               }
             ]
@@ -110270,12 +111065,12 @@
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "已有燃油、电池、合金三次拟用。另试7、14、29、39、45、52、60、71、84共九处（39承接506，其余新试）。全留时十章窗触发候选3/2/1/1/1/2/0/1/1/0。最长相邻章差13，84后仍有16章无新发动。"
+                  "stringValue": "已有1、2、20三处拟用。另试7、14、29、39、45、52、60、71。十章窗上界3/2/1/1/1/2/0/1/0/0。相邻触发最大章差11。"
                 }
               },
               {
                 "userEnteredValue": {
-                  "stringValue": "全留是上界。94只复用不计。优先核39拆留、52验痕、60留样；若84删去，71后达29章，须另找与雪关主动利益相关的合规实物。不得按目标数凑事件。"
+                  "stringValue": "71后29章尚无新触发。94复用不计。84让出掉头位仅属动作，雪关另找能改变利益的自有物。"
                 }
               }
             ]
@@ -110689,6 +111484,183 @@
               {
                 "userEnteredValue": {
                   "stringValue": "仍欠地面站点与通行证据、矿场材料权属、工位成本、两档冷启效果。若白环设定不采纳，撤A26—28及T10试案，E027退回整模具取舍；无其他合法原料则不得开批。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3条件复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "原料还是工序"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "N109、N112、E028。试算280—293。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "65章许棠让江驰把余坯也一起封起来。他看着还没动过的二十四枚，才想起她在39章问过的话。两件都坏只能证实故障重现，不能证明是工序问题。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "需独立检验依据排除原料问题，才可试用同批余坯。若原料可疑，所有余坯隔离。若39未拆则撤回回忆。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3条件复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "67交车分支"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "A26—28、T10、E028。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "仅当工序可改且原料获准使用，32倍试案用一枚作替换，余23枚和三份配套。若复验失败，消耗照扣，客户仍等车。2倍无余坯，50倍若另四份配套被锁定也不能交。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "缺料、无工时、未查明原因、无复验条件均顺延。外购得另证来源和支付，不得从样品、退件或许棠私人备件补账。替换一件不等于首批其余七件复售。"
+                }
+              }
+            ]
+          },
+          {
+            "values": [
+              {
+                "userEnteredValue": {
+                  "stringValue": "B2-PLAN-001"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "D3条件复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "G4"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "雪关弱项复审"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "复核"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "候选待证"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "N080、N114、N061、E034。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": ""
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "84章限制是挂车后整车长度，镜面视野无法缩短车身。删除后视镜提质试案，唐雁先实勘，江驰按旧弯道不能容纳挂接车的结论，放弃把自己的房车也挤上掉头位。"
+                }
+              },
+              {
+                "userEnteredValue": {
+                  "stringValue": "不计发动。按513重算，余11处含既有三处，71后仍有29章待补。79凭签单认人，不把旧燃油再暴击；96图纸也不合法。"
                 }
               }
             ]
