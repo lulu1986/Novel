@@ -53,14 +53,14 @@
     {
       "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品总导航.md",
-      "revision": "AIABs593B8Ln7Ui2ASFHVbEKI6VoFT4pgMF1zCutCVwNLWh4q5sAXKaQ9XWyBMt4zFo0BWnHUuFBKrDfY522B2lq11u9cioLYmQCd5gIL1k",
+      "revision": "AIABs58dj6iojhWDLV1MGeSVEG4fSuJcRgplP427QD2GfFjg0nJgS-SZu48L6jTeQXqQUpEJHrcVETx0wnD9Mrp8O9hHjpzLNju1lG-O8wA",
       "paragraphs": 29,
-      "characters": 5295,
-      "representation": "2026-12-26 GATE-19外部独立实绩及路线战力边界，全文一致，C33；未放行。",
-      "modified_time": "2026-12-26T08:46:12.308Z",
+      "characters": 5617,
+      "representation": "2026-12-26 GATE-20 正式逐槽门禁差集同步，全文一致，C33；未放行。",
+      "modified_time": "2026-12-26T08:59:08.215Z",
       "current_version": "V2",
-      "verified_commit": "ab8500bb3331fa43c0221f7b18c54011ca2a4066",
-      "git_blob": "22c359f0342e885c5085ea37f6181647a387ec17"
+      "verified_commit": "fc180414b27803743c6afd1d4024e31e6222b7dd",
+      "git_blob": "430fe8d02daae6e9ddec833a4c738ee9aa2dd2c5"
     },
     {
       "id": "1uzFsCHne4-rqLEJvrFIYqgze5VyABUbt87HD22p1xrI",
@@ -152,12 +152,12 @@
     {
       "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
       "path": "末日小说/第一本－末世：我的房车无限强化/审核与当前任务/执行与审核清单.md",
-      "revision": "AIABs586NCwPL-rpGjz0vPUJ90uwVWkIC19Qt-CSq3d-6IJ80F84LE1OowECzJOabtra8c5do0wjzMdvmeE_YmKAv2DjPRCcU-4_lBBCPd4",
-      "paragraphs": 1171,
-      "characters": 238171,
-      "representation": "2026-12-26 GATE-19外部独立实绩及路线战力边界，全文一致，C33；未放行。",
-      "modified_time": "2026-12-26T08:45:05.400Z",
-      "verified_commit": "b0f66cbf0d8ee0168a362e8662937f919ee3a69f",
+      "revision": "AIABs58aL_hVCtPOl3RP6JL6DJpe8gJ7x9VPCe9yCr4CwfHzZ3_HfhNGAvoLQpBXzB_SZEkPMc8QChnsbjqsF8zjEcrhoX8jd_guJTcgby4",
+      "paragraphs": 1172,
+      "characters": 239693,
+      "representation": "2026-12-26 GATE-20 正式逐槽门禁差集同步，全文一致，C33；未放行。",
+      "modified_time": "2026-12-26T08:56:11.131Z",
+      "verified_commit": "d1456edbb5cc8793acc1ccd2a86891dca2ec0114",
       "history_recovery": {
         "old_commit": "b10ac62c23ea07e954f291b240f0c0576a8a31a7",
         "old_blob": "187a474667f29cec3bb4846154785484c8a98b27",
@@ -172,7 +172,7 @@
         "native_copy_id": "1nfwXB_-M8egG2JWBCHKdKl84s5xuWU9sTgy0fHpM2BY",
         "native_copy_paragraph_style_match": true
       },
-      "git_blob": "2d55ce4b1ecabd2a75a25dd9155e31e9c2d68e98"
+      "git_blob": "135401aa4b17cf6f926ea590944d74703465a753"
     },
     {
       "id": "1WXDCxuY_SEiT7u78hx9Mx1n6qByHsxKzdUKtyJrOylw",
@@ -189,13 +189,13 @@
     {
       "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
       "path": "末日小说/第一本－末世：我的房车无限强化/剧情总纲与分卷大纲/第一卷收尾与第二卷北岭篇大纲（待终审）.md",
-      "revision": "AIABs59wC1y__kwN0j1AlvZWckyuxdf_0QC0rp0yVCPEebKqyUmId4a-wLqU3trSLQXOqucqwNxNSskdLDIZcrUFNb8HxjMbbQsrBz5yRd8",
+      "revision": "AIABs582FZTW-Jt3NxuEx1Lhxx71F_bpasJh3q39o52GgwuEvP45Iyp3AMWOafkuZgNgKY2OrfKx3Wi1GHuNqu3pMrCLfstVd3ueEyula2U",
       "paragraphs": 2027,
-      "characters": 505762,
-      "representation": "2026-12-26 GATE-19外部独立实绩及路线战力边界，全文一致，C33；未放行。",
-      "verified_commit": "cacde856b8f17cf88eab69e3db1168a3819140ab",
-      "git_blob": "e6e69547835cf8d1745b1c3e1892b90e362c68fd",
-      "modified_time": "2026-12-26T08:43:28.664Z"
+      "characters": 506084,
+      "representation": "2026-12-26 GATE-20 正式逐槽门禁差集同步，全文一致，C33；未放行。",
+      "verified_commit": "3ac0b6d88df74c408b96edd90bc463cd542ce3d5",
+      "git_blob": "eb695e555aa493b0f39db42c80b6a9e8265fc29f",
+      "modified_time": "2026-12-26T08:58:19.174Z"
     },
     {
       "id": "1j0p-0eC4wLDxkGtU8o_PCCO_Pn4925AIAtc5PYJ_w_k",
@@ -10478,22 +10478,22 @@
       },
       "creative_resumption_sync": {
         "date": "2026-12-25",
-        "scope": "GATE-19外部猎队、路线及战力边界，11章卡/10 JMAP/4其他记录；三原件同步。",
+        "scope": "GATE-20 116槽161唯一K正式门禁差集，三原件同步；非完整D6合格证。",
         "files": [
           {
             "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
-            "commit": "cacde856b8f17cf88eab69e3db1168a3819140ab",
-            "blob": "e6e69547835cf8d1745b1c3e1892b90e362c68fd"
+            "commit": "3ac0b6d88df74c408b96edd90bc463cd542ce3d5",
+            "blob": "eb695e555aa493b0f39db42c80b6a9e8265fc29f"
           },
           {
             "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
-            "commit": "b0f66cbf0d8ee0168a362e8662937f919ee3a69f",
-            "blob": "2d55ce4b1ecabd2a75a25dd9155e31e9c2d68e98"
+            "commit": "d1456edbb5cc8793acc1ccd2a86891dca2ec0114",
+            "blob": "135401aa4b17cf6f926ea590944d74703465a753"
           },
           {
             "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
-            "commit": "ab8500bb3331fa43c0221f7b18c54011ca2a4066",
-            "blob": "22c359f0342e885c5085ea37f6181647a387ec17"
+            "commit": "fc180414b27803743c6afd1d4024e31e6222b7dd",
+            "blob": "430fe8d02daae6e9ddec833a4c738ee9aa2dd2c5"
           }
         ],
         "parallel_baseline": "d96b305d3ba6384e96c9ddc890a4f7959324b0c9",
@@ -10794,16 +10794,41 @@
             "conditional_K_gap": 17,
             "author_lock_changed": false,
             "new_reference_coverage": 0
+          },
+          "GATE20": {
+            "slots": 116,
+            "unique_K": 161,
+            "unique_N": 131,
+            "stage_K": 30,
+            "max_K_per_slot": 3,
+            "P": 101,
+            "slots_with_direct_C": 31,
+            "slots_without_direct_C_not_passed": 85,
+            "C_N": 29,
+            "C_stage_K": 4,
+            "formal_per_slot_B_requires_all_K": true,
+            "formal_B_pooled_diagnostic_min": 145,
+            "conditional_B_pooled_gap": 17,
+            "formal_A_min": 118,
+            "optimistic_non_C_N": 102,
+            "optimistic_A_gap": 16,
+            "rule_first": 18,
+            "independent_result_first": 8,
+            "route_ledger_first": 4,
+            "withdrawn_zero_credit": 3,
+            "formal_D6_pass": false,
+            "author_lock_changed": false,
+            "new_reference_coverage": 0
           }
         },
         "status": "PLAN_REWORK_HOLD",
         "navigation_sync": {
           "status": "PASS_EXACT_READBACK",
           "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
-          "commit": "ab8500bb3331fa43c0221f7b18c54011ca2a4066",
-          "checkpoint": "GATE-19，C33=30待证+3撤回零信用"
+          "commit": "fc180414b27803743c6afd1d4024e31e6222b7dd",
+          "checkpoint": "GATE-20，31槽直接阻断、30待证+3撤回零信用"
         },
-        "next": "集中30待证项的规则/资源/文学独立性阻断差集，按正式双90%及D6门禁逐项判定；A1—A7未获批，正式双90%及终审未过。"
+        "next": "优先8独立任务结果及4路线总账，18规则优先缺口集中A1—A7作者决策；不得替代正式双90%与D6。"
       }
     }
   }
