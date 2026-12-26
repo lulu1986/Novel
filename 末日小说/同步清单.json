@@ -53,14 +53,14 @@
     {
       "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品总导航.md",
-      "revision": "AIABs5_kggeSsyZbT9tKPCrM1gyYzcZUMd5dlO-DWqEdulS4yk6agt7fEbzCKZASTCOXJsFVg--kbKrYRC_Azb2OUuuIHxIPzkQO-Zsa0Ug",
+      "revision": "AIABs5-Jof3ex8yQgxPnfilaSumN0tuoEz61iT2p-U_8K9y2ti_8rfvIzJFU1bpAbCurPEJeqvExfSMjuckf87PVp0MQwr0HE-fXVecda3o",
       "paragraphs": 29,
-      "characters": 3259,
-      "representation": "2026-12-26 GATE-26 七目标待批比较及七章卡首段消歧；全文一致，C29；未放行。",
-      "modified_time": "2026-12-26T19:46:10.468Z",
+      "characters": 3337,
+      "representation": "2026-12-26 GATE-27 24FUN差异化实质返工及对应章内接口；全文一致，C29；未放行。",
+      "modified_time": "2026-12-26T22:02:26.425Z",
       "current_version": "V2",
-      "verified_commit": "cf9ce6b43284847d675afb200b5bca184b6a72c5",
-      "git_blob": "9699477acb86bc3909ca0a85966542df27d02d8b",
+      "verified_commit": "2ae9c054d8714d3ae7418090d6d61248aedb16f3",
+      "git_blob": "8f9418351ca088d0fcf60e5350a20e88963d777b",
       "version": "V3"
     },
     {
@@ -153,12 +153,12 @@
     {
       "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
       "path": "末日小说/第一本－末世：我的房车无限强化/审核与当前任务/执行与审核清单.md",
-      "revision": "AIABs5_xxbKY7l6-BHfkzgUByUc5LJNU2LcnHrghfyjsGQR9UFEzpsFIJ_62PYhBxz6PghitKXpyq-_NImpit7Tq2eN98AHBRsGc5cwsrdI",
-      "paragraphs": 1187,
-      "characters": 252437,
-      "representation": "2026-12-26 GATE-26 七目标待批比较及七章卡首段消歧；全文一致，C29；未放行。",
-      "modified_time": "2026-12-26T19:45:25.939Z",
-      "verified_commit": "d61b13c65b632f64d0c09aef3f2684a10f68bd9a",
+      "revision": "AIABs5-PwM_dZfeAqk-vbQh5ToLxlFrstxvjC3CMyBif3Igu3A87lUGEYoz8gr730y9KP3p86HTL-E8LC5irh25AzYmC7OhCElcwhrIePeY",
+      "paragraphs": 1188,
+      "characters": 254718,
+      "representation": "2026-12-26 GATE-27 24FUN差异化实质返工及对应章内接口；全文一致，C29；未放行。",
+      "modified_time": "2026-12-26T22:01:32.168Z",
+      "verified_commit": "c8245be87804eafdf97c4a2e4583024042fc1c4a",
       "history_recovery": {
         "old_commit": "b10ac62c23ea07e954f291b240f0c0576a8a31a7",
         "old_blob": "187a474667f29cec3bb4846154785484c8a98b27",
@@ -173,7 +173,7 @@
         "native_copy_id": "1nfwXB_-M8egG2JWBCHKdKl84s5xuWU9sTgy0fHpM2BY",
         "native_copy_paragraph_style_match": true
       },
-      "git_blob": "c47bf70273a0a700d2b8c38cb5cad87e554dd2d1"
+      "git_blob": "037f4a2e237fdd020c967b49471590f8f195c016"
     },
     {
       "id": "1WXDCxuY_SEiT7u78hx9Mx1n6qByHsxKzdUKtyJrOylw",
@@ -190,13 +190,13 @@
     {
       "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
       "path": "末日小说/第一本－末世：我的房车无限强化/剧情总纲与分卷大纲/第一卷收尾与第二卷北岭篇大纲（待终审）.md",
-      "revision": "AIABs59JBffpSVe1VKMV5gDOpPpC8GCQn-bRgJcIvYGiDVk934MTjpcQdpZT8yTqhA4V4b4LALWu9Hh0I-BzSca9i12NeOrY33Ysf2L6Dyw",
+      "revision": "AIABs5_s7ohy22xY_dFPdaSnHTucjhF-umTKO-0G0KJIV_b9w7xXIiqNYrsXGr3ad8G9u7VsxB_Wr7v2KSomVkaPUqy37qtAvgUQZSfSsBo",
       "paragraphs": 2027,
-      "characters": 520133,
-      "representation": "2026-12-26 GATE-26 七目标待批比较及七章卡首段消歧；全文一致，C29；未放行。",
-      "verified_commit": "0efbc4efaa515d8b9cdd7b723bd2799c5034d286",
-      "git_blob": "c7e7fb0f6afc64e0f55c70f47a1ff61a7633d031",
-      "modified_time": "2026-12-26T19:42:51.123Z"
+      "characters": 530725,
+      "representation": "2026-12-26 GATE-27 24FUN差异化实质返工及对应章内接口；全文一致，C29；未放行。",
+      "verified_commit": "2a2f5ae7e8784df2ef0b6da4f23bf23b222a2469",
+      "git_blob": "497b9eecc7191b5fce7d88306408555e9ef3c395",
+      "modified_time": "2026-12-26T21:59:15.891Z"
     },
     {
       "id": "1j0p-0eC4wLDxkGtU8o_PCCO_Pn4925AIAtc5PYJ_w_k",
@@ -10479,22 +10479,22 @@
       },
       "creative_resumption_sync": {
         "date": "2026-12-25",
-        "scope": "GATE-26七旧目标两方案比较、七章卡首段消歧及断点；固定N/JMAP全文不变；三原件同步。",
+        "scope": "GATE-27实读12章，24生活卡及24章接口、1断点，共49处；固定N/JMAP不变；三原件同步。",
         "files": [
           {
             "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
-            "commit": "0efbc4efaa515d8b9cdd7b723bd2799c5034d286",
-            "blob": "c7e7fb0f6afc64e0f55c70f47a1ff61a7633d031"
+            "commit": "2a2f5ae7e8784df2ef0b6da4f23bf23b222a2469",
+            "blob": "497b9eecc7191b5fce7d88306408555e9ef3c395"
           },
           {
             "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
-            "commit": "d61b13c65b632f64d0c09aef3f2684a10f68bd9a",
-            "blob": "c47bf70273a0a700d2b8c38cb5cad87e554dd2d1"
+            "commit": "c8245be87804eafdf97c4a2e4583024042fc1c4a",
+            "blob": "037f4a2e237fdd020c967b49471590f8f195c016"
           },
           {
             "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
-            "commit": "cf9ce6b43284847d675afb200b5bca184b6a72c5",
-            "blob": "9699477acb86bc3909ca0a85966542df27d02d8b"
+            "commit": "2ae9c054d8714d3ae7418090d6d61248aedb16f3",
+            "blob": "8f9418351ca088d0fcf60e5350a20e88963d777b"
           }
         ],
         "parallel_baseline": "d96b305d3ba6384e96c9ddc890a4f7959324b0c9",
@@ -11014,16 +11014,42 @@
             "fixed_N_JMAP_exact": true,
             "author_lock_changed": false,
             "new_reference_coverage": 0
+          },
+          "GATE27": {
+            "full_chapters_reread": 12,
+            "han_characters_reread": 22893,
+            "changed_outline_paragraphs": 49,
+            "fun_cards_reworked": 24,
+            "fun_chapter_interfaces_updated": 24,
+            "fun_planned_chars": [
+              6470,
+              9710
+            ],
+            "fun_slots": 24,
+            "slots_without_fun": 92,
+            "zero_fun_10_slot_window_starts": [
+              124,
+              166,
+              167,
+              168,
+              212
+            ],
+            "chapter_opportunity_audit": "PARTIAL",
+            "written_fun_quality": "NOT_WRITTEN",
+            "C_to_B": [],
+            "fixed_N_JMAP_exact": true,
+            "author_lock_changed": false,
+            "new_reference_coverage": 0
           }
         },
         "status": "PLAN_REWORK_HOLD",
         "navigation_sync": {
           "status": "PASS_EXACT_READBACK",
           "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
-          "commit": "cf9ce6b43284847d675afb200b5bca184b6a72c5",
-          "checkpoint": "GATE-26，七目标替代方案待授权，C29不变"
+          "commit": "2ae9c054d8714d3ae7418090d6d61248aedb16f3",
+          "checkpoint": "GATE-27，24FUN差异化返工已同步，C29不变"
         },
-        "next": "不改变作者锁和固定目标，优先24FUN、章尾推进及具体场景深度实质质量审查；A1—A7、R1/R3作者裁决及R2真实路线工程资源待证后D2—D6；正式双90%及终审未过。"
+        "next": "不改变作者锁和固定目标，继续J116逐槽章尾及准备段实质审查、92无FUN槽的机会与不安排理由；A1—A7、R1/R3作者裁决及R2真实路线工程资源待证后D2—D6；正式双90%及终审未过。"
       }
     }
   }
