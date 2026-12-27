@@ -53,14 +53,14 @@
     {
       "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品总导航.md",
-      "revision": "AIABs59oioC58SHeHcbQ9Gka8M5w_zieLFvKZGnoUNLV6HIrT15lobW4eqlcPVB5sT6qyELtzG8dagN4d91K0V1SEupPzvPaAISAXhwrqJk",
+      "revision": "AIABs5_aZ6LxGj8Kc5eeLvumBenIJ-8ypb4ditq734ZhvsOve8BbKqxAEYJDY5QGBDclkW-zFw7ola6n4gxnKCPZQo7RRAPgdCVyvnOws3Y",
       "paragraphs": 29,
-      "characters": 3477,
-      "representation": "2026-12-27 GATE-28A—K全116槽文学性实质返工，作者剧情第一账本轻量化；归一回读一致，C29；未放行。",
-      "modified_time": "2026-12-27T15:02:13.758Z",
+      "characters": 3537,
+      "representation": "2026-12-27 GATE-29A全116槽滚动节奏预检及四卡修正；Drive纯文本BOM/CRLF归一回读一致；C29；未放行。",
+      "modified_time": "2026-12-27T15:08:02.424Z",
       "current_version": "V2",
-      "verified_commit": "5170783b3f8901d92da1f8079bb99e5f14a47909",
-      "git_blob": "5d4e2df6761b3b98b4df25fa3427da16ef1fbdae",
+      "verified_commit": "55a3a171ffa93b97fa1536ecb098c9c0fde8419e",
+      "git_blob": "9815e923805e54d63f64411ebb48952652b0605f",
       "version": "V3"
     },
     {
@@ -153,12 +153,12 @@
     {
       "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
       "path": "末日小说/第一本－末世：我的房车无限强化/审核与当前任务/执行与审核清单.md",
-      "revision": "AIABs58owN73UzeqOTrufIXQJz2yptWRXJvRGY-prwMSpoxxe9675RkQykLXJoLAFEUTaktUasYURcfdgNHH5Gvkqqw_d4zwqM7cWON5zI8",
-      "paragraphs": 1199,
-      "characters": 277369,
-      "representation": "2026-12-27 GATE-28A—K全116槽文学性实质返工，作者剧情第一账本轻量化；归一回读一致，C29；未放行。",
-      "modified_time": "2026-12-27T15:02:11.459Z",
-      "verified_commit": "463042658fb26f42e46d4645edec539876990e43",
+      "revision": "AIABs583hzDzZngFYtX0VrtMf2f66skXS_KFfoLxgI4Z6j8Y9u1oVFHEUcc5cTVsBknmD8q8-R8miN3GUUX9zNq7n4KNo4eW_-ROlnU1G2o",
+      "paragraphs": 1200,
+      "characters": 278500,
+      "representation": "2026-12-27 GATE-29A全116槽滚动节奏预检及四卡修正；Drive纯文本BOM/CRLF归一回读一致；C29；未放行。",
+      "modified_time": "2026-12-27T15:07:59.132Z",
+      "verified_commit": "d9d0927cb8d37bd5dd064fb5660756f1a2ee2044",
       "history_recovery": {
         "old_commit": "b10ac62c23ea07e954f291b240f0c0576a8a31a7",
         "old_blob": "187a474667f29cec3bb4846154785484c8a98b27",
@@ -173,7 +173,7 @@
         "native_copy_id": "1nfwXB_-M8egG2JWBCHKdKl84s5xuWU9sTgy0fHpM2BY",
         "native_copy_paragraph_style_match": true
       },
-      "git_blob": "1a80a6fba3ae01ed48a2adcca8bae8d441cdcc80"
+      "git_blob": "4c95aa5e8e67666e9babe4e9515900ae9edecc07"
     },
     {
       "id": "1WXDCxuY_SEiT7u78hx9Mx1n6qByHsxKzdUKtyJrOylw",
@@ -190,13 +190,13 @@
     {
       "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
       "path": "末日小说/第一本－末世：我的房车无限强化/剧情总纲与分卷大纲/第一卷收尾与第二卷北岭篇大纲（待终审）.md",
-      "revision": "AIABs5-JlnhZd7KZouqwNFVL6xTXpyUgKzXCTpTxkRENYj6yEyVZtZtWAKseVRP_tcKeMIQC5NyfsW7DSau2i-34aDsn__sWJ7yYQelkciY",
+      "revision": "AIABs58NOT2WHjwp-SJBNPb034cLKEt1mArl5PL-1yf7HrOyRtdP9x-iAP0iXxsId5h5Gqzx3PlearnrPOfyIIrGI7kvJewzNK3X1XPV4Vo",
       "paragraphs": 2028,
-      "characters": 579336,
-      "representation": "2026-12-27 GATE-28A—K全116槽文学性实质返工，作者剧情第一账本轻量化；归一回读一致，C29；未放行。",
-      "verified_commit": "bcd15905dd7c68d8f282c93ebc9c92f0a659e7fe",
-      "git_blob": "827d49ce7cb2c3621fb3db88c20b56d6728f78a0",
-      "modified_time": "2026-12-27T14:58:58.784Z"
+      "characters": 580941,
+      "representation": "2026-12-27 GATE-29A全116槽滚动节奏预检及四卡修正；Drive纯文本BOM/CRLF归一回读一致；C29；未放行。",
+      "verified_commit": "c0bb0cb858b86f16fc8d02856b83c4381e4299c9",
+      "git_blob": "374635a254f18e66332c40ce34cbba9ccd95621d",
+      "modified_time": "2026-12-27T15:05:52.034Z"
     },
     {
       "id": "1j0p-0eC4wLDxkGtU8o_PCCO_Pn4925AIAtc5PYJ_w_k",
@@ -10482,22 +10482,22 @@
       },
       "creative_resumption_sync": {
         "date": "2026-12-27",
-        "scope": "GATE-28K同步，J118—233全116槽逐槽文学性专项完成，完整复读169章次309261汉字（按历史回执累计），120章卡实质返工；剧情第一、账本轻量化；固定N/JMAP/FUN不变。",
+        "scope": "GATE-28A—K全116槽专项完成；GATE-29A全卷滚动节奏预检及127/174/181/222四卡实质修正，剧情第一账本轻量化；固定K/P/N/JMAP/FUN不变。",
         "files": [
           {
             "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
-            "commit": "bcd15905dd7c68d8f282c93ebc9c92f0a659e7fe",
-            "blob": "827d49ce7cb2c3621fb3db88c20b56d6728f78a0"
+            "commit": "c0bb0cb858b86f16fc8d02856b83c4381e4299c9",
+            "blob": "374635a254f18e66332c40ce34cbba9ccd95621d"
           },
           {
             "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
-            "commit": "463042658fb26f42e46d4645edec539876990e43",
-            "blob": "1a80a6fba3ae01ed48a2adcca8bae8d441cdcc80"
+            "commit": "d9d0927cb8d37bd5dd064fb5660756f1a2ee2044",
+            "blob": "4c95aa5e8e67666e9babe4e9515900ae9edecc07"
           },
           {
             "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
-            "commit": "5170783b3f8901d92da1f8079bb99e5f14a47909",
-            "blob": "5d4e2df6761b3b98b4df25fa3427da16ef1fbdae"
+            "commit": "55a3a171ffa93b97fa1536ecb098c9c0fde8419e",
+            "blob": "9815e923805e54d63f64411ebb48952652b0605f"
           }
         ],
         "parallel_baseline": "d96b305d3ba6384e96c9ddc890a4f7959324b0c9",
@@ -11313,16 +11313,65 @@
             "author_priority_applied": "剧情第一，账本轻量化；小额差异不阻塞剧情",
             "new_reference_coverage": 0,
             "formal_D5_D6": "HOLD"
+          },
+          "GATE29A": {
+            "slots": 116,
+            "window_sizes": [
+              10,
+              20,
+              25,
+              50,
+              100
+            ],
+            "minimum_conditional_P": [
+              5,
+              12,
+              16,
+              36,
+              83
+            ],
+            "maximum_conditional_P": [
+              13,
+              21,
+              25,
+              48,
+              87
+            ],
+            "minimum_FUN": [
+              0,
+              2,
+              3,
+              8,
+              18
+            ],
+            "zero_P_slots": 34,
+            "longest_no_FUN": [
+              166,
+              177,
+              12
+            ],
+            "changed_cards": [
+              127,
+              174,
+              181,
+              222
+            ],
+            "changed_outline_paragraphs": 5,
+            "new_reference_rereads": 0,
+            "reference_reused": "GATE28K本轮实读原文",
+            "fixed_K_P_N_JMAP_FUN_exact": true,
+            "author_lock_changed": false,
+            "formal_D5_D6": "HOLD"
           }
         },
         "status": "PLAN_REWORK_HOLD",
         "navigation_sync": {
           "status": "PASS_EXACT_READBACK",
           "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
-          "commit": "5170783b3f8901d92da1f8079bb99e5f14a47909",
-          "checkpoint": "GATE-28K，J118—233全116槽完成，下一GATE-29跨槽整体回归；C29不变"
+          "commit": "55a3a171ffa93b97fa1536ecb098c9c0fde8419e",
+          "checkpoint": "GATE-29A全116槽滚动预检完成，下一GATE-29B枯骨团弱窗及高潮实现；C29不变"
         },
-        "next": "GATE-29跨槽文学结构整体回归，优先重大未决因果、爽点节奏、人物与势力成长、战斗生活、卷末及正式D5/D6两轮结构审核；资源轻量检查，硬设定及必要作者审批仍执行；双90%及正式终审未过。",
+        "next": "GATE-29B优先枯骨团最弱窗的利益因果、相称强敌、攻守变化、阶段实际后果与终局实现，再审兽王完整高潮、独立成长、卷末工业线索及正式D5/D6两轮结构审核；资源轻量检查，硬设定及必要作者审批仍执行；双90%及正式终审未过。",
         "author_priority_20261227": {
           "authority_id": "1j0p-0eC4wLDxkGtU8o_PCCO_Pn4925AIAtc5PYJ_w_k",
           "authority_commit": "1c8490fd4d8510a4ec6fa5fca03d6bf3b872c43d",
