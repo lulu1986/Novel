@@ -109,14 +109,14 @@
     {
       "id": "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品专用创作流程/统一执行规程.md",
-      "revision": "AIABs58fPBdjYXlRAv67SaWaRiTLGHa1djD9jYBwnTMnv_qo9ufF0y75kE3yyJ1icU2gPhpyHWyBzZZIdmDZPJ6dv1pZkUtNVNYfHOcLvIw",
-      "paragraphs": 274,
-      "characters": 70840,
-      "representation": "Drive/Git逐段全文回读一致，保留其余段落样式类型及列表标识。承接A/B完全相同46段，27段逐字移入，19段明确现行作者锁与历史候选边界；原228段除现行版本头外不变。",
-      "modified_time": "2026-12-22T08:42:02.438Z",
-      "verified_commit": "f27e1217069648860494dd46aa7826b5ffbe0de5",
+      "revision": "AIABs5_G1dun8vtZ-rO0B7G2a-rFRdrhYzzQLn1gIGntvzkV-MfmKZLqqS8hr2d5ET_hwOzkT8pypkxbD-C8R-VwlmQz1CWLIf9_TjCifBM",
+      "paragraphs": 275,
+      "characters": 71043,
+      "representation": "2026-12-27 作者裁决：剧情第一、账本轻量化；唯一权威总纲及执行引用；归一回读一致。",
+      "modified_time": "2026-12-27T09:05:53.164Z",
+      "verified_commit": "ca9e3b098888e78288b4a71124437b622e93003e",
       "current_version": "V3",
-      "git_blob": "e786709a86817f25f9333bc6008bcffc1d29927d"
+      "git_blob": "37fba0f5dcf24e176786938f9a7e6f369aa7d012"
     },
     {
       "id": "1XZwuAOc-KZzUIyjKdzh65SYQtYNYwnusoxaGSGDWAdU",
@@ -190,21 +190,24 @@
     {
       "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
       "path": "末日小说/第一本－末世：我的房车无限强化/剧情总纲与分卷大纲/第一卷收尾与第二卷北岭篇大纲（待终审）.md",
-      "revision": "AIABs5-r3hdwglOkAeDwRtx3WFFjAeYR9ZVmWrQckmja2u9FdFVkVk0ElC3Yjuvkhvv1B5AZaa4xqHl7HyNhgSRNMv4ScHa9_TWN81AT6Uc",
-      "paragraphs": 2027,
-      "characters": 557318,
-      "representation": "2026-12-27 GATE-28A—G累计74槽章尾及准备段实质回归；归一回读一致，C29；未放行。",
-      "verified_commit": "ce1f82e1f646ad6c00c66ba73435ad5114138cd8",
-      "git_blob": "67ff7b703f9316daf748400b076572774c820dba",
-      "modified_time": "2026-12-27T09:00:18.044Z"
+      "revision": "AIABs58CcS3hpeyk-BfUO2jAgqyLZiGMAUG_44trpz5y7k1ayN0e2NUlMmaluqDbWxAFREh781xk3ec2YGdEzHiUC5UKvIrtLe2WLtege0A",
+      "paragraphs": 2028,
+      "characters": 557521,
+      "representation": "2026-12-27 作者裁决：剧情第一、账本轻量化；唯一权威总纲及执行引用；归一回读一致。",
+      "verified_commit": "a41034b8833f992bfd3e5a51e62455f0c85ba6d6",
+      "git_blob": "1321d0f110070c0ab12a6e8f0bb5de0042aa85c1",
+      "modified_time": "2026-12-27T09:06:02.079Z"
     },
     {
       "id": "1j0p-0eC4wLDxkGtU8o_PCCO_Pn4925AIAtc5PYJ_w_k",
       "path": "末日小说/第一本－末世：我的房车无限强化/剧情总纲与分卷大纲/全书长期总纲.md",
-      "revision": "AIABs5923lzxh-za6GoNhpS1wnGinT7_u9mAOOrNZ_6i5lFhCZuI4Enj5y-451Dlm8h5F7PmcBbQLXTl86xAH5d8NUl05l6IQR6mFaCZK94",
-      "paragraphs": 124,
-      "characters": 33703,
-      "representation": "Google Docs段落文本；非原生格式快照"
+      "revision": "AIABs5-6TwmM8e1quhjtfTkWTibWkWZ2Ot0qAhTOTKEgkbqUDfGm8NPBHiDzr8QxKErVjangLz2o5mSxpsKMwQu2HMdanLCQpqEyRigyEDY",
+      "paragraphs": 125,
+      "characters": 34309,
+      "representation": "2026-12-27 作者裁决：剧情第一、账本轻量化；唯一权威总纲及执行引用；归一回读一致。",
+      "modified_time": "2026-12-27T09:05:46.730Z",
+      "verified_commit": "1c8490fd4d8510a4ec6fa5fca03d6bf3b872c43d",
+      "git_blob": "82ac61733fb7d12372130a657c71149532387971"
     },
     {
       "id": "12psrLp8rILHFn1aqmY6AZ6xYKAI2h6zGq_1t7aRM3xI",
@@ -10483,8 +10486,8 @@
         "files": [
           {
             "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
-            "commit": "ce1f82e1f646ad6c00c66ba73435ad5114138cd8",
-            "blob": "67ff7b703f9316daf748400b076572774c820dba"
+            "commit": "a41034b8833f992bfd3e5a51e62455f0c85ba6d6",
+            "blob": "1321d0f110070c0ab12a6e8f0bb5de0042aa85c1"
           },
           {
             "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
@@ -11215,7 +11218,25 @@
           "commit": "9dad93637702497b4c633149c08c4ea971e70fc0",
           "checkpoint": "GATE-28G，J118—191完成，下一J192；C29不变"
         },
-        "next": "从J192继续其余42槽，旧198许四阶融合实测、个人强化、能源及独立职业兑现；逐槽章尾、准备段、无FUN机会与场景深度；A1—A7、R1/R3作者裁决及R2路线工程待证后D2—D6；正式双90%及终审未过。"
+        "next": "从J192继续剩余42槽，依据作者2026-12-27剧情第一、账本轻量化新原则优先进行文学性、爽点、剧情和人物成长返工；资源仅检查基本连续性、重大来源和明显矛盾，不做精细对账。原硬设定与其余文学审核继续执行。",
+        "author_priority_20261227": {
+          "authority_id": "1j0p-0eC4wLDxkGtU8o_PCCO_Pn4925AIAtc5PYJ_w_k",
+          "authority_commit": "1c8490fd4d8510a4ec6fa5fca03d6bf3b872c43d",
+          "summary": "剧情第一，账本轻量化；旧细账和小额差额不作独立硬门；核心设定与基本连续性保留。",
+          "references": [
+            {
+              "id": "10rkO2u4fz9V_nKy2X_qd8WXow1424VUyVqMa2Fpavig",
+              "commit": "ca9e3b098888e78288b4a71124437b622e93003e",
+              "blob": "37fba0f5dcf24e176786938f9a7e6f369aa7d012"
+            },
+            {
+              "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
+              "commit": "a41034b8833f992bfd3e5a51e62455f0c85ba6d6",
+              "blob": "1321d0f110070c0ab12a6e8f0bb5de0042aa85c1"
+            }
+          ],
+          "verified": true
+        }
       }
     }
   }
