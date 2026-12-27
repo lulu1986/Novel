@@ -53,14 +53,14 @@
     {
       "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品总导航.md",
-      "revision": "AIABs5-4Fb6iY0PD-vpQzsz5qlzvM9H2dToCP-_E4DnHpazh_wqOMTPecrCigtPXXC_OOH9WV1XrkFVc8tW6i0RMbFVI6TmD0cdRBb_2O-E",
+      "revision": "AIABs5-RvSHrnbFCfihCySF3KEfIDnDbjAort4HCfHCzcpTn2XWCV-LOAHncy-cFWt8LvfUxy-tdnSfVyfaPFcfe9pcxnV1KCK5Kg0vyqXY",
       "paragraphs": 29,
-      "characters": 3895,
-      "representation": "2026-12-27 GATE29E-2两弱窗和终局回归；归一回读一致，非D6放行。",
-      "modified_time": "2026-12-27T17:13:49.680Z",
+      "characters": 4005,
+      "representation": "2026-12-27 GATE29E-3A类型编码与20槽六项初评、7卡入口修订；归一回读一致，非D6放行。",
+      "modified_time": "2026-12-27T18:27:11.878Z",
       "current_version": "V2",
-      "verified_commit": "49aeca8e77631be62c837e96fd66be80d80cb661",
-      "git_blob": "7a37a18fac1b7c2c69655f423ba67bd301447fa9",
+      "verified_commit": "ee9978890f8b3b52ee02804cddacffa69aead971",
+      "git_blob": "753325b3fb0d456088f0ff3253174de3fade9904",
       "version": "V3"
     },
     {
@@ -153,12 +153,12 @@
     {
       "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
       "path": "末日小说/第一本－末世：我的房车无限强化/审核与当前任务/执行与审核清单.md",
-      "revision": "AIABs59PMqtKfAygRxqPcoLkr3LYDkph85EMQZFWw281w54MZYXKq3uwL-OCP2c7qTUWHaP05-3lUs2Jb9j4UG8q1-9YRkKrH-XquMuWhyE",
-      "paragraphs": 1205,
-      "characters": 289881,
-      "representation": "2026-12-27 GATE29E-2两弱窗和终局回归；归一回读一致，非D6放行。",
-      "modified_time": "2026-12-27T17:13:46.928Z",
-      "verified_commit": "cbfc88a6cbac5eb1c85bac418b1069872e9c1a25",
+      "revision": "AIABs58BKuOGWrbYT7pK3BVNdeodwtw-hMydb-b7CrA1n1iTOaKWrwMrv4bn_p83MkXsrwDNiRitBWTr-qiNU2hz2YYQh5GJ2j5DP0QfJ2U",
+      "paragraphs": 1212,
+      "characters": 294752,
+      "representation": "2026-12-27 GATE29E-3A类型编码与20槽六项初评、7卡入口修订；归一回读一致，非D6放行。",
+      "modified_time": "2026-12-27T18:27:07.156Z",
+      "verified_commit": "50b1dd035684c2f0bef61291103dbaab926d2ac3",
       "history_recovery": {
         "old_commit": "b10ac62c23ea07e954f291b240f0c0576a8a31a7",
         "old_blob": "187a474667f29cec3bb4846154785484c8a98b27",
@@ -173,7 +173,7 @@
         "native_copy_id": "1nfwXB_-M8egG2JWBCHKdKl84s5xuWU9sTgy0fHpM2BY",
         "native_copy_paragraph_style_match": true
       },
-      "git_blob": "f024944a64a2cf06dd00d92baf1ddb60d03bc86a"
+      "git_blob": "1641dfb8549515502a1628c23886d51f4995eb9f"
     },
     {
       "id": "1WXDCxuY_SEiT7u78hx9Mx1n6qByHsxKzdUKtyJrOylw",
@@ -190,13 +190,13 @@
     {
       "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
       "path": "末日小说/第一本－末世：我的房车无限强化/剧情总纲与分卷大纲/第一卷收尾与第二卷北岭篇大纲（待终审）.md",
-      "revision": "AIABs58jIiPC36Mig2C0Hd8jSSeCPddEKm1oeQXUS-3LNs8qWOOgxEY3RhfSUSbAtidBsAh_unmWGa1FSnyZK_vlh-cUDtqnUigtxshjzs4",
+      "revision": "AIABs5_cc-L7iO5iK9VcdtvQ-wvTTjo8ELT7s7Hl5pXPLD2Cg0yf0vwWDbGSc41W0yffnjCfcxaBs6oOO1Zrb5xiXwDAN_g-_ylWb1Oip6M",
       "paragraphs": 2028,
-      "characters": 601239,
-      "representation": "2026-12-27 GATE29E-2两弱窗和终局回归；归一回读一致，非D6放行。",
-      "verified_commit": "a25db66aee70e4c7d4a6b7c030b20488be506de5",
-      "git_blob": "6ddf6aee0e8fcd76a2d7acd3c2e8b7f64e7650b7",
-      "modified_time": "2026-12-27T17:11:55.498Z"
+      "characters": 601467,
+      "representation": "2026-12-27 GATE29E-3A类型编码与20槽六项初评、7卡入口修订；归一回读一致，非D6放行。",
+      "verified_commit": "896be5cef30068cfaeca610ee6cf53ed83475612",
+      "git_blob": "3149c8306ea6b4c61a5a96d3cb94036e9ca553c8",
+      "modified_time": "2026-12-27T18:23:47.855Z"
     },
     {
       "id": "1j0p-0eC4wLDxkGtU8o_PCCO_Pn4925AIAtc5PYJ_w_k",
@@ -10482,22 +10482,22 @@
       },
       "creative_resumption_sync": {
         "date": "2026-12-27",
-        "scope": "GATE-28A—K全116槽专项完成；GATE-29A全卷滚动节奏预检；GATE-29B—D两大高潮及五队友独立成长/工业转场专项累计32章次55996汉字、32章卡次；剧情第一账本轻量化；固定K/P/N/JMAP/FUN不变。 GATE29E-1 129旧章卡首段、116槽阅读骨架、7卡入口消歧及30模块潜力初评完成。 GATE29E-2两弱窗与终局回归，9章17011字、15张章卡、6个条件反转候选。",
+        "scope": "GATE-28A—K全116槽专项完成；GATE-29A全卷滚动节奏预检；GATE-29B—D两大高潮及五队友独立成长/工业转场专项累计32章次55996汉字、32章卡次；剧情第一账本轻量化；固定K/P/N/JMAP/FUN不变。 GATE29E-1 129旧章卡首段、116槽阅读骨架、7卡入口消歧及30模块潜力初评完成。 GATE29E-2两弱窗与终局回归，9章17011字、15张章卡、6个条件反转候选。 GATE29E-3A全131N/116槽主类型编码，20槽六项初评及7卡修订。",
         "files": [
           {
             "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
-            "commit": "a25db66aee70e4c7d4a6b7c030b20488be506de5",
-            "blob": "6ddf6aee0e8fcd76a2d7acd3c2e8b7f64e7650b7"
+            "commit": "896be5cef30068cfaeca610ee6cf53ed83475612",
+            "blob": "3149c8306ea6b4c61a5a96d3cb94036e9ca553c8"
           },
           {
             "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
-            "commit": "cbfc88a6cbac5eb1c85bac418b1069872e9c1a25",
-            "blob": "f024944a64a2cf06dd00d92baf1ddb60d03bc86a"
+            "commit": "50b1dd035684c2f0bef61291103dbaab926d2ac3",
+            "blob": "1641dfb8549515502a1628c23886d51f4995eb9f"
           },
           {
             "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
-            "commit": "49aeca8e77631be62c837e96fd66be80d80cb661",
-            "blob": "7a37a18fac1b7c2c69655f423ba67bd301447fa9"
+            "commit": "ee9978890f8b3b52ee02804cddacffa69aead971",
+            "blob": "753325b3fb0d456088f0ff3253174de3fade9904"
           }
         ],
         "parallel_baseline": "d96b305d3ba6384e96c9ddc890a4f7959324b0c9",
@@ -11537,16 +11537,52 @@
             "author_lock_changed": false,
             "new_reference_coverage": 0,
             "formal_D5_D6": "HOLD"
+          },
+          "GATE29E_3A": {
+            "registered_N_coded": 131,
+            "J_main_function_coded": 116,
+            "original_unique_P": 101,
+            "commercial_dominant_candidate_slots": 15,
+            "commercial_dominant_candidate_share": 0.12931034482758622,
+            "core_P_type_count": 12,
+            "weak_window_core_P_type_counts": [
+              3,
+              3
+            ],
+            "preliminary_six_item_slots": 20,
+            "preliminary_meets_threshold": 11,
+            "preliminary_below_threshold": 9,
+            "preliminary_mean_out_of_12": 9.4,
+            "remaining_slots_unscored": 96,
+            "changed_chapter_cards": 7,
+            "chapter_anchors": [
+              171,
+              176,
+              178,
+              203,
+              204,
+              206,
+              207
+            ],
+            "new_reference_rereads": 0,
+            "formal_reversal_count": "UNKNOWN",
+            "formal_E10_I": "UNKNOWN",
+            "C": 29,
+            "C_to_B": [],
+            "fixed_indices_exact": true,
+            "author_lock_changed": false,
+            "new_reference_coverage": 0,
+            "formal_D5_D6": "HOLD"
           }
         },
         "status": "PLAN_REWORK_HOLD",
         "navigation_sync": {
           "status": "PASS_EXACT_READBACK",
           "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
-          "commit": "49aeca8e77631be62c837e96fd66be80d80cb661",
-          "checkpoint": "GATE29E-2完成，下一GATE29E-3逐槽评价及全卷结构统计"
+          "commit": "ee9978890f8b3b52ee02804cddacffa69aead971",
+          "checkpoint": "GATE29E-3A完成，下一GATE29E-3B余96槽逐批六项与反转/线闭环核对"
         },
-        "next": "GATE29E-3按原逐槽六项评价与全卷结构统计口径实做分线/反转/主类型/交织/商业主导/成长空窗，先审已改窗口并集中必要作者裁决；实际不足继续修复，之后独立第二轮。剧情第一、账本轻量化；不提前写正文。",
+        "next": "GATE29E-3B完成其余96槽分批实评、全卷独立反转和线闭环核对及成长速度同尺度比较，必要实质修复与集中作者裁决；本次20槽修后关联重审，再作独立第二轮。剧情第一、账本轻量化；不提前写正文。",
         "author_priority_20261227": {
           "authority_id": "1j0p-0eC4wLDxkGtU8o_PCCO_Pn4925AIAtc5PYJ_w_k",
           "authority_commit": "1c8490fd4d8510a4ec6fa5fca03d6bf3b872c43d",
