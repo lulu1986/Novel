@@ -53,26 +53,27 @@
     {
       "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品总导航.md",
-      "revision": "AIABs58GV5pu5UfY6EJnb8NkCsa5i84xuviuGTOxtVAyUG4_ZyviMt7cjeXKZ64Bey8F5vhC_k0z4KlRkXaBLau3365BZXL78fimvptAz3A",
+      "revision": "AIABs59MF39a0ME1CbzFc0pWrxEMUC5gqBJh3dvvs9u2Hv-Ww_MSmQeCJSErCcpPy4PcmXOIl_OW2XNlYiT2lp1h5AZBRAUUxduYnzodfBA",
       "paragraphs": 29,
-      "characters": 5340,
-      "representation": "2026-12-29 GATE32唯一原裁决入口收敛最终推荐，未批准；归一回读一致，非D6放行。",
-      "modified_time": "2026-12-29T22:07:55.646Z",
+      "characters": 3177,
+      "representation": "GATE33A精简唯一导航，111章现行，旧方案Git历史追溯。",
+      "modified_time": "2026-12-29T22:30:54.751Z",
       "current_version": "V2",
-      "verified_commit": "0cc791da7c9eef2a36937f10a4b0e79a658a441f",
-      "git_blob": "349c9843673d91b66c2579a9dcd17aa573f95f11",
+      "verified_commit": "0b8dc637525b49cc196f6da5923cb0e1b5e3a88c",
+      "git_blob": "590ae85252d1bdf5aa9f9e3d2b83cd22e787d049",
       "version": "V3"
     },
     {
       "id": "1uzFsCHne4-rqLEJvrFIYqgze5VyABUbt87HD22p1xrI",
       "path": "末日小说/第一本－末世：我的房车无限强化/作者设定与专用规则/作者设定锁.md",
-      "revision": "AIABs5-2IRSub48c83z0VeF6YHUc7DYLutpTGrC-SN6dvgKoJwkicG0qfsTGw1PotrZwO7oUUrN94F7cSvHHguknKymMBB8YEFkZ_RQGdpQ",
-      "paragraphs": 269,
-      "characters": 137178,
-      "representation": "Google Docs段落文本；非原生格式快照",
-      "git_blob": "4434c1c30e34b6d0ad1a07d8e096c9a27b40c3b0",
-      "verified_commit": "583c82eb7baa8d197bd864235e1b05313acb5462",
-      "modified_time": "2026-12-21T13:57:58.655Z"
+      "revision": "AIABs584smQic9iq6qrBVjBr34poSC7zipC9RrPVw-cWaqoFTuErvEO0bHD3Fr4NI134qL-aWf9VCpMiArKttBsL7ZQ7uUqZwiTVgEsFR68",
+      "paragraphs": 270,
+      "characters": 138530,
+      "representation": "GATE32明确作者授权原文及设定，GATE33A首次写入并归一回读一致。",
+      "git_blob": "8b96cd120f9b8bcde2f81c4922ec24a5ee50d40c",
+      "verified_commit": "4b81a1e96afcc3029e4ead7c65969943bc067aef",
+      "modified_time": "2026-12-21T13:57:58.655Z",
+      "modified_time_note": "文本导出返回旧缓存修改时间；内容、修订ID与Git回读一致，不能据此推断写入时间。"
     },
     {
       "id": "1ZT6az4QIlENAJk_S5gv1QYA1Msn-c-OsbzNz9uELe6M",
@@ -153,12 +154,12 @@
     {
       "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
       "path": "末日小说/第一本－末世：我的房车无限强化/审核与当前任务/执行与审核清单.md",
-      "revision": "AIABs5-zyJvYijiDr0T5aMs3iFZ9e9w91yWGDdZhiUIW85odZbEeMBd57ZrE-pQabWNvoGTBVS8oSyPRnY8XCErufYJeJIr_pWHtU1kUdHc",
-      "paragraphs": 1265,
-      "characters": 334751,
-      "representation": "2026-12-29 GATE32唯一原裁决入口收敛最终推荐，未批准；归一回读一致，非D6放行。",
-      "modified_time": "2026-12-29T22:07:09.965Z",
-      "verified_commit": "74911a0bb807692ead51178fad09351c56204009",
+      "revision": "AIABs58-BOEv58FErRAEJMMnHcF9E5TVd2yl-K-xIDpjf4VkeYFG0QNHcApvkuAj1oi1YXBLEMZzy-XgYGaCr3z55w89gpC0ILdqBjehfqg",
+      "paragraphs": 1267,
+      "characters": 335046,
+      "representation": "GATE33A新审查范围、集合与窗口核对，原审批入口改已批准。",
+      "modified_time": "2026-12-29T22:30:15.526Z",
+      "verified_commit": "9d0bc5038ea84288f3c1ab81df5811eda92b8c07",
       "history_recovery": {
         "old_commit": "b10ac62c23ea07e954f291b240f0c0576a8a31a7",
         "old_blob": "187a474667f29cec3bb4846154785484c8a98b27",
@@ -173,7 +174,7 @@
         "native_copy_id": "1nfwXB_-M8egG2JWBCHKdKl84s5xuWU9sTgy0fHpM2BY",
         "native_copy_paragraph_style_match": true
       },
-      "git_blob": "55a455f487a151da7903c014e74e7d07346a4f75"
+      "git_blob": "cfe85e129b804497079d85efec19a0ed5ea8a33d"
     },
     {
       "id": "1WXDCxuY_SEiT7u78hx9Mx1n6qByHsxKzdUKtyJrOylw",
@@ -190,13 +191,14 @@
     {
       "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
       "path": "末日小说/第一本－末世：我的房车无限强化/剧情总纲与分卷大纲/第一卷收尾与第二卷北岭篇大纲（待终审）.md",
-      "revision": "AIABs5872K_QAvcGPFgtOMcAb71J94gV2qYm7lqBVtfCwW_N6t2jfpH__6-q9SAkttl2k-QKDcPtqEiSbAkXoTCXmhRFSfF0WcCUqEFrz6c",
-      "paragraphs": 2148,
-      "characters": 627841,
-      "representation": "2026-12-29 GATE31D房车生活与职业成品具体场序，11候选9旧卡；原固定索引保持，归一回读一致，非D6放行。",
-      "verified_commit": "b11a13f328a2f225f82b763082e0e4b33d91042c",
-      "git_blob": "14760b297970e230d017468c4df9b87baae1ca96",
-      "modified_time": "2026-12-29T21:34:13.960Z"
+      "revision": "AIABs5-8ddPYyvoxixc7RWg7JMlo3VyGOAh3HVmfWjS0u9twfPM0AOoko6K4o2HOzvKpkxdPdc30crsQCB9Z91o0Tse--8-negZwt4V2m1k",
+      "paragraphs": 2147,
+      "characters": 628959,
+      "representation": "GATE33A现行111章PLAN-118—228，154K/124N/99候选P/24FUN、七项退役、历史原锚追溯，非D6放行。",
+      "verified_commit": "d08ef1dd7c79c91a324ddb188581102d62a10b8d",
+      "git_blob": "34fe98e5d47d6dc61ae021d1eb82c118ff7e7e9f",
+      "modified_time": "2026-12-29T21:34:13.960Z",
+      "modified_time_note": "文本导出返回旧缓存修改时间；内容、修订ID与Git回读一致，不能据此推断写入时间。"
     },
     {
       "id": "1j0p-0eC4wLDxkGtU8o_PCCO_Pn4925AIAtc5PYJ_w_k",
@@ -294,16 +296,23 @@
     ],
     "representation": "完整网格值及公式JSON，含所有隐藏标签；非原生格式快照",
     "current_delta": {
-      "sheet": "01_逐章成长",
-      "path": "末日小说/第一本－末世：我的房车无限强化/作品专用数据库/统一创作数据库/01_逐章成长.json",
+      "sheet": "00_现行入口",
+      "path": "末日小说/第一本－末世：我的房车无限强化/作品专用数据库/统一创作数据库/00_现行入口.json",
       "modified": "2026-12-21T21:18:03.144Z",
-      "verified_commit": "9a0a7145632dc8c4fba679ccd58914d7a091c6c7",
-      "blob": "40dd05f7a3c85d1e0d6eee6c0676e364a7d7a440",
+      "modified_time_note": "Sheets范围读取返回旧缓存修改时间；原值、8格更新及完整该表公式值精确回读。",
+      "verified_commit": "7d69b01020fed4487bddbfc7b7d6e9d2a1be5d75",
+      "blob": "a56177d2ad9772030909aeed07953eb5f49e4fdd",
       "cells": [
-        "D89",
-        "H89"
+        "C2",
+        "B3",
+        "C4",
+        "C5",
+        "C7",
+        "C11",
+        "B15",
+        "C15"
       ],
-      "verification": "仅2处值改动，243公式及其余2176格未变；目标原格式保留。"
+      "verification": "仅8格现行入口改动，整表FORMULA值回读及Git一致；其余表、ACTUAL未改，旧完整XLSX恢复快照需结合本增量。"
     },
     "recovery_note": "当前XLSX快照含D89/H89纠错；18表8820非空格与697公式精确恢复，独立复算697/697。",
     "current_snapshot": {
@@ -10482,22 +10491,27 @@
       },
       "creative_resumption_sync": {
         "date": "2026-12-29",
-        "scope": "GATE-28A—K全116槽专项完成；GATE-29A全卷滚动节奏预检；GATE-29B—D两大高潮及五队友独立成长/工业转场专项累计32章次55996汉字、32章卡次；剧情第一账本轻量化；固定K/P/N/JMAP/FUN不变。 GATE29E-1 129旧章卡首段、116槽阅读骨架、7卡入口消歧及30模块潜力初评完成。 GATE29E-2两弱窗与终局回归，9章17011字、15张章卡、6个条件反转候选。 GATE29E-3A全131N/116槽主类型编码，20槽六项初评及7卡修订。 GATE29E-3B全116槽六项初评完成；74达初评分线、42待改善，复读4章7852字，实修8卡。 GATE29E-3C主线32个观察组（17≤10槽、15>10槽）、10个独立反转候选，实际连续10章18521字对标、6章卡实修。 GATE29E-3D连续20章36083字样本（新增10章17562字），4优先+6条件合槽候选及4卡实修。 GATE29E-3E作者锁核对、两终局最小能力关系候选、112槽程序复算及6卡实修。 GATE29E-3F R04连续50/100章91107/180824字（本轮65章118025字）、后50/100槽8/16成长条件包、LINE遗漏50N补归属、11条件反转复核、4卡实修及10关联槽复评。 GATE30A 115/117原文核对、R06四章7124字完整复读、七卡实修及A1—A7/R1—R3与112槽集中推荐（未批准）。 GATE30B六章11071字原文复读、九卡实修与九槽局部初评79→81/108；C29及固定ID保持。 GATE30C R04四章7296字完整复读、六组篇章场序及12卡实修；116J不变，112/106待批。 GATE30D 42低分槽修后复评361→363/504（30B既有+2）、29C交叉27槽、集中作者决策停止点。 GATE31A生成112候选映射及七目标退役与111条件合槽比较；原固定116J不变。 GATE31B完成112条逐章主剧情执行视图，六阶段/120段/10870字符，原主纲2028段完全保留。 GATE31C复审全部112候选视图，20条主剧情及2详细章卡实修，固定291行和候选索引不变。 GATE31D完整复读R04八章14943字，11候选/9旧卡实修六七阶房车及职业成品，固定索引不变。 GATE32更新现有GATE25唯一作者裁决段及导航，不新增平行文件或修改大纲、硬锁。",
+        "scope": "GATE33A作者批准落实，现行新章118—228共111章、七目标退役，原116J与129旧锚追溯；四Docs及数据库00入口精确回读。",
         "files": [
           {
+            "id": "1uzFsCHne4-rqLEJvrFIYqgze5VyABUbt87HD22p1xrI",
+            "commit": "4b81a1e96afcc3029e4ead7c65969943bc067aef",
+            "blob": "8b96cd120f9b8bcde2f81c4922ec24a5ee50d40c"
+          },
+          {
             "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
-            "commit": "b11a13f328a2f225f82b763082e0e4b33d91042c",
-            "blob": "14760b297970e230d017468c4df9b87baae1ca96"
+            "commit": "d08ef1dd7c79c91a324ddb188581102d62a10b8d",
+            "blob": "34fe98e5d47d6dc61ae021d1eb82c118ff7e7e9f"
           },
           {
             "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
-            "commit": "74911a0bb807692ead51178fad09351c56204009",
-            "blob": "55a455f487a151da7903c014e74e7d07346a4f75"
+            "commit": "9d0bc5038ea84288f3c1ab81df5811eda92b8c07",
+            "blob": "cfe85e129b804497079d85efec19a0ed5ea8a33d"
           },
           {
             "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
-            "commit": "0cc791da7c9eef2a36937f10a4b0e79a658a441f",
-            "blob": "349c9843673d91b66c2579a9dcd17aa573f95f11"
+            "commit": "0b8dc637525b49cc196f6da5923cb0e1b5e3a88c",
+            "blob": "590ae85252d1bdf5aa9f9e3d2b83cd22e787d049"
           }
         ],
         "parallel_baseline": "d96b305d3ba6384e96c9ddc890a4f7959324b0c9",
@@ -12305,7 +12319,7 @@
               "N123",
               "N095"
             ],
-            "author_approval_received": false,
+            "author_approval_received": true,
             "baseline": {
               "J": 116,
               "K": 161,
@@ -12321,17 +12335,108 @@
             "formal_text_changed": false,
             "formal_scores_changed": false,
             "formal_D5_D6": "HOLD",
-            "verification": "Docs read 429 recovered using Drive text export and revision guard"
+            "verification": "Docs read 429 recovered using Drive text export and revision guard",
+            "approval_record_commit": "4b81a1e96afcc3029e4ead7c65969943bc067aef"
+          },
+          "GATE33A": {
+            "author_approval_received": true,
+            "approval_verbatim": "同意GATE-32全部推荐方案，授权修改相应设定、调整章节结构及取消七项无效考核，继续完成正式终审。",
+            "formal_plan_reindex": true,
+            "new_chapter_range": [
+              118,
+              228
+            ],
+            "chapter_count": 111,
+            "previous_J_count": 116,
+            "old_anchor_count": 129,
+            "active_K": 154,
+            "active_N": 124,
+            "registered_P": 99,
+            "FUN": 24,
+            "retired": [
+              "N026",
+              "N127",
+              "N100",
+              "N106",
+              "N062",
+              "N123",
+              "N095"
+            ],
+            "remaining_C": 22,
+            "old_mechanism_preassessment": {
+              "A": 15,
+              "B": 117,
+              "C": 22
+            },
+            "direct_non_C_conditional_P": 82,
+            "windows": [
+              [
+                10,
+                5,
+                13,
+                4,
+                11,
+                0,
+                164
+              ],
+              [
+                20,
+                13,
+                21,
+                11,
+                19,
+                3,
+                154
+              ],
+              [
+                25,
+                17,
+                27,
+                14,
+                22,
+                3,
+                190
+              ],
+              [
+                50,
+                37,
+                51,
+                31,
+                42,
+                8,
+                168
+              ],
+              [
+                100,
+                87,
+                88,
+                71,
+                73,
+                19,
+                124
+              ]
+            ],
+            "all_slots_have_K": true,
+            "all_old_anchors_preserved": true,
+            "all_FUN_preserved": true,
+            "author_lock_changed": true,
+            "formal_text_changed": false,
+            "ACTUAL_changed": false,
+            "new_reference_coverage": 0,
+            "formal_scores_changed": false,
+            "formal_D5_D6": "HOLD",
+            "workbook_pointer_synced": true,
+            "worksheet_commit": "7d69b01020fed4487bddbfc7b7d6e9d2a1be5d75"
           }
         },
         "status": "PLAN_REWORK_HOLD",
         "navigation_sync": {
           "status": "PASS_EXACT_READBACK",
           "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
-          "commit": "0cc791da7c9eef2a36937f10a4b0e79a658a441f",
-          "checkpoint": "GATE32最终推荐已写入原GATE25唯一裁决入口；等待明确整包授权或例外"
+          "commit": "0b8dc637525b49cc196f6da5923cb0e1b5e3a88c",
+          "checkpoint": "GATE33A作者授权落地；111章新PLAN；下一GATE33B从22项实际剧情设计和D2—D4回归开始"
         },
-        "next": "等待作者明确批准GATE32整包推荐或指出例外（A1—A7未批范围、两终局B案、112优先/111条件、七目标退役）；收到授权才执行版本化重排、真实剧情与重大前置核定及D2—D6独立第二轮。不得重复相同决策批次、自动把继续当设定批准、改硬锁分母或续写正文。",
+        "next": "GATE33B按新章号22目标落实具体剧情因果、原有前置、真实相称能力与独立成果，D2—D4；R2仅主要真实路线/功能/来源，停止细账和重复作者审批。完成D5、D6完整第二轮及正式评分/双90%后才放行，正文1—117不动。",
         "author_priority_20261227": {
           "authority_id": "1j0p-0eC4wLDxkGtU8o_PCCO_Pn4925AIAtc5PYJ_w_k",
           "authority_commit": "1c8490fd4d8510a4ec6fa5fca03d6bf3b872c43d",
