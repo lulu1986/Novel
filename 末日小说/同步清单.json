@@ -53,14 +53,14 @@
     {
       "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
       "path": "末日小说/第一本－末世：我的房车无限强化/作品总导航.md",
-      "revision": "AIABs5_KOUzGydwpfUwlu6CU0GXQBcTsf7zONXxOlRyJK7SxW1R4vIeYtyYTYN311ERN4rMqb4Bq-6ExFH7vjeda8fIgjvkvUQO8DaepdDI",
+      "revision": "AIABs5_N3-Y_03BzwtHF8LeYsG12_yTnofl6UX-XD0ApGFKcSKdDDog7jORq-5d9FzFiStas_nrqa3NkDl4vSAmNk-QjmG9qfVybFlOk1Yg",
       "paragraphs": 29,
-      "characters": 4851,
-      "representation": "2026-12-29 GATE30C六组篇章场序、12卡实修；归一回读一致，非D6放行。",
-      "modified_time": "2026-12-29T07:19:48.944Z",
+      "characters": 4998,
+      "representation": "2026-12-29 GATE30D 42低分槽修后复评、29C交叉与集中作者决策；归一回读一致，非D6放行。",
+      "modified_time": "2026-12-29T08:55:29.539Z",
       "current_version": "V2",
-      "verified_commit": "369698df4da707a12c310bf642b72d05b208c0d2",
-      "git_blob": "4c1d20d137dddc9d6f00591d1bb71ee77a8c68bc",
+      "verified_commit": "9613790aa7cf196d2fb1da531cc91c97553f30c7",
+      "git_blob": "668bdbcabf9891319a0c8c61d5198c9d2da8a670",
       "version": "V3"
     },
     {
@@ -153,12 +153,12 @@
     {
       "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
       "path": "末日小说/第一本－末世：我的房车无限强化/审核与当前任务/执行与审核清单.md",
-      "revision": "AIABs5_KvHZZ4gM8VNcxb-As8aQPHXMYmfYkD3X-7hYISh_LfquBqdstjbz_Mye2ONsbaBcSm4F79SUv3W2H__0Jb9Gd4fHCNRRUxOnnCgk",
-      "paragraphs": 1249,
-      "characters": 324037,
-      "representation": "2026-12-29 GATE30C六组篇章场序、12卡实修；归一回读一致，非D6放行。",
-      "modified_time": "2026-12-29T07:19:27.043Z",
-      "verified_commit": "7e29fcba3b165d2269984959ac8c9b478104bf2c",
+      "revision": "AIABs58Na7k4jM_7UyCakA6PbUzekrLyk8ACoP0Mw3lD-6UrljgUnNMSsWM3vbCN-q8jlXLFoZu5sP1uWt_NAjKyzeWCWjvtcILVlBlPSMc",
+      "paragraphs": 1253,
+      "characters": 326332,
+      "representation": "2026-12-29 GATE30D 42低分槽修后复评、29C交叉与集中作者决策；归一回读一致，非D6放行。",
+      "modified_time": "2026-12-29T08:55:24.233Z",
+      "verified_commit": "ede408901cb3906734a6e64ea87201acf81b379c",
       "history_recovery": {
         "old_commit": "b10ac62c23ea07e954f291b240f0c0576a8a31a7",
         "old_blob": "187a474667f29cec3bb4846154785484c8a98b27",
@@ -173,7 +173,7 @@
         "native_copy_id": "1nfwXB_-M8egG2JWBCHKdKl84s5xuWU9sTgy0fHpM2BY",
         "native_copy_paragraph_style_match": true
       },
-      "git_blob": "9fad51186c07e9a0364976f20b556cf91c0da584"
+      "git_blob": "72768218e0adf246ed7af16308ba95df3bff8fb3"
     },
     {
       "id": "1WXDCxuY_SEiT7u78hx9Mx1n6qByHsxKzdUKtyJrOylw",
@@ -10482,7 +10482,7 @@
       },
       "creative_resumption_sync": {
         "date": "2026-12-29",
-        "scope": "GATE-28A—K全116槽专项完成；GATE-29A全卷滚动节奏预检；GATE-29B—D两大高潮及五队友独立成长/工业转场专项累计32章次55996汉字、32章卡次；剧情第一账本轻量化；固定K/P/N/JMAP/FUN不变。 GATE29E-1 129旧章卡首段、116槽阅读骨架、7卡入口消歧及30模块潜力初评完成。 GATE29E-2两弱窗与终局回归，9章17011字、15张章卡、6个条件反转候选。 GATE29E-3A全131N/116槽主类型编码，20槽六项初评及7卡修订。 GATE29E-3B全116槽六项初评完成；74达初评分线、42待改善，复读4章7852字，实修8卡。 GATE29E-3C主线32个观察组（17≤10槽、15>10槽）、10个独立反转候选，实际连续10章18521字对标、6章卡实修。 GATE29E-3D连续20章36083字样本（新增10章17562字），4优先+6条件合槽候选及4卡实修。 GATE29E-3E作者锁核对、两终局最小能力关系候选、112槽程序复算及6卡实修。 GATE29E-3F R04连续50/100章91107/180824字（本轮65章118025字）、后50/100槽8/16成长条件包、LINE遗漏50N补归属、11条件反转复核、4卡实修及10关联槽复评。 GATE30A 115/117原文核对、R06四章7124字完整复读、七卡实修及A1—A7/R1—R3与112槽集中推荐（未批准）。 GATE30B六章11071字原文复读、九卡实修与九槽局部初评79→81/108；C29及固定ID保持。 GATE30C R04四章7296字完整复读、六组篇章场序及12卡实修；116J不变，112/106待批。",
+        "scope": "GATE-28A—K全116槽专项完成；GATE-29A全卷滚动节奏预检；GATE-29B—D两大高潮及五队友独立成长/工业转场专项累计32章次55996汉字、32章卡次；剧情第一账本轻量化；固定K/P/N/JMAP/FUN不变。 GATE29E-1 129旧章卡首段、116槽阅读骨架、7卡入口消歧及30模块潜力初评完成。 GATE29E-2两弱窗与终局回归，9章17011字、15张章卡、6个条件反转候选。 GATE29E-3A全131N/116槽主类型编码，20槽六项初评及7卡修订。 GATE29E-3B全116槽六项初评完成；74达初评分线、42待改善，复读4章7852字，实修8卡。 GATE29E-3C主线32个观察组（17≤10槽、15>10槽）、10个独立反转候选，实际连续10章18521字对标、6章卡实修。 GATE29E-3D连续20章36083字样本（新增10章17562字），4优先+6条件合槽候选及4卡实修。 GATE29E-3E作者锁核对、两终局最小能力关系候选、112槽程序复算及6卡实修。 GATE29E-3F R04连续50/100章91107/180824字（本轮65章118025字）、后50/100槽8/16成长条件包、LINE遗漏50N补归属、11条件反转复核、4卡实修及10关联槽复评。 GATE30A 115/117原文核对、R06四章7124字完整复读、七卡实修及A1—A7/R1—R3与112槽集中推荐（未批准）。 GATE30B六章11071字原文复读、九卡实修与九槽局部初评79→81/108；C29及固定ID保持。 GATE30C R04四章7296字完整复读、六组篇章场序及12卡实修；116J不变，112/106待批。 GATE30D 42低分槽修后复评361→363/504（30B既有+2）、29C交叉27槽、集中作者决策停止点。",
         "files": [
           {
             "id": "1pqQfhW4f7e5TDtb8B2dGOVCSV6RCB8MOQKba0DL-i38",
@@ -10491,13 +10491,13 @@
           },
           {
             "id": "1XB65-PFWxUHtBf7yO6mJ2lff8kF-q8vsz11AeK_SV_s",
-            "commit": "7e29fcba3b165d2269984959ac8c9b478104bf2c",
-            "blob": "9fad51186c07e9a0364976f20b556cf91c0da584"
+            "commit": "ede408901cb3906734a6e64ea87201acf81b379c",
+            "blob": "72768218e0adf246ed7af16308ba95df3bff8fb3"
           },
           {
             "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
-            "commit": "369698df4da707a12c310bf642b72d05b208c0d2",
-            "blob": "4c1d20d137dddc9d6f00591d1bb71ee77a8c68bc"
+            "commit": "9613790aa7cf196d2fb1da531cc91c97553f30c7",
+            "blob": "668bdbcabf9891319a0c8c61d5198c9d2da8a670"
           }
         ],
         "parallel_baseline": "d96b305d3ba6384e96c9ddc890a4f7959324b0c9",
@@ -12027,16 +12027,48 @@
             "new_reference_coverage": 0,
             "formal_D5_D6": "HOLD",
             "formal_scores_changed": false
+          },
+          "GATE30D": {
+            "reassessed_original_low_slots": 42,
+            "original_low_score_sum": 361,
+            "current_low_score_sum": 363,
+            "denominator": 504,
+            "previously_recorded_30B_improvement": 2,
+            "new_improvement_this_round": 0,
+            "below_preliminary_threshold": 42,
+            "other_74_full_reassessment": false,
+            "primary_blockers": {
+              "structure": 9,
+              "combat": 18,
+              "growth": 6,
+              "independent": 6,
+              "route": 3
+            },
+            "low_slots_direct_C": 19,
+            "low_slots_without_direct_C": 23,
+            "other_slots_direct_C": 8,
+            "total_direct_C_slots": 27,
+            "C": 29,
+            "C_to_B": [],
+            "new_full_reference_chapters": 0,
+            "new_reference_coverage": 0,
+            "outline_changed": false,
+            "author_lock_changed": false,
+            "formal_text_changed": false,
+            "fixed_indices_exact": true,
+            "formal_D5_D6": "HOLD",
+            "formal_scores_changed": false,
+            "decision_required": true
           }
         },
         "status": "PLAN_REWORK_HOLD",
         "navigation_sync": {
           "status": "PASS_EXACT_READBACK",
           "id": "1_pwuATft--8sp2lysxTm3cjvjSPR6tZny6h1GBYbYOY",
-          "commit": "369698df4da707a12c310bf642b72d05b208c0d2",
-          "checkpoint": "GATE30C完成，下一30D集中修后关联评分、硬条件归类及作者裁决；独立第二轮待条件"
+          "commit": "9613790aa7cf196d2fb1da531cc91c97553f30c7",
+          "checkpoint": "GATE30D完成；GATE31集中作者明确决策，之后实施重审；不再重复机械复评"
         },
-        "next": "GATE-30D停止重复改写，集中实际修后关联评分、剩余硬条件归类；A1—A7/R1—R3及结构选择待作者明确授权，随后更新索引、正式独立第二轮；不得续写正文或发布。",
+        "next": "GATE-31集中作者确认30A/29E-3E推荐能力及相对标尺、R1/R3替换或明确合法退役权限、112槽优先结构；R2真实前置另验。获授权后实际更新章卡与索引、D2—D6及独立第二轮；未授权不改硬锁/分母，不重复无新证据的审核，不续写正文或发布。",
         "author_priority_20261227": {
           "authority_id": "1j0p-0eC4wLDxkGtU8o_PCCO_Pn4925AIAtc5PYJ_w_k",
           "authority_commit": "1c8490fd4d8510a4ec6fa5fca03d6bf3b872c43d",
