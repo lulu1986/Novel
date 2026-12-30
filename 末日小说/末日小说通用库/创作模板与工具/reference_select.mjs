@@ -3,7 +3,7 @@
 // node reference_select.mjs select 场景目录.jsonl query.json
 // query.json: {"groups":[["寻宝","稀缺"],["反转","代价"]],"limit":12,"reverse_limit":8,"used":{"R04-S013":3},"used_books":{"R04":8},"used_functions":{},"seed":"卷章或批次ID"}
 // node reference_select.mjs score scores.json 或 stats events.json；输入示例见自测；原冻结分母与原审批不变。
-// bridge config.json: {workbook:'existing-workbook.json', libraries:{scene_index:'...',chain_index:'...',technique_index:'...',pattern_index:'...',v28_mechanisms:'...',v28_chapters:'...',v28_chains:'...'},options:{query:{groups:[['探索']],seed:'stable task'},inactive_map_ids:[],rounds:{stage:'XID10',round_limit:2,proposed_round:2,task_aliases:[],defects:{}}}}. Explicit inactive IDs/aliases/limits must come from actual author receipts; output is local, read-only, not a new ledger. Chapter-only match is not same event; line overlap is not verified identity. No content/Map changes.
+// bridge config.json: {workbook:'existing-workbook.json', libraries:{scene_index:'...',chain_index:'...',technique_index:'...',pattern_index:'...',v28_mechanisms:'...',v28_chapters:'...',v28_chains:'...'},options:{query:{groups:[['探索']],seed:'stable task'},inactive_map_ids:[],rounds:{stage:'XID10',round_limit:2,proposed_round:2,task_aliases:[],defects:{}}}}. Explicit inactive IDs/aliases/limits must come from actual author receipts; output is local, read-only, not a new ledger. Chapter-only match is not same event; line overlap is not verified identity. Multi-book cells are split; declared aliases may be located only by unique known source anchor fully covered by actual recorded reading. `rounds` accepts workbook and options only; frozen_task_root must refer to existing freeze receipt, and renamed roots must be explicitly linked. No content/Map changes.
 // 已有XID校验仍运行xid_check.mjs；本工具不替代它或SQLite原库。统计只处理人工核过的语义输入，不从原著关键词推断真实事件。
 import {readFileSync} from 'node:fs';
 function parseIndex(input){
@@ -154,19 +154,40 @@ function bridgeLibraries(inputs){
  return {records:[...uniq.values()],titles,unresolvedPatterns,counts:Object.fromEntries([...new Set(records.map(x=>x.library))].map(k=>[k,records.filter(x=>x.library===k).length]))};
 }
 
+function bridgeSources(text,titles){
+ const out=[];for(const line of String(text??"").split(/\r?\n/).filter(Boolean)){
+  const parts=line.split(/[；;]\s*(?=(?:[A-Za-z0-9_-]+\s*)?《)/);let inherited="";
+  for(let p of parts){p=p.trim();if(p.startsWith("《")&&inherited)p=inherited+" "+p;
+   if((p.match(/《/g)??[]).length!==1){out.push({raw:p,book:null,chapters:[],spans:[]});continue;}
+   const q=bridgeSource(p,titles);if(!q){out.push({raw:p,book:null,chapters:[],spans:[]});continue;}inherited=q.alias;out.push(q);
+  }
+ }return out;
+}
+
+function bridgeCovers(wide,narrow){return narrow.every(x=>wide.some(y=>y[0]<=x[0]&&y[1]>=x[1]));}
+
+function bridgeAliasAnchors(map,titles){
+ const anchors=new Map();for(const row of map.slice(1).filter(r=>r[0])){const declared=new Set(String(row[3]??"").split(/\s+/).filter(Boolean));for(const s of bridgeSources(row[6],titles)){if(!declared.has(s.alias)||!s.book||!s.chapters.length||!s.spans.length)continue;
+ const key=JSON.stringify([s.book,s.chapters,s.spans]);if(!anchors.has(s.alias))anchors.set(s.alias,new Map());anchors.get(s.alias).set(key,s);
+ }}
+ return anchors;
+}
+
 function bridgeMap(workbook,lib,opts={}){
  const tabs=workbook.sheets??workbook,map=tabs["参考Map"],loc=tabs["参考定位"];if(!Array.isArray(map)||map[0]?.[0]!=="MAP_ID"||!Array.isArray(loc)||loc[0]?.[0]!=="引用")throw Error("workbook missing canonical headers");
  const reference=new Map(loc.slice(1).filter(r=>r[0]).map(r=>[String(r[0]),r]));const records=lib.records,byId=new Map(records.map(r=>[r.scene_id,r]));
- const inactive=new Set(opts.inactive_map_ids??[]),nodes=[],unknown=[],exact=new Map(),physical=new Map(),chapter=new Map(),books=new Map(),functions=new Map(),origins=new Map();
+ const inactive=new Set(opts.inactive_map_ids??[]),nodes=[],unknown=[],exact=new Map(),physical=new Map(),chapter=new Map(),books=new Map(),functions=new Map(),origins=new Map(),anchors=bridgeAliasAnchors(map,lib.titles);let recoveredAliases=0;
  const inc=(m,k,id)=>{if(!m.has(k))m.set(k,new Set());m.get(k).add(id)};
  for(const row of map.slice(1).filter(r=>r[0])){
   const id=String(row[0]);if(nodes.some(n=>n.id===id))throw Error("duplicate MAP_ID "+id);
   const active=!inactive.has(id),declared=String(row[3]??"").split(/\s+/).filter(Boolean);
   const descriptions=String(row[7]??"").split(/\r?\n/);
-  const parsed=String(row[6]??"").split(/\r?\n/).filter(Boolean).map(s=>bridgeSource(s,lib.titles));const found=new Set(parsed.filter(Boolean).map(x=>x.alias));const unresolved=declared.filter(x=>!found.has(x));
+  const parsed=bridgeSources(row[6],lib.titles);const found=new Set(parsed.filter(x=>x.book&&x.chapters.length&&x.spans.length).map(x=>x.alias));
+  for(const a of declared.filter(x=>!found.has(x))){const candidates=anchors.get(a);if(!candidates||candidates.size!==1)continue;const anchor=[...candidates.values()][0];const choices=parsed.filter(s=>s.book===anchor.book&&anchor.chapters.every(c=>s.chapters.includes(c))&&bridgeCovers(s.spans,anchor.spans));if(choices.length===1){const s=choices[0];(s.covered_declared_aliases??=[]).push(a);found.add(a);recoveredAliases++;}}
+  const unresolved=declared.filter(x=>!found.has(x));
   const sources=[];for(const s of parsed){if(!s||!s.book||!s.chapters.length||!s.spans.length){unknown.push({map_id:id,source:s?.raw??null,reason:"missing_book_chapter_or_line"});continue}
-   const mechanism=descriptions.filter(x=>x.trim().startsWith(s.alias+" ")||x.trim().startsWith(s.alias+"：")).map(x=>x.trim().slice(s.alias.length).trim()).join(" ");
-   const key=JSON.stringify([s.book,s.chapters,s.spans,bridgeNorm(mechanism)]),old=origins.get(key)??{book:s.book,chapters:s.chapters,spans:s.spans,mechanism,aliases:new Set(),map_ids:new Set(),active_ids:new Set()};old.aliases.add(s.alias);old.map_ids.add(id);if(active)old.active_ids.add(id);origins.set(key,old);
+   const mechanism=s.alias==="本轮实读"?descriptions.filter(x=>x.trim().startsWith("本轮机制：")).map(x=>x.trim().slice("本轮机制：".length)).join(" "):descriptions.filter(x=>x.trim().startsWith(s.alias+" ")||x.trim().startsWith(s.alias+"：")).map(x=>x.trim().slice(s.alias.length).trim()).join(" ");
+   const key=JSON.stringify([s.book,s.chapters,s.spans,bridgeNorm(mechanism)]),old=origins.get(key)??{book:s.book,chapters:s.chapters,spans:s.spans,mechanism,aliases:new Set(),map_ids:new Set(),active_ids:new Set()};old.aliases.add(s.alias);for(const a of s.covered_declared_aliases??[])old.aliases.add(a);old.map_ids.add(id);if(active)old.active_ids.add(id);origins.set(key,old);
    if(active){inc(books,s.book,id);if(mechanism)inc(functions,bridgeNorm(mechanism),id)}
    const ref=reference.get(s.alias);const linked=new Set([...(s.raw.match(/R\d+-S\d+|CHAIN-R\d+-\d+|TEC-R\d+-\d+/g)??[]),...(declared.filter(x=>byId.has(x)))]);
    // A project alias may only borrow an explicit index pointer if book AND chapter AND original physical reading overlap.
@@ -187,12 +208,13 @@ function bridgeMap(workbook,lib,opts={}){
  const physicalCounts=new Map(),chapterCounts=new Map();for(const [k,v] of physical)physicalCounts.set(k,new Set([...v].filter(id=>!exact.get(k)?.has(id))));for(const [k,v] of chapter)chapterCounts.set(k,new Set([...v].filter(id=>!exact.get(k)?.has(id)&&!physical.get(k)?.has(id))));
  const originRows=[...origins.values()].map(x=>({...x,aliases:[...x.aliases],map_ids:[...x.map_ids],active_ids:[...x.active_ids]}));
  const overlapping=[];for(let i=0;i<originRows.length;i++)for(let j=i+1;j<originRows.length;j++){const a=originRows[i],b=originRows[j];if(a.book===b.book&&bridgeIntersect(a.chapters,b.chapters)&&bridgeOverlap(a.spans,b.spans))overlapping.push({a:a.aliases,b:b.aliases,book:a.book,same_mechanism:!!a.mechanism&&bridgeNorm(a.mechanism)===bridgeNorm(b.mechanism),status:"PHYSICAL_SOURCE_OVERLAP_REVIEW",active_maps:[...new Set([...a.active_ids,...b.active_ids])].length})}
- return {nodes,unknown,origin_rows:originRows,overlapping,usage:{used:count(exact),source_overlap:count(physicalCounts),chapter_overlap:count(chapterCounts),used_books:count(books)},summary:{map_rows:nodes.length,active:nodes.filter(n=>n.active).length,inactive:nodes.filter(n=>!n.active).length,source_mentions:nodes.reduce((s,n)=>s+n.sources.length,0),origin_groups:origins.size,repeat_origin_groups:originRows.filter(x=>x.active_ids.length>1).length,overlapping_pairs:overlapping.length,linked_sources:nodes.flatMap(n=>n.sources).filter(x=>x.match_status==="LINKED").length,overlap_only:nodes.flatMap(n=>n.sources).filter(x=>x.match_status==="OVERLAP_ONLY").length,chapter_only:nodes.flatMap(n=>n.sources).filter(x=>x.match_status==="CHAPTER_ONLY").length,unmapped:nodes.flatMap(n=>n.sources).filter(x=>x.match_status==="UNMAPPED").length,unparsed:unknown.length,exact_candidate_ids:exact.size,physical_candidate_ids:physical.size,chapter_candidate_ids:chapter.size}};
+ return {nodes,unknown,origin_rows:originRows,overlapping,usage:{used:count(exact),source_overlap:count(physicalCounts),chapter_overlap:count(chapterCounts),used_books:count(books)},summary:{map_rows:nodes.length,active:nodes.filter(n=>n.active).length,inactive:nodes.filter(n=>!n.active).length,source_mentions:nodes.reduce((s,n)=>s+n.sources.length,0),origin_groups:origins.size,repeat_origin_groups:originRows.filter(x=>x.active_ids.length>1).length,overlapping_pairs:overlapping.length,linked_sources:nodes.flatMap(n=>n.sources).filter(x=>x.match_status==="LINKED").length,overlap_only:nodes.flatMap(n=>n.sources).filter(x=>x.match_status==="OVERLAP_ONLY").length,chapter_only:nodes.flatMap(n=>n.sources).filter(x=>x.match_status==="CHAPTER_ONLY").length,unmapped:nodes.flatMap(n=>n.sources).filter(x=>x.match_status==="UNMAPPED").length,unparsed:unknown.length,recovered_declared_aliases:recoveredAliases,exact_candidate_ids:exact.size,physical_candidate_ids:physical.size,chapter_candidate_ids:chapter.size}};
 }
 
 function bridgeRounds(workbook,opts={}){
- const tabs=workbook.sheets??workbook,rows=tabs["执行记录"],root=String(tabs["使用说明"]?.[0]?.[2]??"").trim();if(!root||!Array.isArray(rows)||rows[0]?.[0]!=="次序")throw Error("missing stable task root/receipt table");
+ const tabs=workbook.sheets??workbook,rows=tabs["执行记录"],currentRoot=String(tabs["使用说明"]?.[0]?.[2]??"").trim(),root=String(opts.frozen_task_root??currentRoot).trim();if(!root||!currentRoot||!Array.isArray(rows)||rows[0]?.[0]!=="次序")throw Error("missing stable task root/receipt table");
  const stage=String(opts.stage??"XID10"),aliases=new Set([root,...(opts.task_aliases??[])]),rounds=new Map(),unlinked=[];
+ if(root!==currentRoot&&!aliases.has(currentRoot))unlinked.push({reason:"current_batch_not_linked_to_frozen_task",current_root:currentRoot});if(!rows.slice(1).some(r=>String(r[0]??"").trim()===root))unlinked.push({reason:"missing_original_freeze_receipt",root});
  const defs=opts.defects??{};const keys=Object.keys(defs);if(keys.some(k=>!Array.isArray(defs[k])||!defs[k].length))throw Error("defect aliases must be explicit");
  for(const [i,r] of rows.slice(1).entries()){const title=String(r[0]??""),body=r.join("\n");if(!/收敛轮|ROUND\s*[:=]/i.test(title))continue;const identity=title.split(/\s*[/｜|]\s*/)[0].trim();
   const match=title.match(/(?:作者)?收敛轮\s*(\d+)|ROUND\s*[:=]\s*(\d+)/i);if(!match||!aliases.has(identity)||!title.includes(stage)){unlinked.push({row:i+2,title,reason:"unconfirmed_task_stage_or_round"});continue}
@@ -203,7 +225,8 @@ function bridgeRounds(workbook,opts={}){
  const list=[...rounds.values()].sort((a,b)=>a.round-b.round).map(r=>({...r,defects:[...r.defects],statuses:[...r.statuses]}));const limit=opts.round_limit;
  if(limit!=null&&(!Number.isSafeInteger(limit)||limit<1))throw Error("invalid existing round limit");
  const proposed=opts.proposed_round;const max=list.at(-1)?.round??0;const issue=proposed==null?null:!Number.isSafeInteger(proposed)||proposed<1?"INVALID":unlinked.length?"IDENTITY_REVIEW_REQUIRED":rounds.has(proposed)?"EXISTING_ROUND_RESUME_NOT_NEW":proposed!==max+1?"NONCONTIGUOUS_ROUND_REVIEW":limit!=null&&proposed>limit?"EXISTING_LIMIT_REACHED":"NEXT_RECORDED_ROUND";
- return {root,stage,rounds:list,unique_rounds:list.length,max_round:max,existing_limit:limit??null,unlinked,proposed_round:proposed??null,decision:issue,automatic_release:false,note:"Read-only diagnostic over existing receipts. Keep root and XID stable; record new receipts in existing execution table. Explicit task aliases require verified original identity. Historical pre-convergence R-version labels are not author convergence round receipts."};
+ const defect_history=Object.fromEntries(keys.map(k=>[k,list.filter(r=>r.defects.includes(k)).map(r=>({round:r.round,rows:r.rows}))]));
+ return {root,current_root:currentRoot,stage,rounds:list,defect_history,unique_rounds:list.length,max_round:max,existing_limit:limit??null,unlinked,proposed_round:proposed??null,decision:issue,automatic_release:false,note:"Read-only diagnostic over existing receipts. Keep root and XID stable; record new receipts in existing execution table. Explicit task aliases require verified original identity. Historical pre-convergence R-version labels are not author convergence round receipts."};
 }
 
 function bridgeRun(workbook,inputs,opts={}){
@@ -215,4 +238,4 @@ function bridgeRun(workbook,inputs,opts={}){
 }
 
 const [cmd,a,b]=process.argv.slice(2);
-try { let out; if(cmd==='--self-test')out=selfTest();else if(cmd==='select'){const p=parseIndex(readFileSync(a,'utf8'));out={...select(p.rows,JSON.parse(readFileSync(b,'utf8'))),duplicate_ids:p.duplicates};}else if(cmd==='score')out=score(JSON.parse(readFileSync(a,'utf8')));else if(cmd==='stats')out=eventStats(JSON.parse(readFileSync(a,'utf8')));else if(cmd==='bridge'){const c=JSON.parse(readFileSync(a,'utf8')),w=JSON.parse(readFileSync(c.workbook,'utf8')),inputs=Object.fromEntries(Object.entries(c.libraries).map(([k,p])=>[k,readFileSync(p,'utf8')]));out=bridgeRun(w,inputs,c.options??{});}else throw Error('usage: --self-test | select index.jsonl query.json | score scores.json | stats events.json | bridge config.json');console.log(JSON.stringify(out,null,2)); } catch(e){console.error(String(e));process.exitCode=1;}
+try { let out; if(cmd==='--self-test')out=selfTest();else if(cmd==='select'){const p=parseIndex(readFileSync(a,'utf8'));out={...select(p.rows,JSON.parse(readFileSync(b,'utf8'))),duplicate_ids:p.duplicates};}else if(cmd==='score')out=score(JSON.parse(readFileSync(a,'utf8')));else if(cmd==='stats')out=eventStats(JSON.parse(readFileSync(a,'utf8')));else if(cmd==='rounds'){const c=JSON.parse(readFileSync(a,'utf8')),w=JSON.parse(readFileSync(c.workbook,'utf8'));out=bridgeRounds(w,c.options??{});}else if(cmd==='bridge'){const c=JSON.parse(readFileSync(a,'utf8')),w=JSON.parse(readFileSync(c.workbook,'utf8')),inputs=Object.fromEntries(Object.entries(c.libraries).map(([k,p])=>[k,readFileSync(p,'utf8')]));out=bridgeRun(w,inputs,c.options??{});}else throw Error('usage: --self-test | select index.jsonl query.json | score scores.json | stats events.json | bridge config.json | rounds config.json');console.log(JSON.stringify(out,null,2)); } catch(e){console.error(String(e));process.exitCode=1;}
