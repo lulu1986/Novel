@@ -3,7 +3,7 @@
 // node reference_select.mjs select 场景目录.jsonl query.json
 // query.json: {"groups":[["寻宝","稀缺"],["反转","代价"]],"limit":12,"reverse_limit":8,"used":{"R04-S013":3},"used_books":{"R04":8},"used_functions":{},"seed":"卷章或批次ID"}
 // node reference_select.mjs score scores.json 或 stats events.json；输入示例见自测；原冻结分母与原审批不变。
-// bridge config.json: {workbook:'existing-workbook.json', libraries:{scene_index:'...',chain_index:'...',technique_index:'...',pattern_index:'...',v28_mechanisms:'...',v28_chapters:'...',v28_chains:'...'},options:{query:{groups:[['探索']],seed:'stable task'},inactive_map_ids:[],rounds:{stage:'XID10',round_limit:2,proposed_round:2,task_aliases:[],defects:{}}}}. Explicit inactive IDs/aliases/limits must come from actual author receipts; output is local, read-only, not a new ledger. Chapter-only match is not same event; line overlap is not verified identity. Multi-book cells are split; declared aliases may be located only by unique known source anchor fully covered by actual recorded reading. `rounds` accepts workbook and options only; frozen_task_root must refer to existing freeze receipt, and renamed roots must be explicitly linked. No content/Map changes.
+// bridge config.json: {workbook:'existing-workbook.json', libraries:{scene_index:'...',chain_index:'...',technique_index:'...',pattern_index:'...',v28_mechanisms:'...',v28_chapters:'...',v28_chains:'...',prototype_index:'...txt',source_event_index:'...txt'},options:{query:{groups:[['探索']],seed:'stable task'},inactive_map_ids:[],rounds:{stage:'XID10',round_limit:2,proposed_round:2,task_aliases:[],defects:{}}}}. Explicit inactive IDs/aliases/limits must come from actual author receipts; output is local, read-only, not a new ledger. Chapter-only match is not same event; line overlap is not verified identity. Multi-book cells are split; declared aliases may be located only by unique known source anchor fully covered by actual recorded reading. `rounds` accepts workbook and options only; frozen_task_root must refer to existing freeze receipt, and renamed roots must be explicitly linked. No content/Map changes.
 // 已有XID校验仍运行xid_check.mjs；本工具不替代它或SQLite原库。统计只处理人工核过的语义输入，不从原著关键词推断真实事件。
 import {readFileSync} from 'node:fs';
 function parseIndex(input){
@@ -136,6 +136,54 @@ function bridgeSource(line,titles){
  return {alias,book:book??null,title,chapters,spans,locator:loc,raw:line};
 }
 
+function bridgeExplicitChapters(text){
+ const cleaned=String(text??"").replace(/L\s*\d+(?:\s*[-–—至]\s*\d+)?/gi," ").replace(/[、/,，]\s*\d{3,}\s*[-–—至]\s*\d+(?!\d|\s*章)/g," ");
+ const out=[];for(const m of cleaned.matchAll(/(\d+(?:\s*[-–—至]\s*\d+)?(?:\s*[、,，]\s*\d+(?:\s*[-–—至]\s*\d+)?)*)(?:\s*章)/g))out.push(...bridgeChapters(m[1]));
+ return [...new Set(out)].sort((a,b)=>a-b);
+}
+
+function bridgePrototypeRecords(text,eventIndex,titles){
+ if(typeof text!=="string"||!text.trim()||typeof eventIndex!=="string"||!eventIndex.trim())throw Error("prototype_index and source_event_index required; do not silently omit this library");
+ const indexed=new Map();for(const line of eventIndex.split(/\r?\n/)){
+  const fields=line.trim().split("｜");if(fields.length<4||!/^R\d{2}-/.test(fields[0]))continue;
+  const source=fields[0],book=source.slice(0,3),tpl=fields.find(x=>/^TPL-[A-Z0-9-]+$/.test(x));
+  const coords=fields.filter(x=>/L\s*\d/.test(x)).join("；");let ch=bridgeExplicitChapters(coords);
+  if(!ch.length){const span=fields.slice(1).find(x=>/^\d+(?:\s*[-–—至]\s*\d+)?(?:[、,，]\d+(?:\s*[-–—至]\s*\d+)?)*$/.test(x));if(span)ch=bridgeChapters(span);}
+  const entry={source,book,chapters:ch,spans:bridgeSpans(coords),tpl,locator:coords};if(!indexed.has(source))indexed.set(source,[]);indexed.get(source).push(entry);
+ }
+ const lines=text.replace(/^\uFEFF/,"").split(/\r?\n/);const heads=lines.map((s,i)=>/^TPL-L\d+-\d+｜/.test(s)?i:-1).filter(i=>i>=0);
+ if(!heads.length)throw Error("prototype headers missing");const records=[],unresolved=[],seen=new Set();
+ for(let i=0;i<heads.length;i++){
+  const start=heads[i],stop=heads[i+1]??lines.length,[id,title,status]=lines[start].split("｜");
+  if(seen.has(id))throw Error("duplicate existing prototype ID "+id);seen.add(id);
+  const body=lines.slice(start+1,stop).filter(Boolean);
+  const sourceLines=body.filter(s=>/^(?:源|原文|证据)/.test(s.trim())).map(s=>s.split(/(?:。|必需元素类型|元素候选|节拍[:：]|要素[:：]|必选槽[:：])/)[0]);
+  const locator=sourceLines.join("；");const ids=[...new Set(locator.match(/R\d{2}(?:-[A-Za-z0-9]+)+/g)??[])];
+  const books=new Set((locator.match(/\bR\d{2}\b/g)??[]));for(const [name,b] of titles)if(name.length>6&&bridgeNorm(locator).includes(name))books.add(b);
+  let book=books.size===1?[...books][0]:null,chapters=bridgeExplicitChapters(locator),spans=bridgeSpans(locator),coordinate_status="PROTOTYPE_RECORDED_SOURCE";
+  if(book&&(!chapters.length||!spans.length)){
+   const found=ids.flatMap(s=>indexed.get(s)??[]).filter(s=>s.book===book&&(!s.tpl||s.tpl===id));
+   const unique=new Map(found.map(s=>[JSON.stringify([s.chapters,s.spans]),s]));
+   if(unique.size===1){const s=[...unique.values()][0];if(!chapters.length)chapters=s.chapters;if(!spans.length&&(!chapters.length||s.chapters.every(c=>chapters.includes(c))))spans=s.spans;coordinate_status="EXACT_SOURCE_ID_INDEX_LOCATOR";}
+  }
+  if(!book||!chapters.length){unresolved.push({id,reason:!book?"ambiguous_or_missing_book":"missing_chapter_coordinate"});coordinate_status="UNMAPPED_CANDIDATE";}
+  else if(!spans.length){unresolved.push({id,reason:"no_physical_line_range"});coordinate_status="CHAPTER_ONLY_CANDIDATE";}
+  records.push({scene_id:id,origin_id:id,library:"prototype",book_id:book??"UNKNOWN",chapter_id:chapters.length?chapters.join(","):"UNKNOWN",chapters,line_spans:spans,function_tag:title??"",function:body.join("\n"),reusable:title??"",evidence_status:status??"UNKNOWN",location_ref:locator||"UNMAPPED",related_ids:ids,coordinate_status});
+ }
+ return {records,unresolved,header_count:heads.length};
+}
+
+function bridgeCandidateWarnings(records,results){
+ const known=new Map(records.map(r=>[r.scene_id,r])),ids=[...new Set(results.flatMap(z=>[...z.direct,...z.reverse].map(r=>r.scene_id)))],warnings=[];
+ for(let i=0;i<ids.length;i++)for(let j=i+1;j<ids.length;j++){
+  const a=known.get(ids[i]),b=known.get(ids[j]);if(!a||!b||a.book_id!==b.book_id||a.book_id==="UNKNOWN")continue;
+  const refsA=[a.scene_id,...(a.related_ids??[])],refsB=[b.scene_id,...(b.related_ids??[])];
+  const explicit=bridgeIntersect(refsA,refsB),physical=bridgeIntersect(a.chapters??[],b.chapters??[])&&bridgeOverlap(a.line_spans??[],b.line_spans??[]);
+  if(explicit||physical)warnings.push({a:a.scene_id,b:b.scene_id,book:a.book_id,relation:explicit?"SHARED_EXISTING_SOURCE_ID":"PHYSICAL_SOURCE_OVERLAP",same_event_confirmed:false});
+ }
+ return warnings;
+}
+
 function bridgeLibraries(inputs){
  const scenes=parseIndex(inputs.scene_index).rows.map(r=>({...r,library:"scene",origin_id:r.scene_id,chapters:bridgeChapters(r.chapter_id),line_spans:bridgeSpans(r.location_ref)}));
  const titles=new Map(scenes.filter(r=>r.book_name).map(r=>[bridgeNorm(r.book_name),r.book_id]));const records=[...scenes];const known=new Map(records.map(r=>[r.scene_id,r]));
@@ -150,8 +198,9 @@ function bridgeLibraries(inputs){
  for(const r of bridgeCsv(inputs.v28_mechanisms))push("v28_mechanism",r.mechanism_key,r.book_id,bridgeChapters(r.source_chapters||`${r.chapter_start}-${r.chapter_end}`),[r.mechanism_name,r.pressure,r.choice,r.reversal,r.payoff,r.cost_limit,r.tag_primary,r.tag_secondary],r.legacy_review,r.source_chapters,[],[r.source_record_id]);
  for(const r of bridgeCsv(inputs.v28_chapters))push("v28_chapter",r.chapter_id,r.book_id,bridgeChapters(r.chapter_no),[r.title,r.goal,r.obstacle,r.action,r.reversal,r.payoff,r.cost,r.next_hook],r.old_review_status,`${r.chapter_id}; char ${r.start_char}-${r.end_char}; ${r.reading_scope}`,[],[r.beat_id]);
  for(const r of bridgeCsv(inputs.v28_chains))push("v28_chain",r.account_key,r.book_id,bridgeChapters(r.chapter_span),[r.subject,r.verified_observations,r.accounting_boundary],r.review_status,r.chapter_span,[],[r.source_record_id]);
+ const prototypes=bridgePrototypeRecords(inputs.prototype_index,inputs.source_event_index,titles);records.push(...prototypes.records);
  const uniq=new Map(),conflicts=[];for(const r of records){if(uniq.has(r.scene_id)){if(JSON.stringify(uniq.get(r.scene_id))!==JSON.stringify(r))conflicts.push(r.scene_id);continue}uniq.set(r.scene_id,r)}if(conflicts.length)throw Error("conflicting library IDs "+JSON.stringify(conflicts));
- return {records:[...uniq.values()],titles,unresolvedPatterns,counts:Object.fromEntries([...new Set(records.map(x=>x.library))].map(k=>[k,records.filter(x=>x.library===k).length]))};
+ return {records:[...uniq.values()],titles,unresolvedPatterns,unresolvedPrototypes:prototypes.unresolved,counts:Object.fromEntries([...new Set(records.map(x=>x.library))].map(k=>[k,records.filter(x=>x.library===k).length]))};
 }
 
 function bridgeSources(text,titles){
@@ -234,7 +283,7 @@ function bridgeRun(workbook,inputs,opts={}){
  const usage={...q,used:map.usage.used,source_overlap:map.usage.source_overlap,chapter_overlap:map.usage.chapter_overlap,used_books:map.usage.used_books};
  const baseline=select(lib.records,{...q,used:{},used_books:{},source_overlap:{},chapter_overlap:{}}),selected=select(lib.records,usage);
  const by_library=Object.fromEntries(Object.keys(lib.counts).map(k=>[k,select(lib.records.filter(r=>r.library===k),{...usage,limit:Math.min(q.limit??12,2),reverse_limit:1})]));
- return {library_counts:lib.counts,unresolved_patterns:lib.unresolvedPatterns,map,baseline,selected,by_library,rounds:bridgeRounds(workbook,opts.rounds??{}),automatic_release:false};
+ return {library_counts:lib.counts,unresolved_patterns:lib.unresolvedPatterns,unresolved_prototypes:lib.unresolvedPrototypes,map,baseline,selected,by_library,candidate_source_warnings:bridgeCandidateWarnings(lib.records,[selected,...Object.values(by_library)]),rounds:bridgeRounds(workbook,opts.rounds??{}),automatic_release:false};
 }
 
 const [cmd,a,b]=process.argv.slice(2);
